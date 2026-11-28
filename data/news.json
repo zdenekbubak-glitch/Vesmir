@@ -5096,7 +5096,7 @@
   {
     "id": "2609.36949",
     "title": "Gravitační čočkování lesa Lyman-alfa: První výsledky z přehlídky DESI",
-    "summary": "Astrofyzici se poprvé pokusili změřit slabé gravitační čočkování takzvaného lesa Lyman-alfa – struktury mezigalaktického vodíku, která pohlcuje světlo vzdálených kvazarů. Využili k tomu nejnovější data z přehlídky DESI a sledovali, jak je toto světlo jemně zakřiováno hmotou bližších galaxií. Výsledky ukazují, že současný objem dat zatím nestačí k jednoznačnému zachycení tohoto efektu. Naměřená síla čočkování dosáhla hodnoty 0,62 s nejistotou 0,33, což je v souladu jak s předpovězeným zakřivením, tak s jeho úplnou absencí. Proč je to zajímavé: Tato pionýrská metoda otevírá novou cestu k mapování rozložení temné hmoty v raných fázích vývoje vesmíru, což bude plně možné s nadcházejícími rozsáhlejšími přehlídkami oblohy.",
+    "summary": "Astrofyzici se poprvé pokusili změřit slabé gravitační čočkování takzvaného lesa Lyman-alfa – struktury mezigalaktického vodíku, která pohlcuje světlo vzdálených kvazarů. Využili k tomu nejnovější data z přehlídky DESI a hledali, jak světlo vzdálených kvazarů mírně vychyluje gravitace bližších struktur. Odhad amplitudy čočkování vyšel 0,62 ± 0,33. Při této nejistotě jsou data slučitelná jak s amplitudou 1 z referenčního modelu, tak s nulovým signálem. Proč je to zajímavé: Tato pionýrská metoda otevírá novou cestu k mapování rozložení temné hmoty v raných fázích vývoje vesmíru, což bude plně možné s nadcházejícími rozsáhlejšími přehlídkami oblohy.",
     "url": "https://arxiv.org/abs/2609.36949",
     "source": "arXiv",
     "original_title": "Weak Lensing Measurements from the Lyman-$\\alpha$ Forest",
@@ -5108,7 +5108,7 @@
   {
     "id": "2609.37990v1",
     "title": "Jak přesněji spočítat Higgsův boson? Pomáhají Feynmanovy integrály",
-    "summary": "Hledání odpovědí na základní otázky vesmíru vyžaduje extrémně přesné teoretické předpovědi pro experimenty na Velkém hadronovém urychlovači (LHC). Fyzici se v nové studii zaměřili na proces fúze vektorových bosonů, což je jeden z hlavních způsobů, jak vzniká Higgsův boson. Pro dosažení vyšší přesnosti vyřešili složité kvantové korekce na dvousmyčkové úrovni pomocí takzvaných Feynmanových integrálů. Tyto výpočty zahrnují sedm kinematických proměnných a složité vnořené odmocniny. Autoři vyvinuli nové matematické strategie pro řešení diferenciálních rovnic a jejich efektivní numerickou integraci. Proč je to zajímavé: Tento matematický pokrok umožňuje vědcům zpřesnit teoretické modely a porovnat naměřená data z LHC s předpověďmi Standardního modelu, což může odhalit dosud neznámé fyzikální jevy.",
+    "summary": "Hledání odpovědí na základní otázky vesmíru vyžaduje extrémně přesné teoretické předpovědi pro experimenty na Velkém hadronovém urychlovači (LHC). Fyzici se v nové studii zaměřili na proces fúze vektorových bosonů, což je jeden z hlavních způsobů, jak vzniká Higgsův boson. Autoři vypočítali dvě rodiny dvousmyčkových Feynmanových integrálů potřebných pro výpočet části kvantových korekcí při vzniku Higgsova bosonu fúzí vektorových bosonů. Tyto výpočty zahrnují sedm kinematických proměnných a složité vnořené odmocniny. Autoři vyvinuli nové matematické strategie pro řešení diferenciálních rovnic a jejich efektivní numerickou integraci. Proč je to zajímavé: Tento matematický pokrok umožňuje vědcům zpřesnit teoretické modely a porovnat naměřená data z LHC s předpověďmi Standardního modelu, což může odhalit dosud neznámé fyzikální jevy.",
     "url": "http://arxiv.org/abs/2609.37990v1",
     "source": "arXiv",
     "original_title": "Two Feynman integral families for vector boson fusion at NNLO QCD",
@@ -5180,7 +5180,7 @@
   {
     "id": "https://www.sciencedaily.com/releases/2026/09/260927225034.htm",
     "title": "Sonda velikosti kufru uslyší vesmír z doby před zrozením prvních hvězd",
-    "summary": "Plánovaná minidružice CosmoCube o velikosti běžného kufru se vydá k odvrácené straně Měsíce. Tento měsíční štít ji spolehlivě ochrání před rušivým rádiovým šumem ze Země a umožní jí zachytit mimořádně slabé signály z raného vesmíru. Cílem této unikátní konstrukce je prozkoumat takzvaný temný věk vesmíru – éru ještě před vznikem prvních hvězd a galaxií. Měření by mohla odhalit, jak přesně toto temné období skončilo a jakou roli při formování prvních kosmických struktur hrála tajemná temná hmota. Proč je to zajímavé: Malá a cenově dostupná sonda může otevřít zcela nové okno do dosud neprozkoumané epochy vývoje vesmíru a poodhalit tajemství původu temné hmoty.",
+    "summary": "Připravovaná družice CosmoCube by měla na oběžné dráze kolem Měsíce hledat slabý rádiový signál neutrálního vodíku z raného vesmíru. Měřila by při průletu za odvrácenou stranou Měsíce, kdy měsíční těleso stíní rádiové rušení ze Země. Cílem této unikátní konstrukce je prozkoumat takzvaný temný věk vesmíru – éru ještě před vznikem prvních hvězd a galaxií. Měření by mohla odhalit, jak přesně toto temné období skončilo a jakou roli při formování prvních kosmických struktur hrála tajemná temná hmota. Proč je to zajímavé: Malá a cenově dostupná sonda může otevřít zcela nové okno do dosud neprozkoumané epochy vývoje vesmíru a poodhalit tajemství původu temné hmoty.",
     "url": "https://www.sciencedaily.com/releases/2026/09/260927225034.htm",
     "source": "RSS",
     "original_title": "This suitcase-sized spacecraft could hear the universe before stars existed",
@@ -5228,7 +5228,7 @@
   {
     "id": "2609.38110v1",
     "title": "Temné sirény vesmíru: Nový způsob, jak odhalit domovy černých děr",
-    "summary": "Metoda takzvaných „temných sirén“ dosud sloužila především k měření rozpínání vesmíru. Využívá statistické propojování detekovaných gravitačních vln s katalogy známých galaxií v případech, kdy srážce chybí světelný protějšek. Nový vědecký přístup však ukazuje, že tyto temné sirény obsahují cenné astrofyzikální informace. Nový hierarchický model dokáže z tisíců možných galaxií vytvořit úzký, pravděpodobnostně seřazený seznam kandidátů, kteří splynutí hostili. Vědci metodu úspěšně otestovali na známém signálu GW170817, kde správně určili galaxii NGC 4993 jako hlavní domov události. Tento nástroj zásadně usnadní cílená pozorování teleskopy. Proč je to zajímavé: Umožňuje nám zkoumat mateřské galaxie i u srážek černých děr, které jsou pro běžné optické dalekohledy zcela neviditelné.",
+    "summary": "Metoda takzvaných „temných sirén“ dosud sloužila především k měření rozpínání vesmíru. Využívá statistické propojování detekovaných gravitačních vln s katalogy známých galaxií v případech, kdy srážce chybí světelný protějšek. Nový vědecký přístup však ukazuje, že tyto temné sirény obsahují cenné astrofyzikální informace. Nový hierarchický model dokáže z tisíců možných galaxií vytvořit úzký, pravděpodobnostně seřazený seznam kandidátů, kteří splynutí hostili. Metodu otestovali na události GW170817, jejíž hostitelská galaxie byla známá díky světelnému protějšku. Při testu bez této informace metoda zařadila galaxii NGC 4993 na první místo mezi kandidáty. Tento nástroj zásadně usnadní cílená pozorování teleskopy. Proč je to zajímavé: Umožňuje nám zkoumat mateřské galaxie i u srážek černých děr, které jsou pro běžné optické dalekohledy zcela neviditelné.",
     "url": "http://arxiv.org/abs/2609.38110v1",
     "source": "arXiv",
     "original_title": "Gravitational-wave dark sirens as astrophysical probes: inferring galaxy-merger relations and identifying individual hosts",
@@ -5288,7 +5288,7 @@
   {
     "id": "2609.35757v1",
     "title": "„Boží prsty“ v mapách vesmíru: Lze zpřesnit kosmologické modely?",
-    "summary": "Při mapování vesmíru způsobuje náhodný pohyb galaxií v kupách optické zkreslení známé jako efekt „Božích prstů“, který rozmazává struktury podél zorného paprsku. Fyzikové tento jev v teoretických modelech dosud zjednodušovali pomocí univerzálních tlumicích funkcí. Nová studie však dokazuje, že toto zjednodušení nestačí, protože vliv okolního prostředí vytváří stejně silné korekce. Pro správnou interpretaci dat z moderních přehlídek oblohy, jako je projekt DESI, tak musíme teoretický aparát výrazně rozšířit o nové korekční členy. Proč je to zajímavé: Přesné modelování Božích prstů je nezbytné pro odhalení podstaty temné energie a chování gravitace na kosmologických škálách.",
+    "summary": "Vlastní pohyby galaxií v kupách mění jejich měřený rudý posuv. V mapě sestavené z rudých posuvů proto kupy vypadají roztažené podél směru, kterým se na ně díváme. Tomuto jevu se říká efekt „Božích prstů“. Fyzikové tento jev v teoretických modelech dosud zjednodušovali pomocí univerzálních tlumicích funkcí. Nová studie však dokazuje, že toto zjednodušení nestačí, protože vliv okolního prostředí vytváří stejně silné korekce. Pro správnou interpretaci dat z moderních přehlídek oblohy, jako je projekt DESI, tak musíme teoretický aparát výrazně rozšířit o nové korekční členy. Proč je to zajímavé: Přesné modelování Božích prstů je nezbytné pro odhalení podstaty temné energie a chování gravitace na kosmologických škálách.",
     "url": "http://arxiv.org/abs/2609.35757v1",
     "source": "arXiv",
     "original_title": "Can Fingers of God be Resummed?",
@@ -5312,7 +5312,7 @@
   {
     "id": "2609.35737v1",
     "title": "Pátrání po temné hmotě: Vesmírná sonda Gaia a detektor LZ spojují síly",
-    "summary": "Přímé detektory temné hmoty, jako je LUX-ZEPLIN (LZ), zaznamenávají vzácné srážky neznámých částic s atomovými jádry. Nedávný neobvykle silný náraz podnítil vědce k propojení těchto dat s přesnou mapou naší Galaxie ze satelitu Gaia. Ukázalo se, že dosavadní modely přeceňovaly rychlost temné hmoty v Mléčné dráze. Nový model vycházející z pozorování Gaia ukazuje, že nejrychlejších částic je méně, ale lokální hustota temné hmoty je vyšší. Tento fakt zásadně mění fyzikální interpretaci pozorovaného signálu u takzvané neelastické temné hmoty, přičemž do hry vstupuje i gravitační vliv sousedního Velkého Magellanova mračna. Proč je to zajímavé: Propojení astrofyzikálního mapování Galaxie s podzemními detektory ukazuje, že k odhalení podstaty temné hmoty nestačí jen stavět citlivější přístroje, ale musíme přesně rozumět i dynamice Mléčné dráhy.",
+    "summary": "Detektor LUX-ZEPLIN zaznamenal neobvyklou událost odpovídající zpětnému rázu jádra xenonu. Autoři zkoumali, jak se změní její možné vysvětlení pomocí temné hmoty, použijí-li pro Mléčnou dráhu model odvozený z dat družice Gaia. Ukázalo se, že dosavadní modely přeceňovaly rychlost temné hmoty v Mléčné dráze. Nový model vycházející z pozorování Gaia ukazuje, že nejrychlejších částic je méně, ale lokální hustota temné hmoty je vyšší. Tento fakt zásadně mění fyzikální interpretaci pozorovaného signálu u takzvané neelastické temné hmoty, přičemž do hry vstupuje i gravitační vliv sousedního Velkého Magellanova mračna. Proč je to zajímavé: Propojení astrofyzikálního mapování Galaxie s podzemními detektory ukazuje, že k odhalení podstaty temné hmoty nestačí jen stavět citlivější přístroje, ale musíme přesně rozumět i dynamice Mléčné dráhy.",
     "url": "http://arxiv.org/abs/2609.35737v1",
     "source": "arXiv",
     "original_title": "GAIA meets LZ: a high velocity tail-tale sign for dark matter",
@@ -5336,7 +5336,7 @@
   {
     "id": "2609.35713v1",
     "title": "Kosmická schovávačka: Jak najít stopy z počátku vesmíru",
-    "summary": "Hledání otisků z nejstarších fází vesmíru (tzv. primordiální negaussovskosti) je klíčem k pochopení jeho vzniku. Odhalit tyto jemné signály v dnešním složitém vesmíru je však obtížné. Nový výzkum ukazuje, že směrově závislé odchylky v rozložení hmoty – neomylný podpis raného vesmíru – lze pozorovat v širší škále struktur, než se čekalo. Autoři to ověřili na simulacích mezigalaktického plynu a na speciálně vybraných galaktických halách. Metodu již aplikovali na data z přehlídky BOSS DR12. Proč je to zajímavé: Práce přináší nový způsob, jak cíleně navrhovat astronomické vzorky a získat dosud nedostupné informace o nejranějších okamžicích kosmu.",
+    "summary": "Hledání otisků z nejstarších fází vesmíru (tzv. primordiální negaussovskosti) je klíčem k pochopení jeho vzniku. Odhalit tyto jemné signály v dnešním složitém vesmíru je však obtížné. Nový výzkum ukazuje, že směrově závislé odchylky v rozložení hmoty – neomylný podpis raného vesmíru – lze pozorovat v širší škále struktur, než se čekalo. Autoři to ověřili na simulacích mezigalaktického plynu a na speciálně vybraných galaktických halách. Metodu vyzkoušeli také na datech z přehlídky BOSS DR12. V těchto datech nenašli důkaz hledané směrově závislé primordiální negaussovskosti. Proč je to zajímavé: Práce přináší nový způsob, jak cíleně navrhovat astronomické vzorky a získat dosud nedostupné informace o nejranějších okamžicích kosmu.",
     "url": "http://arxiv.org/abs/2609.35713v1",
     "source": "arXiv",
     "original_title": "Tide-and-Seek: Anisotropic scale-dependent bias in the Lyman-alpha forest and designer samples",
@@ -5384,7 +5384,7 @@
   {
     "id": "2609.31543",
     "title": "Nehomogenita vesmíru mění vývoj temné energie a čas",
-    "summary": "Měření rychlosti rozpínání vesmíru z jeho raných a pozdních fází se dodnes rozcházejí, což vytváří takzvané Hubbleovo napětí. Nová teorie tento problém řeší započítáním nehomogenního rozložení hmoty ve vesmíru. Autoři odvodili klíčové kosmologické parametry přímo z dynamiky kosmického objemu, aniž by je museli nastavovat podle pozorování. Z modelu vyplývá nulové zakřivení prostoru a dynamický vývoj temné energie. Její hustota vzrostla od raného vesmíru do současnosti o osm procent (z 0,679 na 0,735), což přesně souhlasí s nezávislými astronomickými měřeními. Tři parametry standardního modelu tak získáváme přímo z teoretického základu. Proč je to zajímavé: Práce přináší elegantní řešení Hubbleova napětí a ukazuje, že temná energie není neměnná konstanta, ale vyvíjí se v čase v důsledku kosmické nejednoměrnosti.",
+    "summary": "Měření rychlosti rozpínání vesmíru z jeho raných a pozdních fází se dodnes rozcházejí, což vytváří takzvané Hubbleovo napětí. Autoři nové studie zkoumají, jak do odhadu vývoje rozpínání vstupuje nehomogenní rozložení hmoty ve vesmíru. Autoři odvodili klíčové kosmologické parametry přímo z dynamiky kosmického objemu, aniž by je museli nastavovat podle pozorování. Z modelu vyplývá nulové zakřivení prostoru a dynamický vývoj temné energie. V tomto modelu vzrostl hustotní parametr temné energie z 0,679 na 0,735, tedy přibližně o osm procent. Hubbleovu konstantu autoři nadále přebírají z pozorování. Proč je to zajímavé: Práce ukazuje, jak by nerovnoměrné rozložení hmoty mohlo ovlivnit odvozený vývoj rozpínání.",
     "url": "https://arxiv.org/abs/2609.31543",
     "source": "arXiv",
     "original_title": "Cosmic Heterogeneity Shapes the Evolution of Dark Energy and Time",
@@ -5432,7 +5432,7 @@
   {
     "id": "2609.31113",
     "title": "Překročení fantomové hranice: Nový model temné energie předčí standardní model",
-    "summary": "Standardní kosmologický model předpokládá, že temná energie je neměnná konstanta. Nová studie však prověřila pokročilý skalárně-vektorově-tenzorový model, v němž temná energie v čase dynamicky mění svoje chování. V minulosti rozpínala vesmír agresivněji a překročila takzvanou fantomovou hranici, zatímco dnes její vliv slábne. Vědci model testovali na datových sadách z pozorování supernov, baryonových akustických oscilací a reliktního záření. Výsledky ukazují, že model stabilně popisuje rozpínání vesmíru i růst kosmických struktur a dosahuje lepší shody s pozorováním než standardní teorie. Proč je to zajímavé: Potvrzení dynamického chování temné energie může vyřešit současná napětí v kosmologických měřeních a zásadně změnit náš pohled na budoucnost vesmíru.",
+    "summary": "Standardní kosmologický model předpokládá, že temná energie je neměnná konstanta. Nová studie však prověřila pokročilý skalárně-vektorově-tenzorový model, v němž temná energie v čase dynamicky mění svoje chování. V testovaném modelu byl stavový parametr temné energie v minulosti nižší než −1 a později tuto hranici překročil směrem nahoru. Současná data takový průběh v rámci modelu připouštějí. Vědci model testovali na datových sadách z pozorování supernov, baryonových akustických oscilací a reliktního záření. Výsledky ukazují, že model stabilně popisuje rozpínání vesmíru i růst kosmických struktur a dosahuje lepší shody s pozorováním než standardní teorie. Proč je to zajímavé: Potvrzení dynamického chování temné energie může vyřešit současná napětí v kosmologických měřeních a zásadně změnit náš pohled na budoucnost vesmíru.",
     "url": "https://arxiv.org/abs/2609.31113",
     "source": "arXiv",
     "original_title": "Observational constraints on scalar-vector-tensor dark energy with phantom-divide crossing",
@@ -5600,7 +5600,7 @@
   {
     "id": "2609.28457v1",
     "title": "Vyřeší tři nová neutrina záhadu temné hmoty i vzniku vesmíru?",
-    "summary": "Běžná i temná hmota ve vesmíru mohou mít společný původ. Teoretický model νMSM rozšiřuje standardní částicový model o pouze tři těžká neutrina. Dvě z těchto částic dokáží vysvětlit hmotnost známých neutrin i to, proč ve vesmíru převládla hmota nad antihmotou. Třetí částice pak tvoří samotnou temnou hmotu. Vědci nyní poprvé přesně nasimulovali vývoj těchto částic v raném vesmíru za použití úplných kvantových kinetických rovnic. Výsledky ukazují, že model funguje pouze v přesně vyměřeném rozsahu hmotností v řádu gigaelektronvoltů. Proč je to zajímavé: Předpovězené částice jsou v dosahu experimentu SHiP i urychlovače LHC, takže tuto elegantní teorii o původu hmoty budeme moci již brzy přímo otestovat.",
+    "summary": "Běžná i temná hmota ve vesmíru mohou mít společný původ. Model přidává tři pravotočivá neutrina. Dvě těžší mohou vysvětlit hmotnosti známých neutrin a převahu hmoty nad antihmotou. Třetí, lehčí sterilní neutrino je v tomto modelu kandidátem na temnou hmotu. Autoři prozkoumali parametry modelu pomocí kvantových kinetických rovnic. Proč je to zajímavé: Výpočty vymezují oblast parametrů, ve které lze po těžší dvojici pátrat v experimentu SHiP nebo na LHC.",
     "url": "http://arxiv.org/abs/2609.28457v1",
     "source": "arXiv",
     "original_title": "Sterile Neutrino Dark Matter Cries for GeV Heavy Neutral Leptons",
@@ -5647,15 +5647,16 @@
   },
   {
     "id": "2609.28458v1",
-    "title": "Milion simulací vesmíru za sekundu: Grafické karty mění astrofyziku",
-    "summary": "Moderní astronomie vyžaduje simulování milionů teoretických scenářů – například pohybů hvězd v Galaxii, rozpínání vesmíru nebo splynutí černých děr. Nová knihovna GRADSOLVE přenáší tyto výpočty na grafické karty a využívá jejich obrovský paralelní výkon. Každý model počítá v samostatném vlákně a v jediném průchodu dokáže určit jak samotný vývoj systému, tak jeho matematické derivace. Při testech zvládla knihovna zpracovat milion simulací za necelou sekundu, čímž překonala stávající procesorové kódové základny až 1500krát. Proč je to zajímavé: Tento výpočetní skok převádí extrémně náročné statistické analýzy vesmíru z dnů na sekundy, což astronomům umožní rutinně testovat složité kosmologické modely.",
+    "title": "Grafické karty zrychlují hromadné astrofyzikální výpočty",
+    "summary": "Moderní astronomie vyžaduje simulování milionů teoretických scénářů – například pohybů hvězd v Galaxii, rozpínání vesmíru nebo splynutí černých děr. Nová knihovna GRADSOLVE přenáší tyto výpočty na grafické karty a využívá jejich obrovský paralelní výkon. Každý model počítá v samostatném vlákně a v jediném průchodu dokáže určit jak samotný vývoj systému, tak jeho matematické derivace. Při stejné požadované přesnosti zvládla knihovna v testovaných úlohách milion řešení rovnic za několik sekund nebo méně. Ve všech třech úlohách běžela na téže grafické kartě 11krát až 15krát rychleji než srovnávaná knihovna Diffrax. Proč je to zajímavé: Tento výpočetní skok převádí extrémně náročné statistické analýzy vesmíru z dnů na sekundy, což astronomům umožní rutinně testovat složité kosmologické modely.",
     "url": "http://arxiv.org/abs/2609.28458v1",
     "source": "arXiv",
     "original_title": "Differentiable astrophysics at scale: solving and differentiating ODE ensembles on the GPU",
     "published": "2026-09-23T17:52:39+00:00",
     "inserted_at": "2026-09-24T07:28:52.800162+00:00",
     "lang": "cs",
-    "needs_translation": false
+    "needs_translation": false,
+    "permalink_title": "Milion simulací vesmíru za sekundu: Grafické karty mění astrofyziku"
   },
   {
     "id": "2609.28428v1",
@@ -5804,7 +5805,7 @@
   {
     "id": "2609.26724v1",
     "title": "Kvantové rezonance odhalují skryté nitro černých děr",
-    "summary": "Černé díry při svém rozechvění vysílají specifické časoprostorové vlny, takzvané kvazinormální módy. Tyto rezonance v sobě nesou klíčové informace o tom, co se děje hluboko pod horizontem událostí, kde klasická Einsteinova obecná relativita naráží na své limity. Vědci v novém výzkumu využili pokročilé matematické metody a zkoumali vlastnosti kvantových černých děr. Zjistili, že z frekvence těchto vibrací lze přesně rekonstruovat strukturu samotné singularity i změny v geometrii časoprostoru. Studie navíc popisuje, jak kvantové efekty mění chování časoprostoru v blízkosti singularity a jak u nabitých černých děr vznikají charakteristické oscilace. Proč je to zajímavé: Výzkum nabízí způsob, jak pomocí časoprostorových vibrací nahlédnout za horizont událostí a testovat kvantovou gravitaci na dálku.",
+    "summary": "Po narušení černé díry se v teoretickém popisu objevují charakteristické tlumené kmity, takzvané kvazinormální módy. Autoři na modelech kvantových černých děr ukázali, že z vypočtených frekvencí kvazinormálních módů vysokého řádu lze za určitých předpokladů odvodit, jak se geometrie mění v blízkosti singularity. Proč je to zajímavé: Výsledek propojuje matematický popis kmitů se strukturou nitra v dané třídě modelů.",
     "url": "http://arxiv.org/abs/2609.26724v1",
     "source": "arXiv",
     "original_title": "Quasinormal modes and quantum black hole interiors",
@@ -5924,7 +5925,7 @@
   {
     "id": "2609.20976",
     "title": "Jak gravitační vlny a galaxie odhalují vesmírné pravítko",
-    "summary": "Srážky černých děr fungují jako „standardní sirény“, které astronomům umožňují přímo měřit vzdálenosti ve vesmíru. Detektory gravitačních vln třetí generace zaznamenají během deseti let provozu přes sto tisíc velmi přesně lokalizovaných událostí. Tato data lze využít k měření takzvaných baryových akustických oscilací, což je jakési gigantické pravítko zanechané raným vesmírem. Nový výzkum ukazuje, že kombinace gravitačních signálů s klasickými přehlídkami galaxií odhalí toto měřítko s dvakrát vyšší citlivostí a podstatně lepší přesností než samotné gravitační vlny. Proč je to zajímavé: Tato metoda propojuje gravitační a optickou astronomii, což umožní nezávisle ověřit rychlost rozpínání vesmíru a povahu temné energie.",
+    "summary": "Srážky černých děr fungují jako „standardní sirény“, které astronomům umožňují přímo měřit vzdálenosti ve vesmíru. Podle odhadů by detektory gravitačních vln třetí generace mohly za deset let provozu lokalizovat přes sto tisíc těchto událostí. Tato data lze využít k měření takzvaných baryonových akustických oscilací, což je jakési gigantické pravítko zanechané raným vesmírem. Podle výpočtů by společná analýza katalogu galaxií a srážek černých děr umožnila určit měřítko baryonových akustických oscilací přibližně s dvojnásobným poměrem signálu k šumu oproti analýze samotných srážek. Proč je to zajímavé: Tato metoda propojuje gravitační a optickou astronomii, což umožní nezávisle ověřit rychlost rozpínání vesmíru a povahu temné energie.",
     "url": "https://arxiv.org/abs/2609.20976",
     "source": "arXiv",
     "original_title": "Comparing the Detectability of the Baryon Acoustic Oscillation through Gravitational-Wave Autocorrelation and Cross-Correlation with Galaxies",
@@ -5994,7 +5995,7 @@
   {
     "id": "2609.20619v1",
     "title": "Nový pohled na gravitaci: Geometrie časoprostoru vzniká až z dynamiky",
-    "summary": "Klasická Einsteinova teorie předpokládá pevně danou geometrii časoprostoru. Nový teoretický model nazvaný IWIST však přichází s elegantní myšlenkou: tvar a vlastnosti časoprostoru nejsou určeny předem, ale vznikají dynamicky přímo z fyzikálních rovnic. Vědci využili takzvanou Weylovu geometrii, která je odolná vůči změnám měřítka. Ukázali, že při přepočtu do klasického Einsteinova popisu se čistě geometrická vlastnost prostoru promění v nový fyzikální stupeň volnosti – pole interpretovatelné jako nová hmota či síla. Model navíc popisuje způsob, jakým se tato symetrie narušuje, což vytváří širší teorii gravitace. Proč je to zajímavé: Výzkum ukazuje, že fyzikální pole a částice mohou vznikat přímo ze samotné geometrie vesmíru, což otevírá nové možnosti pro vysvětlení temné hmoty.",
+    "summary": "V obecné relativitě je geometrie časoprostoru dynamická. Autoři navrhují jinou formulaci gravitace, v níž z variačního principu odvozují Weylovu geometrii. V jednom přepisu modelu vystupuje geometrické skalární pole jako samostatný fyzikální stupeň volnosti. Model také ukazuje jeden způsob narušení Weylovy symetrie. Proč je to zajímavé: Práce ukazuje, jak může v této formulaci vzniknout skalární pole z geometrie časoprostoru.",
     "url": "http://arxiv.org/abs/2609.20619v1",
     "source": "arXiv",
     "original_title": "Gravity from Invariant Weyl-Integrable space-time (IWIST)",
@@ -6224,7 +6225,7 @@
   {
     "id": "2609.18668v1",
     "title": "Geometrie částic: Jak mnohostěny počítají kvantové srážky bez integrálů",
-    "summary": "Výpočet kvantových srážek částic v teoretické fyzice tradičně vyžaduje složité integrovaní přes Feynmanovy diagramy. Nový výzkum ukazuje, že tyto výpočty lze výrazně zjednodušit pomocí takzvaného rozptylového aspektu, což je geometrický objekt vycházející z kosmologického polytopu. Vědci popsali tento objekt jako vrstvenou geometrii zachycující kauzální vývoj částic. Díky rozkladu této geometrie na jednodušší struktury lze získat výsledky kvantových amplitud přímo z tvaru mnohostěnů, aniž by bylo nutné provádět náročné integrace. Proč je to zajímavé: Tento přístup obchází extrémně složité výpočty a odhaluje, že základy kvantové fyziky a časoprostorové kauzality lze popsat jako čistou geometrii.",
+    "summary": "Výpočty rozptylu částic v kvantové teorii pole často vyžadují vyhodnocení Feynmanových integrálů. Autoři zkoumají geometrický objekt označovaný jako scattering facet. Jeho rozklad jim umožňuje odvodit různé zápisy výsledku integrace přes energetické složky smyčkových hybností přímo z geometrie. Proč je to zajímavé: Práce ukazuje, jak lze tuto část výpočtu získat z geometrické struktury Feynmanova diagramu.",
     "url": "http://arxiv.org/abs/2609.18668v1",
     "source": "arXiv",
     "original_title": "The geometry of multiloop Feynman Integrals from the Scattering Facet",
@@ -6273,13 +6274,14 @@
   },
   {
     "id": "2609.17510v1",
-    "title": "Průlom v Einsteinově gravitaci: Kompletní vzorec pro pohyb N těles",
-    "summary": "Předpovídání pohybu více vzájemně se přitahujících těles v obecné teorii relativity představuje klasickou, ale nesmírně složitou výzvu. Dosavadní teoretický popis v takzvaném druhém post-newtonovském řádu narážel na nevyřešený integrální člen, který znemožňoval získat plně analytický vzorec pro popis celkové energie a dynamiky systému. Autoři nové práce tento integrál analyticky spočítali, čímž získali vůbec první zcela explicitní vyjádření. Správnost výpočtu úspěšně ověřili srovnáním s numerickými modely. Proč je to zajímavé: Tento matematický průlom umožňuje fyzikům elegantně a bez nutnosti zdlouhavých výpočtů přesně modelovat dynamiku složitých vesmírných objektů, jako jsou vícečetné černé díry.",
+    "title": "Úplný analytický výraz pro hamiltonián N těles ve druhém postnewtonovském řádu",
+    "summary": "Dosavadní popis pohybu soustavy ve druhém postnewtonovském řádu obsahoval jeden nevyřešený integrál. Autoři analyticky dopočítali poslední dosud nevyřešený integrál pro soustavu bodových těles bez vlastního spinu. Výsledek ověřili numerickým srovnáním s původním integrálním zápisem. Proč je to zajímavé: Výpočet dává úplný analytický zápis hamiltoniánu, z něhož lze v tomto přiblížení odvodit pohyb soustavy.",
     "url": "http://arxiv.org/abs/2609.17510v1",
     "source": "arXiv",
     "original_title": "A Fully Analytic Expression for the 2PN N-Body Hamiltonian",
     "published": "2026-09-15T17:47:05+00:00",
-    "inserted_at": "2026-09-16T07:06:50.869073+00:00"
+    "inserted_at": "2026-09-16T07:06:50.869073+00:00",
+    "permalink_title": "Průlom v Einsteinově gravitaci: Kompletní vzorec pro pohyb N těles"
   },
   {
     "id": "2609.17471v1",
