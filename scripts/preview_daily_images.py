@@ -7,11 +7,49 @@ import json
 import os
 import sys
 from pathlib import Path
+from urllib.request import urlopen
 
 from PIL import Image
 
 SITE = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(SITE / 'tools'))
+
+STUDY_IMAGES = {
+    'editorial-esa-webb-weic2624': {
+        'id': 'weic2624a', 'kind': 'Snímek přímo ze studie',
+        'source': 'https://esawebb.org/images/weic2624a/',
+        'download': 'https://cdn.esawebb.org/archives/images/large/weic2624a.jpg',
+        'sha256': 'c911c7a93e0ab999264ed8c931dd91139f4fc4d874470043e467bf5f2c1516d9',
+        'credit': 'NASA, ESA, CSA, T. Temim, R. Arendt, D. Milisavljevic; zpracování J. DePasquale (STScI)',
+        'license': 'CC BY 4.0', 'license_url': 'https://creativecommons.org/licenses/by/4.0/',
+        'caption': 'Pozůstatek supernovy Cassiopeia A na infračerveném snímku přístroje MIRI. Barvy kódují infračervená pásma.',
+    },
+}
+PREFERRED_CATALOG = {
+    '2611.33941v1': 'schema-kupy-plyn-a-hmota',
+    '2611.34672v1': 'planck-cmb-2018',
+}
+SCIENCE_NOTES = {
+    '2611.34464v1': (
+        'Vycházej z pravého panelu obr. 1 a z obr. 2 v https://arxiv.org/html/2611.34464v1. '
+        'Slunce je v modelu v proudu hypotetické temné hmoty. Pro rozdělení rychlostí je zvýšení hustoty '
+        'rozprostřené po směru proudu, ne jako úzký svazek nebo jednotlivé dráhy. Země oblast při oběhu míjí '
+        'v různých vzdálenostech. Zobraz jedinou Zemi mírně stranou od osy proudu. Žádný paprsek k Zemi, '
+        'žádné modré čáry obtékající Slunce, žádná družice ani číselná stupnice. Pro kontrolu je úzký '
+        'pruh mířící na Zemi důvodem k zamítnutí. Použij měkkou, širokou barevnou oblast jako ilustraci hustoty.'
+    ),
+}
+
+
+def study_candidate(article_id):
+    entry = STUDY_IMAGES.get(article_id)
+    if not entry:
+        return None
+    with urlopen(entry['download'], timeout=20) as response:
+        data = response.read(16 * 1024 * 1024 + 1)
+    if hashlib.sha256(data).hexdigest() != entry['sha256']:
+        raise ValueError('Soubor ze studie neodpovídá ověřené verzi')
+    return entry, data
 
 
 def jpeg(data):
@@ -24,28 +62,38 @@ def jpeg(data):
         return out.getvalue()
 
 
-def review_article(article, candidates, decide, generate):
+def review_article(article, candidates, decide, generate, save_rejected=lambda data: ''):
     context = {k: article.get(k, '') for k in ('title', 'original_title', 'summary', 'url')}
+    note = SCIENCE_NOTES.get(article['id'])
+    if note:
+        context['ověřená fyzikální vodítka'] = note
     rejected = []
     for entry, data in candidates:
         try:
             data = jpeg(data)
             result = decide(context, entry, data)
-        except (OSError, ValueError):
-            rejected.append(entry['id'])
+        except Exception as error:
+            rejected.append({'id': entry['id'], 'reason': f'Kontrola selhala ({type(error).__name__}).'})
             continue
         if result.get('approved') is True and result.get('reason'):
             return {'status': 'vybráno', 'entry': entry, 'reason': result['reason'], 'rejected': rejected}, data
-        rejected.append(entry['id'])
+        rejected.append({'id': entry['id'], 'reason': result.get('reason') or 'Chybí kladný verdikt.'})
     if generate:
-        data = jpeg(generate(context))
         entry = {'id': 'generated', 'kind': 'Výtvarná ilustrace vytvořená s AI'}
-        result = decide(context, entry, data)
-        if result.get('approved') is True and result.get('reason') and result.get('caption'):
-            entry['caption'] = 'Výtvarná ilustrace vytvořená s AI. ' + result['caption']
-            return {'status': 'vybráno', 'entry': entry, 'reason': result['reason'], 'rejected': rejected}, data
-        rejected.append(entry['id'])
-    return {'status': 'čeká na obrázek', 'rejected': rejected}, None
+        data = None
+        try:
+            data = jpeg(generate(context))
+            result = decide(context, entry, data)
+            if result.get('approved') is True and result.get('reason') and result.get('caption'):
+                entry['caption'] = 'Výtvarná ilustrace vytvořená s AI. ' + result['caption']
+                return {'status': 'vybráno', 'entry': entry, 'reason': result['reason'], 'rejected': rejected}, data
+            failure = result.get('reason') or 'Chybí kladný verdikt nebo odpovídající popisek.'
+        except Exception as error:
+            failure = f'Generování nebo kontrola selhaly ({type(error).__name__}).'
+        rejected.append({'id': entry['id'], 'reason': failure,
+                         'preview': save_rejected(data) if data is not None else ''})
+    return {'status': 'čeká na obrázek', 'reason': 'Žádný z kandidátů neprošel kontrolou.',
+            'rejected': rejected}, None
 
 
 def providers():
@@ -62,6 +110,8 @@ def providers():
                    'Odmítni jiný jmenovaný objekt, zavádějící fyzikální vztah a holé kruhy, tečky '
                    'či čáry jako dekoraci. Připusť věcně vhodný tematický kontext s poctivým popiskem. '
                    'Zvláště ověř, zda se grafické čáry netváří jako naměřená data či dráhy. '
+                   'Obrázek přímo ze studie má přednost, pokud odpovídá článku. '
+                   'Respektuj ověřená fyzikální vodítka u konkrétního článku. '
                    'Při věcné nejistotě zamítni. Vrať JSON s approved (boolean), '
                    'reason a caption česky.\n' + json.dumps([article, entry], ensure_ascii=False))
         response = client.models.generate_content(
@@ -123,7 +173,17 @@ def main():
         entries = candidates_for(article, catalog)
         if old:
             entries = [old] + [entry for entry in entries if entry['id'] != old['id']]
+        preferred = by_id.get(PREFERRED_CATALOG.get(article['id']))
+        if preferred:
+            entries = [preferred] + [entry for entry in entries if entry['id'] != preferred['id']]
         candidates = []
+        source_error = None
+        try:
+            direct = study_candidate(article['id'])
+            if direct:
+                candidates.append(direct)
+        except (OSError, ValueError) as error:
+            source_error = {'id': 'snímek ze studie', 'reason': f'Nepodařilo se načíst ověřený soubor ({type(error).__name__}).'}
         prefix = hashlib.sha256(article['id'].encode()).hexdigest()[:16]
         old_file = ''
         for entry in entries[:5]:
@@ -139,11 +199,15 @@ def main():
                     continue
                 old_file = prefix + '-old.jpg'
                 (args.output / old_file).write_bytes(old_data)
-        try:
-            result, data = review_article(article, candidates, decide, limited_generation if budget > 0 else None)
-        except Exception as error:
-            # Provider failures hold the article in the preview; never print API credentials.
-            result, data = {'status': 'čeká na obrázek', 'reason': f'Chyba služby ({type(error).__name__})'}, None
+        def save_rejected(data):
+            file = prefix + '-rejected.jpg'
+            (args.output / file).write_bytes(data)
+            return file
+
+        result, data = review_article(article, candidates, decide, limited_generation if budget > 0 else None,
+                                      save_rejected)
+        if source_error:
+            result['rejected'].insert(0, source_error)
         result['title'] = article['title']
         result['id'] = article['id']
         new_file = ''
@@ -157,8 +221,16 @@ def main():
                        for label, file in [('Původní obrázek', old_file), ('Výsledek zkoušky', new_file)])
         entry = result.get('entry', {})
         caption = ' · '.join(entry.get(key) or '' for key in ('caption', 'credit', 'license')).strip(' ·')
+        source = f'<p><a href="{escape(entry["source"], quote=True)}">Zdroj obrázku</a></p>' if entry.get('source') else ''
+        rejected_html = ''
+        for item in result['rejected']:
+            rejected_html += f'<p><strong>{escape(item["id"])}</strong> · {escape(item["reason"])}</p>'
+            if item.get('preview'):
+                rejected_html += f'<img src="{escape(item["preview"], quote=True)}" alt="Zamítnutá ilustrace">'
+        if rejected_html:
+            rejected_html = '<details open><summary>Zamítnutí kandidáti</summary>' + rejected_html + '</details>'
         cards.append(f'<article><h2>{escape(article["title"])}</h2><p>{escape(result["status"])}. '
-                     f'{escape(result.get("reason", ""))}</p><div>{pair}</div><p>{escape(caption)}</p></article>')
+                     f'{escape(result.get("reason", ""))}</p><div>{pair}</div><p>{escape(caption)}</p>{source}{rejected_html}</article>')
     (args.output / 'vysledky.json').write_text(json.dumps(results, ensure_ascii=False, indent=2), encoding='utf-8')
     page = ('<!doctype html><html lang="cs"><meta charset="utf-8"><title>Zkouška cosmo-daily</title>'
             '<style>body{max-width:1100px;margin:2rem auto;padding:1rem;font:17px system-ui}article{border-top:1px solid #ccc}'
