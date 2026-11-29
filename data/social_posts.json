@@ -1407,8 +1407,22 @@
     "key": "bluesky_daily_86009cc361823fe705c2",
     "title": "Teleskop Jamese Webba objevil nedotčenou galaxii starou 13 miliard let",
     "platform_id": "at://did:plc:u4vdq6dadnb6fa2hhajck26f/app.bsky.feed.post/3n3fvwr3k22ep",
-    "status": "stored_pending_visibility",
+    "status": "published",
     "target": "https://kosmonovinky.cz/clanky/teleskop-jamese-webba-objevil-nedotcenou-galaxii-starou-13-miliard-let-202611261126.html",
-    "recorded_at": "2026-11-29T08:24:00.141182+00:00"
+    "recorded_at": "2026-11-29T08:24:00.141182+00:00",
+    "last_check_attempt_at": "2026-11-29T09:01:22.859395+00:00",
+    "publication_checked_at": "2026-11-29T09:01:22.859395+00:00",
+    "publication_check_source": "bluesky",
+    "publication_check_result": "verified"
+  },
+  {
+    "source": "x",
+    "kind": "quote",
+    "key": "x_quote_2fa876add56424359c0f",
+    "title": "https://t.co/InkoEjfMKy: Gravitační vlny ukazují, že černé díry mohou vzniknout z neúspěšných supernov https://t.co/swDa0MZyGp https://t.co/OfknAf1lO8",
+    "platform_id": "6b0be9e126fc92a50f106688",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/",
+    "recorded_at": "2026-11-29T09:01:23.136957+00:00"
   }
 ]
