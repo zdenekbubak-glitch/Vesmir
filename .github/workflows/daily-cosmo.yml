@@ -30,7 +30,7 @@ jobs:
           cache: 'pip'
 
       - name: Install dependencies
-        run: pip install -r requirements.txt
+        run: python -m pip install --only-binary=lxml -r requirements.txt
 
       - name: Wait before arXiv (reduce 429)
         run: sleep 30
@@ -42,6 +42,11 @@ jobs:
           GH_REPO: ${{ github.repository }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python -u scripts/fetch_and_update.py
+
+      - name: Select and verify images for new articles
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/publish_daily_images.py
 
       - name: Generate X card
         run: python scripts/generate_x_card.py
@@ -60,7 +65,7 @@ jobs:
           git config user.name "cosmo-agent"
           git config user.email "agent@users.noreply.github.com"
           mkdir -p assets/gallery
-          git add data/news.json data/images.json data/article_image_assignments.json data/article_image_previews.json assets/cards/daily.jpg assets/gallery assets/article-images
+          git add .github/daily-images-pending.json data/article_image_catalog.json data/news.json data/images.json data/article_image_assignments.json data/article_image_previews.json assets/cards/daily.jpg assets/gallery assets/article-images
           if git diff --staged --quiet; then
             echo "Žádné změny – nic necommitám."
           else
@@ -495,6 +500,3 @@ jobs:
         run: |
           echo "::error::Denní karta na X selhala. Ostatní kroky mohly doběhnout; zkontrolujte krok Post daily card to X via Buffer."
           exit 1
-
-
-
