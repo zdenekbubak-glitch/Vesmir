@@ -401,7 +401,11 @@ def load_editorial_candidates(history: list) -> tuple[list, set]:
 def main():
     print("Spouštím denní aktualizaci kosmologických novinek…")
     history = load_history()
-    existing_ids = get_existing_ids(history)
+    image_queue = Path(".github/daily-images-pending.json")
+    waiting = []
+    if image_queue.is_file() and os.environ.get("DRY_RUN") != "1":
+        waiting = json.loads(image_queue.read_text(encoding="utf-8"))
+    existing_ids = get_existing_ids(history + waiting)
 
     from compare_article_selection import (
         CONFIG, RatingError, apply_scores, rate, select_for_card, select_for_web, signals, unique,
@@ -409,7 +413,7 @@ def main():
 
     config = json.loads(CONFIG.read_text(encoding="utf-8"))
     arxiv_items = fetch_arxiv(existing_ids, search_limit=config["arxiv_search_limit"], item_limit=None)
-    editorial, editorial_urls = load_editorial_candidates(history)
+    editorial, editorial_urls = load_editorial_candidates(history + waiting)
     collected = arxiv_items + fetch_rss(existing_ids)
     collected = [
         item for item in collected
@@ -518,4 +522,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
