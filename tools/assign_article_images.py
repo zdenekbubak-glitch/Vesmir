@@ -105,8 +105,20 @@ def candidates_for(item, available):
     return exact or specific or general or [e for e in available if e['topic']=='ostatni' and not e.get('alias_of')]
 
 
+def load_catalog(site):
+    data = Path(site) / 'data'
+    base = read_json(data / 'article_image_catalog.json', [])
+    extra = read_json(data / 'article_image_editorial.json', {}).get('catalog', [])
+    entries = {entry['id']: entry for entry in base}
+    for entry in extra:
+        if entry['id'] in entries and entries[entry['id']] != entry:
+            raise ValueError(f"Kolize identifikátoru obrazového katalogu: {entry['id']}")
+        entries[entry['id']] = entry
+    return list(entries.values())
+
+
 def prepare(site, download=True, reassign=False):
-    site=Path(site);catalog=read_json(site/'data/article_image_catalog.json',[])
+    site=Path(site);catalog=load_catalog(site)
     if not catalog: raise ValueError('Chybí data/article_image_catalog.json')
     folder=site/'assets/article-images';folder.mkdir(parents=True,exist_ok=True)
     available=[]
@@ -153,8 +165,16 @@ def prepare(site, download=True, reassign=False):
     content=json.dumps(cache,ensure_ascii=False,indent=2,sort_keys=True)+'\n'
     if not target.exists() or target.read_text(encoding='utf-8')!=content:
         tmp=target.with_suffix('.tmp');tmp.write_text(content,encoding='utf-8');tmp.replace(target)
-    export_previews(site,cache,by_id)
-    return cache,by_id
+    chosen = read_json(site / 'data/article_image_editorial.json', {}).get('news', {})
+    editorial = {key_for(item, 'news'): chosen[identity]
+                 for item, collection in records if collection == 'news'
+                 and (identity := str(item.get('id') or '')) in chosen}
+    unavailable = set(editorial.values()) - set(by_id)
+    if unavailable:
+        raise RuntimeError('Chybí schválené obrázky novinek: ' + ', '.join(sorted(unavailable)))
+    effective = cache | editorial
+    export_previews(site,effective,by_id)
+    return effective,by_id
 
 
 def thumbnail(entry, href):

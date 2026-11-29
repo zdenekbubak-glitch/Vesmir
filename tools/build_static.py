@@ -22,7 +22,7 @@ from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit, urlencode, quote
-from assign_article_images import prepare as prepare_images, lookup as lookup_image, figure as image_figure, image_schema, gallery_image_schema, image_url, thumbnail
+from assign_article_images import prepare as prepare_images, lookup as lookup_image, figure as image_figure, image_schema, gallery_image_schema, image_url, thumbnail, load_catalog
 
 MESICE_GEN = ["ledna", "února", "března", "dubna", "května", "června", "července",
               "srpna", "září", "října", "listopadu", "prosince"]
@@ -652,7 +652,7 @@ def complete_topic_gallery(curated, explainery, library, catalog):
 
 def write_gallery_context(site, out, images, news, explainery, library, editor_posts):
     """Describe only curated gallery entries; never import the entire image catalogue."""
-    catalog = {e['id']: e for e in json.loads((Path(site) / 'data/article_image_catalog.json').read_text(encoding='utf-8'))}
+    catalog = {e['id']: e for e in load_catalog(site)}
     by_catalog = {}
     context = {}
     kinds = {'snímek': 'snimek', 'výtvarná představa': 'ilustrace', 'ilustrace': 'ilustrace', 'vlastní schéma': 'schema'}
@@ -1037,7 +1037,7 @@ def main():
     curated = []
     permanent_images = site / 'data' / 'kosmopedie_images.json'
     if permanent_images.exists():
-        catalog = {e['id']: e for e in json.loads((site / 'data/article_image_catalog.json').read_text(encoding='utf-8'))}
+        catalog = {e['id']: e for e in load_catalog(site)}
         curated = json.loads(permanent_images.read_text(encoding='utf-8'))
         curated = complete_topic_gallery(curated, kosmopedie, image_library, catalog)
         (out / 'data').mkdir(parents=True, exist_ok=True)
@@ -1098,6 +1098,21 @@ def main():
             if len(paragraphs) == 3:
                 paragraphs.insert(2, diagram)
                 summary_html = '\n      '.join(paragraphs)
+        elif item.get('id') == '2611.31130v1':
+            diagram = (
+                '<figure class="article-image" style="margin:1rem 0">'
+                '<img src="/assets/diagrams/kn018-anihilace.jpg" width="1400" height="990" '
+                'style="display:block;max-width:100%;height:auto" loading="lazy" decoding="async" '
+                'alt="Schéma trpasličí galaxie a dvou fotonů gama vzniklých při hypotetické anihilaci.">'
+                '<figcaption>Názorné schéma trpasličí galaxie a jejího hala. Ve zvětšeném detailu je příklad, '
+                'při němž částice temné hmoty a její antičástice anihilují na dva fotony gama. '
+                'Šipky ukazují směr letu fotonů. Kredit: Kosmologické novinky / ImageGen.</figcaption></figure>'
+            )
+            paragraphs = summary_html.split('\n      ')
+            after = next((index + 1 for index, paragraph in enumerate(paragraphs)
+                          if 'J-faktor' in paragraph), min(2, len(paragraphs)))
+            paragraphs.insert(after, diagram)
+            summary_html = '\n      '.join(paragraphs)
         description = truncate(summary)
         related = [r for r in by_theme.get(theme_slug, []) if r["_path"] != item["_path"]][:3]
         rel_html = ""

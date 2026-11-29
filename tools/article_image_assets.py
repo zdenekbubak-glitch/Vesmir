@@ -650,6 +650,8 @@ def make_asset(entry,folder):
     if target.exists() and thumb.exists() and stamp.exists() and stamp.read_text()==fingerprint: return
     if source.exists():
         with Image.open(source) as opened: original=opened.convert('RGB')
+    elif entry.get('preframed'):
+        raise FileNotFoundError(f'Chybí zdroj schválené ilustrace: {source}')
     elif entry.get('diagram'):
         original=diagram(entry);original.save(source,quality=95,optimize=True)
     else:
@@ -666,7 +668,8 @@ def make_asset(entry,folder):
         pic=ImageOps.contain(original,(288,288),Image.Resampling.LANCZOS)
         small=Image.new('RGB',(288,288),'#0b1424');small.paste(pic,((288-pic.width)//2,(288-pic.height)//2))
     small.save(thumb,'WEBP',quality=82,method=6)
-    if entry.get('diagram'): im=original.copy()
+    preframed = entry.get('diagram') or entry.get('preframed')
+    if preframed: im=original.copy()
     else:
         im=Image.new('RGB',(1200,630),'#080e1b')
         if entry.get('layout')=='landscape': pic=ImageOps.fit(original,(1200,510),Image.Resampling.LANCZOS,centering=tuple(entry.get('centering',[.5,.5])))
@@ -675,7 +678,7 @@ def make_asset(entry,folder):
         d=ImageDraw.Draw(im);label='TEMATICKÝ OBRÁZEK · '+entry['kind']
         box=d.textbbox((0,0),label,font=font(19));d.rectangle((15,12,40+box[2],46),fill='#080e1b');d.text((24,18),label,font=font(19),fill='#edf4ff')
     d=ImageDraw.Draw(im)
-    if not entry.get('diagram'):
+    if not preframed:
         d.rectangle((0,510,1200,630),fill='#080e1b')
         for i,s in enumerate(textwrap.wrap(entry['credit'],width=105)):
             if i>2: raise ValueError('Credit too long: '+entry['id'])
