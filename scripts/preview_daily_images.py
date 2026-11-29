@@ -19,6 +19,7 @@ STUDY_IMAGES = {
         'id': 'weic2624a', 'kind': 'Snímek přímo ze studie',
         'source': 'https://esawebb.org/images/weic2624a/',
         'download': 'https://cdn.esawebb.org/archives/images/large/weic2624a.jpg',
+        'local_file': 'assets/article-images/sources/weic2624a.jpg',
         'sha256': 'c911c7a93e0ab999264ed8c931dd91139f4fc4d874470043e467bf5f2c1516d9',
         'credit': 'NASA, ESA, CSA, T. Temim, R. Arendt, D. Milisavljevic; zpracování J. DePasquale (STScI)',
         'license': 'CC BY 4.0', 'license_url': 'https://creativecommons.org/licenses/by/4.0/',
@@ -45,8 +46,12 @@ def study_candidate(article_id):
     entry = STUDY_IMAGES.get(article_id)
     if not entry:
         return None
-    with urlopen(entry['download'], timeout=20) as response:
-        data = response.read(16 * 1024 * 1024 + 1)
+    local = SITE / entry['local_file']
+    if local.is_file():
+        data = local.read_bytes()
+    else:
+        with urlopen(entry['download'], timeout=20) as response:
+            data = response.read(16 * 1024 * 1024 + 1)
     if hashlib.sha256(data).hexdigest() != entry['sha256']:
         raise ValueError('Soubor ze studie neodpovídá ověřené verzi')
     return entry, data
