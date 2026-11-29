@@ -37,6 +37,7 @@ jobs:
 
       - name: Run agent
         env:
+          DAILY_TRANSLATION_REVIEW: "1"
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -494,5 +495,6 @@ jobs:
         run: |
           echo "::error::Denní karta na X selhala. Ostatní kroky mohly doběhnout; zkontrolujte krok Post daily card to X via Buffer."
           exit 1
+
 
 
