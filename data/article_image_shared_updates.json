@@ -1,0 +1,152 @@
+{
+  "shared": {
+    "schema-velky-tresk-phase": {
+      "width": 1440,
+      "height": 910,
+      "preframed": true,
+      "revision": 4,
+      "thumbnail_revision": 4,
+      "modifications": "výtvarné přepracování a české popisky"
+    },
+    "schema-relictni-zareni-b-mode": {
+      "width": 1440,
+      "height": 910,
+      "preframed": true,
+      "revision": 4,
+      "thumbnail_revision": 4,
+      "modifications": "výtvarné přepracování a české popisky"
+    },
+    "schema-relictni-zareni-reionization": {
+      "width": 1440,
+      "height": 910,
+      "preframed": true,
+      "revision": 4,
+      "thumbnail_revision": 4,
+      "modifications": "výtvarné přepracování a české popisky"
+    },
+    "schema-velky-tresk-reionization": {
+      "width": 1440,
+      "height": 910,
+      "preframed": true,
+      "revision": 4,
+      "thumbnail_revision": 4,
+      "modifications": "výtvarné přepracování a české popisky"
+    },
+    "schema-relictni-zareni-foreground": {
+      "width": 1440,
+      "height": 910,
+      "preframed": true,
+      "revision": 4,
+      "thumbnail_revision": 4,
+      "modifications": "výtvarné přepracování a české popisky"
+    },
+    "schema-temna-hmota-annihilation": {
+      "width": 1440,
+      "height": 910,
+      "preframed": true,
+      "revision": 4,
+      "thumbnail_revision": 4,
+      "modifications": "výtvarné přepracování a české popisky"
+    },
+    "schema-kvantova-gravitace-feynman": {
+      "width": 1440,
+      "height": 910,
+      "preframed": true,
+      "revision": 4,
+      "thumbnail_revision": 4,
+      "modifications": "výtvarné přepracování a české popisky"
+    },
+    "schema-gravimetrie-testy-web": {
+      "width": 1440,
+      "height": 910,
+      "preframed": true,
+      "revision": 4,
+      "thumbnail_revision": 4,
+      "modifications": "výtvarné přepracování a české popisky"
+    },
+    "schema-relictni-zareni-e-mode": {
+      "width": 1440,
+      "height": 910,
+      "preframed": true,
+      "revision": 4,
+      "thumbnail_revision": 4,
+      "modifications": "výtvarné přepracování a české popisky"
+    },
+    "schema-temna-energie-bao": {
+      "width": 1440,
+      "height": 910,
+      "preframed": true,
+      "revision": 4,
+      "thumbnail_revision": 4,
+      "modifications": "výtvarné přepracování a české popisky"
+    },
+    "schema-temna-energie-candle": {
+      "width": 1440,
+      "height": 910,
+      "preframed": true,
+      "revision": 4,
+      "thumbnail_revision": 4,
+      "modifications": "výtvarné přepracování a české popisky"
+    },
+    "schema-kvazary-jet": {
+      "width": 1440,
+      "height": 910,
+      "preframed": true,
+      "revision": 4,
+      "thumbnail_revision": 4,
+      "modifications": "výtvarné přepracování a české popisky"
+    },
+    "schema-gravimetrie-testy-shapiro": {
+      "width": 1440,
+      "height": 910,
+      "preframed": true,
+      "revision": 4,
+      "thumbnail_revision": 4,
+      "modifications": "výtvarné přepracování a české popisky"
+    },
+    "schema-gravitacni-vlny-pulsar-timing": {
+      "width": 1440,
+      "height": 910,
+      "preframed": true,
+      "revision": 4,
+      "thumbnail_revision": 4,
+      "modifications": "výtvarné přepracování a české popisky"
+    },
+    "schema-temna-hmota-1": {
+      "width": 1440,
+      "height": 910,
+      "preframed": true,
+      "revision": 4,
+      "thumbnail_revision": 4,
+      "modifications": "výtvarné přepracování a české popisky"
+    }
+  },
+  "catalog": [
+    {
+      "width": 1440,
+      "height": 910,
+      "preframed": true,
+      "id": "kn-ds10-mechanicky-oscilator",
+      "source_id": "kn-ds10-mechanicky-oscilator",
+      "topic": "kvantova-gravitace",
+      "kind": "vlastní schéma",
+      "title": "Test kvantové gravitace s mechanickým oscilátorem",
+      "alt": "Mikročástice v optické pasti a schematické srovnání energie jejího kmitání.",
+      "caption": "Příklad mechanického oscilátoru: hmotná mikročástice kmitá v optické pasti. Graf schematicky porovnává běžný ohřev s případným ohřevem navíc.",
+      "credit": "Kosmologické novinky / ImageGen",
+      "source": "https://kosmonovinky.cz/assets/article-images/sources/kn-ds10-mechanicky-oscilator.jpg",
+      "license": "Podmínky OpenAI",
+      "license_url": "https://openai.com/policies/terms-of-use/",
+      "manual_only": true,
+      "revision": 1,
+      "modifications": "zmenšení a české popisky",
+      "thumbnail_fit": "contain",
+      "thumbnail_modifications": "zmenšení bez výřezu",
+      "source_master": "assets/article-images/sources/kn-ds10-mechanicky-oscilator.jpg",
+      "thumbnail": "assets/article-images/thumbs/kn-ds10-mechanicky-oscilator.webp"
+    }
+  ],
+  "news": {
+    "2611.17260v1": "kn-ds10-mechanicky-oscilator"
+  }
+}

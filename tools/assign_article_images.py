@@ -105,15 +105,23 @@ def candidates_for(item, available):
     return exact or specific or general or [e for e in available if e['topic']=='ostatni' and not e.get('alias_of')]
 
 
+SHARED_IMAGE_UPDATES = 'article_image_shared_updates.json'
+
+
 def load_catalog(site):
     data = Path(site) / 'data'
     base = read_json(data / 'article_image_catalog.json', [])
     extra = read_json(data / 'article_image_editorial.json', {}).get('catalog', [])
+    shared = read_json(data / SHARED_IMAGE_UPDATES, {})
     entries = {entry['id']: entry for entry in base}
-    for entry in extra:
+    for entry in extra + shared.get('catalog', []):
         if entry['id'] in entries and entries[entry['id']] != entry:
             raise ValueError(f"Kolize identifikátoru obrazového katalogu: {entry['id']}")
         entries[entry['id']] = entry
+    for identity, update in shared.get('shared', {}).items():
+        if identity not in entries:
+            raise ValueError(f"Chybí výchozí sdílený obrázek: {identity}")
+        entries[identity] = {**entries[identity], **update, 'id': identity}
     return list(entries.values())
 
 
@@ -165,7 +173,8 @@ def prepare(site, download=True, reassign=False):
     content=json.dumps(cache,ensure_ascii=False,indent=2,sort_keys=True)+'\n'
     if not target.exists() or target.read_text(encoding='utf-8')!=content:
         tmp=target.with_suffix('.tmp');tmp.write_text(content,encoding='utf-8');tmp.replace(target)
-    chosen = read_json(site / 'data/article_image_editorial.json', {}).get('news', {})
+    chosen = (read_json(site / 'data/article_image_editorial.json', {}).get('news', {}) |
+              read_json(site / 'data' / SHARED_IMAGE_UPDATES, {}).get('news', {}))
     editorial = {key_for(item, 'news'): chosen[identity]
                  for item, collection in records if collection == 'news'
                  and (identity := str(item.get('id') or '')) in chosen}
@@ -180,9 +189,12 @@ def prepare(site, download=True, reassign=False):
 def thumbnail(entry, href):
     from html import escape as esc
     if not entry or not entry.get('thumbnail'): return ''
+    preview = entry['thumbnail']
+    if entry.get('thumbnail_revision'):
+        preview += '?v=' + str(entry['thumbnail_revision'])
     links=' '.join('<a href="'+esc(a['url'],quote=True)+'">'+esc(a['text'])+'</a>' for a in entry.get('credit_links',[]) if a.get('url','').startswith(('https://','http://')))
     return ('<figure class="article-preview"><a href="'+esc(href,quote=True)+'" aria-label="Otevřít článek: '+esc(entry['title'],quote=True)+'">'
-            '<img src="/'+esc(entry['thumbnail'],quote=True)+'" alt="'+esc(entry['alt'],quote=True)+'" width="288" height="288" loading="lazy" decoding="async"></a>'
+            '<img src="/'+esc(preview,quote=True)+'" alt="'+esc(entry['alt'],quote=True)+'" width="288" height="288" loading="lazy" decoding="async"></a>'
             '<figcaption>Tematický obrázek · '+esc(entry['kind'])+' · '+esc(entry['credit'])+' '+links+' · '
             '<a href="'+esc(entry['source'],quote=True)+'">Zdroj</a> · '
             '<a href="'+esc(entry['license_url'],quote=True)+'">'+esc(entry['license'])+'</a> · '+esc(entry.get('thumbnail_modifications','zmenšení'))+'</figcaption></figure>')
