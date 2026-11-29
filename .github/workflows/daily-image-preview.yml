@@ -2,9 +2,6 @@ name: Zkouška denního výběru obrázků
 
 on:
   workflow_dispatch:
-  push:
-    branches: [codex/daily-image-preview]
-    paths: [.github/workflows/daily-image-preview.yml, scripts/preview_daily_images.py]
 
 permissions:
   contents: read
@@ -28,6 +25,7 @@ jobs:
         run: |
           python scripts/preview_daily_images.py --limit 6 --output tmp/daily-image-preview/denni
           python scripts/preview_daily_images.py --article 2611.34464v1 --generation-limit 1 --output tmp/daily-image-preview/T03
+          python scripts/preview_daily_images.py --article editorial-esa-webb-weic2624 --generation-limit 0 --output tmp/daily-image-preview/Cassiopeia-A
       - uses: actions/upload-artifact@v4
         with:
           name: denni-obrazky-nahled
