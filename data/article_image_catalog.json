@@ -2271,17 +2271,17 @@
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
     "rights_url": "https://creativecommons.org/licenses/by/4.0/",
-    "rights_note": "Vlastní programově vykreslené schéma, zveřejněné pod CC BY 4.0. Podoba není převzatá z cizího obrázku; zdrojový kód tools/article_image_assets.py.",
-    "verified_on": "2026-10-20",
-    "revision": 3,
+    "rights_note": "Vlastní programově vykreslené schéma, zveřejněné pod CC BY 4.0. Schválená obrazová předloha je v assets/article-images/sources/schema-temna-hmota-2.jpg.",
+    "verified_on": "2026-11-29",
+    "revision": 4,
     "layout": "landscape",
     "thumbnail_fit": "contain",
     "modifications": "vlastní schéma",
     "thumbnail_modifications": "zmenšení bez výřezu",
     "thumbnail": "assets/article-images/thumbs/schema-temna-hmota-2.webp",
     "source_master": "assets/article-images/sources/schema-temna-hmota-2.jpg",
-    "source_pixel_sha256": "069b6a9e884973ac09f2323c9173c160bf4845b86d742823b80166534f04af23",
-    "source_master_sha256": "4a8c9880a04a7c5af0f1a5f1839467cf673043c8ed19792bc5526861a006d193",
+    "source_pixel_sha256": "f3ba0381ab6f10a61b7663e544418489ff55f4459133603f7120b052e2a5b41c",
+    "source_master_sha256": "d4905f7a13817a529cd218eab6126a067268593ce5792d1ae411a99e0a015b69",
     "source_family": "own-diagram:rotation",
     "creator": {
       "@type": "Organization",
@@ -2289,7 +2289,9 @@
       "url": "https://kosmonovinky.cz/"
     },
     "copyrightNotice": "Kosmologické novinky",
-    "acquireLicensePage": "https://creativecommons.org/licenses/by/4.0/"
+    "acquireLicensePage": "https://creativecommons.org/licenses/by/4.0/",
+    "width": 1200,
+    "height": 700
   },
   {
     "id": "schema-temna-hmota-detector",
@@ -2351,17 +2353,17 @@
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
     "rights_url": "https://creativecommons.org/licenses/by/4.0/",
-    "rights_note": "Vlastní programově vykreslené schéma, zveřejněné pod CC BY 4.0. Podoba není převzatá z cizího obrázku; zdrojový kód tools/article_image_assets.py.",
-    "verified_on": "2026-10-20",
-    "revision": 3,
+    "rights_note": "Vlastní programově vykreslené schéma, zveřejněné pod CC BY 4.0. Schválená obrazová předloha je v assets/article-images/sources/schema-temna-hmota-axion.jpg.",
+    "verified_on": "2026-11-29",
+    "revision": 4,
     "layout": "landscape",
     "thumbnail_fit": "contain",
     "modifications": "vlastní schéma",
     "thumbnail_modifications": "zmenšení bez výřezu",
     "thumbnail": "assets/article-images/thumbs/schema-temna-hmota-axion.webp",
     "source_master": "assets/article-images/sources/schema-temna-hmota-axion.jpg",
-    "source_pixel_sha256": "3a3ccecaef9721a6a0de6e8224ea1afb1ee7c141cd40ebf5bb833dbbd248e36b",
-    "source_master_sha256": "0b98eebc1155b77ac00c43fe9f1ced533cbe13911070c510fd007856ce756a15",
+    "source_pixel_sha256": "01f8db74820c0c59ea7e92d1134c0054eca30c76b2a683596d6603819714d811",
+    "source_master_sha256": "aa68063663724ca74195459ccc63aad806312520590f5eb65c49eca1a1adc3e5",
     "source_family": "own-diagram:axion",
     "creator": {
       "@type": "Organization",
@@ -2369,7 +2371,9 @@
       "url": "https://kosmonovinky.cz/"
     },
     "copyrightNotice": "Kosmologické novinky",
-    "acquireLicensePage": "https://creativecommons.org/licenses/by/4.0/"
+    "acquireLicensePage": "https://creativecommons.org/licenses/by/4.0/",
+    "width": 1200,
+    "height": 700
   },
   {
     "id": "schema-temna-hmota-annihilation",
@@ -8957,9 +8961,9 @@
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
     "rights_url": "https://creativecommons.org/licenses/by/4.0/",
-    "rights_note": "Vlastní programově vykreslené výukové schéma v tools/cosmology_diagrams.py; kvalitativní znázornění.",
-    "verified_on": "2026-10-28",
-    "revision": 1,
+    "rights_note": "Vlastní programově vykreslené schéma, zveřejněné pod CC BY 4.0. Schválená obrazová předloha je v assets/article-images/sources/schema-kosmicka-inflace.jpg.",
+    "verified_on": "2026-11-29",
+    "revision": 2,
     "layout": "landscape",
     "thumbnail_fit": "contain",
     "modifications": "vlastní schéma",
@@ -8983,7 +8987,11 @@
       "url": "https://kosmonovinky.cz/"
     },
     "copyrightNotice": "Kosmologické novinky",
-    "acquireLicensePage": "https://creativecommons.org/licenses/by/4.0/"
+    "acquireLicensePage": "https://creativecommons.org/licenses/by/4.0/",
+    "width": 1200,
+    "height": 700,
+    "source_master_sha256": "7ed0b2def6f64b03665889a915a1be7be2e4ca9c89262d90f8c739cb6325914a",
+    "source_pixel_sha256": "4a13491bbc913b62cb7c8ef1709119453c845eb16e7ee69e6c1ecceaef716b89"
   },
   {
     "id": "schema-prvotni-nukleosynteza",
@@ -9007,9 +9015,9 @@
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
     "rights_url": "https://creativecommons.org/licenses/by/4.0/",
-    "rights_note": "Vlastní programově vykreslené výukové schéma v tools/cosmology_diagrams.py; kvalitativní znázornění.",
-    "verified_on": "2026-10-28",
-    "revision": 1,
+    "rights_note": "Vlastní programově vykreslené schéma, zveřejněné pod CC BY 4.0. Schválená obrazová předloha je v assets/article-images/sources/schema-prvotni-nukleosynteza.jpg.",
+    "verified_on": "2026-11-29",
+    "revision": 2,
     "layout": "landscape",
     "thumbnail_fit": "contain",
     "modifications": "vlastní schéma",
@@ -9018,7 +9026,7 @@
     "source_id": "own-diagram:schema-prvotni-nukleosynteza",
     "source_family": "own-diagram:schema-prvotni-nukleosynteza",
     "title": "Jak vznikala první lehká jádra?",
-    "alt": "Proton a neutron vytvoří deuterium, další reakce vedou k heliu.",
+    "alt": "Proton a neutron vytvoří jádro deuteria a foton; další jaderné reakce vedou k jádru helia-4.",
     "caption": "Zjednodušený sled vzniku lehkých jader v prvních minutách vesmíru.",
     "thumbnail": "assets/article-images/thumbs/schema-prvotni-nukleosynteza.webp",
     "source_master": "assets/article-images/sources/schema-prvotni-nukleosynteza.jpg",
@@ -9033,7 +9041,11 @@
       "url": "https://kosmonovinky.cz/"
     },
     "copyrightNotice": "Kosmologické novinky",
-    "acquireLicensePage": "https://creativecommons.org/licenses/by/4.0/"
+    "acquireLicensePage": "https://creativecommons.org/licenses/by/4.0/",
+    "width": 1200,
+    "height": 700,
+    "source_master_sha256": "885208eeb23e351d5b742bc639f070fe17fe35f0c1bfcfc221566fc805dfe215",
+    "source_pixel_sha256": "3271ab8f3e8ba54f20cd6e8ce4e9fa9b29e74d6083ba62a42706a7febfb50143"
   },
   {
     "id": "schema-atmosfera-exoplanety",

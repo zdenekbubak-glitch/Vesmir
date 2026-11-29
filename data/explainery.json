@@ -3769,7 +3769,7 @@
     "theme": "velky-tresk",
     "description": "Jak vznikly deuterium a helium, proč jaderné reakce ustaly a co nám měření lehkých prvků říká o raném vesmíru?",
     "published": "2026-10-28",
-    "updated": "2026-10-29",
+    "updated": "2026-11-29",
     "perex": "V prvních minutách horkého vesmíru se protony a neutrony spojovaly do lehkých jader. Výsledkem byl především vodík a helium, doplněné stopami dalších lehkých izotopů. Výpočty jejich zastoupení dnes porovnáváme s pozorováním velmi staré a málo chemicky obohacené látky.",
     "sections": [
       {
@@ -3778,7 +3778,7 @@
       },
       {
         "heading": "Proč bylo nutné počkat na deuterium",
-        "body": "Proton a neutron mohou vytvořit **deuterium**, těžší podobu vodíku. Jeho jádro obsahuje jeden proton a jeden neutron. V příliš horkém prostředí však početné energetické fotony čerstvá jádra deuteria rychle rozbíjejí.\n\nTeprve po dalším ochlazení může deuterium přežívat dostatečně dlouho a navazují další jaderné reakce. Většina dostupných neutronů se nakonec váže v jádrech **helia-4**, tvořených dvěma protony a dvěma neutrony. Schéma ukazuje zjednodušenou návaznost reakcí."
+        "body": "Proton a neutron mohou vytvořit **jádro deuteria**, těžšího izotopu vodíku. Jeho jádro obsahuje jeden proton a jeden neutron. V příliš horkém prostředí však početné energetické fotony čerstvá jádra deuteria rychle rozbíjejí.\n\nTeprve po dalším ochlazení může deuterium přežívat dostatečně dlouho a navazují další jaderné reakce. Většina dostupných neutronů se nakonec váže v jádrech **helia-4**, tvořených dvěma protony a dvěma neutrony. Schéma ukazuje zjednodušenou návaznost reakcí."
       },
       {
         "heading": "Kdy jednotlivé děje probíhaly",
