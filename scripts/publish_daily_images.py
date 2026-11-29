@@ -3,15 +3,17 @@ import hashlib
 import json
 import os
 import subprocess
+import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
-# The preview and production run the same selector and image checks.
-from preview_daily_images import PREFERRED_CATALOG, jpeg, providers, review_article, study_candidate
+SITE = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(SITE / 'tools'))
+
+from daily_image_selection import PREFERRED_CATALOG, providers, review_article, study_candidate
 from article_image_assets import make_asset
 from assign_article_images import candidates_for, key_for
 
-SITE = Path(__file__).resolve().parents[1]
 QUEUE = '.github/daily-images-pending.json'
 NEWS = 'data/news.json'
 CATALOG = 'data/article_image_catalog.json'
