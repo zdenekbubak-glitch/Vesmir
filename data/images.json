@@ -1,5 +1,25 @@
 [
   {
+    "id": "apod-2026-11-29",
+    "title": "Barnard 68: Temné molekulární mračno",
+    "caption": "Kam se poděly všechny hvězdy? To, co bylo dříve považováno za díru v obloze, je ve skutečnosti temné molekulární mračno, v němž prach a plyn pohlcují viditelné světlo hvězd v pozadí. Jedním z nejznámějších je na snímku zachycený Barnard 68 v souhvězdí Hadonoše, který se nachází přibližně 500 světelných let od nás a měří půl světelného roku napříč.",
+    "thumb": "assets/gallery/apod-2026-11-29.jpg",
+    "image": "assets/gallery/apod-2026-11-29.jpg",
+    "source": "NASA APOD",
+    "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
+    "published": "2026-11-29",
+    "credit": "FORS Team , 8.2-meter VLT Antu , ESO",
+    "creator": {
+      "@type": "Organization",
+      "name": "FORS Team , 8.2-meter VLT Antu , ESO"
+    },
+    "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
+    "original_title": "Barnard 68: Dark Molecular Cloud",
+    "lang": "cs",
+    "needs_translation": false,
+    "inserted_at": "2026-11-29T08:22:05.259524+00:00"
+  },
+  {
     "id": "apod-2026-11-28",
     "title": "Anaglyf stanoviště VIP Apolla 17",
     "caption": "Nasaďte si červenomodré brýle a prohlédněte si stereoskopický pohled na měsíční údolí Taurus-Littrow s detailním 3D zobrazením vozítka Apolla 17 v popředí a lunárním modulem v pozadí. Toto parkovací místo bylo známé jako stanoviště VIP, protože televizní kamera vozítka odtud snímala start návratového stupně modulu. Astronauti Eugene Cernan a Harrison Schmitt zde v prosinci 1972 strávili přibližně 75 hodin a dodnes zůstávají posledními lidmi, kteří se po Měsíci prošli či projeli.",
@@ -1561,17 +1581,5 @@
     "original_thumb": "https://apod.nasa.gov/apod/image/2609/MoonVenus_Mariat_960.jpg",
     "image_recovery_source": "https://www.astro.cz/apod_data/2026/09/MoonVenus_Mariat_1410.jpg",
     "archive_url": "https://www.astro.cz/apod/ap260915.html"
-  },
-  {
-    "id": "apod-2026-09-14",
-    "title": "Odkud pocházejí prvky ve vašem těle",
-    "caption": "Vodík ve vašem těle i v molekulách vody pochází z Velkého třesku, který je jeho jediným významným zdrojem ve vesmíru. Uhlík a kyslík vznikly jadernou fúzí v nitru hvězd, zatímco většina železa pochází z dávných výbuchů supernov. Zlato ve vašich špercích pak pravděpodobně vzniklo při srážkách neutronových hvězd.",
-    "thumb": "assets/gallery/apod-2026-09-14.jpg",
-    "image": "assets/gallery/apod-2026-09-14.jpg",
-    "source": "NASA APOD",
-    "url": "https://apod.nasa.gov/apod/ap260914.html",
-    "published": "2026-09-14",
-    "credit": "NASA / APOD",
-    "inserted_at": "2026-09-19T12:00:50.070267+00:00"
   }
 ]
