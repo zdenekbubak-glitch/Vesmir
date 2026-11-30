@@ -29,7 +29,14 @@ RULES = [
 SCHEMATICS = ['relictni-zareni','temna-hmota','temna-energie','gravitacni-vlny',
               'velky-tresk','kvantova-gravitace','multivesmir','gravimetrie-testy','ostatni']
 
-from image_rights import image_rights
+from image_rights import editorial_usage_url, image_rights
+
+def usage_link(entry):
+    from html import escape
+
+    url = editorial_usage_url(entry)
+    return f'<a href="{escape(url, quote=True)}">Pravidla použití obrázků KN</a>' if url else ''
+
 
 def norm(s):
     return ''.join(c for c in unicodedata.normalize('NFKD',str(s).lower()) if not unicodedata.combining(c))
@@ -193,6 +200,8 @@ def thumbnail(entry, href):
     if entry.get('thumbnail_revision'):
         preview += '?v=' + str(entry['thumbnail_revision'])
     links=' '.join('<a href="'+esc(a['url'],quote=True)+'">'+esc(a['text'])+'</a>' for a in entry.get('credit_links',[]) if a.get('url','').startswith(('https://','http://')))
+    if rules := usage_link(entry):
+        links = ' '.join(filter(None, (links, rules)))
     return ('<figure class="article-preview"><a href="'+esc(href,quote=True)+'" aria-label="Otevřít článek: '+esc(entry['title'],quote=True)+'">'
             '<img src="/'+esc(preview,quote=True)+'" alt="'+esc(entry['alt'],quote=True)+'" width="288" height="288" loading="lazy" decoding="async"></a>'
             '<figcaption>Tematický obrázek · '+esc(entry['kind'])+' · '+esc(entry['credit'])+' '+links+' · '
@@ -229,6 +238,8 @@ def figure(entry, zoom=None):
     if not entry:return ''
     links=' '.join('<a href="'+esc(a['url'],quote=True)+'" rel="noopener">'+esc(a['text'])+'</a>'
                    for a in entry.get('credit_links',[]) if a.get('url','').startswith(('https://','http://')))
+    if rules := usage_link(entry):
+        links = ' '.join(filter(None, (links, rules)))
     result = ('<figure class="article-image"><img src="'+esc(image_url(entry),quote=True)+'" '
             'alt="'+esc(entry['alt'],quote=True)+'" width="'+str(entry.get('width',1200))+'" height="'+str(entry.get('height',630))+'" style="width:100%;height:auto;border-radius:10px">'
             '<figcaption style="font-size:.85rem;color:var(--muted)">'+esc(entry['caption'])+'<br>© / kredit: '+esc(entry['credit'])+
@@ -255,6 +266,8 @@ def image_schema(entry,base):
               'acquireLicensePage':entry.get('acquireLicensePage') or entry.get('rights_url') or entry['source'],
               'width':entry.get('width',1200),'height':entry.get('height',630)}
     result.update(image_rights(entry, base))
+    if editorial_usage_url(entry, base) and entry.get('kind') == 'výtvarná ilustrace s AI':
+        result.pop('license', None)
     return result
 
 
@@ -265,7 +278,7 @@ def gallery_image_schema(entry, base, content_url):
               'datePublished': entry.get('published'), 'creditText': entry.get('credit')}
     result.update(image_rights(entry, base))
     license_url = entry.get('license_url')
-    if license_url:
+    if license_url and not (editorial_usage_url(entry, base) and entry.get('kind') == 'výtvarná ilustrace s AI'):
         result['license'] = license_url
     # APOD publishes both NASA material and copyrighted third-party pictures.
     # Its policy describes those different rights; this is NOT a CC/PD grant.

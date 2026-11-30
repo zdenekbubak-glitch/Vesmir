@@ -22,7 +22,8 @@ from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit, urlencode, quote
-from assign_article_images import prepare as prepare_images, lookup as lookup_image, figure as image_figure, image_schema, gallery_image_schema, image_url, thumbnail, load_catalog
+from assign_article_images import prepare as prepare_images, lookup as lookup_image, figure as image_figure, image_schema, gallery_image_schema, image_url, thumbnail, load_catalog, usage_link
+from image_rights import IMAGE_USAGE_PATH
 
 MESICE_GEN = ["ledna", "února", "března", "dubna", "května", "června", "července",
               "srpna", "září", "října", "listopadu", "prosince"]
@@ -1274,8 +1275,10 @@ def main():
             license_html = ''
             if catalog_image:
                 jsonld.update(image_schema(catalog_image, base))
-                license_html = (f'<p class="source-link">Licence: <a href="{esc(catalog_image["license_url"])}">'
-                                f'{esc(catalog_image["license"])}</a> · {esc(catalog_image["modifications"])}</p>')
+                rules = usage_link(catalog_image)
+                rules = ' · ' + rules if rules else ''
+                license_html = (f'<p class="source-link">Podmínky: <a href="{esc(catalog_image["license_url"])}">'
+                                f'{esc(catalog_image["license"])}</a> · {esc(catalog_image["modifications"])}{rules}</p>')
             else:
                 rights_links = []
                 if jsonld.get('license'):
@@ -1314,6 +1317,26 @@ def main():
         oidx += FOOT
         (out / "obrazky" / "index.html").write_text(oidx, encoding="utf-8")
         urls.append((f"{base}/obrazky/", fmt_iso_date(images[0].get("inserted_at") if images else None)))
+
+    # ---- pravidla použití vlastních obrázků ----
+    usage_url = base + IMAGE_USAGE_PATH
+    usage = page_head("Použití obrázků – Kosmologické novinky",
+                      "Podmínky použití vlastních schémat a ilustrací Kosmologických novinek.",
+                      usage_url)
+    usage += '''    <p class="breadcrumbs"><a href="/">Hlavní stránka</a> › Použití obrázků</p>
+    <article class="post">
+      <h1>Použití obrázků</h1>
+      <p>U každého obrázku uvádíme kredit, zdroj a dostupné údaje o licenci. Podmínky se řídí údaji u konkrétního obrázku.</p>
+      <h2 id="pouziti">Vlastní schémata a ilustrace</h2>
+      <p>Schémata označená licencí <a href="https://creativecommons.org/licenses/by/4.0/deed.cs">CC BY 4.0</a> můžete sdílet a upravovat za podmínek této licence. Uveďte kredit, odkaz na původní článek nebo stránku obrázku, odkaz na licenci a případné změny.</p>
+      <p>U schématu může kredit vypadat takto. Kosmologické novinky · název a odkaz na původní stránku · CC BY 4.0 · upraveno, pokud jste obrázek změnili.</p>
+      <p>Ilustrace vytvořené s pomocí ImageGen nebo Gemini označujeme v kreditu. Pokud u ilustrace není uvedená licence a chcete ji převzít, <a href="/contact.html">napište redakci</a>. Připojte odkaz nebo kód obrázku z patičky a stručně popište, kde a jak jej chcete použít.</p>
+      <h2>Převzaté snímky</h2>
+      <p>U snímků a ilustrací od jiných autorů se řiďte kreditem a licencí uvedenou u obrázku nebo u jeho původního zdroje. S dotazem na souhlas se obraťte na držitele práv uvedeného u zdroje.</p>
+    </article>
+'''
+    (out / IMAGE_USAGE_PATH.lstrip('/')).write_text(usage + FOOT, encoding="utf-8")
+    urls.append((usage_url, "2026-11-30"))
 
     # ---- statické stránky do sitemap ----
     for path in ("index.html", "archive.html", "images.html", "contact.html", "feed.xml"):

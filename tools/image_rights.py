@@ -31,8 +31,20 @@ def apply_rights(entry, fields):
     return entry
 
 
+IMAGE_USAGE_PATH = '/pouziti-obrazku.html'
+EDITORIAL_CREDITS = {'kosmologické novinky', 'kosmologické novinky / imagegen', 'kosmologické novinky / gemini'}
+
+
+def editorial_usage_url(entry, base='https://kosmonovinky.cz'):
+    credit = clean_text(entry.get('credit')).casefold()
+    return base.rstrip('/') + IMAGE_USAGE_PATH if credit in EDITORIAL_CREDITS else ''
+
+
 def image_rights(entry, base='https://kosmonovinky.cz'):
     result = {key: entry[key] for key in RIGHTS_FIELDS if entry.get(key)}
+    usage = editorial_usage_url(entry, base)
+    if usage:
+        result['acquireLicensePage'] = usage + '#pouziti'
     if entry.get('generated') is True and str(entry.get('source_id', '')).startswith('own-diagram:'):
         result.setdefault('creator', {'@type': 'Organization', 'name': 'Kosmologické novinky', 'url': base.rstrip('/') + '/'})
         result.setdefault('copyrightNotice', 'Kosmologické novinky')
