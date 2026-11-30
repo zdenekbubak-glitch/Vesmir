@@ -149,6 +149,66 @@
       "source_id": "kn-imagegen-wasabi-interferometr",
       "source_pixel_sha256": "db78900fe351797f4280f36b4056c10aee8e598830f180868ed8c958a8e959cb",
       "source_master_sha256": "85e344e495a99e496fe9681a628aa708add7ae9a88e7af2d93bca4f2ddd00d62"
+    },
+    "schema-vesmirne-teleskopy-telescope": {
+      "width": 1729,
+      "height": 910,
+      "preframed": true,
+      "revision": 4,
+      "thumbnail_revision": 4,
+      "modifications": "výtvarné přepracování a české popisky",
+      "caption": "Názorné schéma optické dráhy světla v astronomickém dalekohledu.",
+      "credit": "Kosmologické novinky / ImageGen"
+    },
+    "schema-temna-energie-1": {
+      "width": 1730,
+      "height": 909,
+      "preframed": true,
+      "revision": 4,
+      "thumbnail_revision": 4,
+      "modifications": "výtvarné přepracování a české popisky",
+      "caption": "Názorné schéma rozpínání vesmíru. Vzdálenosti mezi vzdálenými galaxiemi se s časem zvětšují.",
+      "credit": "Kosmologické novinky / ImageGen"
+    },
+    "schema-velky-tresk-web": {
+      "width": 1730,
+      "height": 909,
+      "preframed": true,
+      "revision": 4,
+      "thumbnail_revision": 4,
+      "modifications": "výtvarné přepracování a české popisky",
+      "caption": "Názorné schéma kosmické sítě, v níž se hmota soustřeďuje do vláken a jejich uzlů.",
+      "credit": "Kosmologické novinky / ImageGen"
+    },
+    "schema-ostatni-web": {
+      "width": 1730,
+      "height": 909,
+      "preframed": true,
+      "revision": 4,
+      "thumbnail_revision": 4,
+      "modifications": "výtvarné přepracování a české popisky",
+      "caption": "Názorné schéma kosmické sítě, v níž se hmota soustřeďuje do vláken a jejich uzlů.",
+      "credit": "Kosmologické novinky / ImageGen"
+    },
+    "schema-gravitacni-vlny-siren": {
+      "width": 1727,
+      "height": 910,
+      "preframed": true,
+      "revision": 4,
+      "thumbnail_revision": 4,
+      "modifications": "výtvarné přepracování a české popisky",
+      "caption": "Standardní siréna je zdroj gravitačních vln, například dvojice neutronových hvězd, které se spojí v jedno těleso. Z tvaru a síly gravitačního signálu lze odhadnout vzdálenost zdroje. Pokud známe také rudý posuv jeho hostitelské galaxie, můžeme z obou údajů odhadnout, jak rychle se vesmír rozpíná.",
+      "credit": "Kosmologické novinky / ImageGen"
+    },
+    "schema-velky-tresk-21cm": {
+      "width": 1728,
+      "height": 910,
+      "preframed": true,
+      "revision": 4,
+      "thumbnail_revision": 4,
+      "modifications": "výtvarné přepracování a české popisky",
+      "caption": "Schéma vzniku rádiové čáry neutrálního vodíku o vlnové délce přibližně 21 cm. Při přechodu mezi dvěma energetickými stavy atom vyzáří foton.",
+      "credit": "Kosmologické novinky / ImageGen"
     }
   },
   "catalog": [
