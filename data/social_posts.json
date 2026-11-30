@@ -1451,8 +1451,22 @@
     "key": "bluesky_daily_e0b7c44611a45c9d5d06",
     "title": "Čočkované gravitační vlny mohou odhalit vlastnosti temné hmoty",
     "platform_id": "at://did:plc:u4vdq6dadnb6fa2hhajck26f/app.bsky.feed.post/3n3igfokc22ep",
-    "status": "stored_pending_visibility",
+    "status": "published",
     "target": "https://kosmonovinky.cz/clanky/cockovane-gravitacni-vlny-mohou-odhalit-vlastnosti-temne-hmoty-261135102.html",
-    "recorded_at": "2026-11-30T08:24:59.628368+00:00"
+    "recorded_at": "2026-11-30T08:24:59.628368+00:00",
+    "last_check_attempt_at": "2026-11-30T09:15:51.737592+00:00",
+    "publication_checked_at": "2026-11-30T09:15:51.737592+00:00",
+    "publication_check_source": "bluesky",
+    "publication_check_result": "verified"
+  },
+  {
+    "source": "linkedin",
+    "kind": "weekly",
+    "key": "linkedin_weekly_e0b7c44611a45c9d5d06",
+    "title": "Týdenní výběr Kosmologických novinek: 24. listopadu – 30. listopadu 2026",
+    "platform_id": "6b0d3ec615035160ec1b9731",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/",
+    "recorded_at": "2026-11-30T09:15:51.959169+00:00"
   }
 ]
