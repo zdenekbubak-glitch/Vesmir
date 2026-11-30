@@ -23,7 +23,8 @@
       },
       {
         "heading": "Kolik jí vlastně je?",
-        "body": "Podle standardního kosmologického modelu připadá v dnešním vesmíru přibližně 27 % celkové hustoty energie na temnou hmotu, 5 % na běžnou hmotu a 68 % na temnou energii. Pokud počítáme pouze hmotu, připadá na temnou hmotu přibližně 85 %."
+        "body": "Podle standardního kosmologického modelu připadá v dnešním vesmíru přibližně 27 % celkové hustoty energie na temnou hmotu, 5 % na běžnou hmotu a 68 % na temnou energii. Pokud počítáme pouze hmotu, připadá na temnou hmotu přibližně 85 %.",
+        "image_id": "schema-slozeni-vesmiru"
       },
       {
         "heading": "Jak ji hledáme?",
@@ -133,7 +134,8 @@
     "sections": [
       {
         "heading": "Dvě odlišné složky vesmíru",
-        "body": "Podle standardního kosmologického modelu ΛCDM dnes vychází přibližně **5 % celkové hustoty energie vesmíru na běžnou hmotu, 27 % na temnou hmotu a 68 % na temnou energii**. Hmota se do tohoto součtu započítává svou klidovou energií. Uvedené podíly získáváme porovnáním modelu s pozorováním.\n\nTemná hmota se působením gravitace shlukuje a ovlivňuje pohyby galaxií i vznik struktur. Temná energie označuje složku modelu, pomocí níž vysvětlujeme zrychlené rozpínání. Její nejjednodušší podobou je kosmologická konstanta."
+        "body": "Podle standardního kosmologického modelu ΛCDM dnes vychází přibližně **5 % celkové hustoty energie vesmíru na běžnou hmotu, 27 % na temnou hmotu a 68 % na temnou energii**. Hmota se do tohoto součtu započítává svou klidovou energií. Uvedené podíly získáváme porovnáním modelu s pozorováním.\n\nTemná hmota se působením gravitace shlukuje a ovlivňuje pohyby galaxií i vznik struktur. Temná energie označuje složku modelu, pomocí níž vysvětlujeme zrychlené rozpínání. Její nejjednodušší podobou je kosmologická konstanta.",
+        "image_id": "schema-slozeni-vesmiru"
       },
       {
         "heading": "Jak jsme zrychlování rozpoznali",
