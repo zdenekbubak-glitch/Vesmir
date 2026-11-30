@@ -1,5 +1,26 @@
 [
   {
+    "id": "apod-2026-11-30",
+    "title": "Superúplněk před hvězdokupou",
+    "caption": "Občas Měsíc na své oběžné dráze prochází těsně před slavnou vzdálenou hvězdokupou Plejády, což je úkaz odborně nazývaný konjunkce. Skloněná a precesující dráha Měsíce vytváří éry zákrytů této hvězdokupy; ta současná probíhá každý měsíc od roku 2023 do roku 2029 a další nastane až v roce 2042. Tento kompozitní snímek pořízený minulý týden z bangladéšské Dháky digitálně spojuje expozice Měsíce a Plejád.",
+    "thumb": "assets/gallery/apod-2026-11-30.jpg",
+    "image": "assets/gallery/apod-2026-11-30.jpg",
+    "source": "NASA APOD",
+    "url": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/",
+    "published": "2026-11-30",
+    "credit": "Zubuyer Kaolin",
+    "creator": {
+      "@type": "Person",
+      "name": "Zubuyer Kaolin"
+    },
+    "copyrightNotice": "Zubuyer Kaolin",
+    "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/",
+    "original_title": "Supermoon Before Star Cluster",
+    "lang": "cs",
+    "needs_translation": false,
+    "inserted_at": "2026-11-30T08:23:00.845652+00:00"
+  },
+  {
     "id": "apod-2026-11-29",
     "title": "Barnard 68: Temné molekulární mračno",
     "caption": "Kam se poděly všechny hvězdy? To, co bylo dříve považováno za díru v obloze, je ve skutečnosti temné molekulární mračno, v němž prach a plyn pohlcují viditelné světlo hvězd v pozadí. Jedním z nejznámějších je na snímku zachycený Barnard 68 v souhvězdí Hadonoše, který se nachází přibližně 500 světelných let od nás a měří půl světelného roku napříč.",
@@ -1565,21 +1586,5 @@
     "published": "2026-09-16",
     "credit": "NASA / APOD",
     "inserted_at": "2026-09-19T12:00:50.070267+00:00"
-  },
-  {
-    "id": "apod-2026-09-15",
-    "title": "Denní zákryt: Měsíc zakrývá Venuši",
-    "caption": "Za mraky se něco skrývalo – při bližším pohledu to byl Měsíc, který byl včera kolem poledne nad francouzskou vesničkou Cessy jen stěží viditelný. Brzy se však zza Měsíce podle očekávání vynořila jasná tečka, vzdálená planeta Venuše. Na tomto jediném snímku ukazují oba objekty fázi srpku.",
-    "thumb": "assets/gallery/apod-2026-09-15.jpg",
-    "image": "assets/gallery/apod-2026-09-15.jpg",
-    "source": "NASA APOD",
-    "url": "https://apod.nasa.gov/apod/ap260915.html",
-    "published": "2026-09-15",
-    "credit": "Arnaud Mariat",
-    "inserted_at": "2026-09-19T12:00:50.070267+00:00",
-    "original_image": "https://apod.nasa.gov/apod/image/2609/MoonVenus_Mariat_1410.jpg",
-    "original_thumb": "https://apod.nasa.gov/apod/image/2609/MoonVenus_Mariat_960.jpg",
-    "image_recovery_source": "https://www.astro.cz/apod_data/2026/09/MoonVenus_Mariat_1410.jpg",
-    "archive_url": "https://www.astro.cz/apod/ap260915.html"
   }
 ]
