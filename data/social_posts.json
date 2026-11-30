@@ -882,7 +882,7 @@
     "status": "stored_pending_visibility",
     "target": "https://kosmonovinky.cz/clanky/castice-z-tmaveho-sektoru-by-mohly-vysvetlit-zahadne-signaly-z-2611173281.html",
     "recorded_at": "2026-11-13T08:25:44.956120+00:00",
-    "last_check_attempt_at": "2026-11-29T08:24:00.108184+00:00",
+    "last_check_attempt_at": "2026-11-30T08:24:59.567539+00:00",
     "publication_check_result": "unavailable"
   },
   {
@@ -1424,5 +1424,35 @@
     "status": "sent",
     "target": "https://kosmonovinky.cz/",
     "recorded_at": "2026-11-29T09:01:23.136957+00:00"
+  },
+  {
+    "source": "x",
+    "kind": "daily",
+    "key": "x_daily_e0b7c44611a45c9d5d06",
+    "title": "Čočkované gravitační vlny mohou odhalit vlastnosti temné hmoty",
+    "platform_id": "6b0d32af39c644af42980a8b",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/clanky/cockovane-gravitacni-vlny-mohou-odhalit-vlastnosti-temne-hmoty-261135102.html",
+    "recorded_at": "2026-11-30T08:24:17.584148+00:00"
+  },
+  {
+    "source": "facebook",
+    "kind": "daily",
+    "key": "facebook_daily_e0b7c44611a45c9d5d06",
+    "title": "Čočkované gravitační vlny mohou odhalit vlastnosti temné hmoty",
+    "platform_id": "6b0d32b55f81e331a98e5b9a",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/clanky/cockovane-gravitacni-vlny-mohou-odhalit-vlastnosti-temne-hmoty-261135102.html",
+    "recorded_at": "2026-11-30T08:24:26.708482+00:00"
+  },
+  {
+    "source": "bluesky",
+    "kind": "daily",
+    "key": "bluesky_daily_e0b7c44611a45c9d5d06",
+    "title": "Čočkované gravitační vlny mohou odhalit vlastnosti temné hmoty",
+    "platform_id": "at://did:plc:u4vdq6dadnb6fa2hhajck26f/app.bsky.feed.post/3n3igfokc22ep",
+    "status": "stored_pending_visibility",
+    "target": "https://kosmonovinky.cz/clanky/cockovane-gravitacni-vlny-mohou-odhalit-vlastnosti-temne-hmoty-261135102.html",
+    "recorded_at": "2026-11-30T08:24:59.628368+00:00"
   }
 ]
