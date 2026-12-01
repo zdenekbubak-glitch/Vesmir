@@ -6,6 +6,7 @@ import subprocess
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
+from PIL import Image
 
 SITE = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(SITE / 'tools'))
@@ -45,7 +46,7 @@ def build_entry(entry, image_id):
     fields = {key: entry[key] for key in ('download', 'license_url', 'credit', 'license', 'caption', 'kind', 'source') if key in entry}
     return {**fields, 'id': image_id, 'source_id': image_id, 'topic': 'ostatni',
             'title': fields['caption'], 'alt': fields['caption'], 'layout': 'contain',
-            'manual_only': True, 'revision': 1, 'modifications': 'zmenšení a doplnění kreditu',
+            'manual_only': True, 'revision': 1, 'modifications': 'zobrazení bez výřezu',
             'thumbnail': (ASSETS / 'thumbs' / f'{image_id}.webp').as_posix(),
             'source_master': (ASSETS / 'sources' / f'{image_id}.jpg').as_posix()}
 
@@ -64,6 +65,8 @@ def install(site, catalog, entry, data, renderer):
     source.parent.mkdir(parents=True, exist_ok=True)
     if not source.exists():
         source.write_bytes(data)
+    with Image.open(source) as image:
+        entry['width'], entry['height'] = image.size
     renderer(entry, folder)
     if not (folder / (entry['id'] + '.jpg')).is_file():
         raise RuntimeError('Chybí vyrenderovaný hlavní obrázek')

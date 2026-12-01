@@ -2,7 +2,7 @@
 import hashlib
 import io
 import math
-import textwrap
+import shutil
 import urllib.request
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageOps, ImageFilter
@@ -646,10 +646,17 @@ def make_asset(entry,folder):
     thumb=thumbs/(entry['id']+'.webp')
     stamp=folder/'sources'/(entry['id']+'.render.json')
     import json
-    fingerprint=hashlib.sha256(json.dumps(entry,sort_keys=True,ensure_ascii=False).encode()).hexdigest()
+    preframed = entry.get('diagram') or entry.get('preframed')
+    render_key = json.dumps(entry, sort_keys=True, ensure_ascii=False).encode()
+    if not preframed:
+        render_key = b'full-source-v1\0' + render_key
+    fingerprint=hashlib.sha256(render_key).hexdigest()
     if target.exists() and thumb.exists() and stamp.exists() and stamp.read_text()==fingerprint: return
+    source_is_jpeg = True
     if source.exists():
-        with Image.open(source) as opened: original=opened.convert('RGB')
+        with Image.open(source) as opened:
+            source_is_jpeg = opened.format == 'JPEG'
+            original = opened.convert('RGB')
     elif entry.get('preframed'):
         raise FileNotFoundError(f'Chybí zdroj schválené ilustrace: {source}')
     elif entry.get('diagram'):
@@ -668,21 +675,9 @@ def make_asset(entry,folder):
         pic=ImageOps.contain(original,(288,288),Image.Resampling.LANCZOS)
         small=Image.new('RGB',(288,288),'#0b1424');small.paste(pic,((288-pic.width)//2,(288-pic.height)//2))
     small.save(thumb,'WEBP',quality=82,method=6)
-    preframed = entry.get('diagram') or entry.get('preframed')
-    if preframed: im=original.copy()
+    # Article captions already provide attribution. Preserve the full source image.
+    if not preframed and source_is_jpeg:
+        shutil.copyfile(source, target)
     else:
-        im=Image.new('RGB',(1200,630),'#080e1b')
-        if entry.get('layout')=='landscape': pic=ImageOps.fit(original,(1200,510),Image.Resampling.LANCZOS,centering=tuple(entry.get('centering',[.5,.5])))
-        else: pic=ImageOps.contain(original,(1200,510),Image.Resampling.LANCZOS)
-        im.paste(pic,((1200-pic.width)//2,(510-pic.height)//2))
-        d=ImageDraw.Draw(im);label='TEMATICKÝ OBRÁZEK · '+entry['kind']
-        box=d.textbbox((0,0),label,font=font(19));d.rectangle((15,12,40+box[2],46),fill='#080e1b');d.text((24,18),label,font=font(19),fill='#edf4ff')
-    d=ImageDraw.Draw(im)
-    if not preframed:
-        d.rectangle((0,510,1200,630),fill='#080e1b')
-        for i,s in enumerate(textwrap.wrap(entry['credit'],width=105)):
-            if i>2: raise ValueError('Credit too long: '+entry['id'])
-            d.text((20,518+i*24),s,font=font(19),fill='#edf4ff')
-        d.text((20,600),entry.get('source_id',entry['id'])+' · '+entry['license']+' · '+entry['modifications'],font=font(16),fill='#afbed4')
-    im.save(target,'JPEG',quality=88,optimize=True)
+        original.save(target, 'JPEG', quality=88, optimize=True)
     stamp.write_text(fingerprint)

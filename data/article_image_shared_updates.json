@@ -154,37 +154,37 @@
       "width": 1729,
       "height": 910,
       "preframed": true,
-      "revision": 6,
-      "thumbnail_revision": 6,
+      "revision": 7,
+      "thumbnail_revision": 7,
       "modifications": "výtvarné přepracování a české popisky",
       "caption": "Názorné schéma optické dráhy světla v astronomickém dalekohledu.",
       "credit": "Kosmologické novinky / ImageGen",
-      "source_master_sha256": "77dbbd4024dcf8494184a306f8baefe80f06897ad1067d0765c844bc896c8d3e",
-      "source_pixel_sha256": "333daf438c52fd8338c9d6169968856d2de56aa67245487247fa101803a785f8"
+      "source_master_sha256": "efa1dfdce0d7fec9f0b84c9b44c26a98e8190812a48f99738dba4ac02aa66619",
+      "source_pixel_sha256": "3a15251776e9ce1a87a0cb16471b7e19fd5fe3c44fea245b80142ea34b12e25d"
     },
     "schema-temna-energie-1": {
       "width": 1730,
       "height": 909,
       "preframed": true,
-      "revision": 6,
-      "thumbnail_revision": 6,
+      "revision": 7,
+      "thumbnail_revision": 7,
       "modifications": "výtvarné přepracování a české popisky",
       "caption": "Názorné schéma rozpínání vesmíru. Vzdálenosti mezi vzdálenými galaxiemi se s časem zvětšují.",
       "credit": "Kosmologické novinky / ImageGen",
-      "source_master_sha256": "f1abbde3642c8acf1c9dbd2251c08194012ae6076a61d8f3be44c6edfe0f5a5f",
-      "source_pixel_sha256": "7bbff2fd723693e254b36003fe3b97d2f81a277c15085217500b96931b097e21"
+      "source_master_sha256": "c787e1ed8a8f46ef52099d0098067cd71a5876ae6aa7c64d65e200a9e42827d9",
+      "source_pixel_sha256": "ab987b8b5197da5d3286431efbdefde99c3ca1d09de21cb890db6fe50f27451f"
     },
     "schema-velky-tresk-web": {
       "width": 1730,
       "height": 909,
       "preframed": true,
-      "revision": 6,
-      "thumbnail_revision": 6,
+      "revision": 7,
+      "thumbnail_revision": 7,
       "modifications": "výtvarné přepracování a české popisky",
       "caption": "Názorné schéma kosmické sítě, v níž se hmota soustřeďuje do vláken a jejich uzlů.",
       "credit": "Kosmologické novinky / ImageGen",
-      "source_master_sha256": "6c9ed1e8703acf1c47e395b45842d727fd60e7733ff9bd9cca3fb10019f5fb38",
-      "source_pixel_sha256": "e17574221e73abbaa2f1b3ec7f7eedcdca2584aa49fc30411f68c6d5431f6ae3"
+      "source_master_sha256": "16ccb9312e6f24726e426ea103b043ea8a1707e15ef6ca34dbd8d6eadeb68b27",
+      "source_pixel_sha256": "28bcf92b193ea02d0dc563323ae8cb9b2d25d525c1c737b7cc4f8298e6642971"
     },
     "schema-ostatni-web": {
       "width": 1730,
@@ -200,13 +200,13 @@
       "width": 1727,
       "height": 910,
       "preframed": true,
-      "revision": 6,
-      "thumbnail_revision": 6,
+      "revision": 7,
+      "thumbnail_revision": 7,
       "modifications": "výtvarné přepracování a české popisky",
       "caption": "Standardní siréna je zdroj gravitačních vln, například dvojice neutronových hvězd, které se spojí v jedno těleso. Z tvaru a síly gravitačního signálu lze odhadnout vzdálenost zdroje. Pokud známe také rudý posuv jeho hostitelské galaxie, můžeme z obou údajů odhadnout, jak rychle se vesmír rozpíná.",
       "credit": "Kosmologické novinky / ImageGen",
-      "source_master_sha256": "2719fa23679d4254d4b5aa204a64efeb2d31fff9c84f720f408f98a678301af9",
-      "source_pixel_sha256": "23d7f27c62f4781ddb160bc7d029070132bd86c2781b6bc6ed3b67ee05e706b4"
+      "source_master_sha256": "e1bf470e76f9d651968ba0877ee6d11580bccd5560e72f9281916f18470fadd4",
+      "source_pixel_sha256": "169f2a82fd747efde7435bab3338daf8857f4d8f63bac98e3ecb359759a0f875"
     },
     "schema-velky-tresk-21cm": {
       "width": 1728,
@@ -225,134 +225,134 @@
       "source_master_sha256": "5c8135f09321ac67073ab48e183b811bfbe73d8a4fafe4c0ec786b05f73ea275"
     },
     "kn-ob-201": {
-      "revision": 3,
-      "thumbnail_revision": 3,
+      "revision": 4,
+      "thumbnail_revision": 4,
       "width": 1727,
       "height": 911
     },
     "kn-ob-202": {
-      "revision": 3,
-      "thumbnail_revision": 3,
+      "revision": 4,
+      "thumbnail_revision": 4,
       "width": 1728,
       "height": 910
     },
     "kn-ob-210": {
-      "revision": 3,
-      "thumbnail_revision": 3,
+      "revision": 4,
+      "thumbnail_revision": 4,
       "width": 1730,
       "height": 909
     },
     "kn-ob-214": {
-      "revision": 3,
-      "thumbnail_revision": 3,
+      "revision": 4,
+      "thumbnail_revision": 4,
       "width": 1730,
       "height": 909
     },
     "kn-ob-218": {
-      "revision": 3,
-      "thumbnail_revision": 3,
+      "revision": 4,
+      "thumbnail_revision": 4,
       "width": 1729,
       "height": 910
     },
     "kn-ob-222": {
-      "revision": 3,
-      "thumbnail_revision": 3,
+      "revision": 4,
+      "thumbnail_revision": 4,
       "width": 1728,
       "height": 910
     },
     "kn-ob-246": {
-      "revision": 3,
-      "thumbnail_revision": 3,
+      "revision": 4,
+      "thumbnail_revision": 4,
       "width": 1730,
       "height": 909
     },
     "kn-ob-250": {
-      "revision": 3,
-      "thumbnail_revision": 3,
+      "revision": 4,
+      "thumbnail_revision": 4,
       "width": 1728,
       "height": 910
     },
     "kn-ob-255": {
-      "revision": 3,
-      "thumbnail_revision": 3,
+      "revision": 4,
+      "thumbnail_revision": 4,
       "width": 1728,
       "height": 910
     },
     "kn-ob-270": {
-      "revision": 3,
-      "thumbnail_revision": 3,
+      "revision": 4,
+      "thumbnail_revision": 4,
       "width": 1730,
       "height": 909
     },
     "kn-ob-275": {
-      "revision": 3,
-      "thumbnail_revision": 3,
+      "revision": 4,
+      "thumbnail_revision": 4,
       "width": 1728,
       "height": 910
     },
     "kn-ob-281": {
-      "revision": 3,
-      "thumbnail_revision": 3,
+      "revision": 4,
+      "thumbnail_revision": 4,
       "width": 1729,
       "height": 910
     },
     "kn-ob-287": {
-      "revision": 3,
-      "thumbnail_revision": 3,
+      "revision": 4,
+      "thumbnail_revision": 4,
       "width": 1729,
       "height": 910
     },
     "kn-ob-295": {
-      "revision": 3,
-      "thumbnail_revision": 3,
+      "revision": 4,
+      "thumbnail_revision": 4,
       "width": 1729,
       "height": 910
     },
     "kn-ob-311": {
-      "revision": 3,
-      "thumbnail_revision": 3,
+      "revision": 4,
+      "thumbnail_revision": 4,
       "width": 1728,
       "height": 910
     },
     "kn-ob-317": {
-      "revision": 3,
-      "thumbnail_revision": 3,
+      "revision": 4,
+      "thumbnail_revision": 4,
       "width": 1729,
       "height": 910
     },
     "kn-ob-343": {
-      "revision": 3,
-      "thumbnail_revision": 3,
+      "revision": 4,
+      "thumbnail_revision": 4,
       "width": 1730,
       "height": 909
     },
     "kn-ob-345": {
-      "revision": 3,
-      "thumbnail_revision": 3,
+      "revision": 4,
+      "thumbnail_revision": 4,
       "width": 1730,
       "height": 909
     },
     "kn-ob-357": {
-      "revision": 3,
-      "thumbnail_revision": 3,
+      "revision": 4,
+      "thumbnail_revision": 4,
       "width": 1728,
       "height": 910
     },
     "kn-ob-369": {
-      "revision": 3,
-      "thumbnail_revision": 3,
+      "revision": 4,
+      "thumbnail_revision": 4,
       "width": 1730,
       "height": 909
     },
     "kn-ob-373": {
-      "revision": 3,
-      "thumbnail_revision": 3,
+      "revision": 4,
+      "thumbnail_revision": 4,
       "width": 1730,
       "height": 909
     },
     "kn-ob-381": {
-      "revision": 3,
-      "thumbnail_revision": 3,
+      "revision": 4,
+      "thumbnail_revision": 4,
       "width": 1727,
       "height": 911
     },
@@ -369,292 +369,863 @@
       "thumbnail_revision": 2
     },
     "kn-ar-02-mars": {
-      "revision": 2,
-      "thumbnail_revision": 2,
-      "width": 1392,
-      "height": 1082,
-      "source_master_sha256": "cbe450771ed2593b408d0118be7542167e42095a5c9ee9226b3a19036ad8d3c7",
-      "source_pixel_sha256": "d7a22fcf0821121e61ca660759bb7877f580c2a0165f9299b68ed50945592473"
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1512,
+      "height": 1140,
+      "source_master_sha256": "156fa9cf85adf92ee61a7063c47acb2baca460c0c324b10ef9c044a0f3205ee9",
+      "source_pixel_sha256": "f8516f3b3bbd62832b442aba1285e3d6af19f91d65ba3d912cea53908a6da9a7"
     },
     "kn-ar-03-struny": {
-      "revision": 2,
-      "thumbnail_revision": 2,
-      "width": 1392,
-      "height": 1082,
-      "source_master_sha256": "88ed464459401b5c413416e21fef30d8dadc6a2c6a834f0335cd6fb5c0c39fad",
-      "source_pixel_sha256": "10ca753201e6f4916803756c66c4d7c027aa21e59cf4d43fefeead8946dc6346"
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1512,
+      "height": 1140,
+      "source_master_sha256": "8acd3ff41c0a4c82ba56e7e4001671273c948563e40b1a94e708d908e4e421ce",
+      "source_pixel_sha256": "d61f63218882d3e34e7f5289feebda003b1e25f44eb60aa8db887fb2bae79919"
     },
     "kn-ar-04-prulet": {
-      "revision": 2,
-      "thumbnail_revision": 2,
-      "width": 1392,
-      "height": 1082,
-      "source_master_sha256": "26d89ea2e26244699b1b1d0ec37ab34f36ffa3508ff3b5b8c3b584b6dd6f156c",
-      "source_pixel_sha256": "d088ab6908091f9bc14ce7d6f2cfd76b5ba6da597da9fb3209cef3f68bffb08e"
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1512,
+      "height": 1140,
+      "source_master_sha256": "8bd42c25982daebb4bf9c55bf4432ce417d8d76d821f25e7a9894ce05e89588e",
+      "source_pixel_sha256": "4e896119fd305507d594caef3f2cf47c594d498aaa65514d5c517611493813e6"
     },
     "kn-ar-06-fobos": {
-      "revision": 2,
-      "thumbnail_revision": 2,
-      "width": 1482,
-      "height": 1116,
-      "source_master_sha256": "4eb915225e8add863ef9126a796ac1082824ef3d9723b4048079fa76fe934752",
-      "source_pixel_sha256": "364620b3d63e75948cea54ebd8a5414aa92a851a15628c3455a600fd82e7836e"
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1512,
+      "height": 1140,
+      "source_master_sha256": "f712519b2a34dc2bde3adb6e7bbd9d673c99030cb704a06318549983350c1385",
+      "source_pixel_sha256": "3e7c19b47b8992fad903b18b95d71d630d3e7e4193e932d41c4ca95aae40c14c"
     },
     "kn-ar-07-hayabusa": {
-      "revision": 2,
-      "thumbnail_revision": 2,
-      "width": 1482,
-      "height": 1116,
-      "source_master_sha256": "e6f522b181ee8d3eefadbba9b2e79a7cca72e03ae91c4b9bb2c958d39266ca97",
-      "source_pixel_sha256": "afa872676a8df45243464a710d47e7da4ba0f0eda7a674a221552910c8141e90"
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1512,
+      "height": 1140,
+      "source_master_sha256": "3c42c08b26e51a904f87c288f377d669225a06f3986bc28a84a1af923e4f5126",
+      "source_pixel_sha256": "790a44998aee72e05b5f13a4af8a5a1254f3a108dd4eb509edf0e98d7c87ece9"
     },
     "kn-ar-08-moon": {
-      "revision": 2,
-      "thumbnail_revision": 2,
-      "width": 1482,
-      "height": 1116,
-      "source_master_sha256": "5e67804db42cd515095a45a8c909d027c061026ff4bbcf655a355dcdcc059239",
-      "source_pixel_sha256": "a9f0535c7ccd3ffa632f1839cbee6d77d9789c5ddd63e43db284e0527757504f"
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1512,
+      "height": 1140,
+      "source_master_sha256": "515450aff063656bb261639cf0e3647655d120921e069c523140ee55118162b5",
+      "source_pixel_sha256": "312c9814b7fba30edf8c9cb041ed2a569a0f019917468cc14f4653ab744b86a5"
     },
     "kn-ar-09-ary-v2": {
-      "revision": 2,
-      "thumbnail_revision": 2,
-      "width": 1392,
-      "height": 1082,
-      "source_master_sha256": "dcdf91f1be377869fc05759e4a7aa8d598ba9d488a4935e0649c5543fdfe2434",
-      "source_pixel_sha256": "426623fe0b4e612fb1f9ed1d13159c6df5043ac3d555c9358578cf8618f18e74"
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1512,
+      "height": 1140,
+      "source_master_sha256": "f3d3938d21df35d35d6a5daadf6472f54f709252bb13aa9b9cae327968940a0e",
+      "source_pixel_sha256": "6639c0603ae3fc2f28d1b04e5c2da6e814155e82f291aa9fd3c554844c7c4d48"
     },
     "kn-ar-10-lut": {
-      "revision": 2,
-      "thumbnail_revision": 2,
-      "width": 1392,
-      "height": 1082,
-      "source_master_sha256": "29b1c82459c7ce91f345593d9908109d4944c8ee518cc2698efb01b200809b79",
-      "source_pixel_sha256": "4deab77d8341a2b9962ce9545285c288773b3325f3378ad0fc5493220f8b7da9"
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1512,
+      "height": 1140,
+      "source_master_sha256": "5b953968c0f1407ea7ba195aa99d65ff557719167b1fe1237c82674b3f7a410d",
+      "source_pixel_sha256": "1c77c768c2eb981617527970ea52f2f85350000a902390375b2c8e98797c8fb2"
     },
     "kn-ar-11-xray": {
-      "revision": 2,
-      "thumbnail_revision": 2,
-      "width": 1392,
-      "height": 1082,
-      "source_master_sha256": "9810688084dbbe2e8573a03e05ee43c4d9ccc36cfa8aa9679b0bd57a7cc3591b",
-      "source_pixel_sha256": "89fe16b8e737c638af0740632952a3d60825c0ffb381d68c6c862a9eac82eecc"
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1512,
+      "height": 1140,
+      "source_master_sha256": "772a821f737ff127a7baf3dd0001e9b2f2f8362f8931153fee8e2ab75f2af7c5",
+      "source_pixel_sha256": "da8ff25570ff03158b75959b6e974d6cec5bcfd70f94749ed9e7146b2fd2cd12"
     },
     "kn-ar-12-cfs": {
-      "revision": 2,
-      "thumbnail_revision": 2,
-      "width": 1482,
-      "height": 1116,
-      "source_master_sha256": "42425aa1f156cd26d6cc96ef10a0488b05b45d92a7c34788b75fca54433e55e7",
-      "source_pixel_sha256": "bffd2fba6be3c1abffd184ca26c3d3d751364a3f0c964c77d28f8770bdfb9a8e"
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1512,
+      "height": 1140,
+      "source_master_sha256": "03ea58f32ae980acb7eb50c3d9be6000e2ffe599f0d96336934e84ce497e00d7",
+      "source_pixel_sha256": "4d28962eac5527d92c08d8d6f3b6497f041bfbb26d4e4c977d468bd7ad39b8d7"
     },
     "kn-ar-17-bh-photon": {
-      "revision": 2,
-      "thumbnail_revision": 2,
-      "width": 1392,
-      "height": 1082,
-      "source_master_sha256": "3c094990164f56e35e7255ff0651d673975bb6b16193b336fb8bc62edc4b879c",
-      "source_pixel_sha256": "0c4451b030d6bf6141eaf1b561e53721a27ea956fe3686a7682d6df317f031c7"
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1512,
+      "height": 1140,
+      "source_master_sha256": "73024f38a2dcb82451f5e6bfeef8db18fa354746cbcf9f2fe758e954b6a0d08b",
+      "source_pixel_sha256": "568aeabcd9fe4e0c67e14bfafabf7a7133297248a81bcefcd0b853fddd6d17db"
     },
     "kn-ar-18-dozvuk": {
-      "revision": 2,
-      "thumbnail_revision": 2,
-      "width": 1482,
-      "height": 1116,
-      "source_master_sha256": "0aec6c55971d2aab3eb2b25caa997ff821c1d352ab9f812e9d1da2db8808fbb8",
-      "source_pixel_sha256": "c2e8ecc5d1e74e0c28c9448aaceb3229062f91fccd1d36670f96580891d64575"
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1512,
+      "height": 1140,
+      "source_master_sha256": "0479371311d619dc3a990528575922e3f8a17f08fe58b8058b1b5bd1f5d099ac",
+      "source_pixel_sha256": "a1847b47fca3c08a6f83058ae77937c2088a5e29947bcf9c78ee73f9ac35e6e2"
     },
     "kn-ar-19-izolovana-bh-v2": {
-      "revision": 2,
-      "thumbnail_revision": 2,
-      "width": 1392,
-      "height": 1082,
-      "source_master_sha256": "3f0e8eee8a9d29730ecf7661fb6669eccc1b74c557a0752d079facb724b42f83",
-      "source_pixel_sha256": "3de2ffcddbc0a95e03a71bf481863e8f0979ee4db2832c4f3fd9607645489766"
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1512,
+      "height": 1140,
+      "source_master_sha256": "1070361e93fa4b9bc110e31094addee1836316f8a7618988e721bd6f0a6816f4",
+      "source_pixel_sha256": "43e23a34725a7837098f3202a1a4a0511bd520a3c271df3cb640cfbadba3fb13"
     },
     "kn-ar-20-prvotni-bh": {
-      "revision": 2,
-      "thumbnail_revision": 2,
-      "width": 1392,
-      "height": 1082,
-      "source_master_sha256": "9770cf402705b24bdc19eb35d1897f869b2c65a3632f2ee626d9a81529a46bbc",
-      "source_pixel_sha256": "a7f4fa9481ef514655380ef00a3fc5d5873151d036a5e6709ffacecf91cbb748"
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1512,
+      "height": 1140,
+      "source_master_sha256": "53354700abfbacf85275f16649668deec3e50c3edf62464e31e2e83903d7e501",
+      "source_pixel_sha256": "2dd44983a6270df0a754f0e404ffc485a8fad7dcebf6aa742eba33adb1383128"
     },
     "kn-ar-23-gal-cluster": {
-      "revision": 2,
-      "thumbnail_revision": 2,
-      "width": 1482,
-      "height": 1116,
-      "source_master_sha256": "6b572ba09fb183820b2a10f7ba4542e49ab70610733c831691adf7648f7e1440",
-      "source_pixel_sha256": "b646e8d9d3d9e9cf3d95ecedc00fb011a56870ebcc1f36555cbbae7a465dd325"
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1512,
+      "height": 1140,
+      "source_master_sha256": "dbe99b34b606157b2d5917073bc619de6c54d46ca5b9f48b0a9e80a791b4809a",
+      "source_pixel_sha256": "462b58fcc0c53262180c5bbc095dedba64e7b5025429365914e4c4ad3597bf0d"
     },
     "kn-ar-24-cocka": {
-      "revision": 2,
-      "thumbnail_revision": 2,
-      "width": 1392,
-      "height": 1082,
-      "source_master_sha256": "13e8ac281914730522291e4cc8365e1b04bd4310d74a664c6387c1d9dbcd7911",
-      "source_pixel_sha256": "af66d4e8938b545222175210b604bc08d5f61c329a0ee1d41a6c26e3db482a4a"
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1512,
+      "height": 1140,
+      "source_master_sha256": "f58722956c85bdc4c32b6674746d37b98b0331221df88ceebc9df8508cf004fe",
+      "source_pixel_sha256": "6b285f1196d89f7aa875560ddd9ef66fd059840655dabaa56df646183481ef01"
     },
     "kn-ar-25-vlas": {
-      "revision": 2,
-      "thumbnail_revision": 2,
-      "width": 1482,
-      "height": 1116,
-      "source_master_sha256": "0154775e1ecb6fecba8803a24aa919bdbf0318349bcab6b176ee60d4eff3cf56",
-      "source_pixel_sha256": "d78dfc90ab1a76d02e1f55b6f68c7b670bd63c084b90d953167a578a3e72aa1f"
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1512,
+      "height": 1140,
+      "source_master_sha256": "5de1c12ed2215965caff71819dc85f8f541bc7168c999881d749f5d435ccc51a",
+      "source_pixel_sha256": "3380679785e6f42ea1f07b963b6d07b4381273f6998f97c3f3ac5a188e0170a0"
     },
     "kn-ar-26-tianqin": {
-      "revision": 2,
-      "thumbnail_revision": 2,
-      "width": 1482,
-      "height": 1116,
-      "source_master_sha256": "4736050e7d9b05108c92bf51ee140d289d291a9ee1ba47efc5500e05884e9611",
-      "source_pixel_sha256": "3e6d51a04c50f8321c1ddf1b71cb1c6be360d0ebde5b8a162a5d40f37e0d9daf"
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1512,
+      "height": 1140,
+      "source_master_sha256": "a09ea6e9740c4e144d2ae977a80f8514c9ca6130041fe5904b969cff630255b2",
+      "source_pixel_sha256": "1f61f34ec4fb7f453eb6d046a618dad565e1b945747e8af634f61eef57a67220"
     },
     "kn-ar-27-ctverec": {
-      "revision": 2,
-      "thumbnail_revision": 2,
-      "width": 1392,
-      "height": 1082,
-      "source_master_sha256": "52e638a2133b395c09df304a012f5f79c2f73887f1181f0ff1c4f2ccc762deb6",
-      "source_pixel_sha256": "fb448876cdca5fb0862843a228ad75dc0c3a23100e7287bde28b028845a57be5"
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1512,
+      "height": 1140,
+      "source_master_sha256": "009dba40406dfb1d23c01770dcecac4fe1bc7d0d51925ccd298afde3d48130ae",
+      "source_pixel_sha256": "03d515b223e849221850e9f4e494ceb196c23cf19fdeeafa30cd7575532d60dd"
     },
     "kn-ar-30-peny": {
-      "revision": 2,
-      "thumbnail_revision": 2,
-      "width": 1482,
-      "height": 1116,
-      "source_master_sha256": "b0e9638df92950fcf9d85bf8d0a1155e11de60af87ade288c3517075c5a727a2",
-      "source_pixel_sha256": "a56d731fc5adc9fca291e906f86a414f3917e245b32bfeed100e05fe0ee32db2"
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1512,
+      "height": 1140,
+      "source_master_sha256": "7556591de1a58c76a9c80b0d74f6be8ebb0f6f45266757f6207923674b19d64c",
+      "source_pixel_sha256": "41ea63b9eb5c1ea09f7417378c75a2fa643f444a726f4102fb49d0ca07896be5"
     },
     "kn-ar-31-ladder-hologram": {
-      "revision": 2,
-      "thumbnail_revision": 2,
-      "width": 1482,
-      "height": 1116,
-      "source_master_sha256": "42714af7a607bdf94a8bd530792f5626fa5f86c2b0c4d2adefef765851fa2ea3",
-      "source_pixel_sha256": "fc8fa9ac5a39da4b3684789004bcab8904c07d46e0d3c9da0ad7db660c5b3de2"
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1512,
+      "height": 1140,
+      "source_master_sha256": "a678e77890362ffd387c58cd52319e690b62094da9e69bbf32134315acd148f8",
+      "source_pixel_sha256": "67b6d055e718385ddbc21d39c011921616851c3d1ceed378e3e117c4fa9629e8"
     },
     "kn-ar-32-trubice": {
-      "revision": 2,
-      "thumbnail_revision": 2,
-      "width": 1482,
-      "height": 1116,
-      "source_master_sha256": "2f8ebb4a2baae0342edfad83c1785161fea23d65bf0cc93e38c1723b6969ad38",
-      "source_pixel_sha256": "7b2fbb00b1aedad204d883e4b7f8f62bb46f527f60428b313b81e761e7eed778"
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1512,
+      "height": 1140,
+      "source_master_sha256": "42fd63da9a44ca82f8f2b0a0875af63055e638d6ee1b7c849ecb2a1e9d66ab46",
+      "source_pixel_sha256": "bbae2c6ea683d60b3dea2fdd703e3f210f0b70ebf107fd2ca03b539e3274fdd4"
     },
     "kn-ar-35-experiment-provedeni": {
-      "revision": 2,
-      "thumbnail_revision": 2,
-      "width": 1482,
-      "height": 1116,
-      "source_master_sha256": "0980f4a7bc79de0f0f2bbc646d96faed092a805c761cfa094f3a37ae9650c51f",
-      "source_pixel_sha256": "d5a0d257d030ebe4dc427f10f2e86b80c9617aea244935431f643dbef6e4da74"
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1512,
+      "height": 1140,
+      "source_master_sha256": "d7acebcbe0bb94334365963efa1495fa1ac9a15fc102b60c8ebcd29f7fad8393",
+      "source_pixel_sha256": "f8bc01a4fc09c3eb1f42965b1c975508ff0833e700197db92c5042dd65f6577c"
     },
     "kn-ar-36-cmb": {
-      "revision": 2,
-      "thumbnail_revision": 2,
-      "width": 1482,
-      "height": 1116,
-      "source_master_sha256": "df9233e68fae56ec2b0dde6d90a6287e32c51c26ccf14ce675a0d80eb1ddabc3",
-      "source_pixel_sha256": "43e937f44026dbfb9b7fa91763cdf9efde752c89fcb7a0516665e7f6908bcb28"
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1512,
+      "height": 1140,
+      "source_master_sha256": "1ca6a00c118d873550844c9aed5cf0f8278179b999d934a95268c0c49a1a0ea3",
+      "source_pixel_sha256": "9dee9476a20b68ca4ba0ab2876d018461752019c8dcab59befa0d65fe69f3e91"
     },
     "kn-ar-40-asym": {
-      "revision": 2,
-      "thumbnail_revision": 2,
-      "width": 1392,
-      "height": 1082,
-      "source_master_sha256": "ac939c714ce190c81bb67469bd5d08561e9dc15f3b6732a1e99d5714ec984aa5",
-      "source_pixel_sha256": "1f5923b2ed79a4826312e8fc1e3112c4561ba894ab89b9f555057490a5c8878c"
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1512,
+      "height": 1140,
+      "source_master_sha256": "2f2b2767fbded78accb199286a5e82fe5e7d484c3b20d2d5b4d215d399ef7cb8",
+      "source_pixel_sha256": "10c691a4acf83da91af6c18ffa18e42585ce5c17711717fcb92add0b7119810d"
     },
     "kn-ar-44-cosmocube": {
-      "revision": 2,
-      "thumbnail_revision": 2,
-      "width": 1392,
-      "height": 1082,
-      "source_master_sha256": "48530f23831be9de95a3ce058812505ec06def6d8cf5de00e07d5b25eff6c0eb",
-      "source_pixel_sha256": "039891bf3a3cdeb8c845f918589271ddd4086a3fd3975d66e41e98ec92de244a"
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1512,
+      "height": 1140,
+      "source_master_sha256": "b10034c000fc622009a78dde36688edf2dd2b7b9c56d9602fdb808a2a69dfab0",
+      "source_pixel_sha256": "1ad55088a2062ed8b878baf4049056426028203324420d4b3bd7f127c1b04ce3"
     },
     "kn-ar-46-glow-rad": {
-      "revision": 2,
-      "thumbnail_revision": 2,
-      "width": 1482,
-      "height": 1116,
-      "source_master_sha256": "4467de0c381f2dba823a83c532e947859d33efa017a1d90d0a6c9c223359761a",
-      "source_pixel_sha256": "8b6d8b4103a2008deee523ee9073f40322d32123321b297beceda6838f22dc4d"
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1512,
+      "height": 1140,
+      "source_master_sha256": "dd4be17fc8a5701568767c7af33c8edf9c4371046a7f02d598205395e8481d2d",
+      "source_pixel_sha256": "f2337f7b705dab651ff2951ccddc61a7b46a66f4b0ad36fc9af605de96c4d568"
     },
     "kn-ar-47-axion": {
-      "revision": 2,
-      "thumbnail_revision": 2,
-      "width": 1392,
-      "height": 1082,
-      "source_master_sha256": "5830d484347a12639a14f7a79edd368b43b8a075ace586e9344242624cfb0e5a",
-      "source_pixel_sha256": "8a92c6a9b72ead4ad54a029b106ba26349c0746667b51890bef94ee2c0776f25"
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1512,
+      "height": 1140,
+      "source_master_sha256": "f95b0c8efb127b54bd8c8ef3b20238da1858b9debce85af437731d2cb4619c05",
+      "source_pixel_sha256": "a8815db14bf7c9e676f27080747d050ac4dddeeb64d29612e2303b2f58d0bdd1"
     },
     "kn-ar-49-lmc": {
-      "revision": 2,
-      "thumbnail_revision": 2,
-      "width": 1392,
-      "height": 1082,
-      "source_master_sha256": "638693794ac0818ebe095d3b07c3e0f54ef5a6c148f24f57e97ee86bcd0b128e",
-      "source_pixel_sha256": "f5cafffbe3958fc6a698161208d6ee4ed1a23fa30fa5c0e39b470ad18d85389a"
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1512,
+      "height": 1140,
+      "source_master_sha256": "c4b11e073139ed4cb2f59b116f3424a417dd1e1d9b4f249af5a235ce348a8e2a",
+      "source_pixel_sha256": "d07c5779327e93fd28f1bc40106654a879bfaa1899ba5db181c9644896b8a926"
     },
     "kn-ar-50-skalar": {
-      "revision": 2,
-      "thumbnail_revision": 2,
-      "width": 1392,
-      "height": 1082,
-      "source_master_sha256": "e196c235b9abf0922deb8d82c5270b158c3863f2e2b7bceb397fbefaefcec157",
-      "source_pixel_sha256": "a86bcb05244caa059f1b12cfd128bbcf5d4f7281133fb4368717bee888785f2c"
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1512,
+      "height": 1140,
+      "source_master_sha256": "958a1bbd220a6c7682e540a00ffed8cf71054560d4469b27af782a7becad3407",
+      "source_pixel_sha256": "4e1b3b5ed4cc3c92f719688f416cbea359d3139a1879f5dddbe887de6dcd8979"
     },
     "kn-ar-61-bozi-prsty": {
-      "revision": 2,
-      "thumbnail_revision": 2,
-      "width": 1392,
-      "height": 1082,
-      "source_master_sha256": "e755b3411f3b6b7e49e578373e9098c2b0c1aa04ff4a253c23f210273c756f7b",
-      "source_pixel_sha256": "5d444f574b7d6ae22f109697782148f1158b0c65594fa56edf95626f708f30eb"
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1512,
+      "height": 1140,
+      "source_master_sha256": "f91150ea5d3d09d1417ec5ac363497e90c544457faa9dd37a767b6008781eb51",
+      "source_pixel_sha256": "097adce3c939a7851c5a68cd5da891b39c1bf0449006b25a7a7853f167891bea"
     },
     "kn-ar-63-deep-field-overlap": {
-      "revision": 2,
-      "thumbnail_revision": 2,
-      "width": 1392,
-      "height": 1082,
-      "source_master_sha256": "510cd171ccb2f5753648e104e425a0f453d0a36eed666e5a0edcadec19da83cf",
-      "source_pixel_sha256": "4313d3dc0f1e6e4dafd93a14d08f1878957254cb6b068e96abe6d845c21de95d"
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1512,
+      "height": 1140,
+      "source_master_sha256": "e1b62c341d3c069cfd03b356d922e853cfa19b75f4b6d656c31c2c1a4da7b30f",
+      "source_pixel_sha256": "8a822bb1ff0e4fd07b60614f7bb0550bd6da4ff659fb90021ebe53f94f80636b"
     },
     "kn-ar-64-calendar": {
-      "revision": 2,
-      "thumbnail_revision": 2,
-      "width": 1482,
-      "height": 1116,
-      "source_master_sha256": "1e9fd553bcdaccb652bd0d33e4db445c2ae86bf58d57411f75d4caae1d64ea86",
-      "source_pixel_sha256": "861b4e7d3a015fc1b90b668ffdcaad4dee44275b770c0d9fb2e27d439c99d6ff"
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1512,
+      "height": 1140,
+      "source_master_sha256": "5e5cfb0a7ae371a7f66b7d8fc973fc8855b1353b8b40147ee1eddb339579111b",
+      "source_pixel_sha256": "0129a1683bf219ac08fb453618c02824c60833176d18c42768dd01fd30a50c3a"
     },
     "kn-ar-65-lab-clock": {
-      "revision": 2,
-      "thumbnail_revision": 2,
-      "width": 1482,
-      "height": 1116,
-      "source_master_sha256": "f44b2e15b9aed54f2cf4b37d2e4a3b16cb8f1b621d57d63951c142d0986a8e34",
-      "source_pixel_sha256": "5fdd6126cf5228b0c94a9576f5e08ccb15e7d5c0f7af3c2d20e4222d33f81b90"
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1512,
+      "height": 1140,
+      "source_master_sha256": "1016f95ddc1ae7bcfa8124a4fb1a03f91fa521d4b58d40eaec825bdd58a9a314",
+      "source_pixel_sha256": "75820db3e3d2561ae1e062e8cbdc7101f49abebe80381c6fdd378ea3ebba4c87"
     },
     "kn-ar-66-side-star": {
-      "revision": 2,
-      "thumbnail_revision": 2,
-      "width": 1392,
-      "height": 1082,
-      "source_master_sha256": "898ec3437afa2e64d810679fed78579035ede39d323cb40306662b5fe7a8ff00",
-      "source_pixel_sha256": "64e9da9ff6c6c26ddcea7543b3220bddf6c4577d31113f3d76fc7482d9c90c80"
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1512,
+      "height": 1140,
+      "source_master_sha256": "1e46bbfaf52a13049ca03dc3a5f5647ccea79ae7d01672da71ecf93a6c4b4845",
+      "source_pixel_sha256": "852d0a32a72b9f0f1d460243653b6d6e747157042a51ff4e02753d8edbcda4df"
     },
     "kn-ar-67-radio-weight": {
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1512,
+      "height": 1140,
+      "source_master_sha256": "03f88fd0a76f864d02d10ee20be6dfd988e8f03f43f90195ca3235d5fb4b5d37",
+      "source_pixel_sha256": "226f395a0fafa884c2e77525a34bc35ed45a1187b0456a3cf0443d5927dc657f"
+    },
+    "eso1907a": {
+      "width": 1800,
+      "height": 1049,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso2208-eht-mwa": {
+      "width": 1800,
+      "height": 1800,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso2105a": {
+      "width": 1783,
+      "height": 1800,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso2117a": {
+      "width": 1800,
+      "height": 920,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso9845d": {
+      "width": 1800,
+      "height": 1119,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso0949a": {
+      "width": 1280,
+      "height": 994,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso1107a": {
+      "width": 1800,
+      "height": 1119,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso1538a": {
+      "width": 1800,
+      "height": 1350,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso0338b": {
+      "width": 1800,
+      "height": 1065,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso1242a": {
+      "width": 1280,
+      "height": 964,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso1006a": {
+      "width": 1280,
+      "height": 970,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso1042a": {
+      "width": 1280,
+      "height": 964,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso1629a": {
+      "width": 1800,
+      "height": 1169,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso1916a": {
+      "width": 1280,
+      "height": 773,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso2006a": {
+      "width": 1800,
+      "height": 1080,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso2406a": {
+      "width": 1800,
+      "height": 1800,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso2304a": {
+      "width": 1800,
+      "height": 1119,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso1035a": {
+      "width": 1800,
+      "height": 1272,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso1733a": {
+      "width": 1800,
+      "height": 1185,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso2008a": {
+      "width": 1800,
+      "height": 1125,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso1525a": {
+      "width": 1800,
+      "height": 1065,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso2307a": {
+      "width": 1280,
+      "height": 773,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso2301a": {
+      "width": 1280,
+      "height": 875,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso1917a": {
+      "width": 1800,
+      "height": 1185,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso2011a": {
+      "width": 1800,
+      "height": 1200,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso1403a": {
+      "width": 1280,
+      "height": 875,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso1705a": {
+      "width": 1280,
+      "height": 970,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso1205a": {
+      "width": 1280,
+      "height": 873,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso1008a": {
+      "width": 1280,
+      "height": 994,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso1208a": {
+      "width": 1280,
+      "height": 873,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso1238a": {
+      "width": 1280,
+      "height": 875,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso1509a": {
+      "width": 1800,
+      "height": 1105,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso1322a": {
+      "width": 1280,
+      "height": 970,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso1533a": {
+      "width": 1280,
+      "height": 964,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso1517a": {
+      "width": 1800,
+      "height": 1132,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso1105a": {
+      "width": 1280,
+      "height": 873,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso0826a": {
+      "width": 1600,
+      "height": 900,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso2402a": {
+      "width": 1800,
+      "height": 1118,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso1122a": {
+      "width": 1800,
+      "height": 1067,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso1503a": {
+      "width": 1280,
+      "height": 773,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "vlt-platform-at-dusk": {
+      "width": 1280,
+      "height": 563,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso1217a": {
+      "width": 1800,
+      "height": 1013,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso1642b": {
+      "width": 1800,
+      "height": 652,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso1514a": {
+      "width": 1800,
+      "height": 1371,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "potw2504a": {
+      "width": 1800,
+      "height": 1772,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso1426b": {
+      "width": 1800,
+      "height": 1270,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso0836a": {
+      "width": 1500,
+      "height": 1000,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso2210a": {
+      "width": 1800,
+      "height": 1125,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso2305a": {
+      "width": 1800,
+      "height": 1391,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "potw2102a": {
+      "width": 628,
+      "height": 614,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso9010a": {
+      "width": 1743,
+      "height": 1299,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso0525a": {
+      "width": 1800,
+      "height": 1798,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso0931a": {
+      "width": 1800,
+      "height": 1800,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso1118a": {
+      "width": 1800,
+      "height": 1515,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "eso1524a": {
+      "width": 1800,
+      "height": 1280,
+      "revision": 4,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "heic0908c": {
+      "width": 1800,
+      "height": 1327,
       "revision": 2,
-      "thumbnail_revision": 2,
-      "width": 1392,
-      "height": 1116,
-      "source_master_sha256": "d283eb1954d77441515b13f9d44d3c0799acecfda94fc0831c4bba89a3b07b27",
-      "source_pixel_sha256": "95b7c38eee03e9c69d464d8419ecba3f6d449b3c7337646d459c62904985daa6"
+      "modifications": "zobrazení bez výřezu"
+    },
+    "weic2204a": {
+      "width": 1800,
+      "height": 1130,
+      "revision": 2,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "malin-dsc0027": {
+      "width": 1800,
+      "height": 1192,
+      "revision": 2,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "portret-henrietta-leavitt": {
+      "width": 900,
+      "height": 1195,
+      "revision": 2,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "portret-georges-lemaitre": {
+      "width": 551,
+      "height": 850,
+      "revision": 2,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "portret-edwin-hubble": {
+      "width": 1920,
+      "height": 1080,
+      "revision": 2,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "portret-vera-rubin": {
+      "width": 1433,
+      "height": 2025,
+      "revision": 2,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "planck-cmb-2018": {
+      "width": 1500,
+      "height": 1000,
+      "revision": 2,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "euclid-perseus-2023": {
+      "width": 1800,
+      "height": 1800,
+      "revision": 2,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "desi-mayall-noirlab2512g": {
+      "width": 1800,
+      "height": 1095,
+      "revision": 2,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "icecube-laborator-usgs": {
+      "width": 1800,
+      "height": 1350,
+      "revision": 2,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "portret-albert-einstein": {
+      "width": 1427,
+      "height": 1800,
+      "revision": 2,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "portret-alexandr-friedmann": {
+      "width": 400,
+      "height": 597,
+      "revision": 2,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "portret-saul-perlmutter": {
+      "width": 600,
+      "height": 400,
+      "revision": 2,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "portret-brian-schmidt": {
+      "width": 1342,
+      "height": 1800,
+      "revision": 2,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "portret-adam-riess": {
+      "width": 1350,
+      "height": 1800,
+      "revision": 2,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "antena-holmdel-historicka": {
+      "width": 1800,
+      "height": 1416,
+      "revision": 2,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "portret-james-peebles": {
+      "width": 1350,
+      "height": 1800,
+      "revision": 2,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "portret-fritz-zwicky": {
+      "width": 1800,
+      "height": 1357,
+      "revision": 2,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "portret-max-planck": {
+      "width": 280,
+      "height": 396,
+      "revision": 2,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "portret-niels-bohr": {
+      "width": 1302,
+      "height": 1800,
+      "revision": 2,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "portret-louis-de-broglie": {
+      "width": 300,
+      "height": 381,
+      "revision": 2,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "portret-werner-heisenberg": {
+      "width": 280,
+      "height": 396,
+      "revision": 2,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "portret-erwin-schrodinger": {
+      "width": 280,
+      "height": 396,
+      "revision": 2,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "portret-max-born": {
+      "width": 280,
+      "height": 396,
+      "revision": 2,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "portret-wolfgang-pauli": {
+      "width": 421,
+      "height": 600,
+      "revision": 2,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "portret-paul-dirac": {
+      "width": 261,
+      "height": 326,
+      "revision": 2,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "schema-cerne-diry-hawking": {
+      "width": 1200,
+      "height": 630,
+      "revision": 2,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "rubin-simonyi-lsst-noirlab2511a": {
+      "width": 1800,
+      "height": 1200,
+      "revision": 2,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "heic0506a": {
+      "width": 1280,
+      "height": 888,
+      "revision": 2,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "heic0615a": {
+      "width": 1280,
+      "height": 1270,
+      "revision": 2,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "des-blanco-decam-noirlab2027f": {
+      "width": 1280,
+      "height": 853,
+      "revision": 2,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "webb-male-cervene-tecky-littlereddots": {
+      "width": 1280,
+      "height": 981,
+      "revision": 2,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "chandra-vela-pulsar": {
+      "width": 555,
+      "height": 555,
+      "revision": 2,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "nasa-pia16874-cobe-wmap-planck": {
+      "width": 1920,
+      "height": 1067,
+      "revision": 2,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "noirlab2627a": {
+      "width": 1615,
+      "height": 1800,
+      "revision": 2,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "weic2624a": {
+      "width": 2898,
+      "height": 2645,
+      "revision": 2,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "kn-ai-solar-dark-matter-t03": {
+      "width": 1376,
+      "height": 768,
+      "revision": 2,
+      "modifications": "zobrazení bez výřezu"
+    },
+    "kn-ai-d38ca394f403645de26d51c8": {
+      "width": 1376,
+      "height": 768,
+      "revision": 2,
+      "modifications": "zobrazení bez výřezu",
+      "caption": "Tematický obrázek: výtvarná ilustrace vytvořená s AI. Schéma dráhy exoplanety HD 80606 b, efektů způsobujících stáčení její hlavní osy a principu měření posunu sekundárního zákrytu."
+    },
+    "rubin-m41-noirlab2521i": {
+      "width": 1800,
+      "height": 1200,
+      "revision": 2,
+      "modifications": "zobrazení bez výřezu"
     }
   },
   "catalog": [
