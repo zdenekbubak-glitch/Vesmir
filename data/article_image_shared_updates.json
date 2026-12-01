@@ -154,8 +154,8 @@
       "width": 1729,
       "height": 910,
       "preframed": true,
-      "revision": 4,
-      "thumbnail_revision": 4,
+      "revision": 5,
+      "thumbnail_revision": 5,
       "modifications": "výtvarné přepracování a české popisky",
       "caption": "Názorné schéma optické dráhy světla v astronomickém dalekohledu.",
       "credit": "Kosmologické novinky / ImageGen"
@@ -164,8 +164,8 @@
       "width": 1730,
       "height": 909,
       "preframed": true,
-      "revision": 4,
-      "thumbnail_revision": 4,
+      "revision": 5,
+      "thumbnail_revision": 5,
       "modifications": "výtvarné přepracování a české popisky",
       "caption": "Názorné schéma rozpínání vesmíru. Vzdálenosti mezi vzdálenými galaxiemi se s časem zvětšují.",
       "credit": "Kosmologické novinky / ImageGen"
@@ -174,8 +174,8 @@
       "width": 1730,
       "height": 909,
       "preframed": true,
-      "revision": 4,
-      "thumbnail_revision": 4,
+      "revision": 5,
+      "thumbnail_revision": 5,
       "modifications": "výtvarné přepracování a české popisky",
       "caption": "Názorné schéma kosmické sítě, v níž se hmota soustřeďuje do vláken a jejich uzlů.",
       "credit": "Kosmologické novinky / ImageGen"
@@ -194,8 +194,8 @@
       "width": 1727,
       "height": 910,
       "preframed": true,
-      "revision": 4,
-      "thumbnail_revision": 4,
+      "revision": 5,
+      "thumbnail_revision": 5,
       "modifications": "výtvarné přepracování a české popisky",
       "caption": "Standardní siréna je zdroj gravitačních vln, například dvojice neutronových hvězd, které se spojí v jedno těleso. Z tvaru a síly gravitačního signálu lze odhadnout vzdálenost zdroje. Pokud známe také rudý posuv jeho hostitelské galaxie, můžeme z obou údajů odhadnout, jak rychle se vesmír rozpíná.",
       "credit": "Kosmologické novinky / ImageGen"
@@ -204,8 +204,8 @@
       "width": 1728,
       "height": 910,
       "preframed": true,
-      "revision": 4,
-      "thumbnail_revision": 4,
+      "revision": 5,
+      "thumbnail_revision": 5,
       "modifications": "výtvarné přepracování a české popisky",
       "caption": "Schéma vzniku rádiové čáry neutrálního vodíku o vlnové délce přibližně 21 cm. Při přechodu mezi dvěma energetickými stavy atom vyzáří foton.",
       "credit": "Kosmologické novinky / ImageGen"
@@ -215,6 +215,106 @@
       "thumbnail_revision": 4,
       "source_pixel_sha256": "eaf013f3e3beb685b15fea5630bd73b0921ab37688f9573706fa2bdb14fcb323",
       "source_master_sha256": "5c8135f09321ac67073ab48e183b811bfbe73d8a4fafe4c0ec786b05f73ea275"
+    },
+    "kn-ob-201": {
+      "revision": 2,
+      "thumbnail_revision": 2
+    },
+    "kn-ob-202": {
+      "revision": 2,
+      "thumbnail_revision": 2
+    },
+    "kn-ob-210": {
+      "revision": 2,
+      "thumbnail_revision": 2
+    },
+    "kn-ob-214": {
+      "revision": 2,
+      "thumbnail_revision": 2
+    },
+    "kn-ob-218": {
+      "revision": 2,
+      "thumbnail_revision": 2
+    },
+    "kn-ob-222": {
+      "revision": 2,
+      "thumbnail_revision": 2
+    },
+    "kn-ob-246": {
+      "revision": 2,
+      "thumbnail_revision": 2
+    },
+    "kn-ob-250": {
+      "revision": 2,
+      "thumbnail_revision": 2
+    },
+    "kn-ob-255": {
+      "revision": 2,
+      "thumbnail_revision": 2
+    },
+    "kn-ob-270": {
+      "revision": 2,
+      "thumbnail_revision": 2
+    },
+    "kn-ob-275": {
+      "revision": 2,
+      "thumbnail_revision": 2
+    },
+    "kn-ob-281": {
+      "revision": 2,
+      "thumbnail_revision": 2
+    },
+    "kn-ob-287": {
+      "revision": 2,
+      "thumbnail_revision": 2
+    },
+    "kn-ob-295": {
+      "revision": 2,
+      "thumbnail_revision": 2
+    },
+    "kn-ob-311": {
+      "revision": 2,
+      "thumbnail_revision": 2
+    },
+    "kn-ob-317": {
+      "revision": 2,
+      "thumbnail_revision": 2
+    },
+    "kn-ob-343": {
+      "revision": 2,
+      "thumbnail_revision": 2
+    },
+    "kn-ob-345": {
+      "revision": 2,
+      "thumbnail_revision": 2
+    },
+    "kn-ob-357": {
+      "revision": 2,
+      "thumbnail_revision": 2
+    },
+    "kn-ob-369": {
+      "revision": 2,
+      "thumbnail_revision": 2
+    },
+    "kn-ob-373": {
+      "revision": 2,
+      "thumbnail_revision": 2
+    },
+    "kn-ob-381": {
+      "revision": 2,
+      "thumbnail_revision": 2
+    },
+    "kn-ob-393": {
+      "revision": 2,
+      "thumbnail_revision": 2
+    },
+    "schema-cerne-diry-collapse": {
+      "revision": 5,
+      "thumbnail_revision": 2
+    },
+    "schema-cerne-diry-horizon": {
+      "revision": 5,
+      "thumbnail_revision": 2
     }
   },
   "catalog": [
@@ -1596,6 +1696,7 @@
     "2609.30143v1": "kn-archiv-093",
     "2610.11319": "schema-neutrinove-oscilace",
     "2609.36949": "eso1426b",
-    "2609.35974": "kn-imagegen-ctyrnasobny-kvazar"
+    "2609.35974": "kn-imagegen-ctyrnasobny-kvazar",
+    "2610.26761v1": "schema-standardni-model"
   }
 }
