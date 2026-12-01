@@ -1114,6 +1114,14 @@ def main():
                           if 'J-faktor' in paragraph), min(2, len(paragraphs)))
             paragraphs.insert(after, diagram)
             summary_html = '\n      '.join(paragraphs)
+        elif item.get("id") == "2611.40383v1":
+            first, separator, remaining = summary_html.partition('\n      ')
+            map_link = (
+                '<p class="summary"><a href="/assets/kosmopedie/galakticke-okoli.html">'
+                'Otevřít otočnou 3D mapu galaxií v Kosmopedii</a>. '
+                'Mapa ukazuje vybrané galaxie v Místní skupině a jejím širším okolí.</p>'
+            )
+            summary_html = first + '\n      ' + map_link + separator + remaining
         description = truncate(summary)
         related = [r for r in by_theme.get(theme_slug, []) if r["_path"] != item["_path"]][:3]
         rel_html = ""

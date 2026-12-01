@@ -209,6 +209,12 @@
       "modifications": "výtvarné přepracování a české popisky",
       "caption": "Schéma vzniku rádiové čáry neutrálního vodíku o vlnové délce přibližně 21 cm. Při přechodu mezi dvěma energetickými stavy atom vyzáří foton.",
       "credit": "Kosmologické novinky / ImageGen"
+    },
+    "schema-temna-energie-equation-state": {
+      "revision": 4,
+      "thumbnail_revision": 4,
+      "source_pixel_sha256": "eaf013f3e3beb685b15fea5630bd73b0921ab37688f9573706fa2bdb14fcb323",
+      "source_master_sha256": "5c8135f09321ac67073ab48e183b811bfbe73d8a4fafe4c0ec786b05f73ea275"
     }
   },
   "catalog": [

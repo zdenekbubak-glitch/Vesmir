@@ -330,7 +330,7 @@ def diagram(entry):
         arrow(320,470,470,470,gold);text(510,450,'charakteristická škála');text(235,110,'Akustické vlny zanechaly stopu v rozložení hmoty.')
     elif kind=='equation-state':
         axes(xlabel='rudý posuv',ylabel='w = tlak / hustota energie')
-        line([(150,290),(950,290)],gold);text(710,305,'w = −1 (Λ)',gold)
+        line([(150,290),(950,290)],gold);text(710,248,'w = −1 (Λ)',gold)
         curve(lambda x:.55+.12*math.sin(x*5),blue);text(480,150,'možný proměnný model',blue)
     elif kind=='density':
         axes(xlabel='rozměr vesmíru',ylabel='relativní hustota')
