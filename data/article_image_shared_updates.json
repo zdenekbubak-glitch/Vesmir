@@ -315,10 +315,6 @@
     "schema-cerne-diry-horizon": {
       "revision": 5,
       "thumbnail_revision": 2
-    },
-    "schema-lhc-collider": {
-      "revision": 2,
-      "thumbnail_revision": 2
     }
   },
   "catalog": [
@@ -722,18 +718,18 @@
       "source": "https://kosmonovinky.cz/assets/article-images/sources/kn-ar-14-osc-ns.jpg",
       "license": "Podmínky OpenAI",
       "license_url": "https://openai.com/policies/terms-of-use/",
-      "width": 1512,
-      "height": 1140,
-      "revision": 1,
-      "thumbnail_revision": 1,
+      "width": 1392,
+      "height": 1080,
+      "revision": 2,
+      "thumbnail_revision": 2,
       "layout": "landscape",
       "thumbnail_fit": "contain",
       "modifications": "vlastní ilustrace",
       "thumbnail_modifications": "zmenšení bez výřezu",
       "thumbnail": "assets/article-images/thumbs/kn-ar-14-osc-ns.webp",
       "source_master": "assets/article-images/sources/kn-ar-14-osc-ns.jpg",
-      "source_pixel_sha256": "4297b060f81b81ba9ea5b6177899cf1d64b6bb98ac6e9cdb4038fe2878cf30ec",
-      "source_master_sha256": "1e5c71140342ed6d89dc8f1b8807aece8bbdf9096a9231881bbd17030595bb4e"
+      "source_pixel_sha256": "f69c8a6089eb0ee365997e358715ce1e5e56e2d69320972661ee15f6d5ce0ba2",
+      "source_master_sha256": "df88e0c46c64fdd52b39e6183a49e112ad5ecc07ebd80f35745627f0e0e277cd"
     },
     {
       "id": "kn-ar-17-bh-photon",
