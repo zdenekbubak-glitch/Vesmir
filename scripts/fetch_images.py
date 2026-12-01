@@ -81,10 +81,10 @@ def looks_czech_image(title_cs: str, caption_cs: str, original_title: str) -> bo
 def translate_cs(client, title: str, caption: str, retry_wait: int = 7) -> tuple[str, str] | None:
     prompt = f"""Přelož astronomický popisek do češtiny. Vrať POUZE JSON:
 {{"title_cs":"...","caption_cs":"..."}}
-Titulek max 80 znaků, popisek 1–3 věty. Identifikátory a vlastní jména v titulku můžeš ponechat.
+Titulek max 80 znaků, popisek 1–3 celé věty. Před odevzdáním ověř, že popisek končí celou větou a že titulek odpovídá popisku. Identifikátory a vlastní jména v titulku můžeš ponechat.
 
 Title: {title}
-Caption: {caption[:800]}
+Caption: {caption}
 """
     last_err = None
     for attempt in range(1, 4):
@@ -97,8 +97,8 @@ Caption: {caption[:800]}
                     text = text[4:]
                 text = text.strip()
             data = json.loads(text)
-            title_cs = (data.get("title_cs") or "").strip()[:120]
-            caption_cs = (data.get("caption_cs") or "").strip()[:500]
+            title_cs = (data.get("title_cs") or "").strip()
+            caption_cs = (data.get("caption_cs") or "").strip()
             if not looks_czech_image(title_cs, caption_cs, title):
                 raise ValueError("Odpověď nevypadá jako čeština")
             return title_cs, caption_cs
@@ -285,7 +285,7 @@ def fetch_apod() -> list:
         if desc:
             caption = re.sub(r"<!\[CDATA\[|\]\]>", "", desc.group(1))
             caption = re.sub(r"<[^>]+>", " ", caption)
-            caption = re.sub(r"\s+", " ", caption).strip()[:800]
+            caption = re.sub(r"\s+", " ", caption).strip()
         credit_m = re.search(r"<apod:copyright>(.*?)</apod:copyright>", block, re.S)
         credit = "NASA / APOD"
         if credit_m:

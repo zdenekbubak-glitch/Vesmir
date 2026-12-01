@@ -1,7 +1,7 @@
 [
   {
     "id": "apod-2026-12-01",
-    "title": "Dvojice planetek Didymos a Dimorphos",
+    "title": "Planetky Didymos a Dimorphos po nárazu",
     "caption": "Co se stane s malou planetkou, když do ní něco narazí, zjišťovala v roce 2022 mise NASA DART u dvojice Didymos a Dimorphos v rámci testu planetární obrany. K získání detailnějších informací vyslala agentura ESA misi Hera, jejíž snímky ukazují, že zatímco větší Didymos vypadá stejně jako dřív, zasažený měsíček Dimorphos má nyní novou zploštělou oblast o velikosti stadionu. Tato oblast bude podrobně studována, aby vědci lépe porozuměli efektům budoucích impaktů.",
     "thumb": "assets/gallery/apod-2026-12-01.jpg",
     "image": "assets/gallery/apod-2026-12-01.jpg",
@@ -14,15 +14,16 @@
       "name": "ESA , Hera mission"
     },
     "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/",
-    "original_title": "A Year of Sunspots",
+    "original_title": "Asteroids Didymos and Dimorphos After Impact",
     "lang": "cs",
     "needs_translation": false,
-    "inserted_at": "2026-12-01T08:33:00.386071+00:00"
+    "inserted_at": "2026-12-01T08:33:00.386071+00:00",
+    "permalink_title": "Dvojice planetek Didymos a Dimorphos"
   },
   {
     "id": "apod-2026-11-30",
-    "title": "Superúplněk před hvězdokupou",
-    "caption": "Občas Měsíc na své oběžné dráze prochází těsně před slavnou vzdálenou hvězdokupou Plejády, což je úkaz odborně nazývaný konjunkce. Skloněná a precesující dráha Měsíce vytváří éry zákrytů této hvězdokupy; ta současná probíhá každý měsíc od roku 2023 do roku 2029 a další nastane až v roce 2042. Tento kompozitní snímek pořízený minulý týden z bangladéšské Dháky digitálně spojuje expozice Měsíce a Plejád.",
+    "title": "Superúplněk u Plejád",
+    "caption": "Na kompozitním snímku z bangladéšské Dháky jsou Měsíc a Plejády zachyceny v oddělených expozicích. Měsíc může při průchodu před Plejádami některé jejich hvězdy zakrýt. Současná série měsíčních zákrytů trvá od roku 2023 do roku 2029 a další začne v roce 2042.",
     "thumb": "assets/gallery/apod-2026-11-30.jpg",
     "image": "assets/gallery/apod-2026-11-30.jpg",
     "source": "NASA APOD",
@@ -38,12 +39,13 @@
     "original_title": "Supermoon Before Star Cluster",
     "lang": "cs",
     "needs_translation": false,
-    "inserted_at": "2026-11-30T08:23:00.845652+00:00"
+    "inserted_at": "2026-11-30T08:23:00.845652+00:00",
+    "permalink_title": "Superúplněk před hvězdokupou"
   },
   {
     "id": "apod-2026-11-29",
     "title": "Barnard 68: Temné molekulární mračno",
-    "caption": "Kam se poděly všechny hvězdy? To, co bylo dříve považováno za díru v obloze, je ve skutečnosti temné molekulární mračno, v němž prach a plyn pohlcují viditelné světlo hvězd v pozadí. Jedním z nejznámějších je na snímku zachycený Barnard 68 v souhvězdí Hadonoše, který se nachází přibližně 500 světelných let od nás a měří půl světelného roku napříč.",
+    "caption": "Temná skvrna v souhvězdí Hadonoše je molekulární mračno Barnard 68. Prach v mračnu pohlcuje viditelné světlo hvězd v pozadí. Barnard 68 leží asi 500 světelných let od nás a napříč měří půl světelného roku.",
     "thumb": "assets/gallery/apod-2026-11-29.jpg",
     "image": "assets/gallery/apod-2026-11-29.jpg",
     "source": "NASA APOD",
@@ -62,7 +64,7 @@
   },
   {
     "id": "apod-2026-11-28",
-    "title": "Anaglyf stanoviště VIP Apolla 17",
+    "title": "Stanoviště VIP mise Apollo 17 ve 3D",
     "caption": "Nasaďte si červenomodré brýle a prohlédněte si stereoskopický pohled na měsíční údolí Taurus-Littrow s detailním 3D zobrazením vozítka Apolla 17 v popředí a lunárním modulem v pozadí. Toto parkovací místo bylo známé jako stanoviště VIP, protože televizní kamera vozítka odtud snímala start návratového stupně modulu. Astronauti Eugene Cernan a Harrison Schmitt zde v prosinci 1972 strávili přibližně 75 hodin a dodnes zůstávají posledními lidmi, kteří se po Měsíci prošli či projeli.",
     "thumb": "assets/gallery/apod-2026-11-28.jpg",
     "image": "assets/gallery/apod-2026-11-28.jpg",
@@ -78,12 +80,13 @@
     "original_title": "Apollo 17 VIP Site Anaglyph",
     "lang": "cs",
     "needs_translation": false,
-    "inserted_at": "2026-11-28T08:21:48.080995+00:00"
+    "inserted_at": "2026-11-28T08:21:48.080995+00:00",
+    "permalink_title": "Anaglyf stanoviště VIP Apolla 17"
   },
   {
     "id": "apod-2026-11-27",
     "title": "Pozorovatelé Měsíce",
-    "caption": "Dne 24. listopadu mohli všichni obyvatelé naší planety pozorovat východ velkého a jasného úplňku, známého jako Bobří Měsíc, který nastal v blízkosti přízemí (perigea). Jednalo se o první ze série čtyř po sobě jdoucích superúplňků, kdy se Měsíc nachází v nejbližším bodě své eliptické dráhy kolem Země. Další možnost spatřit východ superúplňku nastane 23. prosince s příchodem takzvaného Chladného Měsíce.",
+    "caption": "Listopadový úplněk, známý jako bobří, nastal 24. listopadu 2026 poblíž přízemí, tedy nejbližšího bodu dráhy Měsíce kolem Země. Byl prvním ze čtyř po sobě jdoucích úplňků poblíž přízemí. Další z této série nastane 23. prosince 2026.",
     "thumb": "assets/gallery/apod-2026-11-27.jpg",
     "image": "assets/gallery/apod-2026-11-27.jpg",
     "source": "NASA APOD",
@@ -104,7 +107,7 @@
   {
     "id": "apod-2026-11-26",
     "title": "Oko na obloze: Mléčná dráha nad Lençóis",
-    "caption": "Mléčná dráha jasně září na brazilské obloze nad bílými písečnými dunami a tmavými lagunami Národního parku Lençóis Maranhenses. Tento složený snímek pořízený v červenci zobrazuje výrazné prachové pásy i barevné mlhoviny. Její obloukovitý tvar je však zkreslením širokoúhlého objektivu, které fotograf umělecky sladil s konturami tmavé laguny.",
+    "caption": "Nad bílými dunami a tmavými lagunami brazilského národního parku Lençóis Maranhenses se klene pás Mléčné dráhy. Kompozitní snímek pořízený v červenci ukazuje prachové pásy i barevné mlhoviny. Širokoúhlé zobrazení dodává pásu obloukovitý tvar, který fotograf sladil s obrysem laguny.",
     "thumb": "assets/gallery/apod-2026-11-26.jpg",
     "image": "assets/gallery/apod-2026-11-26.jpg",
     "source": "NASA APOD",
@@ -125,7 +128,7 @@
   {
     "id": "apod-2026-11-25",
     "title": "SPHEREx vidí skrz prach",
-    "caption": "Co blokuje výhled do středu Mléčné dráhy? Během 13 miliard let se v naší Galaxii nahromadila spousta kosmického prachu tvořeného drobnými sloučeninami prvků uvolněných při zániku hvězd. Dnešní video ukazuje infračervené světlo z galaktického centra zachycené satelitem NASA SPHEREx, na němž prachová mračna v blízké infračervené oblasti světlo pohlcují a rozptylují, čímž jádro téměř dokonale stíní.",
+    "caption": "Družice NASA SPHEREx zachytila střed Mléčné dráhy na různých infračervených vlnových délkách. V blízkém infračerveném záření zakrývá střed Galaxie prach, který světlo pohlcuje a rozptyluje. Záření na delších vlnových délkách ve střední infračervené oblasti proniká prachem lépe.",
     "thumb": "assets/gallery/apod-2026-11-25.jpg",
     "image": "assets/gallery/apod-2026-11-25.jpg",
     "source": "NASA APOD",
@@ -165,8 +168,8 @@
   },
   {
     "id": "apod-2026-11-23",
-    "title": "Vynoření temné mlhoviny Lynds 1251",
-    "caption": "Pokud byste se dívali do vesmíru a sbírali světlo plných 20 hodin, postupně byste si všimli podivné temné struktury. Digitálním zpracováním pak získáte úchvatný snímek mlhoviny Lynds 1251 (LDN 1251) – oblasti tvorby hvězd protkané neprůhledným hnědavým mezihvězdným prachem. Tato mlhovina, známá také jako „Zkažená ryba“, je domovem nejen mladých hvězd.",
+    "title": "Temná mlhovina Lynds 1251",
+    "caption": "Po dvaceti hodinách expozice a digitálním zpracování vynikla temná struktura molekulárního mračna Lynds 1251. V oblasti přezdívané Zkažená ryba se rodí hvězdy. Vedle prachu a mladých hvězd jsou zde patrné také projevy rázových vln, hvězdného větru a výtrysků.",
     "thumb": "assets/gallery/apod-2026-11-23.jpg",
     "image": "assets/gallery/apod-2026-11-23.jpg",
     "source": "NASA APOD",
@@ -182,12 +185,13 @@
     "original_title": "The Emergence of Dark Nebula Lynds 1251",
     "lang": "cs",
     "needs_translation": false,
-    "inserted_at": "2026-11-23T08:23:36.129655+00:00"
+    "inserted_at": "2026-11-23T08:23:36.129655+00:00",
+    "permalink_title": "Vynoření temné mlhoviny Lynds 1251"
   },
   {
     "id": "apod-2026-11-22",
     "title": "Víry a barvy na Jupiteru ze sondy Juno",
-    "caption": "Původ barev v mracích Jupitera zůstává předmětem výzkumu, neboť vodík a hélium jsou při nízkých teplotách bezbarvé a jedním z hlavních kandidátů na zbarvení je hydrosulfid amonný. Tento barevně zvýrazněný snímek ukazuje, že světlé mraky se nacházejí výše než tmavší a víří kolem načervenalých oblastí. Záběr pořídila robotická sonda Juno v roce 2018 během svého 14. blízkého průletu kolem planety.",
+    "caption": "Původ barev Jupiterových oblaků zůstává předmětem výzkumu. Jednou z látek, které mohou k jejich zbarvení přispívat, je hydrogensulfid amonný. Na barevně zvýrazněném snímku jsou světlá oblaka výše než tmavší a víří kolem načervenalých oblastí. Sonda Juno pořídila snímek při 14. blízkém průletu kolem planety v roce 2018.",
     "thumb": "assets/gallery/apod-2026-11-22.jpg",
     "image": "assets/gallery/apod-2026-11-22.jpg",
     "source": "NASA APOD",
@@ -207,7 +211,7 @@
   {
     "id": "apod-2026-11-21",
     "title": "Voyagerův Neptun",
-    "caption": "Sonda Voyager 2 se 25. srpna 1989 stala jedinou sondou, která navštívila nejvzdálenějšího ledového obra Neptun. Tato úchvatná kompozice ze snímků pořízených při průletu zachycuje z pohledu zpět ke Slunci planetu i její největší měsíc Triton jako tenké srpky, společně s řasovitými mraky a slabým systémem prstenců.",
+    "caption": "Voyager 2 proletěl kolem Neptunu 25. srpna 1989. Tato kompozice ze snímků pořízených při průletu ukazuje Neptun a jeho největší měsíc Triton v protisvětle jako tenké srpky. V záběru jsou patrné i jemné oblaky a slabé prstence Neptunu.",
     "thumb": "assets/gallery/apod-2026-11-21.jpg",
     "image": "assets/gallery/apod-2026-11-21.jpg",
     "source": "NASA APOD",
@@ -220,7 +224,7 @@
     },
     "copyrightNotice": "Assembly/Processing - Rolf Olsen , Data - Voyager 2 , NASA Planetary Data System",
     "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2026-november-21-voyagers-neptune/",
-    "original_title": "Voyager&#039;s Neptune",
+    "original_title": "Voyager's Neptune",
     "lang": "cs",
     "needs_translation": false,
     "inserted_at": "2026-11-21T08:27:56.833358+00:00"
@@ -269,7 +273,7 @@
   {
     "id": "apod-2026-11-18",
     "title": "Středně silná sluneční erupce",
-    "caption": "Dnešní snímek pořízený přes filtr H-alfa zachycuje sluneční chromosféru během erupce ze 14. května 2025. Sluneční erupce vznikají, když se spletitá magnetická pole zkroutí a přetrhnou, čímž uvolní energii v podobě světla a energetických částic. Tato erupce byla podle pozorování družice GOES klasifikována jako třída M1, což představuje středně silnou erupci v rentgenovém oboru.",
+    "caption": "Snímek přes filtr H-alfa zachycuje sluneční chromosféru během erupce 14. května 2025. Při sluneční erupci se uvolňuje energie nahromaděná ve slunečním magnetickém poli. Družice GOES podle intenzity rentgenového záření zařadila tuto erupci do třídy M1.",
     "thumb": "assets/gallery/apod-2026-11-18.jpg",
     "image": "assets/gallery/apod-2026-11-18.jpg",
     "source": "NASA APOD",
@@ -310,7 +314,7 @@
   },
   {
     "id": "apod-2026-11-16",
-    "title": "NGC 7129: Vznik hvězd s výtrysky z Webbova teleskopu",
+    "title": "Webbův dalekohled zachytil vznik hvězd v NGC 7129",
     "caption": "Jak vznikají hvězdy? K zodpovězení této otázky zachytil Vesmírný dalekohled Jamese Webba v infračerveném světle hvězdotvornou oblast NGC 7129. Výtrysky a hvězdný vítr z mladých hvězd zde tvarují plyn do vláknitých struktur, přičemž vyvinutější hvězdy vlevo ozařují zlatavý plyn a ještě mladší hvězdy vpravo leží v červené oblasti.",
     "thumb": "assets/gallery/apod-2026-11-16.jpg",
     "image": "assets/gallery/apod-2026-11-16.jpg",
@@ -326,7 +330,8 @@
     "original_title": "NGC 7129: Star Formation with Jets from Webb",
     "lang": "cs",
     "needs_translation": false,
-    "inserted_at": "2026-11-16T08:24:15.052976+00:00"
+    "inserted_at": "2026-11-16T08:24:15.052976+00:00",
+    "permalink_title": "NGC 7129: Vznik hvězd s výtrysky z Webbova teleskopu"
   },
   {
     "id": "apod-2026-11-15",
@@ -371,7 +376,7 @@
   },
   {
     "id": "apod-2026-11-13",
-    "title": "NGC 206 a hvězdná mračna v galaxii Andromeda",
+    "title": "Hvězdná asociace NGC 206 v galaxii v Andromedě",
     "caption": "Velká hvězdná asociace katalogizovaná jako NGC 206 se nachází v prašných ramenech sousední spirální galaxie v Andromedě (M31). Jasné modré hvězdy ukazují na její mládí, přičemž ty nejmladší hmotné hvězdy jsou staré méně než 10 milionů let. S průměrem kolem 4000 světelných roků je NGC 206 mnohem větší než otevřené hvězdokupy v Mléčné dráze a srovnatelná s obřími hvězdnými porodnicemi v jiných galaxiích.",
     "thumb": "assets/gallery/apod-2026-11-13.jpg",
     "image": "assets/gallery/apod-2026-11-13.jpg",
@@ -388,12 +393,13 @@
     "original_title": "NGC 206 and the Star Clouds of Andromeda",
     "lang": "cs",
     "needs_translation": false,
-    "inserted_at": "2026-11-13T08:24:14.050153+00:00"
+    "inserted_at": "2026-11-13T08:24:14.050153+00:00",
+    "permalink_title": "NGC 206 a hvězdná mračna v galaxii Andromeda"
   },
   {
     "id": "apod-2026-11-12",
-    "title": "Setkání Měsíce, Venuše a Spiky",
-    "caption": "Tento klidný snímek pořízený v Polsku zachycuje srpkovitý Měsíc nad Tatrami v těsné blízkosti jasné Venuše. Nalevo od Venuše září Spica ze souhvězdí Panny, jedna z nejjasnějších hvězd oblohy vzdálená přibližně 250 světelných let. Tato zdánlivá přiblížení nebeských těles se podle zákonů nebeské mechaniky nazývají konjunkce.",
+    "title": "Setkání Měsíce, Venuše a hvězdy Spica",
+    "caption": "Na snímku pořízeném v Polsku je nad Tatrami srpek Měsíce poblíž jasné Venuše. Nalevo od Venuše září Spica ze souhvězdí Panny, jedna z nejjasnějších hvězd noční oblohy. Od Země ji dělí přibližně 250 světelných let.",
     "thumb": "assets/gallery/apod-2026-11-12.jpg",
     "image": "assets/gallery/apod-2026-11-12.jpg",
     "source": "NASA APOD",
@@ -409,7 +415,8 @@
     "original_title": "Moon, Venus and Spica Meet",
     "lang": "cs",
     "needs_translation": false,
-    "inserted_at": "2026-11-12T08:24:25.616773+00:00"
+    "inserted_at": "2026-11-12T08:24:25.616773+00:00",
+    "permalink_title": "Setkání Měsíce, Venuše a Spiky"
   },
   {
     "id": "apod-2026-11-11",
@@ -455,7 +462,7 @@
   {
     "id": "apod-2026-11-09",
     "title": "Rigel a mlhovina Čarodějnická hlava",
-    "caption": "Modrá mlhovina IC 2118 je známá jako Čarodějnická hlava, protože svým tvarem připomíná profil čarodějnice. Tento oblak plynu a prachu o šířce asi 50 světelných let ozařuje a tvaruje blízká jasná hvězda Rigel ze souhvězdí Orionu. Modré zbarvení způsobuje intenzivní svit Rigelu i efektivnější rozptyl modrého světla na prachových zrnech, což je stejný proces, díky kterému je modrá i denní obloha na Zemi.",
+    "caption": "Modrá reflexní mlhovina IC 2118 vypadá jako profil čarodějnice. Oblak plynu a prachu široký asi 50 světelných let osvětluje jasná hvězda Rigel ze souhvězdí Orionu. Prachová zrna rozptylují modrou složku jejího světla účinněji než červenou.",
     "thumb": "assets/gallery/apod-2026-11-09.jpg",
     "image": "assets/gallery/apod-2026-11-09.jpg",
     "source": "NASA APOD",
@@ -557,7 +564,7 @@
   {
     "id": "apod-2026-11-04",
     "title": "Ne tak docela skrytá galaxie IC 342",
-    "caption": "Dnešní snímek nahlíží skrz rovinu Mléčné dráhy přes veškerý její plyn, prach a hvězdy, aby odhalil spirální galaxii IC 342, přezdívanou Skrytá galaxie. Tato galaxie (neboli Caldwell 5) se nachází asi 10 milionů světelných let daleko a je jedním z nejjasnějších členů skupiny galaxií IC 342/Maffei v sousedství naší Místní skupiny. Prach v samotné IC 342 místy blokuje záři vodíkového plynu, což poukazuje na přítomnost jasných mladých hvězd.",
+    "caption": "Skrz pás prachu a hvězd Mléčné dráhy prosvítá spirální galaxie IC 342, přezdívaná Skrytá galaxie. Leží asi 10 milionů světelných let daleko a patří ke skupině IC 342/Maffei v sousedství Místní skupiny. V jejích spirálních ramenech jsou vidět tmavé prachové pásy i oblasti zářícího vodíku poblíž mladých hvězd.",
     "thumb": "assets/gallery/apod-2026-11-04.jpg",
     "image": "assets/gallery/apod-2026-11-04.jpg",
     "source": "NASA APOD",
@@ -579,7 +586,7 @@
   {
     "id": "apod-2026-11-03",
     "title": "Kometa PanSTARRS a duhový meteor",
-    "caption": "Pocházel tento meteor z prolétající komety? Pravděpodobně ne, kometa C/2025 R3 (PanSTARRS) zachycená v dubnu z francouzského Hautacamu se nachází daleko za zářícím meteorem v popředí. Zatímco obří ledovec předvedl působivý iontový a prachový ohon, pestré barvy meteoru mohou ukazovat na jeho složitější chemické složení.",
+    "caption": "V dubnu zachytil snímek z francouzského Hautacamu kometu C/2025 R3 (PanSTARRS) a meteor v popředí. Meteor patrně s kometou nesouvisí. Kometa má rozlišitelný iontový a prachový ohon, zatímco barvy meteorické stopy mohou souviset s jejím chemickým složením.",
     "thumb": "assets/gallery/apod-2026-11-03.jpg",
     "image": "assets/gallery/apod-2026-11-03.jpg",
     "source": "NASA APOD",
@@ -688,7 +695,7 @@
   {
     "id": "apod-2026-10-28",
     "title": "Vzájemný zákryt Ganymedu a Io",
-    "caption": "Dva z Jupiterových Galileových měsíců, Ganymedes a Io, se na obloze potkaly při vzájemném zákrytu, během něhož Ganymedes krátce zakryl měsíc Io. Tyto vzájemnéákryty jsou poměrně vzácné, neboť k nim dochází jen jednou za šest let, kdy ze Země vidíme jejich oběžné dráhy z profilu během Jupiterovy rovnodennosti.",
+    "caption": "Na snímku Ganymedes krátce zakrývá Io. Oba patří mezi čtyři Galileovy měsíce Jupiteru. Série vzájemných zákrytů nastávají v období kolem Jupiterovy rovnodennosti, kdy jejich oběžné dráhy vidíme téměř z boku.",
     "thumb": "assets/gallery/apod-2026-10-28.jpg",
     "image": "assets/gallery/apod-2026-10-28.jpg",
     "source": "NASA APOD",
@@ -762,7 +769,7 @@
     "url": "https://science.nasa.gov/image-article/apod-2026-october-24-rosettas-selfie/",
     "published": "2026-10-24",
     "credit": "ESA/Rosetta/Philae/CIV A",
-    "original_title": "Rosetta&#039;s Selfie",
+    "original_title": "Rosetta's Selfie",
     "lang": "cs",
     "needs_translation": false,
     "inserted_at": "2026-10-24T07:23:40.344222+00:00",
@@ -775,8 +782,8 @@
   },
   {
     "id": "apod-2026-10-23",
-    "title": "Andromeda za jižního jara",
-    "caption": "Při pohledu k severu z australského Mullionu v Novém Jižním Walesu se Galaxie v Andromedě dostává jen několik stupňů nad obzor a nejvýše vystupuje kolem půlnoci během jižního jara. Tento kompozitní astrosnímek pořízený teleobjektivem kombinuje digitálně sledované expozice galaxie se snímkem popředí zvlněných kopců. Odhaluje tak v úchvatných detailech skutečný rozsah galaxie M31, která je jinak pro pouhé oko viditelná jen jako malá, slabá a mlhavá skvrnka.",
+    "title": "Andromeda na obloze jižní polokoule",
+    "caption": "Z australského Mullionu vystupuje galaxie v Andromedě jen několik stupňů nad severní obzor. Na jaře na jižní polokouli dosahuje největší výšky kolem půlnoci. Kompozit spojuje expozice galaxie pořízené s montáží sledující oblohu se samostatným snímkem krajiny.",
     "thumb": "assets/gallery/apod-2026-10-23.jpg",
     "image": "assets/gallery/apod-2026-10-23.jpg",
     "source": "NASA APOD",
@@ -793,11 +800,12 @@
     },
     "copyrightNotice": "Lucy Yunxi Hu",
     "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2026-october-23-andromeda-in-southern-spring/",
-    "rights_verified_on": "2026-11-04"
+    "rights_verified_on": "2026-11-04",
+    "permalink_title": "Andromeda za jižního jara"
   },
   {
     "id": "apod-2026-10-22",
-    "title": "První zelená hvězda, WD J1330+6435",
+    "title": "Zeleně zbarvený bílý trpaslík WD J1330+6435",
     "caption": "Tato ilustrace zobrazuje bílého trpaslíka WD J1330+6435 obklopeného akrečním diskem plynu a kamenných úlomků. Bílí trpaslíci jsou malá, slabá tělesa zbylá po vyčerpání jaderného paliva hvězd podobných Slunci. Astronomové nedávno zjistili, že v důsledku pohlcování stopových prvků z okolí se některé tyto hvězdy mohou navzdory svému názvu jevit jako žluté, zelené, azurové, růžové či fialové.",
     "thumb": "assets/gallery/apod-2026-10-22.jpg",
     "image": "assets/gallery/apod-2026-10-22.jpg",
@@ -815,7 +823,8 @@
     },
     "copyrightNotice": "Mark A. Garlick / University of Warwick",
     "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2026-october-22-the-first-green-star-wd-j13306435/",
-    "rights_verified_on": "2026-11-04"
+    "rights_verified_on": "2026-11-04",
+    "permalink_title": "První zelená hvězda, WD J1330+6435"
   },
   {
     "id": "apod-2026-10-16",
@@ -840,7 +849,7 @@
   },
   {
     "id": "apod-2026-10-21",
-    "title": "Noví duchové odhalení v Kasiopeji",
+    "title": "Slabé mlhoviny u hvězdy Gama Cassiopeiae",
     "caption": "Dnešní snímek vznikal 100 hodin s využitím speciálního kyslíkového filtru, aby zachytil slabé mlhoviny v souvězdí Kasiopeji v blízkosti vícenásobného hvězdného systému γ Cassiopeiae. Vedle známých mlhovin IC 59 a IC 63, které září červeným vodíkovým světlem, odhalil i nově objevené objekty 1, 2 a 3 ukazující přítomnost ionizovaného kyslíku. Tento kyslík zřejmě stlačuje a zahřívá rázová vlna, kterou systém γ Cassiopeiae vytváří při svém rychlém pohybu mezihvězdným plynem a prachem.",
     "thumb": "assets/gallery/apod-2026-10-21.jpg",
     "image": "assets/gallery/apod-2026-10-21.jpg",
@@ -858,19 +867,20 @@
     },
     "copyrightNotice": "Louis Leroux-Géré , Thibault Rouillée , Vincent Martin , Cédric de Decker ( Starfront Observatories )",
     "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2026-october-21-new-ghosts-revealed-in-cassiopeia/",
-    "rights_verified_on": "2026-11-04"
+    "rights_verified_on": "2026-11-04",
+    "permalink_title": "Noví duchové odhalení v Kasiopeji"
   },
   {
     "id": "apod-2026-10-20",
-    "title": "Rok slunečních skvrn",
-    "caption": "Tento neobvyklý jev zachycený v italském Presenzanu vypadá jako obrácená duha se Sluncem zdánlivě svítícím zepředu pod kopci. Ve skutečnosti však jde o protisoumrakové paprsky, které prošly mezerami v mracích u zapadajícího Slunce napříč celou oblohou a sbíhají se na opačné straně. Protože klasická duha vyžaduje odraz světla od dešťových kapek za zády pozorovatele, vytvářejí tyto paprsky pouze působivou iluzi Slunce v popředí.",
+    "title": "Protisoumrakové paprsky nad Presenzanem",
+    "caption": "Při západu Slunce v italském Presenzanu se na protilehlé straně oblohy objevil vějíř protisoumrakových paprsků. Sluneční světlo pronikalo mezerami v oblacích a paprsky se vlivem perspektivy zdánlivě sbíhaly u protilehlého obzoru. Jejich uspořádání připomíná obrácenou duhu.",
     "thumb": "assets/gallery/apod-2026-10-20.jpg",
     "image": "assets/gallery/apod-2026-10-20.jpg",
     "source": "NASA APOD",
     "url": "https://science.nasa.gov/image-article/apod-2026-october-20-an-anticrepuscular-rainbow-fan/",
     "published": "2026-10-20",
     "credit": "Aurelia Degli Esposti",
-    "original_title": "A Year of Sunspots",
+    "original_title": "An Anticrepuscular Rainbow Fan",
     "lang": "cs",
     "needs_translation": false,
     "inserted_at": "2026-10-20T07:23:37.048615+00:00",
@@ -880,11 +890,12 @@
     },
     "copyrightNotice": "Aurelia Degli Esposti",
     "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2026-october-20-an-anticrepuscular-rainbow-fan/",
-    "rights_verified_on": "2026-11-04"
+    "rights_verified_on": "2026-11-04",
+    "permalink_title": "Rok slunečních skvrn"
   },
   {
     "id": "apod-2026-10-19",
-    "title": "Houslový klíč: Neobvyklý rentgenově horký rádiový zdroj",
+    "title": "Houslový klíč: Rádiová struktura v horkém plynu",
     "caption": "Rádiová struktura „Houslový klíč“ se rozprostírá přes 2 miliony světelných let a připomíná známý hudební symbol, ve viditelném světle je však skryta za naší Mléčnou dráhou. Pozorování rentgenových observatoří Chandra a eROSITA vedla k hypotéze, že tamní oblak nabitých částic původně vyvrhla supermasivní černá díra a později jej znovu aktivovala rázová vlna vzniklá srážkou dvou galaktických kup.",
     "thumb": "assets/gallery/apod-2026-10-19.jpg",
     "image": "assets/gallery/apod-2026-10-19.jpg",
@@ -901,12 +912,13 @@
       "name": "X-ray: NASA / CXC / INAF-IRA / A. Botteon et al. ; Infrared: UKIDSS - GPS ; Radio: ASTRON LOFAR ; Image processing: NASA / CXC / SAO / N. Wolk"
     },
     "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2026-october-19-treble-clef-unusual-x-ray-hot-radio-source/",
-    "rights_verified_on": "2026-11-04"
+    "rights_verified_on": "2026-11-04",
+    "permalink_title": "Houslový klíč: Neobvyklý rentgenově horký rádiový zdroj"
   },
   {
     "id": "apod-2026-10-18",
-    "title": "Sonifikace: Sloupy v mlhovině Orel",
-    "caption": "Zažili jste už někdy mlhovinu Orel vlastníma ušima? Slavná mlhovina M16 s monumentálními sloupy chladného plynu a prachu, v nichž se rodí mladé hvězdy, se nachází přibližně 6 500 světelných let daleko v souhvězdí Hada. Tento snímek kombinující data z Hubbleova (viditelné světlo) a Chandrova (rentgenové záření) teleskopu zachycuje bouřlivé prostředí hvězdotvorby podobné tomu, v němž vzniklo naše Slunce.",
+    "title": "Jak znějí Sloupy stvoření v Orlí mlhovině",
+    "caption": "Sonifikace převádí obrazová data ze Sloupů stvoření v Orlí mlhovině na zvuk. Podklad kombinuje pozorování ve viditelném světle z Hubbleova dalekohledu a v rentgenovém záření z observatoře Chandra. Mlhovina M16 leží přibližně 6 500 světelných let daleko v souhvězdí Hada.",
     "thumb": "assets/gallery/apod-2026-10-18.jpg",
     "image": "assets/gallery/apod-2026-10-18.jpg",
     "source": "NASA APOD",
@@ -922,12 +934,13 @@
       "name": "NASA , ESA , & The Hubble Heritage Project ( STScI / AURA ); Sonification: NASA , CXC , SAO , K. Arcand , M. Russo & A. Santaguida"
     },
     "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2026-october-18-sonified-eagle-nebula-pillars/",
-    "rights_verified_on": "2026-11-04"
+    "rights_verified_on": "2026-11-04",
+    "permalink_title": "Sonifikace: Sloupy v mlhovině Orel"
   },
   {
     "id": "apod-2026-10-17",
     "title": "3D pohled na kometu 67P",
-    "caption": "Nasaďte si červenomodré brýle a prohlédněte si členité dvoulaločnaté jádro komety 67P/Čurjumov-Gerasimenko na 3D anaglyfu, který v červenci 2015 pořídila sonda Rosetta ze vzdálenosti 184 kilometrů. Z aktivního povrchu komety v blízkosti jejího přísluní prýští početné trysky, přičemž větší lalok o průměru přibližně 4 kilometry spojuje s menším, 2,5kilometrovým lalokem úzký krk. Úspěšná mise sondy Rosetta skončila v září 2016 jejím řízeným dopadem na povrch komety.",
+    "caption": "Anaglyf ze snímků sondy Rosetta ukazuje dvoulaločnaté jádro komety 67P/Čurjumov–Gerasimenko. Snímky vznikly v červenci 2015 ze vzdálenosti 184 kilometrů, kdy se kometa blížila k přísluní a z jejího povrchu vycházely výtrysky. Laloky o průměru asi 4 a 2,5 kilometru spojuje úzký krk. Pro prostorový efekt použijte červenomodré brýle.",
     "thumb": "assets/gallery/apod-2026-10-17.jpg",
     "image": "assets/gallery/apod-2026-10-17.jpg",
     "source": "NASA APOD",
@@ -948,7 +961,7 @@
   {
     "id": "apod-2026-10-15",
     "title": "Mléčná dráha nad Manhattanem",
-    "caption": "Městská světla v „Městě, které nikdy nespí“ obvykle hvězdy přezáří, přesto se astrofotografovi podařilo zachytit Mléčnou dráhu pomocí filtru propouštějícího pouze blízké infračervené světlo. Tento postup účinně odfiltroval většinu světelného znečištění z moderních LED svítidel a zářivek, vůči nimž jsou hvězdy v infračervené oblasti spektra stále jasné. Snímek tak připomíná, že všichni žijeme pod stejnou oblohou a astronomie nám pomáhá lépe pochopit naše místo ve Vesmíru.",
+    "caption": "Astrofotograf zachytil Mléčnou dráhu z Manhattanu s filtrem propouštějícím blízké infračervené záření. Filtr potlačil velkou část světelného znečištění z LED svítidel a zářivek, zatímco hvězdy zůstaly v tomto pásmu patrné.",
     "thumb": "assets/gallery/apod-2026-10-15.jpg",
     "image": "assets/gallery/apod-2026-10-15.jpg",
     "source": "NASA APOD",
@@ -991,7 +1004,7 @@
   {
     "id": "apod-2026-10-01",
     "title": "Sklizňový úplněk nad soptící Etnou",
-    "caption": "Tento složený snímek zachycuje sklizňový úplněk vycházející nad Sicílií nedaleko městečka Nicosia. Zatímco nízké mraky odrážejí barvy protisoumraku a růžového Venušina pásu, v pozadí stoupá popel a plyn ze soptící Etny. Zářijovému úplňku se na severní polokouli tradičně říká sklizňový.",
+    "caption": "Kompozitní snímek z okolí sicilského města Nicosia zachycuje východ úplňku nad krajinou. Nad nízkými oblaky zbarvenými soumrakem stoupá popel a plyn z Etny. Růžový pás nízko nad obzorem se nazývá Venušin pás. Úplňku nejblíže podzimní rovnodennosti se tradičně říká sklizňový.",
     "thumb": "assets/gallery/apod-2026-10-01.jpg",
     "image": "assets/gallery/apod-2026-10-01.jpg",
     "source": "NASA APOD",
@@ -1012,8 +1025,8 @@
   },
   {
     "id": "apod-2026-09-30",
-    "title": "Arp 78: Peculiární galaxie v souhvězdí Berana",
-    "caption": "Peculiární spirální galaxie Arp 78, známá také jako NGC 772, se nachází v souhvězdí Berana asi 100 milionů světelných let daleko a napříč měří obřích 200 000 světelných let. Na tomto detailním snímku vyniká její výrazné vnější spirální rameno lemované prachovými pásy a mladými modrými hvězdokupami. Toto neobvykle zbytnělé rameno je výsledkem galaktických slapových sil způsobených interakcí s kompaktnější průvodcovskou galaxií NGC 770, jež se nachází přímo pod hlavní spirálou.",
+    "title": "Arp 78: Neobvyklá spirální galaxie v Beranu",
+    "caption": "Arp 78, známá také jako NGC 772, leží asi 100 milionů světelných let daleko a napříč měří zhruba 200 000 světelných let. Nápadné vnější rameno lemují pásy prachu a mladé modré hvězdokupy. Jeho výrazný tvar souvisí se slapovým působením menší sousední galaxie NGC 770.",
     "thumb": "assets/gallery/apod-2026-09-30.jpg",
     "image": "assets/gallery/apod-2026-09-30.jpg",
     "source": "NASA APOD",
@@ -1030,12 +1043,13 @@
     },
     "copyrightNotice": "Robert Eder",
     "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2026-september-30-arp-78-peculiar-galaxy-in-aries/",
-    "rights_verified_on": "2026-11-04"
+    "rights_verified_on": "2026-11-04",
+    "permalink_title": "Arp 78: Peculiární galaxie v souhvězdí Berana"
   },
   {
     "id": "apod-2026-09-29",
     "title": "Sh2-188: Mlhovina Kreveta",
-    "caption": "Planetýrní mlhovina Sh2-188, známá jako Kreveta, má na noční obloze úhlovou velikost odpovídající zhruba polovině průměru Měsíce. Jejíž centrální bílý trpaslík se mezihvězdným prostorem pohybuje neobvykle rychle a stlačováním i zjasňováním plynu na předním okraji vytváří rázovou vlnu připomínající vlnu za přídí lodi. Tento snímek pořízený ve světle vodíku, síry a kyslíku pochází z dalekohledu v polském Krakově.",
+    "caption": "Planetární mlhovina Sh2-188, přezdívaná Kreveta, má na obloze zhruba poloviční úhlový průměr než Měsíc. Její centrální bílý trpaslík se rychle pohybuje mezihvězdným prostorem. Na přední straně mlhoviny se plyn stlačuje a zjasňuje, takže okraj připomíná příďovou vlnu. Snímek z Krakova kombinuje světlo vodíku, síry a kyslíku.",
     "thumb": "assets/gallery/apod-2026-09-29.jpg",
     "image": "assets/gallery/apod-2026-09-29.jpg",
     "source": "NASA APOD",
@@ -1057,7 +1071,7 @@
   {
     "id": "apod-2026-10-13",
     "title": "Pouštní schodiště do nebe",
-    "caption": "Toto schodiště v chilské poušti Atacama vás k nebi přiblíží jen o kousek, ale pohled na oblohu nad ním je úchvatný. Zachycená scéna zobrazuje skulpturu v popředí a za ní téměř kolmo stoupající tmavý pás Mléčné dráhy, pruh zodiakálního světla s jasnou hvězdou Spica, zelené a červené světlení vzduchu nad obzorem i galaxii Malé Magellanovo mračno vpravo nahoře. Při podrobnějším pohledu na horizont lze zleva doprava spatřit vrcholy And, sopku Licancabur a světla městečka San Pedro de Atacama.",
+    "caption": "Nad schodištěm v chilské poušti Atacama je vidět pás Mléčné dráhy a pruh zodiakálního světla s hvězdou Spica. Zelené a červené odstíny nad obzorem způsobuje slabé záření zemské atmosféry. Vpravo nahoře je Malý Magellanův oblak. Na obzoru jsou Andy, sopka Licancabur a světla města San Pedro de Atacama.",
     "thumb": "assets/gallery/apod-2026-10-13.jpg",
     "image": "assets/gallery/apod-2026-10-13.jpg",
     "source": "NASA APOD",
@@ -1078,8 +1092,8 @@
   },
   {
     "id": "apod-2026-10-12",
-    "title": "Jupiter a měsíce",
-    "caption": "Kolik měsíců na snímku vidíte? Správná odpověď je pět: čtyři obíhající Jupiter a náš Měsíc obíhající Zemi. Tento výjimečný snímek vznikl minulý týden v USA, když Měsíc přecházel přímo před Jupiterem, nad nímž se téměř svisle seřadily jasné Galileovy družice Ganymedes, Io, Kalisto a Europa.",
+    "title": "Jupiterovy čtyři velké měsíce a náš Měsíc",
+    "caption": "Pod téměř svislou řadou čtyř Galileových měsíců je na snímku srpek našeho Měsíce. Nad ním jsou zdola nahoru Ganymedes, Io, Callisto a Europa. Sluncem osvětlený srpek je na snímku přeexponovaný a na noční straně Měsíce je patrné slabé světlo odražené od Země.",
     "thumb": "assets/gallery/apod-2026-10-12.jpg",
     "image": "assets/gallery/apod-2026-10-12.jpg",
     "source": "NASA APOD",
@@ -1096,11 +1110,12 @@
     },
     "copyrightNotice": "Chirag Upreti",
     "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2026-october-12-jupiter-and-the-moons/",
-    "rights_verified_on": "2026-11-04"
+    "rights_verified_on": "2026-11-04",
+    "permalink_title": "Jupiter a měsíce"
   },
   {
     "id": "apod-2026-10-11",
-    "title": "Rybaření v ledu na vesmírná neutrina",
+    "title": "Jak IceCube zachycuje kosmická neutrina",
     "caption": "Vědci v blízkosti jižního pólu roztavili téměř stovku děr, do nichž spustili lana s detektory světla o velikosti basketbalového míče, a vytvořili tak neutrinovou observatoř IceCube. Detektory v průzračném ledu zachycují modré světlo, které vyzařují sekundární částice uvolněné při srážkách vysokoenergetických vesmírných neutrin s molekulami ledu. Na snímku z roku 2010 je zachyceno spouštění jednoho z posledních lan s detektory do mrazivé hlubiny.",
     "thumb": "assets/gallery/apod-2026-10-11.jpg",
     "image": "assets/gallery/apod-2026-10-11.jpg",
@@ -1117,7 +1132,8 @@
       "name": "NSF , B. Gudbjartsson, IceCube Collaboration"
     },
     "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2026-october-11-ice-fishing-for-cosmic-neutrinos/",
-    "rights_verified_on": "2026-11-04"
+    "rights_verified_on": "2026-11-04",
+    "permalink_title": "Rybaření v ledu na vesmírná neutrina"
   },
   {
     "id": "apod-2026-10-10",
@@ -1163,8 +1179,8 @@
   },
   {
     "id": "apod-2026-10-08",
-    "title": "Švédský stůl systému Saturnu",
-    "caption": "Astrofotograf Tom Williams zachytil systém Saturnu v úchvatných detailech díky noci s výjimečně dobrými atmosférickými podmínkami nad Velkou Británií. Vliv neklidu atmosféry (tzv. seeingu) redukoval metodou „šťastných snímků“ (lucky imaging), při níž z tisíců rychle pořízených krátkých expozic složil jen ty nejostřejší. Vznikla tak pestrá přehlídka zachycující Saturn, jeho prstence i měsíce jako Titan či Enceladus.",
+    "title": "Saturn, jeho prstence a měsíce",
+    "caption": "Astrofotograf Tom Williams využil výjimečně klidnou atmosféru nad Velkou Británií. Z tisíců krátkých expozic vybral a složil jen ty nejostřejší. Touto metodou, známou jako lucky imaging, omezil rozmazání a zachytil detaily Saturnu, prstenců i jeho měsíců.",
     "thumb": "assets/gallery/apod-2026-10-08.jpg",
     "image": "assets/gallery/apod-2026-10-08.jpg",
     "source": "NASA APOD",
@@ -1180,7 +1196,8 @@
       "name": "Tom Williams"
     },
     "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2026-october-8-the-saturn-system-smorgasbord/",
-    "rights_verified_on": "2026-11-04"
+    "rights_verified_on": "2026-11-04",
+    "permalink_title": "Švédský stůl systému Saturnu"
   },
   {
     "id": "apod-2026-10-07",
@@ -1206,14 +1223,14 @@
   {
     "id": "apod-2026-10-05",
     "title": "M104: Slapové proudy galaxie Sombrero",
-    "caption": "Hluboký snímek galaxie Sombrero (M104) odhaluje jasné mlhavé haló rozprostírající se daleko za centrálním diskem s ikonickým temným prachovým okrajem. Struktury v tomto hvězdném závoji, jako je úhlopříčný prstenec a slapové proudy, poskytují nové důkazy o bouřlivé minulosti galaxie plné srážek a splývání menších galaxií. Galaxie Sombrero napříč měří kolem 150 tisíc světelných let a její světlo k nám putuje přibližně 30 milionů let.",
+    "caption": "Snímek galaxie Sombrero (M104) odhaluje slabě zářící hvězdné halo daleko za diskem s tmavým prachovým pásem. Šikmý prstenec a slapové proudy v halu svědčí o dřívějších interakcích s menšími galaxiemi. Sombrero měří přibližně 150 000 světelných let a leží asi 30 milionů světelných let daleko.",
     "thumb": "assets/gallery/apod-2026-10-05.jpg",
     "image": "assets/gallery/apod-2026-10-05.jpg",
     "source": "NASA APOD",
     "url": "https://science.nasa.gov/image-article/apod-2026-october-5-m104-the-sombrero-galaxys-tidal-streams/",
     "published": "2026-10-05",
     "credit": "Engelbert Vollmer",
-    "original_title": "M104: The Sombrero Galaxy&#039;s Tidal Streams",
+    "original_title": "M104: The Sombrero Galaxy's Tidal Streams",
     "lang": "cs",
     "needs_translation": false,
     "inserted_at": "2026-10-05T07:37:06.994233+00:00",
@@ -1249,8 +1266,8 @@
   },
   {
     "id": "apod-2026-10-03",
-    "title": "Selfie na hřebeni Vera Rubin",
-    "caption": "Během 1943. marsovského dne (23. ledna 2018) pořizovalo vozítko Curiosity toto selfie u jižního okraje hřebene Vera Rubin. Mozaikové panoráma se skládá ze 61 snímků z kamery MAHLI, ze kterých bylo digitálně odstraněno rameno s přístrojem, a je doplněno pozadím zachyceným kamerou Mastcam během solu 1903. Na vrcholu stěžně vozítka zakrývá pouzdro laserového přístroje ChemCam vzdálený, pět kilometrů vysoký vrchol hory Mount Sharp.",
+    "title": "Selfie Curiosity na hřebeni Very Rubinové",
+    "caption": "Vozítko Curiosity pořídilo toto selfie u jižního okraje hřebene Very Rubinové 23. ledna 2018, během svého 1943. marsovského dne. Mozaika se skládá z 61 snímků kamery MAHLI, pořízených z poloh, které umožnily sestavit záběr bez viditelného ramene vozítka. Pozadí doplnil dřívější snímek z kamery Mastcam.",
     "thumb": "assets/gallery/apod-2026-10-03.jpg",
     "image": "assets/gallery/apod-2026-10-03.jpg",
     "source": "NASA APOD",
@@ -1266,12 +1283,13 @@
       "name": "NASA , JPL-Caltech , MSSS - Panorama: Andrew Bodrov"
     },
     "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2026-october-3-selfie-at-vera-rubin-ridge/",
-    "rights_verified_on": "2026-11-04"
+    "rights_verified_on": "2026-11-04",
+    "permalink_title": "Selfie na hřebeni Vera Rubin"
   },
   {
     "id": "apod-2026-10-02",
     "title": "Kompletní Sharplessův katalog: 313 mlhovin",
-    "caption": "Tento snímek zachycuje celý Sharplessův katalog oblastí H II čítající 313 objektů, mezi nimiž najdete známé mlhoviny jako Orlí, Srdce či Orion. Kromě oblasti ionizovaného vodíku katalog obsahuje i planetární mlhoviny (Medúza) nebo pozůstatky po supernovách (Špagetová mlhovina). Astrofotograf Bing Xin objekty zachytil z temných oblastí Číny a Vnitřního Mongolska, přičemž fotografování jednoho objektu trvalo 2 až 6 hodin.",
+    "caption": "Mozaika zachycuje všech 313 objektů Sharplessova katalogu. Patří mezi ně oblasti ionizovaného vodíku, jako je Orlí mlhovina, ale i některé planetární mlhoviny a pozůstatky po supernovách. Astrofotograf Bing Xin snímal objekty z míst s tmavou oblohou v Číně, včetně Vnitřního Mongolska. Expozice jednoho objektu trvala dvě až šest hodin.",
     "thumb": "assets/gallery/apod-2026-10-02.jpg",
     "image": "assets/gallery/apod-2026-10-02.jpg",
     "source": "NASA APOD",
@@ -1292,7 +1310,7 @@
   {
     "id": "apod-2026-09-13",
     "title": "Kometa NEOWISE vychází nad Jaderským mořem",
-    "caption": "Před více než čtyřmi lety zachytil fotograf z Itálie dramatický východ komety C/2020 F3 (NEOWISE) nad Jaderským mořem. Časosběrné video složené z více než 240 snímků ukazuje tuto kometu viditelnou pouhým okem, jak stoupá za jasnými nočními svítícími oblaky. Kometa NEOWISE, známá též jako Velká kometa roku 2020, zůstala nečekaně jasná po více než měsíc.",
+    "caption": "Časosběr z Itálie zachycuje kometu C/2020 F3 (NEOWISE), jak v roce 2020 vychází nad Jaderským mořem za nočními svítícími oblaky. Video vzniklo z více než 240 snímků. Kometa byla viditelná pouhým okem a zůstala jasná více než měsíc.",
     "thumb": "assets/gallery/apod-2026-09-13.jpg",
     "image": "assets/gallery/apod-2026-09-13.jpg",
     "source": "NASA APOD",
@@ -1313,7 +1331,7 @@
   },
   {
     "id": "apod-2026-09-09",
-    "title": "Sledujte mrknutí hvězdy XZ Andromedae",
+    "title": "Jak pohasíná zákrytová dvojhvězda XZ Andromedae",
     "caption": "Centrálním objektem v animaci je XZ Andromedae, zákrytová dvojhvězda typu Algol, jejíž oběžnou dráhu vidíme ze Země téměř z profilu. Spodní světelná křivka zachycuje pohasínání a zjasňování systému, k němuž dochází, když chladnější hvězda překrývá svou teplejší a jasnější průvodkyni. Analýza pozorování navíc naznačuje, že kolem tohoto systému mohou obíhat ještě další dvě hvězdy.",
     "thumb": "assets/gallery/apod-2026-09-09.jpg",
     "image": "assets/gallery/apod-2026-09-09.jpg",
@@ -1330,7 +1348,8 @@
       "name": "Ogetay Kayali ( MTU , Starfront Observatories )"
     },
     "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2026-september-9-witness-xz-andromedae-wink/",
-    "rights_verified_on": "2026-11-04"
+    "rights_verified_on": "2026-11-04",
+    "permalink_title": "Sledujte mrknutí hvězdy XZ Andromedae"
   },
   {
     "id": "apod-2026-09-06",
@@ -1363,7 +1382,7 @@
     "url": "https://science.nasa.gov/image-article/apod-2026-september-5-chasing-the-moons-shadow/",
     "published": "2026-09-05",
     "credit": "NASA",
-    "original_title": "Chasing the Moon&#039;s Shadow",
+    "original_title": "Chasing the Moon's Shadow",
     "lang": "cs",
     "needs_translation": false,
     "inserted_at": "2026-10-01T10:43:21.490118+00:00",
@@ -1376,8 +1395,8 @@
   },
   {
     "id": "apod-2026-09-04",
-    "title": "Dvojí duchové společně tvořící život",
-    "caption": "Tento ostrý snímek z 8,1metrového teleskopu Gemini North zachycuje velkolepou srážku dvojice spirálních galaxií NGC 7253 (Arp 278), které leží 200 milionů světelných let daleko v souhvězdí Pegasa. Havajské jméno „Nā ʻUhane Māhoe Huki Pū i ke Ola“ (v překladu „Dvojí duchové společně tvořící život“) vybrali pro tento pár středoškolští studenti v rámci projektu Hōkūlani. Název je astronomicky i kulturně přiléhavý, neboť galaktické kolize spouštějí kosmickou smršť, jež vedou k překotnému vzniku nový",
+    "title": "Dvě galaxie v gravitačním objetí",
+    "caption": "Snímek z dalekohledu Gemini North zachycuje dvojici spirálních galaxií NGC 7253, známou také jako Arp 278, asi 200 milionů světelných let daleko v souhvězdí Pegasa. Havajské jméno Nā ʻUhane Māhoe Huki Pū i ke Ola zvolili studenti projektu Hōkūlani. Vyjadřuje představu dvou duchů, kteří společně tvoří život. Gravitační interakce může v oblacích plynu podnítit vznik nových hvězd.",
     "thumb": "assets/gallery/apod-2026-09-04.jpg",
     "image": "assets/gallery/apod-2026-09-04.jpg",
     "source": "NASA APOD",
@@ -1393,7 +1412,8 @@
       "name": "International Gemini Observatory / NOIRLab/NSF/AURA Image Processing: J. Miller & M. Rodriguez (International Gemini Observatory/NSF NOIRLab), T.A. Rector (University of Alaska Anchorage/NSF NOIRLab), D. de Martin & M. Zamani (NSF NOIRLab)"
     },
     "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2026-september-4-na-uhane-mahoe-huki-pu-i-ke-ola/",
-    "rights_verified_on": "2026-11-04"
+    "rights_verified_on": "2026-11-04",
+    "permalink_title": "Dvojí duchové společně tvořící život"
   },
   {
     "id": "apod-2026-09-03",
@@ -1441,7 +1461,7 @@
   },
   {
     "id": "apod-2026-09-28",
-    "title": "Kosmické latté: Průměrná barva vesmíru",
+    "title": "Kosmické latte: Průměrná barva světla galaxií",
     "caption": "Jakou barvu by měl vesmír, kdybychom rozmazali a smíchali světlo z celé oblohy? Astronomové výpočtem průměrného světla z 200 000 galaxií zjistili, že výsledným odstínem je béžová barva s kódovým označením #FFF8E7, známá jako „kosmické latté“. Tato barva za posledních 10 miliard let výrazně ztrácí modrý nádech, což značí postupný nárůst červenějších hvězd.",
     "thumb": "assets/gallery/apod-2026-09-28.jpg",
     "image": "assets/gallery/apod-2026-09-28.jpg",
@@ -1449,19 +1469,21 @@
     "url": "https://apod.nasa.gov/apod/ap260928.html",
     "published": "2026-09-28",
     "credit": "NASA / APOD",
-    "inserted_at": "2026-09-28T07:35:31.579688+00:00"
+    "inserted_at": "2026-09-28T07:35:31.579688+00:00",
+    "permalink_title": "Kosmické latté: Průměrná barva vesmíru"
   },
   {
     "id": "apod-2026-09-27",
-    "title": "Andromeda před Photoshopem",
-    "caption": "Jak ve skutečnosti vypadá galaxie v Andromedě? Tento snímek, složený z 223 pětiminutových expozic pořízených v roce 2019 z Portugalska, zachycuje nejbližšího velkého galaktického souseda Mléčné dráhy přes rušnou oblohu s typickými vadami, jako jsou stopy letadel, satelitů, kosmického záření a vadné pixely. Tyto nedokonalosti nebyly odstraněny ve Photoshopu, ale výrazně potlačeny pomocí specializovaných astronomických programů.",
+    "title": "Andromeda před zpracováním snímku",
+    "caption": "Záběr galaxie v Andromedě vznikl složením 223 pětiminutových expozic pořízených v Portugalsku v roce 2019. V původní mozaice jsou patrné stopy letadel a družic, zásahy kosmického záření i vadné pixely. Specializované astronomické programy tyto rušivé stopy při dalším zpracování výrazně potlačily.",
     "thumb": "assets/gallery/apod-2026-09-27.jpg",
     "image": "assets/gallery/apod-2026-09-27.jpg",
     "source": "NASA APOD",
     "url": "https://apod.nasa.gov/apod/ap260927.html",
     "published": "2026-09-27",
     "credit": "NASA / APOD",
-    "inserted_at": "2026-09-27T07:28:17.095117+00:00"
+    "inserted_at": "2026-09-27T07:28:17.095117+00:00",
+    "permalink_title": "Andromeda před Photoshopem"
   },
   {
     "id": "apod-2026-09-25",
@@ -1490,7 +1512,7 @@
   {
     "id": "apod-2026-09-24",
     "title": "Duchové pěti supernov",
-    "caption": "Tento výjimečný snímek z observatoře Oukaïmeden v Maroku byl pořizován přibližně 200 hodin a zachycuje oblast oblohy v souhvězdí Vozky odpovídající ploše jednoho tisíce úplňků. Zleva doprava odhaluje pozůstatky pěti supernov – G181.1+9.5, G182.4+4.3, G179.0+2.6, G180.0−1.7 (mlhovina Špagety) a G178.2−4.2. Jak se tyto dávné hvězdné výbuchy rozpínaly do vesmíru, vytvořily jemné vláknité struktury stlačeného plynu zobrazené červeně (vodík) a modře (kyslík).",
+    "caption": "Snímek z marocké observatoře Oukaïmeden vznikal přibližně 200 hodin. V souhvězdí Vozky zobrazuje pět pozůstatků supernov, včetně mlhoviny Špagety (G180.0−1.7). Červené značí záření vodíku a modré záření kyslíku v jemných vláknech plynu.",
     "thumb": "assets/gallery/apod-2026-09-24.jpg",
     "image": "assets/gallery/apod-2026-09-24.jpg",
     "source": "NASA APOD",
@@ -1513,15 +1535,16 @@
   },
   {
     "id": "apod-2026-09-22",
-    "title": "Náhodné trojité seřazení: Letadlo, vesmírná stanice a Slunce",
-    "caption": "Při červnovém fotografování z české obce Prasek vznikl nečekaný snímek s trojitým seřazením: kromě plánovaného přechodu Mezinárodní vesmírné stanice (ISS) a běžných slunečních skvrn před Sluncem náhodně proletělo i letadlo. Výsledkem je tato vzácná kompozice zachycující siluety všech tří objektů v jediném okamžiku.",
+    "title": "Letadlo a vesmírná stanice před Sluncem",
+    "caption": "Při fotografování z obce Prasek v červnu zachytil Petr Horálek plánovaný přelet Mezinárodní vesmírné stanice přes sluneční kotouč. Během stejné expozice před Sluncem náhodou proletělo letadlo. Na kotouči jsou patrné také sluneční skvrny.",
     "thumb": "assets/gallery/apod-2026-09-22.jpg",
     "image": "assets/gallery/apod-2026-09-22.jpg",
     "source": "NASA APOD",
     "url": "https://apod.nasa.gov/apod/ap260922.html",
     "published": "2026-09-22",
     "credit": "Petr Horalek /\nInst. Physics Opava",
-    "inserted_at": "2026-09-22T07:32:54.436193+00:00"
+    "inserted_at": "2026-09-22T07:32:54.436193+00:00",
+    "permalink_title": "Náhodné trojité seřazení: Letadlo, vesmírná stanice a Slunce"
   },
   {
     "id": "apod-2026-09-21",
@@ -1542,7 +1565,7 @@
   {
     "id": "apod-2026-09-20",
     "title": "Analema nad kamenným kruhem Callanish",
-    "caption": "Analema je složený snímek zachycující měnící se polohu Slunce zachycenou ve stejný čas ze stejného místa v průběhu celého roku. Tato konkrétní analema vznikla ve Skotsku a v jejím popředí stojí pravěký kamenný kruh Callanish z doby bronzové. Výsledný tvar osmičky je způsoben sklonem zemské osy a eliptickou oběžnou dráhou Země kolem Slunce.",
+    "caption": "Analema ukazuje, jak se během roku mění poloha Slunce při pozorování ze stejného místa ve stejnou denní dobu. V popředí této skotské kompozice stojí pravěký kamenný kruh Callanish. Tvar osmičky vzniká vlivem sklonu zemské osy a eliptické oběžné dráhy Země.",
     "thumb": "assets/gallery/apod-2026-09-20.jpg",
     "image": "assets/gallery/apod-2026-09-20.jpg",
     "source": "NASA APOD",
@@ -1554,7 +1577,7 @@
   {
     "id": "apod-2026-09-19",
     "title": "Zodiakální noc",
-    "caption": "Na tomto snímku tmavé noční oblohy je zachycen zářivý pás zodiakálního světla, známý také jako falešný úsvit. Tento klidný pohled byl pořízen těsně před začátkem astronomického soumraku během zářijového setkání pozorovatelů oblohy v odlehlé rezervaci tmavé oblohy Hanle v Ladakhu v Indii na planetě Zemi. V nadmořské výšce přibližně 4 500 metrů představuje tato rezervace útočiště pro odhodlané nadšence do pozorování hvězd a astrofotografie.",
+    "caption": "Nad rezervací tmavé oblohy Hanle v indickém Ladakhu stoupá nápadný pruh zodiakálního světla, kterému se také říká falešný úsvit. Záběr vznikl těsně před začátkem ranního astronomického svítání. Pozorovací místo leží přibližně 4 500 metrů nad mořem.",
     "thumb": "assets/gallery/apod-2026-09-19.jpg",
     "image": "assets/gallery/apod-2026-09-19.jpg",
     "source": "NASA APOD",
@@ -1581,8 +1604,8 @@
   },
   {
     "id": "apod-2026-09-17",
-    "title": "Truhla s pokladem v mlhovině Kýl",
-    "caption": "Tento snímek z Vesmírného dalekohledu Jamese Webba zachycuje prachový pilíř v mlhovině Kýl, vzdálený přibližně 7500 světelných let, který připomíná truhlu plnou hvězd. Tvar pilíře z mezihvězdného plynu a prachu utváří silný hvězdný vítr a záření ze sousedního systému Eta Carinae. Uvnitř se nachází kompaktní hvězdokupa stará jen 1,3 milionu let, obsahující zhruba 70 mladých hvězd včetně stálice devatenáctkrát hmotnější než Sunce.",
+    "title": "Hvězdná truhla v mlhovině Carina",
+    "caption": "Snímek z Vesmírného dalekohledu Jamese Webba zachycuje prachový pilíř v mlhovině Carina, vzdálené přibližně 7 500 světelných let. Jeho tvar utváří hvězdný vítr a záření ze sousední oblasti Eta Carinae. Uvnitř leží asi 1,3 milionu let stará hvězdokupa se zhruba 70 mladými hvězdami. Jedna z nich má přibližně devatenáctinásobek hmotnosti Slunce.",
     "thumb": "assets/gallery/apod-2026-09-17.jpg",
     "image": "assets/gallery/apod-2026-09-17.jpg",
     "source": "NASA APOD",
@@ -1593,6 +1616,7 @@
     "original_image": "https://apod.nasa.gov/apod/image/2609/JWST_Treasure_Chest.jpg",
     "original_thumb": "https://apod.nasa.gov/apod/image/2609/JWST_Treasure_Chest_800.jpg",
     "image_recovery_source": "https://www.astro.cz/apod_data/2026/09/JWST_Treasure_Chest.jpg",
-    "archive_url": "https://www.astro.cz/apod/ap260917.html"
+    "archive_url": "https://www.astro.cz/apod/ap260917.html",
+    "permalink_title": "Truhla s pokladem v mlhovině Kýl"
   }
 ]

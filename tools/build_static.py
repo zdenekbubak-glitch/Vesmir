@@ -1065,7 +1065,7 @@ def main():
         item["_theme"] = classify(item)
 
     for img in images:
-        img["_slug"] = unique_slug(img.get("title", "obrazek"), img.get("id"))
+        img["_slug"] = unique_slug(img.get("permalink_title") or img.get("title", "obrazek"), img.get("id"))
         img["_path"] = f"obrazky/{img['_slug']}.html"
 
     by_theme = {}
