@@ -1,5 +1,66 @@
 [
   {
+    "id": "2611.40383v1",
+    "title": "Ploché uspořádání galaxií v našem sousedství je podle simulací velmi vzácné",
+    "summary": "Nová studie zkoumá, jak často se ve standardním kosmologickém modelu ΛCDM objevují ploché struktury v rozložení galaxií kolem Místní skupiny. Autoři vytvořili simulovaná pozorování ze tří nezávislých rozsáhlých N-částicových simulací — počítačových modelů vývoje vesmíru sledováním pohybu obrovského množství částic působením gravitace — a uplatnili kritéria z práce Peebles (2023).\n\nVýpočty ukázaly, že pravděpodobnost, s níž dvojice galaxií srovnatelných s Mléčnou dráhou leží v plochých uspořádáních pozorovaných při rudém posuvu z < 0,021, je v modelu ΛCDM pouze 0,3 až 0,4 %. Pokud se mezi rovinami o rozměrech 9,3 Mpc a 93 Mpc připustí odchylka sklonu 15 stupňů, zvyšuje se pravděpodobnost na přibližně 1,5 %.\n\nTyto vzácné analogy Místní skupiny galaxií jsou podle výsledků indikátory neobvyklých hustotních vrcholků. Jejich dvoubodová korelační funkce — matematický nástroj měřící míru prostorového shlukování dvojic galaxií — vykazuje korelační délku přibližně 60 Mpc. To je výrazně více než 12 Mpc u dvojic typu Mléčná dráha – M31, které v rovině o rozměru 93 Mpc neleží.\n\nProč je to zajímavé: Výzkum pomáhá zodpovědět otázku, zda je pozorované ploché uspořádání galaxií v blízkém vesmíru v souladu se standardním kosmologickým modelem ΛCDM. Zjištěná nízká pravděpodobnost naznačuje, že současné lokální uspořádání představuje buď extrémně vzácnou strukturu, nebo poukazuje na možné nedostatky v předpovědích standardního modelu.",
+    "url": "http://arxiv.org/abs/2611.40383v1",
+    "source": "arXiv",
+    "original_title": "Planar Structures in the LCDM Universe",
+    "published": "2026-11-30T04:02:50+00:00",
+    "inserted_at": "2026-12-01T08:27:38.084405+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "daily_card_selected": true
+  },
+  {
+    "id": "2611.41500v1",
+    "title": "Mění se temná energie v čase? Symbolická regrese prověřila její vývoj",
+    "summary": "Nedávná pozorování naznačují, že temná energie nemusí být stálá, což vědce vedlo k prověření jejího vývoje v závislosti na rudém posuvu. V nové studii použili vyčerpávající symbolickou regresi (ESR) – metodu, která systematicky prohledává analytické matematické výrazy bez předem zadaného tvaru funkce a hledá nejlepší popis dat při zachování fyzikálních podmínek. Autoři zjistili, že v rámci zkoumaného matematického prostoru dává stanovené kritérium přednost modelu s konstantní hustotou temné energie X(z) = 1. Několik proměnných modelů však zůstává z hlediska pozorování stále schůdných.\n\nK omezení vyhledávaných vzorců vědci použili měření supernov typu Ia, baryonových akustických oscilací a reliktního záření (CMB). Výkonnost a složitost jednotlivých výrazů hodnotili pomocí principu nejkratší délky popisu (MDL). MDL je ukazatel shody modelu s daty, který vyvažuje přesnost předpovědi a matematickou složitost, čímž brání výběru zbytečně komplikovaných vztahů. Výsledek ukazuje, že současné astronomické přístroje a data zatím nedokážou případnou proměnlivost temné energie s jistotou potvrdit ani vyvrátit.\n\nProč je to zajímavé: Práce pomáhá zodpovědět základní otázku, zda je temná energie stálou neměnnou konstantou, nebo zda se její hustota v průběhu evoluce vesmíru mění. Ukazuje limity současných kosmologických dat a nabízí objektivní matematický nástroj pro vyhodnocování budoucích přesnějších přehlídek vesmíru.",
+    "url": "http://arxiv.org/abs/2611.41500v1",
+    "source": "arXiv",
+    "original_title": "Is Dark Energy Dynamical? A Symbolic Regression Analysis",
+    "published": "2026-11-30T16:07:02+00:00",
+    "inserted_at": "2026-12-01T08:27:38.084405+00:00",
+    "lang": "cs",
+    "needs_translation": false
+  },
+  {
+    "id": "2611.40076v1",
+    "title": "Dokážou konečné detektory odhalit více druhů temné hmoty?",
+    "summary": "Vědci v nové studii zkoumali, zda budoucí generace experimentů přímé detekce dokáže určit, z kolika druhů částic se skládá temná hmota. Vyhodnotili schopnosti nejcitlivějších plánovaných detektorů: xenonové observatoře XLZD a argonových projektů DarkSide-20k a ARGO. K výpočtům použili nerelativistickou efektivní teorii pole rozptylu temné hmoty na jádrech. Jde o teoretický model popisující srážky pomalých částic s atomovými jádry, který umožňuje testovat různé typy interakcí bez nutnosti předpokládat jediný konkrétní fyzikální mechanismus.\n\nAutoři zjistili, že hlavní překážkou je velmi malý počet zachycených událostí, který připouštějí dosavadní přísná omezení z detektoru LZ. Detektor XLZD by i při své největší plánované expozici dokázal vyloučit model s jediným druhem částice na statistické hladině významnosti 5σ (což je v částicové fyzice standardní práh pro jednoznačný objev) pouze tehdy, je-li nejlehčí částice temné hmoty lehčí než přibližně 12 GeV (gigaelektronvoltů, jednotka hmotnosti částic). Obecnější interakce tento dosah u samotného xenonu dále oslabují. Argonový experiment ARGO může hranici posunout na 15 až 20 GeV, zatímco projekt DarkSide-20k přispěje jen málo. Pokud jsou všechny druhy částic těžší než 30 GeV, přímá detekce podle výsledků pravděpodobně nikdy nedokáže rozlišit více druhů ani na hladině 3σ.\n\nProč je to zajímavé: Práce odpovídá na otázku, zda má pozemní přímá detekce teoretické limity při určování složitosti temného sektoru. Ukazuje, že pokud se temná hmota skládá z více těžších částicových druhů, samotné měření v xenonových či argonových detektorech k odhalení této pestrosti nebude stačit.",
+    "url": "http://arxiv.org/abs/2611.40076v1",
+    "source": "arXiv",
+    "original_title": "Can the ultimate direct detection experiments reveal multiple dark matter species?",
+    "published": "2026-11-29T21:22:14+00:00",
+    "inserted_at": "2026-12-01T08:27:38.084405+00:00",
+    "lang": "cs",
+    "needs_translation": false
+  },
+  {
+    "id": "2611.40212v1",
+    "title": "Exoplaneta HD 80606 b odhaluje stáčení dráhy vlivem relativity a slapů",
+    "summary": "Tým vědců se zaměřil na výstřední obří exoplanetu HD 80606 b, která obíhá po velmi protáhlé dráze s excentricitou 0,93. Výzkumníci opětovně analyzovali fotometrická data z vesmírných dalekohledů Spitzer, TESS a JWST spolu s více než dvěma dekádami měření radiálních rychlostí. Zjistili časový posun v odstupu tranzitů (přechodů planety před hvězdným diskem) a sekundárních zákrytů (schování planety za hvězdu) o 507,9 ± 157,0 sekundy oproti předpovědi bez precese, což představuje odchylku 3,24 sigma.\n\nTento posun poskytuje důkaz pro apsidální precesi, což je postupné stáčení hlavní osy eliptické dráhy planety v prostoru. U planety HD 80606 b by měla dominovat obecná relativita, jejíž samostatnou předpověď posunu o 187,67 sekundy naměřená hodnota přesahuje o 2,04 sigma. Zahrnutí slapové deformace – tedy tvarového promáčknutí planety silnou gravitací hvězdy při blízkém průletu – však rozpor snížilo pod hranici 2 sigma. Pozorovaný posun je tak v rozmezí 2 sigma v souladu s kombinovanými efekty relativity a slapových sil, i když samotný relativistický příspěvek zatím nelze samostatně izolovat.\n\nProč je to zajímavé:\nZůstává otevřenou otázkou, jak se u extrémně výstředních exoplanet kombinují účinky obecné relativity, slapových deformací a případných dalších planetárních průvodců. Tento výzkum ukazuje, že stáčení dráhy lze u takových systémů detekovat přesným časováním tranzitů a zákrytů. Budoucí pozorování z teleskopů JWST a Ariel by měla pomoci tyto jednotlivé efekty lépe rozlišit a vymezit případné dynamické poruchy způsobené dalšími tělesy.",
+    "url": "http://arxiv.org/abs/2611.40212v1",
+    "source": "arXiv",
+    "original_title": "The high-eccentricity exoplanet HD 80606 b: Probing general relativistic apsidal precession and tidal effects",
+    "published": "2026-11-30T00:47:58+00:00",
+    "inserted_at": "2026-12-01T08:27:38.084405+00:00",
+    "lang": "cs",
+    "needs_translation": false
+  },
+  {
+    "id": "2611.40236v1",
+    "title": "astrodatapy: Pythonový balíček sjednocuje pozorování galaxií a reionizace",
+    "summary": "Autoři představili nový softwarový balíček astrodatapy v jazyce Python, který sjednocuje rozsáhlá astronomická pozorování určená ke kalibraci a testování teoretických modelů vzniku galaxií a kosmické reionizace. Verze 2.4.0 obsahuje 307 datových souborů ze 187 odborných prací zaměřených na 29 fyzikálních veličin.\n\nBalíček shromažďuje měření hvězdné hmotnosti, tempa tvorby hvězd, svítivosti galaxií v ultrafialové oblasti i v čáře [O III] či svítivosti kvasarů, což jsou mimořádně jasná jádra galaxií poháněná obřími černými dírami. Zahrnuje také rozložení hmotností černých děr a empirické vztahy závislosti, například poměr hmotnosti hvězd k hmotnosti hala temné hmoty, tedy rozsáhlé obálky z temné hmoty obklopující galaxie. Sledované veličiny zachycují i vývoj mezigalaktického prostředí během kosmické reionizace – periody v raném vesmíru, kdy záření prvních hvězd a kvasarů postupně ionizovalo okolní plyn. Všechna měření jsou uložena v původním publikovaném formátu. Nástroj umožňuje jediným voláním převést vybraná data do konvencí požadovaných uživatelem, což zjednodušuje prokládání dat modelem, tedy přizpůsobení teoretického modelu naměřeným hodnotám.\n\nProč je to zajímavé: Jak přesně probíhal vznik prvních galaxií a opětovná ionizace mezigalaktického plynu v raném vesmíru? Odpověď vyžaduje srovnání teoretických simulací s nepřeberným množstvím odlišných měření. Nástroj astrodatapy pomáhá tuto otázku zodpovědět tím, že odstraňuje překážky s různými astronomickými konvencemi a umožňuje výzkumníkům snadno testovat kosmologické modely vůči ucelenému souboru reálných dat.",
+    "url": "http://arxiv.org/abs/2611.40236v1",
+    "source": "arXiv",
+    "original_title": "astrodatapy: a Python compilation of observational constraints for galaxy formation and reionization models",
+    "published": "2026-11-30T01:11:53+00:00",
+    "inserted_at": "2026-12-01T08:27:38.084405+00:00",
+    "lang": "cs",
+    "needs_translation": false
+  },
+  {
     "id": "2611.35102",
     "title": "Čočkované gravitační vlny mohou odhalit vlastnosti temné hmoty",
     "summary": "Nová studie ukazuje, že silně čočkované gravitační vlny – signály rozštěpené a zakřivené silnou gravitací – mohou odhalit strukturu temné hmoty na malých měřítkách. Vědci zkoumali podhala temné hmoty se zhrouceným jádrem, pro které je charakteristická vysoká koncentrace hala temné hmoty, tedy míra soustředění hmoty směrem ke středu. Teoretické výpočty ukazují, že tato hustá podhala vytvářejí dodatečné kopie původního signálu a zanechávají v něm charakteristické otisky vlnové optiky.\n\nPodle autorů by již tři roky pozorování pomocí pozemních detektorů příští generace umožnily rozlišit scénáře se sebeinteragující temnou hmotou od chladné temné hmoty a teplé temné hmoty na úrovni 3–5σ. U současných observatoří by i při konzervativních odhadech zachycení jediné dodatečné kopie signálu během deseti let potlačilo model chladné temné hmoty na úrovni >2σ. U budoucích vesmírných detektorů pak tato zhroucená podhala nízkých hmotností vytvářejí v mediánu přibližně 5krát silnější efekty vlnové optiky.\n\nProč je to zajímavé: Klíčovou otevřenou otázkou zůstává, jak moc se temná hmota shlukuje na malých měřítkách a jaké má mikroskopické vlastnosti. Studie ukazuje, jak by gravitační vlny mohly sloužit jako přední nástroj k testování chování temné hmoty a rozlišení jejích soupeřících teoretických modelů.",

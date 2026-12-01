@@ -1,5 +1,25 @@
 [
   {
+    "id": "apod-2026-12-01",
+    "title": "Rok slunečních skvrn",
+    "caption": "Co se stane s malou planetkou, když do ní něco narazí, zjišťovala v roce 2022 mise NASA DART u dvojice Didymos a Dimorphos v rámci testu planetární obrany. K získání detailnějších informací vyslala agentura ESA misi Hera, jejíž snímky ukazují, že zatímco větší Didymos vypadá stejně jako dřív, zasažený měsíček Dimorphos má nyní novou zploštělou oblast o velikosti stadionu. Tato oblast bude podrobně studována, aby vědci lépe porozuměli efektům budoucích impaktů.",
+    "thumb": "assets/gallery/apod-2026-12-01.jpg",
+    "image": "assets/gallery/apod-2026-12-01.jpg",
+    "source": "NASA APOD",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/",
+    "published": "2026-12-01",
+    "credit": "ESA , Hera mission",
+    "creator": {
+      "@type": "Organization",
+      "name": "ESA , Hera mission"
+    },
+    "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/",
+    "original_title": "A Year of Sunspots",
+    "lang": "cs",
+    "needs_translation": false,
+    "inserted_at": "2026-12-01T08:33:00.386071+00:00"
+  },
+  {
     "id": "apod-2026-11-30",
     "title": "Superúplněk před hvězdokupou",
     "caption": "Občas Měsíc na své oběžné dráze prochází těsně před slavnou vzdálenou hvězdokupou Plejády, což je úkaz odborně nazývaný konjunkce. Skloněná a precesující dráha Měsíce vytváří éry zákrytů této hvězdokupy; ta současná probíhá každý měsíc od roku 2023 do roku 2029 a další nastane až v roce 2042. Tento kompozitní snímek pořízený minulý týden z bangladéšské Dháky digitálně spojuje expozice Měsíce a Plejád.",
@@ -1574,17 +1594,5 @@
     "original_thumb": "https://apod.nasa.gov/apod/image/2609/JWST_Treasure_Chest_800.jpg",
     "image_recovery_source": "https://www.astro.cz/apod_data/2026/09/JWST_Treasure_Chest.jpg",
     "archive_url": "https://www.astro.cz/apod/ap260917.html"
-  },
-  {
-    "id": "apod-2026-09-16",
-    "title": "Webbův pohled na galaxii M64",
-    "caption": "Tam, kde Hubble vidí temnotu, nachází Webb někdy světlo – příkladem jsou tyto složené snímky blízké spirální galaxie Messier 64 (M64). Tmavý prachový pás částečně zakrývající její jasné jádro jí vysloužil přezdívku „Černé oko“. Přístroj MIRI na Webbově teleskopu zobrazuje tento prach červeně, jak pohlcuje a znovu vyzařuje světlo z okolních novorozených hvězd.",
-    "thumb": "assets/gallery/apod-2026-09-16.jpg",
-    "image": "assets/gallery/apod-2026-09-16.jpg",
-    "source": "NASA APOD",
-    "url": "https://apod.nasa.gov/apod/ap260916.html",
-    "published": "2026-09-16",
-    "credit": "NASA / APOD",
-    "inserted_at": "2026-09-19T12:00:50.070267+00:00"
   }
 ]

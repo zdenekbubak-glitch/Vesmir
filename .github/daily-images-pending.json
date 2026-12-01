@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "2611.40687v1",
+    "title": "Data z Apolla 17 prověřují měsíční modely pro výzkum temného věku",
+    "summary": "Vědci použili historická měření z rádiového experimentu povrchové propagace SEP (Surface Electrical Properties) z mise Apollo 17 k prověření podpovrchových modelů Měsíce. Tyto modely jsou klíčové pro chystané experimenty zkoumající 21-cm záření vodíku z temného věku vesmíru. Při frekvencích pod 50 MHz se totiž anténa na povrchu Měsíce elektromagneticky propojuje s měsíčním regolitem – vrstvou prachu a kamenů pokrývající povrch –, což výrazně ovlivňuje její rádiovou odezvu.\n\nAutoři zjišťovali, jak různé struktury pod povrchem odpovídají naměřeným datům. Model s jediným ostrým rozhraním vrstev sice dosahuje nejlepší shody na frekvencích 2,1 a 4,0 MHz, avšak v pásmu 8,1–32,1 MHz předpovídá interferenční zvlnění signálu až 2,6krát větší než skutečně naměřené fluktuace. Data naopak úspěšně předpovídá model se spojitě se měnícím profilem hornin. Všechna prokládání dat modelem (matematická přizpůsobení modelu naměřeným hodnotám) pro rozsah 2,1–16 MHz dosahují permitivity 5 (veličiny popisující reakci materiálu na elektrické pole) v hloubce 12–18 metrů. Naměřené hodnoty rovněž nesvědčí pro dvouvrstvé modely ze studie přístroje LuSEE-Night. Ukazuje se tak, že dobrá shoda modelu v jednom pásmu nepotvrzuje jeho platnost pro celé spektrum temného věku.\n\nProč je to zajímavé: Rádiová pozorování z Měsíce by mohla odhalit, jak se vesmír vyvíjel před vznikem prvních hvězd. Výzkum ukazuje, jak přesně musíme znát vlastnosti měsíčního regolitu pod povrchem, abychom dokázali odseparovat vliv prostředí od skutečných kosmologických signálů.",
+    "url": "http://arxiv.org/abs/2611.40687v1",
+    "source": "arXiv",
+    "original_title": "Apollo 17 radio measurements test lunar subsurface models for Dark Ages 21-cm experiments",
+    "published": "2026-11-30T08:37:47+00:00",
+    "inserted_at": "2026-12-01T08:27:38.084405+00:00",
+    "lang": "cs",
+    "needs_translation": false
+  },
+  {
+    "id": "2611.41878v1",
+    "title": "Vědci nezávisle potvrdili hmotnost bílého trpaslíka Stein 2051 B",
+    "summary": "Astronomové změřili hmotnost blízkého bílého trpaslíka (kolabovaného hvězdného jádra) Stein 2051 B, který obíhá v širokém binárním systému s červeným trpaslíkem Stein 2051 A. Výzkumný tým zkombinoval 376 přesných měření radiální rychlosti (pohybu hvězdy ve směru zorného paprsku) složky Stein 2051 A z spektrometrů HPF a NEID s absolutní a relativní astrometrií (přesným měřením poloh a pohybů hvězd na obloze) ze družic Hipparcos a Gaia. Díky tomu změřili trojrozměrné zrychlení červeného trpaslíka a odvodili na modelu nezávislou hmotnost Stein 2051 B.\n\nStanovená hmotnost bílého trpaslíka činí 0,605 (+0,105 / −0,061) hmotnosti Slunce, což odpovídá předchozímu měření 0,675 ± 0,051 hmotnosti Slunce. To bylo získáno pomocí astrometrického mikročočkaření — relativistického ohybu světla vzdálené hvězdy v pozadí gravitací trpaslíka. Výpočty přinesly první úplné dráhové řešení dvojhvězdy s oběžnou dobou 2621 (+347 / −273) let a excentricitou (výstředností dráhy) 0,333 (+0,057 / −0,066). Věk chladnutí trpaslíka činí 1,80 (+0,25 / −0,17) miliardy let, hmotnost jeho mateřské hvězdy před zánikem byla 1,65 (+0,61 / −0,47) hmotnosti Slunce a celkový věk systému dosahuje 3,98 (+4,13 / −0,94) miliardy let. Stein 2051 B se tak stal prvním objektem, jehož hmotnost určenou gravitační mikročočkou nezávisle potvrdila 3D dráhová dynamika.\n\nProč je to zajímavé: Práce odpovídá na otázku, zda jsou měření hmotností hvězd založená na Einsteinově ohybu světla stejně spolehlivá jako klasické dynamické výpočty oběžných drah. Nezávislé potvrzení shodných výsledků oběma metodami posiluje důvěru v astrometrické mikročočkaření jako přesnou metodu určování hmotnosti kompaktních objektů.",
+    "url": "http://arxiv.org/abs/2611.41878v1",
+    "source": "arXiv",
+    "original_title": "Dynamical Confirmation of the Astrometric Microlensing Mass of the White Dwarf Stein 2051 B",
+    "published": "2026-11-30T18:50:34+00:00",
+    "inserted_at": "2026-12-01T08:27:38.084405+00:00",
+    "lang": "cs",
+    "needs_translation": false
+  }
+]

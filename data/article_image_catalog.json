@@ -11140,5 +11140,24 @@
     "modifications": "zmenšení a doplnění kreditu",
     "thumbnail": "assets/article-images/thumbs/kn-ai-solar-dark-matter-t03.webp",
     "source_master": "assets/article-images/sources/kn-ai-solar-dark-matter-t03.jpg"
+  },
+  {
+    "license_url": "https://ai.google.dev/gemini-api/terms",
+    "credit": "Kosmologické novinky / Gemini",
+    "license": "Podmínky služby Gemini API",
+    "caption": "Výtvarná ilustrace vytvořená s AI. Schéma dráhy exoplanety HD 80606 b, efektů způsobujících stáčení její hlavní osy a principu měření posunu sekundárního zákrytu.",
+    "kind": "výtvarná ilustrace s AI",
+    "source": "/assets/article-images/sources/kn-ai-d38ca394f403645de26d51c8.jpg",
+    "id": "kn-ai-d38ca394f403645de26d51c8",
+    "source_id": "kn-ai-d38ca394f403645de26d51c8",
+    "topic": "ostatni",
+    "title": "Výtvarná ilustrace vytvořená s AI. Schéma dráhy exoplanety HD 80606 b, efektů způsobujících stáčení její hlavní osy a principu měření posunu sekundárního zákrytu.",
+    "alt": "Výtvarná ilustrace vytvořená s AI. Schéma dráhy exoplanety HD 80606 b, efektů způsobujících stáčení její hlavní osy a principu měření posunu sekundárního zákrytu.",
+    "layout": "contain",
+    "manual_only": true,
+    "revision": 1,
+    "modifications": "zmenšení a doplnění kreditu",
+    "thumbnail": "assets/article-images/thumbs/kn-ai-d38ca394f403645de26d51c8.webp",
+    "source_master": "assets/article-images/sources/kn-ai-d38ca394f403645de26d51c8.jpg"
   }
 ]
