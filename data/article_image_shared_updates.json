@@ -154,31 +154,37 @@
       "width": 1729,
       "height": 910,
       "preframed": true,
-      "revision": 5,
-      "thumbnail_revision": 5,
+      "revision": 6,
+      "thumbnail_revision": 6,
       "modifications": "výtvarné přepracování a české popisky",
       "caption": "Názorné schéma optické dráhy světla v astronomickém dalekohledu.",
-      "credit": "Kosmologické novinky / ImageGen"
+      "credit": "Kosmologické novinky / ImageGen",
+      "source_master_sha256": "77dbbd4024dcf8494184a306f8baefe80f06897ad1067d0765c844bc896c8d3e",
+      "source_pixel_sha256": "333daf438c52fd8338c9d6169968856d2de56aa67245487247fa101803a785f8"
     },
     "schema-temna-energie-1": {
       "width": 1730,
       "height": 909,
       "preframed": true,
-      "revision": 5,
-      "thumbnail_revision": 5,
+      "revision": 6,
+      "thumbnail_revision": 6,
       "modifications": "výtvarné přepracování a české popisky",
       "caption": "Názorné schéma rozpínání vesmíru. Vzdálenosti mezi vzdálenými galaxiemi se s časem zvětšují.",
-      "credit": "Kosmologické novinky / ImageGen"
+      "credit": "Kosmologické novinky / ImageGen",
+      "source_master_sha256": "f1abbde3642c8acf1c9dbd2251c08194012ae6076a61d8f3be44c6edfe0f5a5f",
+      "source_pixel_sha256": "7bbff2fd723693e254b36003fe3b97d2f81a277c15085217500b96931b097e21"
     },
     "schema-velky-tresk-web": {
       "width": 1730,
       "height": 909,
       "preframed": true,
-      "revision": 5,
-      "thumbnail_revision": 5,
+      "revision": 6,
+      "thumbnail_revision": 6,
       "modifications": "výtvarné přepracování a české popisky",
       "caption": "Názorné schéma kosmické sítě, v níž se hmota soustřeďuje do vláken a jejich uzlů.",
-      "credit": "Kosmologické novinky / ImageGen"
+      "credit": "Kosmologické novinky / ImageGen",
+      "source_master_sha256": "6c9ed1e8703acf1c47e395b45842d727fd60e7733ff9bd9cca3fb10019f5fb38",
+      "source_pixel_sha256": "e17574221e73abbaa2f1b3ec7f7eedcdca2584aa49fc30411f68c6d5431f6ae3"
     },
     "schema-ostatni-web": {
       "width": 1730,
@@ -194,11 +200,13 @@
       "width": 1727,
       "height": 910,
       "preframed": true,
-      "revision": 5,
-      "thumbnail_revision": 5,
+      "revision": 6,
+      "thumbnail_revision": 6,
       "modifications": "výtvarné přepracování a české popisky",
       "caption": "Standardní siréna je zdroj gravitačních vln, například dvojice neutronových hvězd, které se spojí v jedno těleso. Z tvaru a síly gravitačního signálu lze odhadnout vzdálenost zdroje. Pokud známe také rudý posuv jeho hostitelské galaxie, můžeme z obou údajů odhadnout, jak rychle se vesmír rozpíná.",
-      "credit": "Kosmologické novinky / ImageGen"
+      "credit": "Kosmologické novinky / ImageGen",
+      "source_master_sha256": "2719fa23679d4254d4b5aa204a64efeb2d31fff9c84f720f408f98a678301af9",
+      "source_pixel_sha256": "23d7f27c62f4781ddb160bc7d029070132bd86c2781b6bc6ed3b67ee05e706b4"
     },
     "schema-velky-tresk-21cm": {
       "width": 1728,
@@ -217,92 +225,136 @@
       "source_master_sha256": "5c8135f09321ac67073ab48e183b811bfbe73d8a4fafe4c0ec786b05f73ea275"
     },
     "kn-ob-201": {
-      "revision": 2,
-      "thumbnail_revision": 2
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1727,
+      "height": 911
     },
     "kn-ob-202": {
-      "revision": 2,
-      "thumbnail_revision": 2
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1728,
+      "height": 910
     },
     "kn-ob-210": {
-      "revision": 2,
-      "thumbnail_revision": 2
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1730,
+      "height": 909
     },
     "kn-ob-214": {
-      "revision": 2,
-      "thumbnail_revision": 2
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1730,
+      "height": 909
     },
     "kn-ob-218": {
-      "revision": 2,
-      "thumbnail_revision": 2
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1729,
+      "height": 910
     },
     "kn-ob-222": {
-      "revision": 2,
-      "thumbnail_revision": 2
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1728,
+      "height": 910
     },
     "kn-ob-246": {
-      "revision": 2,
-      "thumbnail_revision": 2
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1730,
+      "height": 909
     },
     "kn-ob-250": {
-      "revision": 2,
-      "thumbnail_revision": 2
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1728,
+      "height": 910
     },
     "kn-ob-255": {
-      "revision": 2,
-      "thumbnail_revision": 2
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1728,
+      "height": 910
     },
     "kn-ob-270": {
-      "revision": 2,
-      "thumbnail_revision": 2
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1730,
+      "height": 909
     },
     "kn-ob-275": {
-      "revision": 2,
-      "thumbnail_revision": 2
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1728,
+      "height": 910
     },
     "kn-ob-281": {
-      "revision": 2,
-      "thumbnail_revision": 2
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1729,
+      "height": 910
     },
     "kn-ob-287": {
-      "revision": 2,
-      "thumbnail_revision": 2
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1729,
+      "height": 910
     },
     "kn-ob-295": {
-      "revision": 2,
-      "thumbnail_revision": 2
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1729,
+      "height": 910
     },
     "kn-ob-311": {
-      "revision": 2,
-      "thumbnail_revision": 2
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1728,
+      "height": 910
     },
     "kn-ob-317": {
-      "revision": 2,
-      "thumbnail_revision": 2
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1729,
+      "height": 910
     },
     "kn-ob-343": {
-      "revision": 2,
-      "thumbnail_revision": 2
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1730,
+      "height": 909
     },
     "kn-ob-345": {
-      "revision": 2,
-      "thumbnail_revision": 2
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1730,
+      "height": 909
     },
     "kn-ob-357": {
-      "revision": 2,
-      "thumbnail_revision": 2
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1728,
+      "height": 910
     },
     "kn-ob-369": {
-      "revision": 2,
-      "thumbnail_revision": 2
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1730,
+      "height": 909
     },
     "kn-ob-373": {
-      "revision": 2,
-      "thumbnail_revision": 2
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1730,
+      "height": 909
     },
     "kn-ob-381": {
-      "revision": 2,
-      "thumbnail_revision": 2
+      "revision": 3,
+      "thumbnail_revision": 3,
+      "width": 1727,
+      "height": 911
     },
     "kn-ob-393": {
       "revision": 2,
@@ -315,6 +367,294 @@
     "schema-cerne-diry-horizon": {
       "revision": 5,
       "thumbnail_revision": 2
+    },
+    "kn-ar-02-mars": {
+      "revision": 2,
+      "thumbnail_revision": 2,
+      "width": 1392,
+      "height": 1082,
+      "source_master_sha256": "cbe450771ed2593b408d0118be7542167e42095a5c9ee9226b3a19036ad8d3c7",
+      "source_pixel_sha256": "d7a22fcf0821121e61ca660759bb7877f580c2a0165f9299b68ed50945592473"
+    },
+    "kn-ar-03-struny": {
+      "revision": 2,
+      "thumbnail_revision": 2,
+      "width": 1392,
+      "height": 1082,
+      "source_master_sha256": "88ed464459401b5c413416e21fef30d8dadc6a2c6a834f0335cd6fb5c0c39fad",
+      "source_pixel_sha256": "10ca753201e6f4916803756c66c4d7c027aa21e59cf4d43fefeead8946dc6346"
+    },
+    "kn-ar-04-prulet": {
+      "revision": 2,
+      "thumbnail_revision": 2,
+      "width": 1392,
+      "height": 1082,
+      "source_master_sha256": "26d89ea2e26244699b1b1d0ec37ab34f36ffa3508ff3b5b8c3b584b6dd6f156c",
+      "source_pixel_sha256": "d088ab6908091f9bc14ce7d6f2cfd76b5ba6da597da9fb3209cef3f68bffb08e"
+    },
+    "kn-ar-06-fobos": {
+      "revision": 2,
+      "thumbnail_revision": 2,
+      "width": 1482,
+      "height": 1116,
+      "source_master_sha256": "4eb915225e8add863ef9126a796ac1082824ef3d9723b4048079fa76fe934752",
+      "source_pixel_sha256": "364620b3d63e75948cea54ebd8a5414aa92a851a15628c3455a600fd82e7836e"
+    },
+    "kn-ar-07-hayabusa": {
+      "revision": 2,
+      "thumbnail_revision": 2,
+      "width": 1482,
+      "height": 1116,
+      "source_master_sha256": "e6f522b181ee8d3eefadbba9b2e79a7cca72e03ae91c4b9bb2c958d39266ca97",
+      "source_pixel_sha256": "afa872676a8df45243464a710d47e7da4ba0f0eda7a674a221552910c8141e90"
+    },
+    "kn-ar-08-moon": {
+      "revision": 2,
+      "thumbnail_revision": 2,
+      "width": 1482,
+      "height": 1116,
+      "source_master_sha256": "5e67804db42cd515095a45a8c909d027c061026ff4bbcf655a355dcdcc059239",
+      "source_pixel_sha256": "a9f0535c7ccd3ffa632f1839cbee6d77d9789c5ddd63e43db284e0527757504f"
+    },
+    "kn-ar-09-ary-v2": {
+      "revision": 2,
+      "thumbnail_revision": 2,
+      "width": 1392,
+      "height": 1082,
+      "source_master_sha256": "dcdf91f1be377869fc05759e4a7aa8d598ba9d488a4935e0649c5543fdfe2434",
+      "source_pixel_sha256": "426623fe0b4e612fb1f9ed1d13159c6df5043ac3d555c9358578cf8618f18e74"
+    },
+    "kn-ar-10-lut": {
+      "revision": 2,
+      "thumbnail_revision": 2,
+      "width": 1392,
+      "height": 1082,
+      "source_master_sha256": "29b1c82459c7ce91f345593d9908109d4944c8ee518cc2698efb01b200809b79",
+      "source_pixel_sha256": "4deab77d8341a2b9962ce9545285c288773b3325f3378ad0fc5493220f8b7da9"
+    },
+    "kn-ar-11-xray": {
+      "revision": 2,
+      "thumbnail_revision": 2,
+      "width": 1392,
+      "height": 1082,
+      "source_master_sha256": "9810688084dbbe2e8573a03e05ee43c4d9ccc36cfa8aa9679b0bd57a7cc3591b",
+      "source_pixel_sha256": "89fe16b8e737c638af0740632952a3d60825c0ffb381d68c6c862a9eac82eecc"
+    },
+    "kn-ar-12-cfs": {
+      "revision": 2,
+      "thumbnail_revision": 2,
+      "width": 1482,
+      "height": 1116,
+      "source_master_sha256": "42425aa1f156cd26d6cc96ef10a0488b05b45d92a7c34788b75fca54433e55e7",
+      "source_pixel_sha256": "bffd2fba6be3c1abffd184ca26c3d3d751364a3f0c964c77d28f8770bdfb9a8e"
+    },
+    "kn-ar-17-bh-photon": {
+      "revision": 2,
+      "thumbnail_revision": 2,
+      "width": 1392,
+      "height": 1082,
+      "source_master_sha256": "3c094990164f56e35e7255ff0651d673975bb6b16193b336fb8bc62edc4b879c",
+      "source_pixel_sha256": "0c4451b030d6bf6141eaf1b561e53721a27ea956fe3686a7682d6df317f031c7"
+    },
+    "kn-ar-18-dozvuk": {
+      "revision": 2,
+      "thumbnail_revision": 2,
+      "width": 1482,
+      "height": 1116,
+      "source_master_sha256": "0aec6c55971d2aab3eb2b25caa997ff821c1d352ab9f812e9d1da2db8808fbb8",
+      "source_pixel_sha256": "c2e8ecc5d1e74e0c28c9448aaceb3229062f91fccd1d36670f96580891d64575"
+    },
+    "kn-ar-19-izolovana-bh-v2": {
+      "revision": 2,
+      "thumbnail_revision": 2,
+      "width": 1392,
+      "height": 1082,
+      "source_master_sha256": "3f0e8eee8a9d29730ecf7661fb6669eccc1b74c557a0752d079facb724b42f83",
+      "source_pixel_sha256": "3de2ffcddbc0a95e03a71bf481863e8f0979ee4db2832c4f3fd9607645489766"
+    },
+    "kn-ar-20-prvotni-bh": {
+      "revision": 2,
+      "thumbnail_revision": 2,
+      "width": 1392,
+      "height": 1082,
+      "source_master_sha256": "9770cf402705b24bdc19eb35d1897f869b2c65a3632f2ee626d9a81529a46bbc",
+      "source_pixel_sha256": "a7f4fa9481ef514655380ef00a3fc5d5873151d036a5e6709ffacecf91cbb748"
+    },
+    "kn-ar-23-gal-cluster": {
+      "revision": 2,
+      "thumbnail_revision": 2,
+      "width": 1482,
+      "height": 1116,
+      "source_master_sha256": "6b572ba09fb183820b2a10f7ba4542e49ab70610733c831691adf7648f7e1440",
+      "source_pixel_sha256": "b646e8d9d3d9e9cf3d95ecedc00fb011a56870ebcc1f36555cbbae7a465dd325"
+    },
+    "kn-ar-24-cocka": {
+      "revision": 2,
+      "thumbnail_revision": 2,
+      "width": 1392,
+      "height": 1082,
+      "source_master_sha256": "13e8ac281914730522291e4cc8365e1b04bd4310d74a664c6387c1d9dbcd7911",
+      "source_pixel_sha256": "af66d4e8938b545222175210b604bc08d5f61c329a0ee1d41a6c26e3db482a4a"
+    },
+    "kn-ar-25-vlas": {
+      "revision": 2,
+      "thumbnail_revision": 2,
+      "width": 1482,
+      "height": 1116,
+      "source_master_sha256": "0154775e1ecb6fecba8803a24aa919bdbf0318349bcab6b176ee60d4eff3cf56",
+      "source_pixel_sha256": "d78dfc90ab1a76d02e1f55b6f68c7b670bd63c084b90d953167a578a3e72aa1f"
+    },
+    "kn-ar-26-tianqin": {
+      "revision": 2,
+      "thumbnail_revision": 2,
+      "width": 1482,
+      "height": 1116,
+      "source_master_sha256": "4736050e7d9b05108c92bf51ee140d289d291a9ee1ba47efc5500e05884e9611",
+      "source_pixel_sha256": "3e6d51a04c50f8321c1ddf1b71cb1c6be360d0ebde5b8a162a5d40f37e0d9daf"
+    },
+    "kn-ar-27-ctverec": {
+      "revision": 2,
+      "thumbnail_revision": 2,
+      "width": 1392,
+      "height": 1082,
+      "source_master_sha256": "52e638a2133b395c09df304a012f5f79c2f73887f1181f0ff1c4f2ccc762deb6",
+      "source_pixel_sha256": "fb448876cdca5fb0862843a228ad75dc0c3a23100e7287bde28b028845a57be5"
+    },
+    "kn-ar-30-peny": {
+      "revision": 2,
+      "thumbnail_revision": 2,
+      "width": 1482,
+      "height": 1116,
+      "source_master_sha256": "b0e9638df92950fcf9d85bf8d0a1155e11de60af87ade288c3517075c5a727a2",
+      "source_pixel_sha256": "a56d731fc5adc9fca291e906f86a414f3917e245b32bfeed100e05fe0ee32db2"
+    },
+    "kn-ar-31-ladder-hologram": {
+      "revision": 2,
+      "thumbnail_revision": 2,
+      "width": 1482,
+      "height": 1116,
+      "source_master_sha256": "42714af7a607bdf94a8bd530792f5626fa5f86c2b0c4d2adefef765851fa2ea3",
+      "source_pixel_sha256": "fc8fa9ac5a39da4b3684789004bcab8904c07d46e0d3c9da0ad7db660c5b3de2"
+    },
+    "kn-ar-32-trubice": {
+      "revision": 2,
+      "thumbnail_revision": 2,
+      "width": 1482,
+      "height": 1116,
+      "source_master_sha256": "2f8ebb4a2baae0342edfad83c1785161fea23d65bf0cc93e38c1723b6969ad38",
+      "source_pixel_sha256": "7b2fbb00b1aedad204d883e4b7f8f62bb46f527f60428b313b81e761e7eed778"
+    },
+    "kn-ar-35-experiment-provedeni": {
+      "revision": 2,
+      "thumbnail_revision": 2,
+      "width": 1482,
+      "height": 1116,
+      "source_master_sha256": "0980f4a7bc79de0f0f2bbc646d96faed092a805c761cfa094f3a37ae9650c51f",
+      "source_pixel_sha256": "d5a0d257d030ebe4dc427f10f2e86b80c9617aea244935431f643dbef6e4da74"
+    },
+    "kn-ar-36-cmb": {
+      "revision": 2,
+      "thumbnail_revision": 2,
+      "width": 1482,
+      "height": 1116,
+      "source_master_sha256": "df9233e68fae56ec2b0dde6d90a6287e32c51c26ccf14ce675a0d80eb1ddabc3",
+      "source_pixel_sha256": "43e937f44026dbfb9b7fa91763cdf9efde752c89fcb7a0516665e7f6908bcb28"
+    },
+    "kn-ar-40-asym": {
+      "revision": 2,
+      "thumbnail_revision": 2,
+      "width": 1392,
+      "height": 1082,
+      "source_master_sha256": "ac939c714ce190c81bb67469bd5d08561e9dc15f3b6732a1e99d5714ec984aa5",
+      "source_pixel_sha256": "1f5923b2ed79a4826312e8fc1e3112c4561ba894ab89b9f555057490a5c8878c"
+    },
+    "kn-ar-44-cosmocube": {
+      "revision": 2,
+      "thumbnail_revision": 2,
+      "width": 1392,
+      "height": 1082,
+      "source_master_sha256": "48530f23831be9de95a3ce058812505ec06def6d8cf5de00e07d5b25eff6c0eb",
+      "source_pixel_sha256": "039891bf3a3cdeb8c845f918589271ddd4086a3fd3975d66e41e98ec92de244a"
+    },
+    "kn-ar-46-glow-rad": {
+      "revision": 2,
+      "thumbnail_revision": 2,
+      "width": 1482,
+      "height": 1116,
+      "source_master_sha256": "4467de0c381f2dba823a83c532e947859d33efa017a1d90d0a6c9c223359761a",
+      "source_pixel_sha256": "8b6d8b4103a2008deee523ee9073f40322d32123321b297beceda6838f22dc4d"
+    },
+    "kn-ar-47-axion": {
+      "revision": 2,
+      "thumbnail_revision": 2,
+      "width": 1392,
+      "height": 1082,
+      "source_master_sha256": "5830d484347a12639a14f7a79edd368b43b8a075ace586e9344242624cfb0e5a",
+      "source_pixel_sha256": "8a92c6a9b72ead4ad54a029b106ba26349c0746667b51890bef94ee2c0776f25"
+    },
+    "kn-ar-49-lmc": {
+      "revision": 2,
+      "thumbnail_revision": 2,
+      "width": 1392,
+      "height": 1082,
+      "source_master_sha256": "638693794ac0818ebe095d3b07c3e0f54ef5a6c148f24f57e97ee86bcd0b128e",
+      "source_pixel_sha256": "f5cafffbe3958fc6a698161208d6ee4ed1a23fa30fa5c0e39b470ad18d85389a"
+    },
+    "kn-ar-50-skalar": {
+      "revision": 2,
+      "thumbnail_revision": 2,
+      "width": 1392,
+      "height": 1082,
+      "source_master_sha256": "e196c235b9abf0922deb8d82c5270b158c3863f2e2b7bceb397fbefaefcec157",
+      "source_pixel_sha256": "a86bcb05244caa059f1b12cfd128bbcf5d4f7281133fb4368717bee888785f2c"
+    },
+    "kn-ar-61-bozi-prsty": {
+      "revision": 2,
+      "thumbnail_revision": 2,
+      "width": 1392,
+      "height": 1082,
+      "source_master_sha256": "e755b3411f3b6b7e49e578373e9098c2b0c1aa04ff4a253c23f210273c756f7b",
+      "source_pixel_sha256": "5d444f574b7d6ae22f109697782148f1158b0c65594fa56edf95626f708f30eb"
+    },
+    "kn-ar-63-deep-field-overlap": {
+      "revision": 2,
+      "thumbnail_revision": 2,
+      "width": 1392,
+      "height": 1082,
+      "source_master_sha256": "510cd171ccb2f5753648e104e425a0f453d0a36eed666e5a0edcadec19da83cf",
+      "source_pixel_sha256": "4313d3dc0f1e6e4dafd93a14d08f1878957254cb6b068e96abe6d845c21de95d"
+    },
+    "kn-ar-64-calendar": {
+      "revision": 2,
+      "thumbnail_revision": 2,
+      "width": 1482,
+      "height": 1116,
+      "source_master_sha256": "1e9fd553bcdaccb652bd0d33e4db445c2ae86bf58d57411f75d4caae1d64ea86",
+      "source_pixel_sha256": "861b4e7d3a015fc1b90b668ffdcaad4dee44275b770c0d9fb2e27d439c99d6ff"
+    },
+    "kn-ar-65-lab-clock": {
+      "revision": 2,
+      "thumbnail_revision": 2,
+      "width": 1482,
+      "height": 1116,
+      "source_master_sha256": "f44b2e15b9aed54f2cf4b37d2e4a3b16cb8f1b621d57d63951c142d0986a8e34",
+      "source_pixel_sha256": "5fdd6126cf5228b0c94a9576f5e08ccb15e7d5c0f7af3c2d20e4222d33f81b90"
+    },
+    "kn-ar-66-side-star": {
+      "revision": 2,
+      "thumbnail_revision": 2,
+      "width": 1392,
+      "height": 1082,
+      "source_master_sha256": "898ec3437afa2e64d810679fed78579035ede39d323cb40306662b5fe7a8ff00",
+      "source_pixel_sha256": "64e9da9ff6c6c26ddcea7543b3220bddf6c4577d31113f3d76fc7482d9c90c80"
+    },
+    "kn-ar-67-radio-weight": {
+      "revision": 2,
+      "thumbnail_revision": 2,
+      "width": 1392,
+      "height": 1116,
+      "source_master_sha256": "d283eb1954d77441515b13f9d44d3c0799acecfda94fc0831c4bba89a3b07b27",
+      "source_pixel_sha256": "95b7c38eee03e9c69d464d8419ecba3f6d449b3c7337646d459c62904985daa6"
     }
   },
   "catalog": [
