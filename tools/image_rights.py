@@ -37,6 +37,8 @@ EDITORIAL_CREDITS = {'kosmologické novinky', 'kosmologické novinky / imagegen'
 
 def editorial_usage_url(entry, base='https://kosmonovinky.cz'):
     credit = clean_text(entry.get('credit')).casefold()
+    # A source citation may follow the credit without changing the image attribution.
+    credit = credit.split(' · ', 1)[0]
     return base.rstrip('/') + IMAGE_USAGE_PATH if credit in EDITORIAL_CREDITS else ''
 
 
