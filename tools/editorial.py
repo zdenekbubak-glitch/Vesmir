@@ -11,18 +11,32 @@ from assign_article_images import candidates_for, thumbnail, figure, image_url, 
 START = '<!-- EDITORIAL:START -->'
 END = '<!-- EDITORIAL:END -->'
 
-def inline(text):
+NOTE_NUMBER = re.compile(r'\[?([1-9]\d*)\.\s')
+
+
+def inline(text, note_numbers=()):
     # Escape first: HTML in Markdown is displayed as text, never executed.
     text = escape(text, quote=True)
     def link(m):
+        if m[3]:
+            number = m[3]
+            if number in note_numbers:
+                return f'<a href="#poznamka-{number}" aria-label="Poznámka {number}">[{number}]</a>'
+            return m[0]
         url = m[2]
         if not url.startswith(('https://', 'http://', '/')) or url.startswith('//'):
             return m[1]
         return '<a href="' + url + '">' + m[1] + '</a>'
-    text = re.sub(r'\[([^\]]+)\]\(([^\s)]+)\)', link, text)
+    text = re.sub(r'\[([^\]]+)\]\(([^\s)]+)\)|\[([1-9]\d*)\]', link, text)
     return re.sub(r'\*\*([^*]+)\*\*', r'<strong>\1</strong>', text)
 
-def markdown(body):
+def source_item(text):
+    match = NOTE_NUMBER.match(text)
+    attributes = f' id="poznamka-{match[1]}" tabindex="-1"' if match else ''
+    return '<li' + attributes + '>' + inline(text) + '</li>'
+
+
+def markdown(body, note_numbers=(), *, note_targets=False):
     blocks = []
     sources_level = 0
     for block in re.split(r'\n\s*\n', body.strip()):
@@ -39,11 +53,15 @@ def markdown(body):
                 sources_level = level
             blocks.append(f'<h{level}>{inline(heading[2])}</h{level}>')
         elif all(line.startswith('- ') for line in lines):
-            blocks.append('<ul>' + ''.join('<li>' + inline(line[2:]) + '</li>' for line in lines) + '</ul>')
+            if note_targets:
+                items = (source_item(line[2:]) for line in lines)
+            else:
+                items = ('<li>' + inline(line[2:], note_numbers) + '</li>' for line in lines)
+            blocks.append('<ul>' + ''.join(items) + '</ul>')
         elif all(line.startswith('> ') for line in lines):
-            blocks.append('<blockquote>' + inline(' '.join(line[2:] for line in lines)) + '</blockquote>')
+            blocks.append('<blockquote>' + inline(' '.join(line[2:] for line in lines), note_numbers) + '</blockquote>')
         else:
-            blocks.append('<p>' + inline(' '.join(lines)) + '</p>')
+            blocks.append('<p>' + inline(' '.join(lines), note_numbers) + '</p>')
     if sources_level:
         blocks.append('</section>')
     return '\n'.join(blocks)
@@ -75,7 +93,7 @@ def related_section(links, heading, css):
     return ('<section class="related ' + css + '"><h2>' + heading + '</h2><ul>' + items + '</ul></section>')
 
 
-def article_parts(body):
+def article_parts(body, *, numbered_notes=False):
     """Preserve prose; render sources, news and Kosmopedie in one shared order."""
     links = {'clanky': [], 'kosmopedie': []}
     seen = {'clanky': set(), 'kosmopedie': set()}
@@ -107,9 +125,15 @@ def article_parts(body):
             continue
         else:
             prose.append('## ' + heading + '\n' + content)
+    note_numbers = []
+    if numbered_notes:
+        note_numbers = [match[1] for part in sources for line in part.splitlines()
+                        if line.startswith('- ') and (match := NOTE_NUMBER.match(line[2:]))]
+        if len(note_numbers) != len(set(note_numbers)):
+            raise ValueError('Čísla poznámek ve zdrojích se opakují')
     return {
-        'body': markdown('\n\n'.join(prose)),
-        'sources': '\n'.join(markdown(part) for part in sources),
+        'body': markdown('\n\n'.join(prose), note_numbers),
+        'sources': '\n'.join(markdown(part, note_targets=numbered_notes) for part in sources),
         'related_news': related_section(links['clanky'], 'Související novinky', 'editorial-news'),
         'related_explainery': related_section(links['kosmopedie'], 'Související z Kosmopedie', 'kosmopedie-context'),
     }
@@ -149,7 +173,7 @@ def load_posts(site, library):
         if not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', slug):
             raise ValueError(f'{path}: název souboru smí obsahovat malá písmena bez diakritiky, číslice a spojovníky')
         if not match[2].strip(): raise ValueError(f'{path}: chybí text')
-        meta.update(article_parts(match[2]))
+        meta.update(article_parts(match[2], numbered_notes=meta.get('numbered_notes', 'false').lower() == 'true'))
         meta.update(slug=slug, author='Zdeněk Bubák',
                     href='/pohledem-editora/' + slug + '.html', published=meta['date'])
         catalog = library[1]

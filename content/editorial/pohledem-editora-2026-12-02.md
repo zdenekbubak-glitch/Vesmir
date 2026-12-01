@@ -2,6 +2,7 @@
 title: "Kdy se světlo mění na hmotu? A co z toho dokážeme změřit?"
 date: 2026-12-02
 published: true
+numbered_notes: true
 perex: Ze dvou fotonů může za vhodných podmínek vzniknout elektron a pozitron. Při setkání elektronu a pozitronu může naopak vzniknout záření. Oba děje známe z měření. Může ale světlo prozradit také existenci částic, které jsme dosud neobjevili?
 theme: castice-a-zakladni-sily
 image: schema-castice-a-pole
