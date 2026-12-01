@@ -315,6 +315,10 @@
     "schema-cerne-diry-horizon": {
       "revision": 5,
       "thumbnail_revision": 2
+    },
+    "schema-lhc-collider": {
+      "revision": 2,
+      "thumbnail_revision": 2
     }
   },
   "catalog": [
