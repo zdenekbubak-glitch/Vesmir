@@ -232,14 +232,7 @@ def paging(previous, following):
 
 
 def section_image_figure(entry):
-    """The original-size asset stays accessible when a teaching chart is small on mobile."""
-    href = esc(image_url(entry))
-    attrs = f'href="{href}" target="_blank" rel="noopener"'
-    link = f'<a class="section-image-link" {attrs} aria-label="Zvětšit obrázek: {esc(entry["title"])}">'
-    figure = image_figure(entry, zoom=False).replace('<img ', link + '<img loading="lazy" decoding="async" ', 1)
-    figure = figure.replace('<figcaption', '</a><figcaption', 1)
-    return re.sub(r'(<figcaption\b[^>]*>)',
-                  lambda m: m.group(1) + f'<a {attrs}>Zvětšit obrázek</a><br>', figure, count=1)
+    return image_figure(entry, lazy=True)
 
 
 # Approximate historical sequence of the contributions covered by each profile.
