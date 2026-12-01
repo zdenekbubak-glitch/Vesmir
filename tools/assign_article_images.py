@@ -193,20 +193,34 @@ def prepare(site, download=True, reassign=False):
     return effective,by_id
 
 
+def credit_html(entry, modifications):
+    from html import escape as esc
+    parts = [
+        esc(entry['credit']),
+        '<a href="' + esc(entry['source'], quote=True) + '">Zdroj</a>',
+    ]
+    parts.extend(
+        '<a href="' + esc(link['url'], quote=True) + '" rel="noopener">' + esc(link['text']) + '</a>'
+        for link in entry.get('credit_links', [])
+        if link.get('text') and link.get('url', '').startswith(('https://', 'http://'))
+    )
+    if rules := usage_link(entry):
+        parts.append(rules)
+    parts.append('<a href="' + esc(entry['license_url'], quote=True) + '">' + esc(entry['license']) + '</a>')
+    parts.append(esc(modifications))
+    return ' · '.join(filter(None, parts))
+
+
 def thumbnail(entry, href):
     from html import escape as esc
     if not entry or not entry.get('thumbnail'): return ''
     preview = entry['thumbnail']
     if entry.get('thumbnail_revision'):
         preview += '?v=' + str(entry['thumbnail_revision'])
-    links=' '.join('<a href="'+esc(a['url'],quote=True)+'">'+esc(a['text'])+'</a>' for a in entry.get('credit_links',[]) if a.get('url','').startswith(('https://','http://')))
-    if rules := usage_link(entry):
-        links = ' '.join(filter(None, (links, rules)))
     return ('<figure class="article-preview"><a href="'+esc(href,quote=True)+'" aria-label="Otevřít článek: '+esc(entry['title'],quote=True)+'">'
             '<img src="/'+esc(preview,quote=True)+'" alt="'+esc(entry['alt'],quote=True)+'" width="288" height="288" loading="lazy" decoding="async"></a>'
-            '<figcaption>Tematický obrázek · '+esc(entry['kind'])+' · '+esc(entry['credit'])+' '+links+' · '
-            '<a href="'+esc(entry['source'],quote=True)+'">Zdroj</a> · '
-            '<a href="'+esc(entry['license_url'],quote=True)+'">'+esc(entry['license'])+'</a> · '+esc(entry.get('thumbnail_modifications','zmenšení'))+'</figcaption></figure>')
+            '<figcaption>Tematický obrázek · '+esc(entry['kind'])+' · '+
+            credit_html(entry, entry.get('thumbnail_modifications','zmenšení'))+'</figcaption></figure>')
 
 
 def export_previews(site, assignments, catalog):
@@ -236,17 +250,12 @@ def image_url(entry,base=''):
 def figure(entry, zoom=True, *, lazy=False):
     from html import escape as esc
     if not entry:return ''
-    links=' '.join('<a href="'+esc(a['url'],quote=True)+'" rel="noopener">'+esc(a['text'])+'</a>'
-                   for a in entry.get('credit_links',[]) if a.get('url','').startswith(('https://','http://')))
-    if rules := usage_link(entry):
-        links = ' '.join(filter(None, (links, rules)))
     loading = ' loading="lazy" decoding="async"' if lazy else ''
+    modifications = 'Úpravy: '+entry.get('modifications','zmenšení, rámeček a kredit')
     result = ('<figure class="article-image"><img'+loading+' src="'+esc(image_url(entry),quote=True)+'" '
             'alt="'+esc(entry['alt'],quote=True)+'" width="'+str(entry.get('width',1200))+'" height="'+str(entry.get('height',630))+'" style="width:100%;height:auto;border-radius:10px">'
-            '<figcaption style="font-size:.85rem;color:var(--muted)">'+esc(entry['caption'])+'<br>© / kredit: '+esc(entry['credit'])+
-            ' · <a href="'+esc(entry['source'],quote=True)+'">Zdroj</a> · '+links+
-            ' · <a href="'+esc(entry['license_url'],quote=True)+'">'+esc(entry['license'])+'</a>'
-            ' · Úpravy: '+esc(entry.get('modifications','zmenšení, rámeček a kredit'))+'.</figcaption></figure>\n')
+            '<figcaption style="font-size:.85rem;color:var(--muted)">'+esc(entry['caption'])+'<br>© / kredit: '+
+            credit_html(entry, modifications)+'.</figcaption></figure>\n')
 
     if zoom:
         link = ('<a href="' + esc(image_url(entry), quote=True) + '" target="_blank" rel="noopener" '

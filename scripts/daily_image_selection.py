@@ -17,7 +17,7 @@ STUDY_IMAGES = {
         'download': 'https://cdn.esawebb.org/archives/images/large/weic2624a.jpg',
         'local_file': 'assets/article-images/sources/weic2624a.jpg',
         'sha256': 'c911c7a93e0ab999264ed8c931dd91139f4fc4d874470043e467bf5f2c1516d9',
-        'credit': 'NASA, ESA, CSA, T. Temim, R. Arendt, D. Milisavljevic; zpracování J. DePasquale (STScI)',
+        'credit': 'NASA, ESA, CSA, T. Temim (Columbia University), R. Arendt (UMBC), D. Milisavljevic (Purdue University). Image Processing: J. DePasquale (STScI).',
         'license': 'CC BY 4.0', 'license_url': 'https://creativecommons.org/licenses/by/4.0/',
         'caption': 'Pozůstatek supernovy Cassiopeia A na infračerveném snímku přístroje MIRI. Barvy kódují infračervená pásma.',
     },
