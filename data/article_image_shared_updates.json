@@ -2480,6 +2480,115 @@
       "thumbnail_revision": 1,
       "thumbnail": "assets/article-images/thumbs/kn-imagegen-neutrina-korona-2026-12-02.webp",
       "source_master": "assets/article-images/sources/kn-imagegen-neutrina-korona-2026-12-02.jpg"
+    },
+    {
+      "id": "noirlab2624a-pa30",
+      "source": "https://noirlab.edu/public/images/noirlab2624a/",
+      "title": "Pozůstatek supernovy Pa 30 na snímku Gemini North",
+      "kind": "snímek přímo ze studie",
+      "alt": "Vlákna zářícího plynu se paprskovitě rozbíhají od středu mlhoviny Pa 30.",
+      "caption": "Snímek z dalekohledu Gemini North ukazuje vlákna vyvrženého plynu v mlhovině Pa 30, pravděpodobném pozůstatku supernovy pozorované v roce 1181.",
+      "credit": "International Gemini Observatory/NOIRLab/NSF/AURA. Acknowledgment: PI: T. Cunningham (Center for Astrophysics — Harvard & Smithsonian). Image Processing: J. Miller & M. Rodriguez (International Gemini Observatory/NSF NOIRLab), T.A. Rector (University of Alaska Anchorage/NSF NOIRLab), D. de Martin & M. Zamani (NSF NOIRLab)",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "zmenšení bez výřezu",
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/ae9cb2"
+      ],
+      "source_id": "noirlab2624a-pa30",
+      "source_family": "noirlab2624a-pa30",
+      "manual_only": true,
+      "topic": "ostatni",
+      "thumbnail_fit": "contain",
+      "thumbnail_modifications": "zmenšení bez výřezu",
+      "width": 1697,
+      "height": 1800,
+      "revision": 1,
+      "thumbnail_revision": 1,
+      "source_master": "assets/article-images/sources/noirlab2624a-pa30.jpg",
+      "thumbnail": "assets/article-images/thumbs/noirlab2624a-pa30.webp"
+    },
+    {
+      "id": "kn-imagegen-axiony-zesileni-2026-12-02",
+      "title": "Zesílení záření v axionovém oblaku",
+      "kind": "výtvarná ilustrace s AI",
+      "alt": "Vlnovka symbolizující záření se při průchodu oblastí zvýšené hustoty axionů zjasňuje.",
+      "caption": "Ilustrace hypotézy. Za vhodných podmínek mohou fotony v hustém oblaku axionů v okolí černé díry stimulovat jejich rozpad a zesílit procházející záření.",
+      "credit": "Kosmologické novinky / ImageGen",
+      "license": "Podmínky OpenAI",
+      "license_url": "https://openai.com/policies/terms-of-use/",
+      "modifications": "vlastní ilustrace s českými popisky",
+      "reference_urls": [
+        "https://arxiv.org/abs/2612.00202"
+      ],
+      "generated": true,
+      "source": "https://kosmonovinky.cz/assets/article-images/sources/kn-imagegen-axiony-zesileni-2026-12-02.jpg",
+      "source_id": "kn-imagegen-axiony-zesileni-2026-12-02",
+      "source_family": "kn-imagegen-axiony-zesileni-2026-12-02",
+      "manual_only": true,
+      "topic": "ostatni",
+      "thumbnail_fit": "contain",
+      "thumbnail_modifications": "zmenšení bez výřezu",
+      "width": 1536,
+      "height": 1024,
+      "revision": 1,
+      "thumbnail_revision": 1,
+      "source_master": "assets/article-images/sources/kn-imagegen-axiony-zesileni-2026-12-02.jpg",
+      "thumbnail": "assets/article-images/thumbs/kn-imagegen-axiony-zesileni-2026-12-02.webp"
+    },
+    {
+      "id": "nasa-apollo17-sep-as17-134-20435",
+      "source": "https://www.nasa.gov/history/50-years-ago-apollo-17-lands-at-taurus-littrow/",
+      "title": "Apollo 17 při rozvinování antény experimentu SEP",
+      "kind": "archivní snímek",
+      "alt": "Měsíční krajina s lunárním modulem Challenger, astronautem a vozidlem mise Apollo 17.",
+      "caption": "Archivní snímek NASA z rozvinování vysílací antény experimentu SEP na Měsíci. V pozadí je lunární modul Challenger, astronaut Harrison Schmitt a měsíční vozidlo.",
+      "credit": "NASA (AS17-134-20435)",
+      "license": "Pravidla použití snímků NASA",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "modifications": "zobrazení bez výřezu",
+      "reference_urls": [
+        "https://arxiv.org/abs/2611.40687"
+      ],
+      "source_id": "nasa-apollo17-sep-as17-134-20435",
+      "source_family": "nasa-apollo17-sep-as17-134-20435",
+      "manual_only": true,
+      "topic": "ostatni",
+      "thumbnail_fit": "contain",
+      "thumbnail_modifications": "zmenšení bez výřezu",
+      "width": 985,
+      "height": 999,
+      "revision": 1,
+      "thumbnail_revision": 1,
+      "source_master": "assets/article-images/sources/nasa-apollo17-sep-as17-134-20435.jpg",
+      "thumbnail": "assets/article-images/thumbs/nasa-apollo17-sep-as17-134-20435.webp"
+    },
+    {
+      "id": "esa-hubble-stein2051-potw1724b",
+      "source": "https://esahubble.org/images/potw1724b/",
+      "title": "Dvojhvězda Stein 2051 na snímku Hubbleova dalekohledu",
+      "kind": "snímek s vyznačením objektů",
+      "alt": "Hubbleův snímek s bílým trpaslíkem Stein 2051 B uprostřed a červeným trpaslíkem Stein 2051 A vpravo dole.",
+      "caption": "Hubbleův snímek dvojhvězdy Stein 2051 z roku 2013. Uprostřed je modřejší bílý trpaslík B, vpravo dole červenější složka A. Modrá čára vyznačuje zdánlivý pohyb trpaslíka B vůči vzdáleným hvězdám na obloze při dřívějším měření mikročočkování.",
+      "credit": "NASA, ESA, and K. Sahu (STScI)",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "zobrazení bez výřezu",
+      "reference_urls": [
+        "https://arxiv.org/abs/2611.41878"
+      ],
+      "source_id": "esa-hubble-stein2051-potw1724b",
+      "source_family": "esa-hubble-stein2051-potw1724b",
+      "manual_only": true,
+      "topic": "ostatni",
+      "thumbnail_fit": "contain",
+      "thumbnail_modifications": "zmenšení bez výřezu",
+      "width": 1800,
+      "height": 1200,
+      "revision": 1,
+      "thumbnail_revision": 1,
+      "source_master": "assets/article-images/sources/esa-hubble-stein2051-potw1724b.jpg",
+      "thumbnail": "assets/article-images/thumbs/esa-hubble-stein2051-potw1724b.webp"
     }
   ],
   "news": {
@@ -2638,6 +2747,10 @@
     "2609.36949": "eso1426b",
     "2609.35974": "kn-imagegen-ctyrnasobny-kvazar",
     "2610.26761v1": "schema-standardni-model",
-    "2612.00166": "kn-imagegen-neutrina-korona-2026-12-02"
+    "2612.00166": "kn-imagegen-neutrina-korona-2026-12-02",
+    "https://www.sciencedaily.com/releases/2026/11/261130004243.htm": "noirlab2624a-pa30",
+    "2612.00202": "kn-imagegen-axiony-zesileni-2026-12-02",
+    "2611.40687v1": "nasa-apollo17-sep-as17-134-20435",
+    "2611.41878v1": "esa-hubble-stein2051-potw1724b"
   }
 }
