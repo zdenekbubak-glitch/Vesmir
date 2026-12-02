@@ -2451,6 +2451,35 @@
       "source_master": "assets/article-images/sources/kn-ar-67-radio-weight.jpg",
       "source_pixel_sha256": "4fb8cadd258db893d9a6c11a38ddc489b47b8134b6c8f008d376eaa72b1dc189",
       "source_master_sha256": "953ad6c22b22b884f71a766bf21eede5fd043d5dedacddf00e32433843381bf8"
+    },
+    {
+      "id": "kn-imagegen-neutrina-korona-2026-12-02",
+      "source_id": "kn-imagegen-neutrina-korona-2026-12-02",
+      "source_family": "kn-imagegen-neutrina-korona-2026-12-02",
+      "manual_only": true,
+      "generated": true,
+      "topic": "ostatni",
+      "kind": "výtvarná ilustrace s AI",
+      "title": "Neutrina z koróny černé díry",
+      "caption": "Názorná ilustrace modelu, v němž neutrina vznikají v horké koróně nad akrečním diskem černé díry. Neutrina z koróny unikají, doprovodné gama záření je v ní pohlceno.",
+      "alt": "Azurová dráha neutrin překračuje okraj fialové koróny nad akrečním diskem. Oranžová dráha gama záření končí uvnitř koróny.",
+      "credit": "Kosmologické novinky / ImageGen",
+      "source": "https://kosmonovinky.cz/assets/article-images/sources/kn-imagegen-neutrina-korona-2026-12-02.jpg",
+      "license": "Podmínky OpenAI",
+      "license_url": "https://openai.com/policies/terms-of-use/",
+      "reference_urls": [
+        "https://arxiv.org/html/2612.00166v1"
+      ],
+      "layout": "contain",
+      "thumbnail_fit": "contain",
+      "modifications": "vlastní ilustrace s českými popisky",
+      "thumbnail_modifications": "zmenšení bez výřezu",
+      "width": 1536,
+      "height": 1024,
+      "revision": 1,
+      "thumbnail_revision": 1,
+      "thumbnail": "assets/article-images/thumbs/kn-imagegen-neutrina-korona-2026-12-02.webp",
+      "source_master": "assets/article-images/sources/kn-imagegen-neutrina-korona-2026-12-02.jpg"
     }
   ],
   "news": {
@@ -2608,6 +2637,7 @@
     "2610.11319": "schema-neutrinove-oscilace",
     "2609.36949": "eso1426b",
     "2609.35974": "kn-imagegen-ctyrnasobny-kvazar",
-    "2610.26761v1": "schema-standardni-model"
+    "2610.26761v1": "schema-standardni-model",
+    "2612.00166": "kn-imagegen-neutrina-korona-2026-12-02"
   }
 }
