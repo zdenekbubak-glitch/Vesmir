@@ -403,5 +403,12 @@
     ],
     "note": "V kontextu připravovaných detektorů temné hmoty, například XLZD, DarkSide-20k a ARGO (arXiv:2611.40076). U samotného slova ultimate se řiď kontextem.",
     "status": "approved"
+  },
+  {
+    "term": "Pulsar Timing Array",
+    "preferred": "síť pro časování pulsarů",
+    "variants": [],
+    "note": "Schváleno v GitHub Issues.",
+    "status": "approved"
   }
 ]
