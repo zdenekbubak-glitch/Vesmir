@@ -10,9 +10,9 @@ from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 
 from save_social_posts import main as save_receipts
-from social_tracking import SPOOL, post_key, tracked_url
+from social_tracking import SPOOL, WEEKLY_IMAGE_KIND, post_key, tracked_url, weekly_image_status
 
-KIND = 'weekly-image'
+KIND = WEEKLY_IMAGE_KIND
 BASE = 'https://kosmonovinky.cz/'
 CHANNEL = '6ad13365778b240e2f1e1c2b'  # Existing KN Facebook Page in Buffer.
 POSTS = (
@@ -77,10 +77,11 @@ def buffer_post(token, payload):
         data = json.load(response)
     result = (data.get('data') or {}).get('createPost') or {}
     post = result.get('post') or {}
-    if data.get('errors') or not post.get('id') or not any(
-        (asset.get('mimeType') or '').startswith('image/') for asset in post.get('assets') or []
-    ):
-        raise RuntimeError('Buffer nepotvrdil příspěvek s obrázkem; prověřte Buffer před dalším pokusem')
+    if not post.get('id'):
+        raise RuntimeError('Buffer nevrátil ID příspěvku; prověřte Buffer před dalším pokusem')
+    if data.get('errors'):
+        # A partial response still identifies the post, but cannot confirm the image.
+        post = dict(post, assets=[])
     return post
 
 
@@ -102,7 +103,7 @@ def publish(index, now):
     # Persist before the mutation. A timeout can leave an accepted post in Buffer.
     record(row)
     post = buffer_post(token, payload)
-    record(dict(row, platform_id=str(post['id']), status=str(post.get('status') or 'submitted').lower()))
+    record(dict(row, platform_id=str(post['id']), **weekly_image_status(post)))
 
 
 def main():

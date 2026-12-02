@@ -6,6 +6,17 @@ import json
 import re
 
 SPOOL = Path('.social-receipts.jsonl')
+WEEKLY_IMAGE_KIND = 'weekly-image'
+
+
+def weekly_image_status(post):
+    buffer_status = str(post.get('status') or 'submitted').lower()
+    image_confirmed = any(
+        (asset.get('mimeType') or '').startswith('image/') for asset in post.get('assets') or []
+    )
+    return dict(buffer_status=buffer_status,
+                attachment_status='confirmed' if image_confirmed else 'pending',
+                status=buffer_status if image_confirmed else 'attachment_pending')
 
 def post_key(source, kind, identity):
     import hashlib
@@ -97,7 +108,9 @@ def recheck_pending():
         post_id = str(row.get('platform_id', ''))
         source = row.get('source')
         if source in ('x', 'facebook', 'linkedin') and token and post_id:
-            payload = json.dumps({'query': 'query CheckPost($input: PostInput!) { post(input: $input) { id status } }',
+            fields = 'id status assets { mimeType }' if row.get('kind') == WEEKLY_IMAGE_KIND else 'id status'
+            query = 'query CheckPost($input: PostInput!) { post(input: $input) { ' + fields + ' } }'
+            payload = json.dumps({'query': query,
                                   'variables': {'input': {'id': post_id}}}).encode()
             request = Request('https://api.buffer.com', data=payload,
                               headers={'Authorization': 'Bearer ' + token, 'Content-Type': 'application/json'})
@@ -116,7 +129,10 @@ def recheck_pending():
                 post = (result.get('data') or {}).get('post')
                 if result.get('errors') or not post or str(post.get('id')) != post_id or not post.get('status'):
                     raise ValueError('No verified status')
-                row['status'] = str(post['status']).lower()
+                if row.get('kind') == WEEKLY_IMAGE_KIND:
+                    row.update(weekly_image_status(post))
+                else:
+                    row['status'] = str(post['status']).lower()
             else:
                 if not any(p.get('uri') == post_id for p in result.get('posts', [])):
                     raise ValueError('Not visible in AppView')

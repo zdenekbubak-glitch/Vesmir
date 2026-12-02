@@ -1,4 +1,6 @@
 import json
+from contextlib import chdir
+from io import BytesIO
 import os
 from datetime import date, datetime
 from pathlib import Path
@@ -8,6 +10,7 @@ from unittest.mock import patch
 from zoneinfo import ZoneInfo
 
 import weekly_facebook_image as weekly
+import social_tracking
 
 
 class WeeklyImageTests(unittest.TestCase):
@@ -58,6 +61,41 @@ class WeeklyImageTests(unittest.TestCase):
     def test_buffer_acceptance_retains_pending_status(self):
         with patch.object(weekly, 'record') as record, patch.object(weekly, 'verify_public_asset'), \
              patch.dict(os.environ, {'BUFFER_API_KEY': 'offline'}), \
-             patch.object(weekly, 'buffer_post', return_value={'id': 'test', 'status': 'scheduled'}):
+             patch.object(weekly, 'buffer_post', return_value={'id': 'test', 'status': 'scheduled',
+                                                               'assets': [{'mimeType': 'image/jpeg'}]}):
             weekly.publish(0, datetime.now(ZoneInfo('Europe/Prague')))
         self.assertEqual(['attempt_reserved', 'scheduled'], [call.args[0]['status'] for call in record.call_args_list])
+
+    def test_known_post_id_is_saved_and_rechecked_until_image_and_publication_are_confirmed(self):
+        now = datetime.now(ZoneInfo('Europe/Prague'))
+        created = {'id': 'known-id', 'status': 'scheduled', 'assets': []}
+        response = BytesIO(json.dumps({'data': {'createPost': {'post': created}}}).encode())
+        with patch.object(weekly, 'record') as record, patch.object(weekly, 'verify_public_asset'), \
+             patch.dict(os.environ, {'BUFFER_API_KEY': 'offline'}), \
+             patch.object(weekly, 'urlopen', return_value=response):
+            weekly.publish(0, now)
+        pending = record.call_args.args[0]
+        self.assertEqual(('known-id', 'scheduled', 'attachment_pending', 'pending'), tuple(
+            pending[key] for key in ('platform_id', 'buffer_status', 'status', 'attachment_status')))
+
+        with tempfile.TemporaryDirectory() as tmp:
+            with chdir(tmp), patch.dict(os.environ, {'BUFFER_API_KEY': 'offline'}):
+                ledger = Path('data/social_posts.json')
+                ledger.parent.mkdir()
+                for assets, buffer_status, expected in (
+                    ([], 'sent', 'attachment_pending'),
+                    ([{'mimeType': 'image/jpeg'}], 'scheduled', 'scheduled'),
+                    ([{'mimeType': 'image/jpeg'}], 'sent', 'sent'),
+                ):
+                    ledger.write_text(json.dumps([pending]), encoding='utf-8')
+                    reply = {'data': {'post': dict(created, status=buffer_status, assets=assets)}}
+                    with patch.object(social_tracking, '_rechecked', False), \
+                         patch('urllib.request.urlopen', return_value=BytesIO(json.dumps(reply).encode())) as lookup:
+                        social_tracking.recheck_pending()
+                    self.assertIn('assets { mimeType }', json.loads(lookup.call_args.args[0].data)['query'])
+                    rows = social_tracking.SPOOL.read_text(encoding='utf-8').splitlines()
+                    updated = json.loads(rows[-1])
+                    self.assertEqual(expected, updated['status'])
+                    self.assertEqual(buffer_status, updated['buffer_status'])
+                    self.assertEqual('confirmed' if assets else 'pending', updated['attachment_status'])
+                    self.assertEqual('known-id', updated['platform_id'])
