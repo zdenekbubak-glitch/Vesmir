@@ -1,0 +1,39 @@
+name: Týdenní obrázek na Facebooku
+
+on:
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: Odeslat do Bufferu v platném okně pilotu
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly-facebook-image
+  cancel-in-progress: false
+
+jobs:
+  weekly-image:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Zobrazit náhledy pilotu
+        if: ${{ !inputs.publish }}
+        run: python scripts/weekly_facebook_image.py
+      - name: Odeslat obrázek na Facebook přes Buffer
+        if: ${{ inputs.publish }}
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          FB_WEEKLY_IMAGE_ENABLED: ${{ vars.FB_WEEKLY_IMAGE_ENABLED }}
+          FB_WEEKLY_IMAGE_START: ${{ vars.FB_WEEKLY_IMAGE_START }}
+        run: python scripts/weekly_facebook_image.py --publish
