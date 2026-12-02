@@ -1535,8 +1535,22 @@
     "key": "bluesky_daily_abb32119a9aa0dcaa227",
     "title": "Kosmické vzdálenosti z neutrin: Nový žebřík pro měření vesmíru",
     "platform_id": "at://did:plc:u4vdq6dadnb6fa2hhajck26f/app.bsky.feed.post/3n3nhdjhs22ep",
-    "status": "stored_pending_visibility",
+    "status": "published",
     "target": "https://kosmonovinky.cz/clanky/kosmicke-vzdalenosti-z-neutrin-novy-zebrik-pro-mereni-vesmiru-261200166.html",
-    "recorded_at": "2026-12-02T08:32:37.308847+00:00"
+    "recorded_at": "2026-12-02T08:32:37.308847+00:00",
+    "last_check_attempt_at": "2026-12-02T09:01:29.761437+00:00",
+    "publication_checked_at": "2026-12-02T09:01:29.761437+00:00",
+    "publication_check_source": "bluesky",
+    "publication_check_result": "verified"
+  },
+  {
+    "source": "x",
+    "kind": "quote",
+    "key": "x_quote_3dab59cf7f78b3bdff43",
+    "title": "📌 Většina velkých galaxií má ve svém středu obří černé díry. Když se tyto galaxie srazí, nakonec dojde i ke srážce jejich černých děr – a vznikne tak černá díra ještě větší! \n🔊🆙\n🎧\n👇 https://t.co/V1pYG31Kbx",
+    "platform_id": "6b0fde68ec574953dbaddd96",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/",
+    "recorded_at": "2026-12-02T09:01:29.826311+00:00"
   }
 ]
