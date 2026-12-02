@@ -1,5 +1,26 @@
 [
   {
+    "id": "apod-2026-12-02",
+    "title": "Podivný případ Abell 35",
+    "caption": "Podivný objekt Abell 35 z katalogu planetárních mlhovin George Abella se zcela vymyká běžným vlastnostem těchto těles. Ultrafialové světlo z bílého trpaslíka v centrální dvojhvězdě budí okolní kyslík a vodík k modrému a červenému záření, přičemž pohyb systému mezihvězdným plynem tvaruje kyslík do struktury připomínající rázovou vlnu. Přesná podstata a klasifikace Abell 35 tak stále zůstává otevřenou otázkou – zda jde o planetární mlhovinu, rázovou vlnu, nebo Strömgrenovu kouli.",
+    "thumb": "assets/gallery/apod-2026-12-02.jpg",
+    "image": "assets/gallery/apod-2026-12-02.jpg",
+    "source": "NASA APOD",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/",
+    "published": "2026-12-02",
+    "credit": "Aldo Zanetti",
+    "creator": {
+      "@type": "Person",
+      "name": "Aldo Zanetti"
+    },
+    "copyrightNotice": "Aldo Zanetti",
+    "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/",
+    "original_title": "The Curious Case of Abell 35",
+    "lang": "cs",
+    "needs_translation": false,
+    "inserted_at": "2026-12-02T08:30:28.807243+00:00"
+  },
+  {
     "id": "apod-2026-12-01",
     "title": "Planetky Didymos a Dimorphos po nárazu",
     "caption": "Co se stane s malou planetkou, když do ní něco narazí, zjišťovala v roce 2022 mise NASA DART u dvojice Didymos a Dimorphos v rámci testu planetární obrany. K získání detailnějších informací vyslala agentura ESA misi Hera, jejíž snímky ukazují, že zatímco větší Didymos vypadá stejně jako dřív, zasažený měsíček Dimorphos má nyní novou zploštělou oblast o velikosti stadionu. Tato oblast bude podrobně studována, aby vědci lépe porozuměli efektům budoucích impaktů.",
@@ -1601,22 +1622,5 @@
     "published": "2026-09-18",
     "credit": "George Chatzifrantzis",
     "inserted_at": "2026-09-19T12:00:50.070267+00:00"
-  },
-  {
-    "id": "apod-2026-09-17",
-    "title": "Hvězdná truhla v mlhovině Carina",
-    "caption": "Snímek z Vesmírného dalekohledu Jamese Webba zachycuje prachový pilíř v mlhovině Carina, vzdálené přibližně 7 500 světelných let. Jeho tvar utváří hvězdný vítr a záření ze sousední oblasti Eta Carinae. Uvnitř leží asi 1,3 milionu let stará hvězdokupa se zhruba 70 mladými hvězdami. Jedna z nich má přibližně devatenáctinásobek hmotnosti Slunce.",
-    "thumb": "assets/gallery/apod-2026-09-17.jpg",
-    "image": "assets/gallery/apod-2026-09-17.jpg",
-    "source": "NASA APOD",
-    "url": "https://apod.nasa.gov/apod/ap260917.html",
-    "published": "2026-09-17",
-    "credit": "ESA/Webb, NASA & CSA, M. Reiter; Acknowledgement: M. H. Özsaraç\n Text: \nCecilia Chirenti \n(NASA\nGSFC, \nUMCP, \nCRESST II)",
-    "inserted_at": "2026-09-19T12:00:50.070267+00:00",
-    "original_image": "https://apod.nasa.gov/apod/image/2609/JWST_Treasure_Chest.jpg",
-    "original_thumb": "https://apod.nasa.gov/apod/image/2609/JWST_Treasure_Chest_800.jpg",
-    "image_recovery_source": "https://www.astro.cz/apod_data/2026/09/JWST_Treasure_Chest.jpg",
-    "archive_url": "https://www.astro.cz/apod/ap260917.html",
-    "permalink_title": "Truhla s pokladem v mlhovině Kýl"
   }
 ]

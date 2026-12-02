@@ -1,5 +1,41 @@
 [
   {
+    "id": "2612.00166",
+    "title": "Kosmické vzdálenosti z neutrin: Nový žebřík pro měření vesmíru",
+    "summary": "Autoři studie navrhli novou metodu měření kosmických vzdáleností pomocí spekter vysoce energetických neutrin. Dosavadní kosmický žebřík vzdáleností – navazující systém metod používaných k určování vzdáleností objektů ve vesmíru – byl dosud vybudován téměř výhradně na základě fotonů, tedy částic světla.\n\nPodle teoretického modelu vznikají tato neutrina v korónách akreujících supermasivních černých děr, což jsou horké oblasti plazmatu obklopující černé díry aktivně pohlcující okolní hmotu. Maximální energie protonů v těchto oblastech určuje jak svítivost neutrin, tak jejich spektrální index, který popisuje rozložení částic podle energií ve spektru. Jasnější zdroje neutrin mají tvrdší spektrum s vyšším podílem vysokoenergetických částic. Tento vztah se podobá chování supernov typu Ia, u nichž jasnější výbuchy pohasínají pomaleji. Celkový výkon neutrinového záření se podle modelů odvíjí od hmotnosti černé díry.\n\nPokud se tato závislost zkalibruje pomocí blízkých zdrojů se vzdálenostmi nezávislými na rudém posuvu, neutrinové detektory, jako je teleskop IceCube v Antarktidě, by mohly měřit Hubbleovu konstantu udávající rychlost rozpínání vesmíru s přesností pod 10 % a zároveň testovat průhlednost vesmíru pro vysoce energetická neutrina. Data dvou nejjasnějších Seyfertových galaxií (typu aktivních galaxií s jasným jádrem) NGC 1068 a NGC 4151 v detektoru IceCube s touto předpovězenou závislostí souhlasí.\n\nProč je to zajímavé:\nLze přesně změřit rychlost rozpínání vesmíru bez spoléhání se na světelné signály? Práce ukazuje, že pokud se navržená kalibrace potvrdí na větším vzorku zdrojů, rozbor neutrinových spekter by mohl položit základy pro přímou a nezávislou neutrinovou kosmologii.",
+    "url": "https://arxiv.org/abs/2612.00166",
+    "source": "arXiv",
+    "original_title": "Cosmic Distances from Neutrino Spectra",
+    "published": "2026-12-02T05:00:00+00:00",
+    "inserted_at": "2026-12-02T08:25:03.616749+00:00",
+    "lang": "cs",
+    "needs_translation": false
+  },
+  {
+    "id": "2612.00204",
+    "title": "Binární supermasivní černé díry skryté v pozadí gravitačních vln",
+    "summary": "Nová studie zkoumá možnost detekce binárních supermasivních černých děr a jim odpovídajícího stochastického pozadí gravitačních vln v mikrohertzovém frekvenčním pásmu. Autoři analyzovali využití metod laserového měření vzdálenosti Měsíce (Lunar Laser Ranging, LLR) a satelitů (Satellite Laser Ranging, SLR), testovaných na konceptu plánované vesmírné mise GUEST. Výzkum na základě astrofyzikálních modelů ukázal, že celkové stochastické pozadí gravitačních vln by za optimistických předpokladů – konkrétně při přítomnosti bílého šumu měření a známé počáteční dráze – mohlo být detekovatelné. Jednotlivé binární černé díry však podle výpočtů většinou zůstanou zavaleny pod nerozlišeným pozadím, které stejná populace těles sama vytváří.\n\nTechniky LLR a SLR měří polohu těles pomocí laserových pulsů, čímž dokážou zachytit jemné odchylky v jejich pohybu způsobené průchodem gravitačních vln. Mikrohertzová oblast představuje mezeru mezi frekvencemi sledovanými pomocí polí pro časování pulsarů (Pulsar Timing Arrays, PTA), což jsou sítě přesně rotujících neutronových hvězd sloužící jako vesmírné detektory, a chystanou observatoří LISA. Stochastické pozadí gravitačních vln představuje náhodný signálový šum vznikající překrýváním nesčetného množství nerozlišených zdrojů z celého vesmíru.\n\nProč je to zajímavé: Výzkum pomáhá odpovědět na otázku, zda signály zachycené sítěmi PTA skutečně pocházejí z populace binárních supermasivních černých děr. Ukazuje totiž, že laserové měření oběžných drah v mikrohertzovém pásmu by mohlo tuto hypotézu prověřit detekcí jejich společného pozadí, ačkoliv jednotlivé dvojice černých děr v datovém šumu pravděpodobně nerozliší.",
+    "url": "https://arxiv.org/abs/2612.00204",
+    "source": "arXiv",
+    "original_title": "Wish You Were Heard: Supermassive Black-Hole Binaries Hidden by their Own Gravitational-Wave Background in Lunar and Satellite Laser Ranging",
+    "published": "2026-12-02T05:00:00+00:00",
+    "inserted_at": "2026-12-02T08:25:03.616749+00:00",
+    "lang": "cs",
+    "needs_translation": false
+  },
+  {
+    "id": "2612.00145",
+    "title": "Umělá inteligence měří samointerakce temné hmoty v kupě galaxií A2744",
+    "summary": "Vědci použili metody hlubokého učení k analýze pozorování masivní kupy galaxií A2744 z Vesmírného dalekohledu Jamese Webba (JWST). Cílem výzkumu bylo prověřit hypotézu samointeragující temné hmoty (SIDM), podle které částice temné hmoty mohou narážet samy do sebe, na rozdíl od předpokladů modelu chladné temné hmoty (CDM).\n\nVýzkumný tým natrénoval konvoluční neuronovou síť – algoritmus umělé inteligence určený k rozpoznávání vzorů v obrazových datech – na nezávislých simulacích temné hmoty. Síť analyzovala mapy střihu způsobeného slabou gravitační čočkou, v nichž se měří jemné tvarové zkreslení galaxií na pozadí vyvolané gravitací popřední kupy a data se seskupují do intervalů. Porovnáním pozorování s několika sadami simulací (BAHAMAS, DARKSKIES, TNG-Cluster a FLAMINGO) autoři zjistili, že kupa A2744 neodpovídá chladné temné hmotě na úrovni věrohodnosti 95 % (1,7 σ). Odvozený účinný průřez interakce temné hmoty na jednotku hmotnosti činí 1,36 (+2,87 / −0,86) cm²/g.\n\nProč je to zajímavé: Práce pomáhá zodpovědět otázku, zda je temná hmota zcela bezsrážková, nebo zda její částice podléhají vzájemným interakcím. Pokud by se samointerakce temné hmoty potvrdily i u dalších kup galaxií, vyžadovalo by to úpravu teoretického popisu vlastností temné hmoty na měřítkách galaktických struktur.",
+    "url": "https://arxiv.org/abs/2612.00145",
+    "source": "arXiv",
+    "original_title": "A deep learning measurement of self-interacting dark matter in the massive galaxy cluster A2744",
+    "published": "2026-12-02T05:00:00+00:00",
+    "inserted_at": "2026-12-02T08:25:03.616749+00:00",
+    "lang": "cs",
+    "needs_translation": false
+  },
+  {
     "id": "2611.40383v1",
     "title": "Ploché uspořádání galaxií v našem sousedství je podle simulací velmi vzácné",
     "summary": "Nová studie zkoumá, jak často se ve standardním kosmologickém modelu ΛCDM objevují ploché struktury v rozložení galaxií kolem Místní skupiny. Ploché uspořádání znamená, že galaxie v takové struktuře leží blízko jedné pomyslné roviny. Při pohledu z boku tvoří tenký pás, při pohledu kolmo k rovině zabírají mnohem širší oblast.\n\nAutoři vytvořili simulovaná pozorování ze tří nezávislých rozsáhlých N-částicových simulací — počítačových modelů vývoje vesmíru sledováním pohybu obrovského množství částic působením gravitace — a uplatnili kritéria z práce Peebles (2023).\n\nVýpočty ukázaly, že pravděpodobnost, s níž dvojice galaxií srovnatelných s Mléčnou dráhou leží v plochých uspořádáních pozorovaných při rudém posuvu z < 0,021, je v modelu ΛCDM pouze 0,3 až 0,4 %. Pokud se mezi rovinami o rozměrech 9,3 Mpc a 93 Mpc připustí odchylka sklonu 15 stupňů, zvyšuje se pravděpodobnost na přibližně 1,5 %.\n\nTyto vzácné analogy Místní skupiny galaxií jsou podle výsledků indikátory neobvyklých hustotních vrcholků. Jejich dvoubodová korelační funkce — matematický nástroj měřící míru prostorového shlukování dvojic galaxií — vykazuje korelační délku přibližně 60 Mpc. To je výrazně více než 12 Mpc u dvojic typu Mléčná dráha – M31, které v rovině o rozměru 93 Mpc neleží.\n\nProč je to zajímavé: Výzkum pomáhá zodpovědět otázku, zda je pozorované ploché uspořádání galaxií v blízkém vesmíru v souladu se standardním kosmologickým modelem ΛCDM. Zjištěná nízká pravděpodobnost naznačuje, že současné lokální uspořádání představuje buď extrémně vzácnou strukturu, nebo poukazuje na možné nedostatky v předpovědích standardního modelu.",

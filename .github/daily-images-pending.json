@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm",
+    "title": "Hvězda před 850 lety vybuchla jako supernova, její střed však přežil",
+    "summary": "Astronomové získali dosud nejdetailnější pohled na záhadný pozůstatek po supernově, tedy na rozpínající se mrak zářícího plynu z hvězdného výbuchu, který byl pozorován v roce 1181. Vědci zjistili, že velkolepé paprsky připomínající ohňostroj ve skutečnosti tvoří řetězce obřích plynových uzlů, jež vypadají jako perly na šňůře. Každý z těchto uzlů svou šířkou několikanásobně přesahuje rozsah planetární oblasti naší Sluneční soustavy.\n\nTéměř přesně ve středu celého útvaru se nachází takzvaná „zombie hvězda“. Jde o neobvyklý hvězdný pozůstatek, který katastrofickou explozi supernovy přežil a nebyl při ní zcela zničen. Tento přežívající objekt poskytuje astronomům klíčové stopy k objasnění průběhu této vzácné hvězdné exploze.\n\nProč je to zajímavé: Výzkum pomáhá zodpovědět otázku, za jakých podmínek může hvězda částečně přežít výbuch supernovy. Detailní struktura uzlů i přítomnost centrální zombie hvězdy nabízí jedinečnou příležitost pochopit fyzikální procesy u málo prozkoumaných typů stelárních explozí.",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm",
+    "source": "RSS",
+    "original_title": "A star exploded nearly 850 years ago but somehow survived",
+    "published": "2026-12-01T13:26:31+00:00",
+    "inserted_at": "2026-12-02T08:25:03.616749+00:00",
+    "lang": "cs",
+    "needs_translation": false
+  },
+  {
+    "id": "2612.00202",
+    "title": "Axiony u černých děr mohou vyvolat lavinovité zesílení fotonů",
+    "summary": "Nová teoretická studie zkoumá mechanismus, při kterém fotonové pozadí stimuluje rozpad axionů – hypotetických částic považovaných za kandidáty na temnou hmotu. Výzkumníci zjistili, že v extrémně hustých oblastech zvaných shluky temné hmoty (dark matter spikes), jež obklopují černé díry, může tento proces vést k exponenciálnímu zesílení fotonového signálu. Pro popis tohoto jevu autoři použili Boltzmannovy rovnice, což jsou matematické rovnice určující vývoj rozdělení částic v čase a prostoru, a prokázali jejich shodu s klasickým popisem Maxwellova elektromagnetického pole v nekoherentním režimu.\n\nAčkoliv v blízkosti černých děr působí silný gravitační rudý posuv, výpočty ukazují, že tento efekt lavinovité zesilování fotonů nutně nezastaví. Důležitým faktorem je konečná rychlostní disperze axionů – tedy rozptyl rychlostí těchto částic v shluku –, která umožňuje fotonům zůstat v rezonanci po dostatečně dlouhou dráhu šíření. Vztah mezi zesilováním fotonů a úbytkem axionů vymezuje konkrétní oblast parametrů hmotnosti axionů a jejich vazby na fotony, ze které by výrazný fotonový signál mohl dorazit až k Zemi. Autoři na základě toho předběžně vyhodnotili vyhlídky na budoucí detekci tohoto jevu.\n\nProč je to zajímavé: Práce pomáhá odpovědět na otázku, zda a za jakých podmínek lze axionovou temnou hmotu nepřímo pozorovat pomocí elektromagnetického záření z blízkosti černých děr. Předpovězený mechanismus vymezuje konkrétní vlastnosti částic, při jejichž splnění by vzniklý fotonový signál mohl být detekovatelný astronomickými přístroji.",
+    "url": "https://arxiv.org/abs/2612.00202",
+    "source": "arXiv",
+    "original_title": "Photon amplification from stimulated axion decay in dark matter spikes",
+    "published": "2026-12-02T05:00:00+00:00",
+    "inserted_at": "2026-12-02T08:25:03.616749+00:00",
+    "lang": "cs",
+    "needs_translation": false
+  },
+  {
     "id": "2611.40687v1",
     "title": "Data z Apolla 17 prověřují měsíční modely pro výzkum temného věku",
     "summary": "Vědci použili historická měření z rádiového experimentu povrchové propagace SEP (Surface Electrical Properties) z mise Apollo 17 k prověření podpovrchových modelů Měsíce. Tyto modely jsou klíčové pro chystané experimenty zkoumající 21-cm záření vodíku z temného věku vesmíru. Při frekvencích pod 50 MHz se totiž anténa na povrchu Měsíce elektromagneticky propojuje s měsíčním regolitem – vrstvou prachu a kamenů pokrývající povrch –, což výrazně ovlivňuje její rádiovou odezvu.\n\nAutoři zjišťovali, jak různé struktury pod povrchem odpovídají naměřeným datům. Model s jediným ostrým rozhraním vrstev sice dosahuje nejlepší shody na frekvencích 2,1 a 4,0 MHz, avšak v pásmu 8,1–32,1 MHz předpovídá interferenční zvlnění signálu až 2,6krát větší než skutečně naměřené fluktuace. Data naopak úspěšně předpovídá model se spojitě se měnícím profilem hornin. Všechna prokládání dat modelem (matematická přizpůsobení modelu naměřeným hodnotám) pro rozsah 2,1–16 MHz dosahují permitivity 5 (veličiny popisující reakci materiálu na elektrické pole) v hloubce 12–18 metrů. Naměřené hodnoty rovněž nesvědčí pro dvouvrstvé modely ze studie přístroje LuSEE-Night. Ukazuje se tak, že dobrá shoda modelu v jednom pásmu nepotvrzuje jeho platnost pro celé spektrum temného věku.\n\nProč je to zajímavé: Rádiová pozorování z Měsíce by mohla odhalit, jak se vesmír vyvíjel před vznikem prvních hvězd. Výzkum ukazuje, jak přesně musíme znát vlastnosti měsíčního regolitu pod povrchem, abychom dokázali odseparovat vliv prostředí od skutečných kosmologických signálů.",
