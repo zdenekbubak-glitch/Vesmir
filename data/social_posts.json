@@ -882,7 +882,7 @@
     "status": "stored_pending_visibility",
     "target": "https://kosmonovinky.cz/clanky/castice-z-tmaveho-sektoru-by-mohly-vysvetlit-zahadne-signaly-z-2611173281.html",
     "recorded_at": "2026-11-13T08:25:44.956120+00:00",
-    "last_check_attempt_at": "2026-12-01T08:34:18.426571+00:00",
+    "last_check_attempt_at": "2026-12-02T08:32:37.245533+00:00",
     "publication_check_result": "unavailable"
   },
   {
@@ -1518,5 +1518,25 @@
     "status": "sent",
     "target": "https://kosmonovinky.cz/",
     "recorded_at": "2026-12-01T09:01:51.712486+00:00"
+  },
+  {
+    "source": "facebook",
+    "kind": "daily",
+    "key": "facebook_daily_abb32119a9aa0dcaa227",
+    "title": "Kosmické vzdálenosti z neutrin: Nový žebřík pro měření vesmíru",
+    "platform_id": "6b0fd77d88d9be09f5d7bce3",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/clanky/kosmicke-vzdalenosti-z-neutrin-novy-zebrik-pro-mereni-vesmiru-261200166.html",
+    "recorded_at": "2026-12-02T08:32:04.090911+00:00"
+  },
+  {
+    "source": "bluesky",
+    "kind": "daily",
+    "key": "bluesky_daily_abb32119a9aa0dcaa227",
+    "title": "Kosmické vzdálenosti z neutrin: Nový žebřík pro měření vesmíru",
+    "platform_id": "at://did:plc:u4vdq6dadnb6fa2hhajck26f/app.bsky.feed.post/3n3nhdjhs22ep",
+    "status": "stored_pending_visibility",
+    "target": "https://kosmonovinky.cz/clanky/kosmicke-vzdalenosti-z-neutrin-novy-zebrik-pro-mereni-vesmiru-261200166.html",
+    "recorded_at": "2026-12-02T08:32:37.308847+00:00"
   }
 ]
