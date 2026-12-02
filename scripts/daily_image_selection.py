@@ -4,6 +4,7 @@ import io
 import json
 import os
 from pathlib import Path
+from time import monotonic
 from urllib.request import urlopen
 
 from PIL import Image
@@ -63,13 +64,15 @@ def jpeg(data):
         return out.getvalue()
 
 
-def review_article(article, candidates, decide, generate, save_rejected=lambda data: ''):
+def review_article(article, candidates, decide, generate, save_rejected=lambda data: '', *, deadline=None):
     context = {k: article.get(k, '') for k in ('title', 'original_title', 'summary', 'url')}
     note = SCIENCE_NOTES.get(article['id'])
     if note:
         context['ověřená fyzikální vodítka'] = note
     rejected = []
     for entry, data in candidates:
+        if deadline is not None and monotonic() >= deadline:
+            break
         try:
             data = jpeg(data)
             result = decide(context, entry, data)
@@ -79,7 +82,7 @@ def review_article(article, candidates, decide, generate, save_rejected=lambda d
         if result.get('approved') is True and result.get('reason'):
             return {'status': 'vybráno', 'entry': entry, 'reason': result['reason'], 'rejected': rejected}, data
         rejected.append({'id': entry['id'], 'reason': result.get('reason') or 'Chybí kladný verdikt.'})
-    if generate:
+    if generate and (deadline is None or monotonic() < deadline):
         entry = {'id': 'generated', 'kind': 'Výtvarná ilustrace vytvořená s AI'}
         data = None
         try:
@@ -93,17 +96,24 @@ def review_article(article, candidates, decide, generate, save_rejected=lambda d
             failure = f'Generování nebo kontrola selhaly ({type(error).__name__}).'
         rejected.append({'id': entry['id'], 'reason': failure,
                          'preview': save_rejected(data) if data is not None else ''})
-    return {'status': 'čeká na obrázek', 'reason': 'Žádný z kandidátů neprošel kontrolou.',
-            'rejected': rejected}, None
+    reason = ('Vyčerpán časový rozpočet várky.' if deadline is not None and monotonic() >= deadline
+              else 'Žádný z kandidátů neprošel kontrolou.')
+    return {'status': 'čeká na obrázek', 'reason': reason, 'rejected': rejected}, None
 
 
-def providers():
+def providers(*, deadline=None):
     from google import genai
     from google.genai import types
 
-    client = genai.Client(api_key=os.environ['GEMINI_API_KEY'], http_options=types.HttpOptions(timeout=90000))
+    client = genai.Client(api_key=os.environ['GEMINI_API_KEY'])
     review_model = os.environ.get('DAILY_IMAGE_REVIEW_MODEL', 'gemini-3.6-flash')
     image_model = os.environ.get('DAILY_IMAGE_MODEL', 'gemini-3.1-flash-image')
+
+    def request_options(max_seconds, reserve=0):
+        seconds = max_seconds if deadline is None else min(max_seconds, deadline - monotonic() - reserve)
+        if seconds < 1:
+            raise TimeoutError('Na požadavek už nezbývá čas.')
+        return types.HttpOptions(timeout=int(seconds * 1000), retry_options=types.HttpRetryOptions(attempts=1))
 
     def decide(article, entry, data):
         request = ('Posuď hlavní obrázek článku KN podle skutečně zobrazeného obsahu. '
@@ -117,7 +127,8 @@ def providers():
                    'reason a caption česky.\n' + json.dumps([article, entry], ensure_ascii=False))
         response = client.models.generate_content(
             model=review_model, contents=[request, types.Part.from_bytes(data=data, mime_type='image/jpeg')],
-            config=types.GenerateContentConfig(response_mime_type='application/json'))
+            config=types.GenerateContentConfig(response_mime_type='application/json',
+                                               http_options=request_options(24)))
         result = json.loads(response.text or '{}')
         return result if isinstance(result, dict) else {}
 
@@ -130,7 +141,8 @@ def providers():
         response = client.models.generate_content(
             model=image_model, contents=request,
             config=types.GenerateContentConfig(response_modalities=['IMAGE'],
-                                             image_config=types.ImageConfig(aspect_ratio='16:9')))
+                                               image_config=types.ImageConfig(aspect_ratio='16:9'),
+                                               http_options=request_options(65, reserve=20)))
         for candidate in response.candidates or []:
             for part in (getattr(candidate.content, 'parts', None) or []):
                 if part.inline_data and part.inline_data.data:

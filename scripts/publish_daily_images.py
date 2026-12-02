@@ -2,10 +2,12 @@
 import hashlib
 import json
 import os
+import re
 import subprocess
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
+from time import monotonic
 from PIL import Image
 
 SITE = Path(__file__).resolve().parents[1]
@@ -13,7 +15,7 @@ sys.path.insert(0, str(SITE / 'tools'))
 
 from daily_image_selection import PREFERRED_CATALOG, providers, review_article, study_candidate
 from article_image_assets import make_asset
-from assign_article_images import candidates_for, key_for
+from assign_article_images import candidates_for, key_for, load_catalog, norm, source_identity
 
 QUEUE = '.github/daily-images-pending.json'
 NEWS = 'data/news.json'
@@ -24,6 +26,19 @@ T03_ID = '2611.34464v1'
 T03_IMAGE = 'kn-ai-solar-dark-matter-t03'
 T03_HASH = '6aca38c479ba4127f3f2ccf4efa8ebc90c349a7ac8ba45917e6463436fbb52c0'
 CAS_ID = 'editorial-esa-webb-weic2624'
+BATCH_BUDGET_SECONDS = 300
+SAVE_RESERVE_SECONDS = 30
+
+# Only illustrations with a caption suitable for reuse, matched by the article title.
+CATALOG_REPLACEMENTS = (
+    ('kn-ar-36-cmb', r'\b(?:reliktn\w* zaren\w*|cosmic microwave background|cmb)\b'),
+    ('kn-ar-23-gal-cluster', r'\b(?:kup\w* galaxii|galaxy clusters?|clusters? of galaxies)\b'),
+    ('kn-ar-24-cocka', r'\b(?:siln\w* gravitacn\w* cock\w*|strong (?:gravitational )?lensing)\b'),
+    ('kn-ar-20-prvotni-bh', r'\b(?:(?:prvotn|primordialn)\w* cern\w* (?:dir\w*|der)|primordial black holes?)\b'),
+    ('kn-ar-27-ctverec', r'\b(?:polarizac\w* gravitacn\w* vln\w*|gravitational[- ]wave polari[sz]ation)\b'),
+    ('kn-ar-65-lab-clock', r'\b(?:optick\w* (?:atomov\w* )?hodin\w*|optical (?:atomic )?clocks?)\b'),
+    ('kn-ar-47-axion', r'\b(?:axion\w*.{0,35}\bhaloskop\w*|axion haloscopes?|haloskop\w*.{0,35}\baxion\w*)\b'),
+)
 
 
 def read(site, path, default):
@@ -73,7 +88,9 @@ def install(site, catalog, entry, data, renderer):
     catalog[entry['id']] = entry
 
 
-def choose(site, article, catalog, decide, generate):
+def choose(site, article, catalog, decide, generate, *, deadline):
+    if deadline is not None and monotonic() >= deadline:
+        return {'reason': 'Vyčerpán časový rozpočet várky.', 'rejected': []}, None
     candidates = []
     exact = study_candidate(article_id(article)) if article_id(article) in (CAS_ID,) else None
     if exact:
@@ -94,10 +111,24 @@ def choose(site, article, catalog, decide, generate):
             seen.add(identity)
         if len(candidates) == 5:
             break
-    return review_article(article, candidates, decide, generate)
+    return review_article(article, candidates, decide, generate, deadline=deadline)
 
 
-def gate(site, published_before, decide, generate, renderer=make_asset, now=None):
+def catalog_replacement(site, article, catalog, rejected):
+    title = norm(f"{article.get('title', '')} {article.get('original_title', '')}")
+    rejected_ids = {item['id'] for item in rejected}
+    rejected_sources = {source_identity(catalog[identity]) for identity in rejected_ids if identity in catalog}
+    for identity, pattern in CATALOG_REPLACEMENTS:
+        entry = catalog.get(identity)
+        if not entry or identity in rejected_ids or source_identity(entry) in rejected_sources:
+            continue
+        if (re.search(pattern, title) and all(entry.get(key) for key in ('caption', 'credit', 'source', 'license_url'))
+                and (site / ASSETS / (identity + '.jpg')).is_file()):
+            return identity
+    return None
+
+
+def gate(site, published_before, decide, generate, renderer=make_asset, now=None, *, deadline=None):
     now = now or datetime.now(timezone.utc).isoformat()
     before = {article_id(a) for a in published_before}
     fetched = read(site, NEWS, [])
@@ -105,6 +136,7 @@ def gate(site, published_before, decide, generate, renderer=make_asset, now=None
     new = [a for a in fetched if article_id(a) not in before]
     pending = read(site, QUEUE, [])
     catalog = {entry['id']: entry for entry in read(site, CATALOG, [])}
+    replacement_catalog = {entry['id']: entry for entry in load_catalog(site)}
     assignments = read(site, ASSIGNMENTS, {})
     current_ids = {article_id(a) for a in new}
     candidates = new + [a for a in pending if article_id(a) not in before | current_ids]
@@ -142,12 +174,20 @@ def gate(site, published_before, decide, generate, renderer=make_asset, now=None
         lead = article.pop('daily_card_selected', False)
         selected = pinned.get(identity)
         if not selected:
-            result, data = choose(site, article, catalog, decide, generate)
+            result, data = choose(site, article, catalog, decide, generate, deadline=deadline)
             if data is not None:
                 selected = result['entry']['id']
                 if selected == 'generated':
                     selected = 'kn-ai-' + hashlib.sha256(data).hexdigest()[:24]
                     install(site, catalog, ai_entry(result['entry']['caption'], selected), data, renderer)
+            else:
+                selected = catalog_replacement(site, article, replacement_catalog, result['rejected'])
+                if selected:
+                    print(f'Katalogová náhrada {identity} → {selected}.', flush=True)
+                else:
+                    details = {entry['id']: str(entry['reason'])[:250] for entry in result['rejected']}
+                    print(f'K redakčnímu dořešení {identity}: {result["reason"]} '
+                          f'{json.dumps(details, ensure_ascii=False)}', flush=True)
         if selected:
             assignments[key_for(article, 'news')] = selected
             if identity not in current_ids:
@@ -171,8 +211,9 @@ def gate(site, published_before, decide, generate, renderer=make_asset, now=None
 
 
 def main():
+    deadline = monotonic() + BATCH_BUDGET_SECONDS - SAVE_RESERVE_SECONDS
     baseline = json.loads(subprocess.check_output(['git', 'show', 'HEAD:' + NEWS], cwd=SITE, encoding='utf-8'))
-    decide, create = providers()
+    decide, create = providers(deadline=deadline)
     remaining = max(0, int(os.environ.get('DAILY_IMAGE_GENERATION_LIMIT', '4')))
 
     def generate(article):
@@ -182,7 +223,7 @@ def main():
         remaining -= 1
         return create(article)
 
-    released, held = gate(SITE, baseline, decide, generate)
+    released, held = gate(SITE, baseline, decide, generate, deadline=deadline)
     print(f'Nové články připravené k publikaci: {released}. Články čekající na obrázek: {held}.')
 
 
