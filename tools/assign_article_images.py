@@ -93,7 +93,7 @@ def subtopic_for(item):
     return 'general'
 
 
-def candidates_for(item, available):
+def candidates_for(item, available, *, allow_generic=True):
     # Section diagrams are selected explicitly by the editor, never as a lead image.
     available=[e for e in available if not e.get('manual_only')]
     topic=topic_for(item); text=norm(item.get('title','')+' '+item.get('original_title',''))
@@ -109,10 +109,15 @@ def candidates_for(item, available):
     subtopic=subtopic_for(item)
     specific=[e for e in pool if subtopic != 'general' and subtopic in e.get('subtopics',[])]
     general=[e for e in pool if 'general' in e.get('subtopics',['general']) and not e.get('match_keywords')]
+    if not allow_generic and topic == 'ostatni':
+        return exact or specific
+    if not allow_generic:
+        return exact or specific or general
     return exact or specific or general or [e for e in available if e['topic']=='ostatni' and not e.get('alias_of')]
 
 
 SHARED_IMAGE_UPDATES = 'article_image_shared_updates.json'
+DAILY_NEUTRAL_IMAGE = 'kn-neutral-editorial-logo'
 
 
 def load_catalog(site):
@@ -154,11 +159,13 @@ def prepare(site, download=True, reassign=False):
     cache=read_json(site/'data/article_image_assignments.json',{})
     if reassign: cache={}
     by_id={e['id']:e for e in available}
-    missing=set(cache.values())-set(by_id)
-    if missing: raise RuntimeError('Uložené obrázky nejsou dostupné; přiřazení nebylo změněno: '+', '.join(sorted(missing)))
     records=[]
     for collection,file in [('news','news.json'),('explainery','explainery.json')]:
         records.extend((item,collection) for item in read_json(site/'data'/file,[]))
+    active = {key_for(item, collection) for item, collection in records}
+    missing = {identity for key, identity in cache.items() if key in active} - set(by_id)
+    if missing:
+        raise RuntimeError('Uložené obrázky nejsou dostupné; přiřazení nebylo změněno: '+', '.join(sorted(missing)))
     records.sort(key=lambda r:(r[0].get('inserted_at') or r[0].get('published') or '',key_for(*r)))
     history={};last_used={}
     for step,(item,collection) in enumerate(records):
@@ -184,7 +191,9 @@ def prepare(site, download=True, reassign=False):
               read_json(site / 'data' / SHARED_IMAGE_UPDATES, {}).get('news', {}))
     editorial = {key_for(item, 'news'): chosen[identity]
                  for item, collection in records if collection == 'news'
-                 and (identity := str(item.get('id') or '')) in chosen}
+                 and (identity := str(item.get('id') or '')) in chosen
+                 and not (cache.get(key_for(item, 'news')) == DAILY_NEUTRAL_IMAGE
+                          and item.get('daily_image_fallback', {}).get('intended_image') == chosen[identity])}
     unavailable = set(editorial.values()) - set(by_id)
     if unavailable:
         raise RuntimeError('Chybí schválené obrázky novinek: ' + ', '.join(sorted(unavailable)))
@@ -217,9 +226,10 @@ def thumbnail(entry, href):
     preview = entry['thumbnail']
     if entry.get('thumbnail_revision'):
         preview += '?v=' + str(entry['thumbnail_revision'])
+    label = 'Dočasná redakční náhrada' if entry['id'] == DAILY_NEUTRAL_IMAGE else 'Tematický obrázek'
     return ('<figure class="article-preview"><a href="'+esc(href,quote=True)+'" aria-label="Otevřít článek: '+esc(entry['title'],quote=True)+'">'
             '<img src="/'+esc(preview,quote=True)+'" alt="'+esc(entry['alt'],quote=True)+'" width="288" height="288" loading="lazy" decoding="async"></a>'
-            '<figcaption>Tematický obrázek · '+esc(entry['kind'])+' · '+
+            '<figcaption>'+label+' · '+esc(entry['kind'])+' · '+
             credit_html(entry, entry.get('thumbnail_modifications','zmenšení'))+'</figcaption></figure>')
 
 

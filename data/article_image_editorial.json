@@ -1,6 +1,24 @@
 {
   "catalog": [
     {
+      "id": "kn-neutral-editorial-logo",
+      "topic": "ostatni",
+      "manual_only": true,
+      "preframed": true,
+      "title": "Znak Kosmologických novinek",
+      "alt": "Znak Kosmologických novinek",
+      "caption": "Dočasná redakční náhrada: znak Kosmologických novinek. Nezobrazuje předmět článku.",
+      "kind": "redakční grafika",
+      "credit": "Kosmologické novinky",
+      "source": "https://kosmonovinky.cz/assets/logo-icon-square.jpg",
+      "license": "Podmínky použití obrázků KN",
+      "license_url": "https://kosmonovinky.cz/pouziti-obrazku.html",
+      "thumbnail": "assets/article-images/thumbs/kn-neutral-editorial-logo.webp",
+      "width": 1024,
+      "height": 1024,
+      "modifications": "zmenšení"
+    },
+    {
       "id": "kn-archiv-006",
       "source_id": "kn-archiv-006",
       "topic": "ostatni",

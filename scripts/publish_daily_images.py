@@ -12,7 +12,7 @@ from PIL import Image
 
 SITE = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(SITE / 'tools'))
-from assign_article_images import candidates_for, key_for, load_catalog, norm, source_identity, topic_for
+from assign_article_images import DAILY_NEUTRAL_IMAGE, candidates_for, key_for, load_catalog, norm, source_identity, topic_for
 
 QUEUE = '.github/daily-images-pending.json'
 NEWS = 'data/news.json'
@@ -59,6 +59,9 @@ def asset_problem(site, entry):
         try:
             with Image.open(path) as image:
                 image.verify()
+            # verify() does not decode JPEG pixels. Reopen after structural validation.
+            with Image.open(path) as image:
+                image.load()
         except (OSError, ValueError, SyntaxError):
             return 'Chybí nebo je poškozený obrazový soubor: ' + path.relative_to(site).as_posix()
     return None
@@ -101,7 +104,7 @@ def assign_existing(site, published_before, *, now=None):
             history.setdefault(topic_for(article), []).append(source)
             last_used[source] = index
 
-    released, waiting, seen = [], [], set()
+    released, waiting, seen, substitutions = [], [], set(), []
     for original in candidates:
         identity = article_id(original)
         if not identity:
@@ -111,11 +114,12 @@ def assign_existing(site, published_before, *, now=None):
         seen.add(identity)
         article = dict(original)
         article.pop(HOLD_REASON, None)
+        article.pop('daily_image_fallback', None)
         key = key_for(article, 'news')
         selected = overrides.get(identity) or assignments.get(key)
+        intended = selected
         reason = None
         if selected:
-            # Never silently replace an explicit or cached image when its asset is missing.
             if not usable(selected):
                 reason = problems[selected]
                 selected = None
@@ -127,7 +131,7 @@ def assign_existing(site, published_before, *, now=None):
                             if i in catalog and re.search(pattern, title)]
             choices = [entry for entry in exact + replacements if usable(entry['id'])]
             if not choices:
-                choices = [entry for entry in candidates_for(article, list(catalog.values()))
+                choices = [entry for entry in candidates_for(article, list(catalog.values()), allow_generic=False)
                            if usable(entry['id'])]
             if choices:
                 recent = set(history.get(topic_for(article), [])[-5:])
@@ -138,9 +142,20 @@ def assign_existing(site, published_before, *, now=None):
             else:
                 reason = 'Není dostupný tematický obrázek s úplnými metadaty a čitelným náhledem.'
 
+        if not selected:
+            if usable(DAILY_NEUTRAL_IMAGE):
+                selected = DAILY_NEUTRAL_IMAGE
+                article['daily_image_fallback'] = {'reason': reason, 'intended_image': intended}
+                original_image = f' (původní obrázek: {intended})' if intended else ''
+                substitutions.append(f'{identity}{original_image}: {reason}')
+            else:
+                reason += ' Neutrální náhrada není dostupná: ' + problems[DAILY_NEUTRAL_IMAGE]
+
         if selected:
             # Effective editorial overrides stay in their own file; preserve the stored cache.
-            if identity not in overrides:
+            if identity not in overrides or selected == DAILY_NEUTRAL_IMAGE or (
+                key in assignments and not usable(assignments[key])
+            ):
                 assignments[key] = selected
             if identity not in current_ids:
                 article['inserted_at'] = now
@@ -148,7 +163,7 @@ def assign_existing(site, published_before, *, now=None):
             source = source_identity(catalog[selected])
             history.setdefault(topic_for(article), []).append(source)
             last_used[source] = len(existing) + len(released)
-            print(f'Katalogové přiřazení {identity} → {selected}.', flush=True)
+            print(f'Katalogové přiřazení {identity} -> {selected}.', flush=True)
         else:
             article[HOLD_REASON] = reason
             waiting.append(article)
@@ -171,6 +186,8 @@ def assign_existing(site, published_before, *, now=None):
     report = (f'Nové články připravené k publikaci: {len(released)}. '
               f'Články čekající na obrázek: {len(waiting)}.\n'
               'Obrazová kontrola Gemini: 0 volání. Generování obrázků: 0 volání.\n')
+    if substitutions:
+        report += '\nNeutrální náhrady pro Kontrolora KN:\n' + ''.join(f'- {row}\n' for row in substitutions)
     print(report)
     if path := os.environ.get('GITHUB_STEP_SUMMARY'):
         with Path(path).open('a', encoding='utf-8') as output:

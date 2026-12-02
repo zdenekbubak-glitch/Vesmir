@@ -15,7 +15,7 @@ from PIL import Image
 import fetch_and_update as fetch
 import glossary_issues as glossary
 import publish_daily_images as images
-from assign_article_images import key_for
+from assign_article_images import DAILY_NEUTRAL_IMAGE, key_for, prepare
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -38,7 +38,7 @@ class OfflineTests(unittest.TestCase):
         return json.loads((self.site / name).read_text(encoding='utf-8'))
 
     def entry(self, identity='photo'):
-        entry = dict(id=identity, topic='temna-hmota', title='Temná hmota', alt='Ilustrace',
+        entry = dict(id=identity, topic='temna-hmota', title='Temná hmota', alt='Ilustrace', kind='ilustrace',
                      caption='Tematická ilustrace temné hmoty.', credit='Autor', license='CC BY 4.0',
                      source='https://example.org/photo', license_url='https://creativecommons.org/licenses/by/4.0/',
                      thumbnail=f'assets/article-images/thumbs/{identity}.webp')
@@ -107,6 +107,29 @@ class OfflineTests(unittest.TestCase):
                 self.fixture([self.article('new')], catalog=[entry])
                 self.assertEqual((0, 1), images.assign_existing(self.site, []))
 
+    def test_truncated_images_hold_article_until_files_are_restored(self):
+        for field in ('main', 'thumbnail'):
+            with self.subTest(field=field):
+                article = self.article('new')
+                entry = self.entry()
+                relative = ('assets/article-images/photo.jpg' if field == 'main'
+                            else entry['thumbnail'])
+                target = self.site / relative
+                self.fixture([article], assignments={key_for(article, 'news'): 'photo'},
+                             catalog=[entry])
+                original = target.read_bytes()
+                target.write_bytes(original[:len(original) // 2])
+                if field == 'main':
+                    with Image.open(target) as truncated:
+                        truncated.verify()
+                self.assertEqual((0, 1), images.assign_existing(self.site, []))
+                self.assertEqual([], self.read(images.NEWS))
+                self.assertIn(relative, self.read(images.QUEUE)[0][images.HOLD_REASON])
+                target.write_bytes(original)
+                self.assertEqual((1, 0), images.assign_existing(self.site, []))
+                self.assertEqual('new', self.read(images.NEWS)[0]['id'])
+                self.assertEqual([], self.read(images.QUEUE))
+
     def test_editorial_shared_override_beats_cache_and_preserves_catalog(self):
         article = self.article('new')
         base, replacement = self.entry(), self.entry('replacement')
@@ -127,6 +150,56 @@ class OfflineTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             images.assign_existing(self.site, [self.article('old')])
         self.assertEqual(before, (self.site / images.NEWS).read_bytes())
+
+    def test_juno_uses_neutral_logo_and_reports_it(self):
+        article = self.article('probe-juno')
+        article['title'] = 'Jak experiment JUNO měří proměny chutí neutrin'
+        unrelated = dict(self.entry('schema-ostatni-2'), topic='ostatni')
+        neutral = dict(self.entry(DAILY_NEUTRAL_IMAGE), topic='ostatni', manual_only=True)
+        self.fixture([article], catalog=[unrelated, neutral])
+        summary = self.site / 'summary.md'
+        with patch.dict(os.environ, {'GITHUB_STEP_SUMMARY': str(summary)}):
+            self.assertEqual((1, 0), images.assign_existing(self.site, []))
+        assignments, _ = prepare(self.site, download=False)
+        self.assertEqual(DAILY_NEUTRAL_IMAGE, assignments[key_for(article, 'news')])
+        self.assertIn('probe-juno: Není dostupný tematický obrázek', summary.read_text(encoding='utf-8'))
+
+    def test_bad_override_uses_neutral_through_prepare_and_editor_can_replace_it(self):
+        article = self.article('new')
+        key = key_for(article, 'news')
+        catalog = [self.entry(i) for i in ('missing', 'replacement', DAILY_NEUTRAL_IMAGE)]
+        self.fixture([article], assignments={key: 'missing'}, catalog=catalog)
+        (self.site / 'assets/article-images/missing.jpg').unlink()
+        overrides = 'data/article_image_editorial.json'
+        self.write(overrides, {'news': {'new': 'missing'}})
+        self.assertEqual((1, 0), images.assign_existing(self.site, []))
+        self.assertEqual('missing', self.read(images.NEWS)[0]['daily_image_fallback']['intended_image'])
+        assignments, _ = prepare(self.site, download=False)
+        self.assertEqual(DAILY_NEUTRAL_IMAGE, assignments[key])
+        self.assertEqual({'news': {'new': 'missing'}}, self.read(overrides))
+        self.fixture([article], assignments={key: 'missing'}, catalog=catalog)
+        self.entry('missing')
+        target = self.site / 'assets/article-images/missing.jpg'
+        original = target.read_bytes()
+        target.write_bytes(original[:len(original) // 2])
+        self.assertEqual((1, 0), images.assign_existing(self.site, []))
+        assignments, _ = prepare(self.site, download=False)
+        self.assertEqual(DAILY_NEUTRAL_IMAGE, assignments[key])
+        self.write(overrides, {'news': {'new': 'replacement'}})
+        assignments, _ = prepare(self.site, download=False)
+        self.assertEqual('replacement', assignments[key])
+
+    def test_no_neutral_image_does_not_block_preparation_for_other_articles(self):
+        held, ready = self.article('held'), self.article('ready')
+        key = key_for(held, 'news')
+        self.fixture([held, ready], assignments={key: 'missing'}, catalog=[self.entry(), self.entry('missing')])
+        (self.site / 'assets/article-images/missing.jpg').unlink()
+        self.assertEqual((1, 1), images.assign_existing(self.site, []))
+        assignments, _ = prepare(self.site, download=False)
+        self.assertEqual('photo', assignments[key_for(ready, 'news')])
+        self.assertEqual('missing', self.read(images.ASSIGNMENTS)[key])
+        self.assertEqual('held', self.read(images.QUEUE)[0]['id'])
+        self.assertEqual({'ready'}, set(self.read('data/article_image_previews.json')))
 
     def run_fetch(self, response):
         source = dict(id='source', original_title='New dark matter measurements',
