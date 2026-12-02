@@ -450,17 +450,9 @@ def main():
 
     now = datetime.now(timezone.utc).isoformat()
 
-    review = None
-    if os.environ.get("DAILY_TRANSLATION_REVIEW") == "1" and os.environ.get("DRY_RUN") != "1":
-        from article_translation_review import ArticleReview
-
-        review = ArticleReview(client, GEMINI_MODEL, looks_czech)
-
     new_posts = []
     skip_translate = False
     for item in selected:
-        if review and review.blocked(item):
-            continue
         if skip_translate:
             print(f"Ukládám anglicky (kvóta): {item['original_title'][:60]}…")
             new_posts.append(english_fallback(item, now))
@@ -482,10 +474,6 @@ def main():
         if not summary:
             new_posts.append(english_fallback(item, now))
             continue
-        if review:
-            summary = review.run(item, summary)
-            if summary is None:
-                continue
         post = {
             "id": item["id"],
             "title": summary["title_cs"],
@@ -500,9 +488,6 @@ def main():
         }
         new_posts.append(post)
         time.sleep(1.5)
-
-    if review:
-        review.report()
 
     if not new_posts:
         print("Žádné nové položky k uložení.")

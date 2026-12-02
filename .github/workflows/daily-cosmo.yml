@@ -37,15 +37,10 @@ jobs:
 
       - name: Run agent
         env:
-          DAILY_TRANSLATION_REVIEW: "1"
-          GH_TOKEN: ${{ github.token }}
-          GH_REPO: ${{ github.repository }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python -u scripts/fetch_and_update.py
 
-      - name: Select and verify images for new articles
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - name: Assign existing catalog images without Gemini
         run: python scripts/publish_daily_images.py
 
       - name: Generate X card
