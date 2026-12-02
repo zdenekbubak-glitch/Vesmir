@@ -126,7 +126,16 @@ def translation_glossary() -> str:
     return "\n".join(lines)
 
 
-def summarize_czech(client, title: str, abstract: str, url: str) -> dict | None:
+def summarize_czech(client, title: str, abstract: str, url: str, *, facebook=False) -> dict | None:
+    facebook_field = ',\n  "facebook_cs": ["...", "..."]' if facebook else ''
+    facebook_instruction = (
+        '\n13. Do pole facebook_cs napiš samostatný příspěvek pro Facebook jako pole dvou nebo tří '
+        'krátkých českých vět. Začni konkrétním zjištěním, změnou nebo otázkou vycházející z článku. '
+        'Doplň, proč na výsledku záleží nebo jak k němu vědci došli. Neopakuj titulek. Používej třetí '
+        'osobu nebo neosobní věty. Dodrž stejnou míru jistoty a nevkládej fakta mimo článek. Každou '
+        'větu zakonči interpunkcí. Nepřidávej odkaz, hashtagy ani výzvu ke kliknutí.'
+        if facebook else ''
+    )
     prompt = f"""Jsi odborný popularizátor kosmologie. Napiš krátký článek v češtině pro laickou i odbornou veřejnost.
 
 Titulek originálu: {title}
@@ -151,8 +160,8 @@ Schválený slovníček:
 12. Vrať POUZE validní JSON v tomto formátu (žádný markdown):
 {{
   "title_cs": "...",
-  "summary_cs": "..."
-}}
+  "summary_cs": "..."{facebook_field}
+}}{facebook_instruction}
 """
     for attempt in range(1, 3):  # max 2 pokusy
         try:
@@ -169,7 +178,10 @@ Schválený slovníček:
             summary_cs = (data.get("summary_cs") or "").strip()
             if not looks_czech(title_cs, summary_cs, title):
                 raise ValueError("Odpověď nevypadá jako čeština")
-            return {"title_cs": title_cs, "summary_cs": summary_cs}
+            result = {"title_cs": title_cs, "summary_cs": summary_cs}
+            if facebook and isinstance(data.get("facebook_cs"), list):
+                result["facebook_cs"] = data["facebook_cs"]
+            return result
         except DailyQuotaExhausted:
             raise
         except Exception as e:
@@ -465,6 +477,7 @@ def main():
                 item["original_title"],
                 item["abstract"],
                 item["url"],
+                facebook=True,
             )
         except DailyQuotaExhausted:
             print("Denní kvóta Gemini je vyčerpaná – zbytek uložím anglicky.")
@@ -486,6 +499,8 @@ def main():
             "lang": "cs",
             "needs_translation": False,
         }
+        if summary.get("facebook_cs"):
+            post["facebook_cs"] = summary["facebook_cs"]
         new_posts.append(post)
         time.sleep(1.5)
 

@@ -397,6 +397,7 @@ jobs:
         run: |
           python3 << 'EOF'
           import json, os, datetime, requests
+          from scripts.facebook_daily_text import facebook_text
           from scripts.social_tracking import post_key, tracked_url, receipt, article_url, pick_daily_link_item
           from pathlib import Path
 
@@ -418,15 +419,8 @@ jobs:
               raise SystemExit("Chybí BUFFER_API_KEY.")
           target_url = article_url(item, items)
           title = (item.get("title") or "").strip()
-          summary = (item.get("summary") or "").strip()
-          if "Proč je to zajímavé:" in summary:
-              summary = summary.split("Proč je to zajímavé:")[0].strip()
-          # Zkrať souhrn na rozumnou délku pro tweet
-          if len(summary) > 180:
-              summary = summary[:177].rsplit(" ", 1)[0] + "…"
-
-          main_text = summary or title
-          link = tracked_url(target_url, "facebook", "daily", post_key("facebook", "daily", today))
+          key = post_key("facebook", "daily", today)
+          link = tracked_url(target_url, "facebook", "daily", key)
 
           mutation = """
           mutation CreateThread($input: CreatePostInput!) {
@@ -447,7 +441,7 @@ jobs:
               "channelId": "6ad13365778b240e2f1e1c2b",
               "schedulingType": "automatic",
               "mode": "shareNow",
-              "text": main_text,
+              "text": facebook_text(item, link),
               "assets": [],
               "metadata": {
                 "facebook": {"type": "post", "linkAttachment": {"url": link}}
@@ -474,7 +468,7 @@ jobs:
               post_id = result.get("post", {}).get("id") if result.get("post") else None
               if not post_id:
                   raise RuntimeError("Buffer nevrátil ID příspěvku.")
-              receipt("facebook", "daily", post_key("facebook","daily",today), title, post_id, result.get("post", {}).get("status"), target=target_url)
+              receipt("facebook", "daily", key, title, post_id, result.get("post", {}).get("status"), target=target_url)
               print(f"Post odeslán: {post_id}")
           except Exception as e:
             raise RuntimeError(f"Odeslání na Facebook selhalo: {e}") from e
