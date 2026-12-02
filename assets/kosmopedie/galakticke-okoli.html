@@ -1,19 +1,79 @@
 <!doctype html>
-<html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Naše galaktické okolí – prostorová mapa</title><style>
+<html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blízké galaxie ve 3D – Kosmologické novinky</title>
+<meta name="description" content="Interaktivní mapa galaktického okolí. Otáčejte Místní skupinou, přibližte se k Mléčné dráze a prohlédněte si její sousedy.">
+<link rel="canonical" href="https://kosmonovinky.cz/assets/kosmopedie/galakticke-okoli.html">
+<style>
 :root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#0b1424;color:#edf4ff;font:17px/1.6 system-ui,sans-serif}main{max-width:1050px;padding:20px;margin:auto}h1{font-size:clamp(25px,5vw,38px);line-height:1.25}a{color:#7dcfff}button,select,input{font:inherit}button,select{padding:8px 12px;background:#172b43;color:#edf4ff;border:1px solid #61748b;border-radius:6px}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #ffd287}label{display:inline-flex;align-items:center;gap:8px;max-width:100%}.controls{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:15px 0}.canvas-box{position:relative;border:1px solid #61748b;border-radius:8px;overflow:hidden}canvas{display:block;width:100%;height:560px;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}#selection{min-height:32px;color:#ffd287}.muted{color:#bac8db;font-size:15px}.tablebox{overflow-x:auto}table{border-collapse:collapse;width:100%}td,th{padding:10px;text-align:left;border-bottom:1px solid #35465e}.legend{display:flex;flex-wrap:wrap;gap:16px}.legend span:before{content:'● ';color:var(--c)}.origin{color:#ffd287}@media(max-width:600px){main{padding:14px}canvas{height:450px}label{flex-wrap:wrap}table{font-size:15px}td,th{padding:8px}input{max-width:150px}}
-.map-feature{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:12px 0 18px;padding:12px 14px;border:1px solid #587594;border-radius:8px;background:#14263c}.map-feature button{background:#91d6ff;color:#0b1424;font-weight:700;border-color:#91d6ff;cursor:pointer}.map-feature .muted{margin:0}</style></head><body><main><a href="/kosmopedie/ktere-galaxie-a-kupy-tvori-nase-kosmicke-okoli.html">← Zpět k tématu v Kosmopedii</a><h1>Naše galaktické okolí v prostoru</h1><p>Otáčejte mapou tažením myší či prstem. Přepínač měřítka přiblíží blízké průvodce Mléčné dráhy, Místní skupinu nebo širší okolí.</p>
-<div class="map-feature"><button id="andromeda-detail">Otevřít detail vybrané galaxie →</button><p class="muted">Vyberte galaxii v seznamu nebo klikněte na její bod či název v mapě.</p></div><div class="controls"><label>Měřítko <select id="view"><option value="satellite">Magellanova oblaka</option><option value="local" selected>Místní skupina</option><option value="wide">Širší okolí</option><option value="detail">Detail galaxie</option></select></label><label>Přiblížení <input id="zoom" type="range" min="0.6" max="2.2" step="0.1" value="1"></label><button id="left" aria-label="Otočit pohled doleva">← Otočit</button><button id="right" aria-label="Otočit pohled doprava">Otočit →</button><button id="sun">Vybraná galaxie od Slunce</button><button id="reset">Výchozí pohled</button></div>
-<div class="controls"><label>Vybrat galaxii nebo Slunce <select id="object-picker"></select></label><button id="show-object">Zobrazit objekt</button></div><p id="selection" aria-live="polite">Vyberte objekt kliknutím na bod či popisek nebo ze seznamu nad mapou.</p><p id="model-info" class="muted" hidden><span id="model-description"></span> <a id="model-source">Odborný podklad</a></p><div class="controls"><label><input type="checkbox" id="physical-size"> Rozměry ve společném měřítku</label><span class="muted">Ve výchozím pohledu jsou malé modely zvětšené pro čitelnost.</span></div><div class="canvas-box"><canvas id="map" role="img" aria-label="Prostorová mapa vybraných galaxií. Stejné objekty a vzdálenosti jsou uvedené v tabulce pod mapou."></canvas></div>
-<div class="legend"><span style="--c:#ffd287">Slunce v Mléčné dráze</span><span style="--c:#8de0b1">Magellanova oblaka</span><span style="--c:#7dcfff">Další galaxie</span></div>
-<p class="muted">Všechny osy mají stejné délkové měřítko. Jednotka: milion světelných let. X míří ke středu Mléčné dráhy, Y podél její roviny k délce 90°, Z k severnímu galaktickému pólu. Počátek souřadnic je u Slunce. Pohled zobrazuje polohy vybraných objektů; velikost bodových značek je názorná. Přepínač Rozměry ve společném měřítku zobrazí rozměry modelů ve stejném měřítku jako jejich vzdálenosti. Skupiny zastupují uvedené referenční galaxie, kupu v Panně směr M87.</p>
-<p>Mapa ukazuje vybrané galaxie pro základní orientaci. Z přibližně stovky známých členů Místní skupiny zobrazuje tři velké galaxie a oba Magellanovy oblaky. Většinu menších členů jsme pro přehlednost vynechali, protože jejich body a popisky by se zejména kolem Mléčné dráhy a Andromedy překrývaly. Magellanova oblaka si můžete prohlédnout v samostatném přiblížení.</p><p>V širším okolí každou znázorněnou skupinu či kupu zastupuje uvedená referenční galaxie. <a href="https://blogs.helsinki.fi/hakkijen/files/2025/05/Virgo25_slides_JH.pdf">Zdroj přibližného počtu členů Místní skupiny</a>.</p><h2>Jak číst modely galaxií</h2><p>Modely ukazují hlavní viditelné části galaxií. Kde máme měřený sklon disku a směr jeho osy na obloze, používáme je jako podklad. Tvar ramen, rozložení jasu a tloušťka jsou názorné. U složitějších galaxií uvádíme omezení modelu přímo v detailu. U M81, Centaura A, NGC 253 a M87 se detail vztahuje k referenční galaxii, nikoli k celé skupině nebo kupě. Ve společném měřítku mohou malé galaxie v přehledu vypadat jako body.</p><h2>Vybrané objekty a vzdálenosti</h2><div class="tablebox"><table><thead><tr><th>Objekt</th><th>Vzdálenost od Slunce (mil. sv. let)</th><th>Zdroj vzdálenosti</th></tr></thead><tbody id="rows"></tbody></table></div><p class="muted">Zaokrouhlené vzdálenosti a katalogové směry; podklad sestaven 30. 10. 2026. <a href="/data/local-universe-2026-10-30.json">Datový soubor a metodika</a>. Vlastní zobrazení Kosmologických novinek, CC BY 4.0.</p><noscript><p>Pro otáčení mapy zapněte JavaScript. Vzdálenosti i statické mapy jsou také v <a href="/kosmopedie/ktere-galaxie-a-kupy-tvori-nase-kosmicke-okoli.html">původním tématu</a>.</p></noscript></main>
-<script id="map-data" type="application/json">{"galaxies": [{"name": "Velký Magellanův oblak", "ra_deg": 80.894, "dec_deg": -69.756, "distance_mly": 0.163, "kind": "satellite", "xyz_mly": [0.024861657442173668, -0.13459901093712442, -0.08850991043212011], "distance_source": "https://svs.gsfc.nasa.gov/11293", "coordinate_source": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=Large+Magellanic+Cloud"}, {"name": "Malý Magellanův oblak", "ra_deg": 13.158333333333333, "dec_deg": -72.80027777777778, "distance_mly": 0.2, "kind": "satellite", "xyz_mly": [0.07752035237279574, -0.12024939067929719, -0.1397522057387905], "distance_source": "https://svs.gsfc.nasa.gov/11293", "coordinate_source": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=Small+Magellanic+Cloud"}, {"name": "Andromeda (M31)", "ra_deg": 10.6847, "dec_deg": 41.2687, "distance_mly": 2.5, "kind": "local", "xyz_mly": [-1.2034532128505475, 1.989149453563244, -0.9192305562567965], "distance_source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-31/", "coordinate_source": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=M31"}, {"name": "Galaxie v Trojúhelníku (M33)", "ra_deg": 23.4621, "dec_deg": 30.6602, "distance_mly": 3.0, "kind": "local", "xyz_mly": [-1.7675100119050247, 1.8554060270789865, -1.5599284700546558], "distance_source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-33/", "coordinate_source": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=M33"}, {"name": "M81 – okolí skupiny M81", "ra_deg": 148.8882, "dec_deg": 69.0653, "distance_mly": 11.6, "kind": "group", "xyz_mly": [-6.9178365604196355, 5.386975771496113, 7.595000286745091], "distance_source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-81/", "coordinate_source": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=M81"}, {"name": "Centaurus A – okolní skupina", "ra_deg": 201.3651, "dec_deg": -43.0191, "distance_mly": 12.0, "kind": "group", "xyz_mly": [7.201222730192238, -8.730836043493222, 3.989347460491544], "distance_source": "https://www.chandra.si.edu/photo/2023/cena/index.html", "coordinate_source": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC5128"}, {"name": "NGC 253 – oblast Sochaře", "ra_deg": 11.888, "dec_deg": -25.288, "distance_mly": 11.4, "kind": "group", "xyz_mly": [-0.05197254631520831, 0.40170393691412154, -11.392801797560825], "distance_source": "https://www.chandra.cfa.harvard.edu/photo/2023/ngc253/", "coordinate_source": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC253"}, {"name": "Kupa v Panně – směr M87", "ra_deg": 187.7059, "dec_deg": 12.3911, "distance_mly": 54.0, "kind": "cluster", "xyz_mly": [3.4387004620893475, -14.02348415228738, 52.033808541078535], "distance_source": "https://science.nasa.gov/asset/hubble/hubble-acs-image-of-100-virgo-cluster-galaxies/", "coordinate_source": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=M87"}]}</script><script>
-'use strict';
-const data=JSON.parse(document.getElementById('map-data').textContent);const canvas=document.getElementById('map'),ctx=canvas.getContext('2d'),view=document.getElementById('view'),zoom=document.getElementById('zoom');let yaw=.60,pitch=.43,points=[],drag=null,moved=false;
-const fmt=n=>n.toLocaleString('cs-CZ',{maximumFractionDigits:3});
-
-// Each model defines a physical radius and a frame fixed in the map's Galactic coordinates.
-const kpc=3261.56/1e6;
+.map-feature{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:12px 0 18px;padding:12px 14px;border:1px solid #587594;border-radius:8px;background:#14263c}.map-feature button{background:#91d6ff;color:#0b1424;font-weight:700;border-color:#91d6ff;cursor:pointer}.map-feature .muted{margin:0}</style><style>
+body.kn-galaxy-page main{max-width:900px}
+.kn-galaxy-page h1,.kn-galaxy-page p{margin:0}
+.kn-galaxy-page main>a{display:inline-block;margin-bottom:12px}
+.kn-galaxy-page #kn-galaxie-mapa #kn-map-canvas{height:auto;max-height:none}
+.kn-galaxy-page #map{scroll-margin-block-start:12px}
+.kn-galaxy-page #kn-sky-row canvas{width:116px;height:116px;touch-action:auto;cursor:default}
+.kn-galaxy-page #kn-galaxie-mapa .form-label{display:grid}
+.kn-galaxy-page #kn-map-zoom{width:100%;max-width:none;accent-color:#91d6ff}
+.kn-galaxy-page .btn{cursor:pointer}
+.kn-galaxy-page .btn-primary{background:#91d6ff;color:#0b1424;border-color:#91d6ff}
+.kn-galaxy-page .text-small{color:#bac8db;font-size:.88rem}
+.kn-galaxy-page select{width:100%;min-width:0}
+.kn-galaxy-page #kn-selected-info{font-weight:600}
+.kn-galaxy-page main>footer{margin-top:14px}
+</style></head>
+<body class="kn-galaxy-page"><main>
+<a href="/kosmopedie/ktere-galaxie-a-kupy-tvori-nase-kosmicke-okoli.html">← Zpět k tématu v Kosmopedii</a>
+<div id="kn-galaxie-mapa">
+  <style>
+    #kn-galaxie-mapa { display:grid; gap:calc(var(--font-size-base, 14px) * .75); }
+    #kn-galaxie-mapa .kn-map-controls { display:flex; flex-wrap:wrap; gap:.4rem .55rem; align-items:center; }
+    #kn-galaxie-mapa .kn-map-fields { display:grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap:.5rem 1rem; }
+    #kn-galaxie-mapa .kn-map-fields label { min-width:0; display:grid; gap:.25rem; }
+    #kn-galaxie-mapa #kn-map-canvas { width:100%; min-height:325px; aspect-ratio:1.12; max-height:650px; display:block; touch-action:none; cursor:grab; }
+    #kn-galaxie-mapa #kn-map-canvas:active { cursor:grabbing; }
+    #kn-galaxie-mapa #kn-sky-row { display:flex; flex-wrap:wrap; gap:.3rem 1rem; align-items:center; }
+    #kn-galaxie-mapa #kn-sky-row[hidden] { display:none; }
+    #kn-galaxie-mapa #kn-sky-row label { display:grid; gap:.2rem; text-align:center; }
+    @media(max-width:460px){#kn-galaxie-mapa .kn-map-fields {grid-template-columns:1fr}}
+  </style>
+  <h1>Blízké galaxie ve 3D</h1>
+  <div class="kn-map-controls" role="group" aria-label="Měřítko mapy">
+    <button class="btn btn-primary" type="button" data-preset="all">Do 9 Mpc</button>
+    <button class="btn" type="button" data-preset="group">Místní skupina</button>
+    <button class="btn" type="button" data-preset="sat">Magellanovy oblaky</button>
+    <button class="btn" type="button" data-preset="mw">Mléčná dráha</button>
+  </div>
+  <div class="kn-map-fields">
+    <label class="form-label">Galaxie <select class="form-select" id="kn-map-picker" aria-label="Přiblížit galaxii"></select></label>
+    <label class="form-label">Přiblížení <input class="form-range" type="range" id="kn-map-zoom" min="0" max="1000" value="90" aria-label="Plynulé přiblížení mapy"></label>
+  </div>
+  <div class="kn-map-controls" role="group" aria-label="Natočení pohledu">
+    <button class="btn" type="button" data-angle="left" aria-label="Otočit doleva">←</button>
+    <button class="btn" type="button" data-angle="right" aria-label="Otočit doprava">→</button>
+    <button class="btn" type="button" data-angle="top">Shora</button>
+    <button class="btn" type="button" data-angle="side">Zboku</button>
+    <label class="form-check"><input class="form-check-input" type="checkbox" id="kn-all-catalog"> Celý katalog</label>
+  </div>
+  <div id="map"><canvas id="kn-map-canvas" role="img" aria-label="Prostorové polohy blízkých galaxií. Tažením po mapě se pohled otáčí. Galaxie lze vybrat i v seznamu."></canvas></div>
+  <p id="kn-selected-info" aria-live="polite"></p>
+  <div id="kn-sky-row" hidden>
+    <span class="text-small">Směry k sousedním galaxiím<br>z právě vybraného středu</span>
+    <label class="text-small">K pozorovateli <canvas width="116" height="116" id="kn-sky-near" role="img" aria-label="Směry v polokouli směrem k pozorovateli"></canvas></label>
+    <label class="text-small">Od pozorovatele <canvas width="116" height="116" id="kn-sky-far" role="img" aria-label="Směry v opačné polokouli"></canvas></label>
+    <output id="kn-sky-name" class="text-small"></output>
+  </div>
+  <p class="text-small"><a id="kn-model-source" hidden>Zdroj orientace modelu</a> <span id="kn-model-note"></span></p>
+  <p class="text-small">Průměry bodů jsou pro čitelnost zvětšené podle katalogových rozměrů. V detailu se hlavní pohled omezuje na prostorové okolí vybraného středu. <a href="https://doi.org/10.26093/cds/vizier.51450101">Katalog Karachentseva a kol.</a></p>
+  <script type="application/json" id="kn-catalog-inline">[["UGC12894",0.09375,39.495556,8.47,2.78],["WLM",0.492083,-15.461111,0.97,3.21],["And XVIII",0.560417,45.088889,1.36,0.63],["ESO409-015",1.3825,-28.098056,7.7,2.65],["AGC748778",1.643333,15.510833,5.4,0.53],["And XX",1.877917,35.132222,0.8,0.2],["UGC00064",1.933333,40.875556,9.6,4.87],["ESO349-031",2.055417,-34.578333,3.21,1.15],["NGC0024",2.485,-24.963333,9.9,19.98],["NGC0045",3.51625,-23.182222,9.2,22.88],["NGC0055",3.785417,-39.220278,2.13,21.71],["NGC0059",3.854583,-21.443889,5.3,3.52],["ESO410-005",3.880833,-32.18,1.92,0.91],["And XIX",4.88375,35.043611,0.93,1.81],["IC0010",5.102083,59.291667,0.66,2.85],["And XXVI",5.94,47.916111,0.76,0.4],["Sc22",5.965417,-24.705,4.21,1.15],["Cetus",6.545833,-11.044444,0.78,1.1],["ESO294-010",6.63875,-41.855556,1.92,0.84],["UGC00288",7.266667,43.431667,6.73,2.21],["And XXV",7.537083,46.851944,0.81,1.27],["ESO473-024",7.84375,-22.765833,9.9,4.44],["NGC0147",8.298333,48.507778,0.76,3.63],["And III",8.890833,36.497778,0.75,0.79],["And XXX",9.145417,49.646667,0.68,null],["And XVII",9.279167,44.322222,0.74,0.44],["And XXVII",9.362917,45.386944,0.83,0.73],["NGC0185",9.741667,48.336111,0.61,2.76],["NGC0205",10.09375,41.686389,0.82,4.92],["And IV",10.625417,40.575833,6.31,1.93],["MESSIER032",10.675417,40.866389,0.49,1.33],["MESSIER031",10.685417,41.269167,0.77,43.45],["DDO226",10.765833,-22.250278,4.92,3.12],["And I",11.416667,38.037222,0.73,0.65],["And XI",11.583333,33.801389,0.73,0.26],["NGC0247",11.784583,-20.76,3.65,25.91],["And XII",11.8625,34.374722,0.83,0.53],["NGC0253",11.892917,-25.292222,3.94,40.83],["KDG002",12.337917,-18.074444,3.4,1.24],["DDO006",12.455417,-21.016111,3.34,2.18],["ESO540-032",12.6025,-19.906944,3.42,1.53],["Bol520",12.676667,32.916389,0.63,0.04],["And XIV",12.895833,29.696944,0.73,0.61],["And XIII",12.9625,33.004444,0.84,0.35],["SMC",13.158333,-72.800278,0.06,7.09],["And IX",13.22,43.2,0.79,1.0],["NGC0300",13.722917,-37.6825,2.15,16.05],["And XVI",14.874167,32.376667,0.52,0.29],["Sculptor",15.039167,-33.709167,0.09,1.04],["LGS 3",15.979167,21.885,0.65,0.46],["IC1613",16.199167,2.133333,0.73,4.11],["And X",16.640417,44.804444,0.63,0.45],["UGC00685",16.842917,16.683889,4.51,3.28],["KKH5",16.885417,51.440278,4.27,1.38],["AM0106-382",17.091667,-38.209167,8.2,1.71],["NGC0404",17.362083,35.7175,3.05,3.25],["And V",17.57125,47.628056,0.81,0.66],["And XV",18.577917,38.1175,0.76,0.44],["And II",19.124167,33.419167,0.65,0.57],["And XXIV",19.625,46.366111,0.6,0.63],["And XXII",21.916667,28.090278,0.79,0.35],["UGC01056",22.196667,16.688056,7.3,2.24],["And XXIII",22.340833,38.718889,0.73,1.65],["UGC01104",23.17625,18.315833,7.55,4.06],["MESSIER033",23.461667,30.660278,0.85,17.38],["KKH6",23.715,52.091667,3.73,1.29],["NGC0625",23.770833,-41.436389,3.89,7.73],["NGC0628",24.172083,15.786667,7.31,25.4],["UGC01171",24.923333,15.903056,7.38,2.91],["DDO013",25.04,15.904722,9.04,12.64],["AGC112521",25.282917,27.323889,6.52,1.18],["KK13",25.57,26.367778,7.2,1.58],["KDG010",25.9225,15.689722,7.87,3.49],["KK14",26.177917,27.287778,7.2,1.71],["ESO245-005",26.265,-43.598056,4.43,4.95],["KK15",26.673333,26.801389,7.2,1.28],["IC1727",26.875417,27.331111,7.2,14.97],["NGC0672",26.971667,27.433611,7.2,15.68],["UGC01281",27.384583,32.5925,4.94,7.88],["Phoenix",27.77625,-44.444722,0.44,0.71],["KK16",28.835833,27.954167,5.47,2.15],["KK17",30.04125,28.8325,4.9,1.46],["NGC0784",30.32,28.843611,4.97,9.52],["UGC1561",31.020833,24.207778,7.2,5.28],["Cas1",31.532917,69.01,3.3,5.39],["UGC01703",33.2325,32.814167,4.19,1.05],["NGC0855",33.515417,27.877222,9.73,8.91],["Segue 2",34.816667,20.175278,0.03,0.07],["NGC0891",35.636667,42.346667,9.77,37.89],["KKH11",36.145833,56.011667,3.0,2.24],["[KK2000] 03",36.177917,-73.512778,4.1,3.01],["DDO019",36.250833,36.037778,9.3,6.1],["d0226+3325",36.72,33.426944,9.3,4.8],["NGC0925",36.816667,33.578056,9.29,33.32],["Halogas",36.833333,33.958333,9.3,1.23],["KKH12",36.8625,57.487778,3.0,2.97],["DDO022",38.225,38.680556,9.3,4.69],["DDO025",38.325833,33.491111,9.3,7.57],["DDO024",38.429167,40.528056,9.8,7.8],["MB1",38.898333,59.379722,3.0,2.25],["Maffei1",39.147917,59.655,3.01,10.48],["ESO115-021",39.4375,-61.341111,4.99,9.95],["Fornax",39.977917,-34.525833,0.14,0.72],["Maffei2",40.477083,59.603056,2.8,14.28],["UGC02172",40.545,43.355278,9.3,4.13],["AGC122226",41.662083,27.726389,8.56,2.32],["Dw2",43.535417,59.005278,3.0,2.55],["MB3",43.931667,58.861667,3.0,4.47],["ESO154-023",44.21,-54.573056,5.55,12.72],["Dw1",44.23375,58.911667,2.8,6.3],["ESO199-007",44.517083,-49.3825,6.56,2.01],["NGC1156",44.926667,25.2375,7.8,9.21],["LV J0300+2546",45.16375,25.782222,7.8,1.05],["KKH18",45.774583,33.694444,4.43,1.07],["ESO300-014",47.4075,-41.030556,9.8,19.96],["ESO300-016",47.54375,-40.003056,8.8,3.72],["NGC1291",49.3275,-41.108056,8.8,37.35],["NGC1313",49.564167,-66.4975,4.07,16.37],["NGC1311",50.030833,-52.185,5.2,6.83],["UGC02684",50.09875,17.295,6.49,4.07],["KK27",50.2625,-66.319722,3.98,1.4],["UGC02716",51.03,17.754167,6.4,3.28],["UGC02773",53.029583,47.793611,5.4,3.16],["IC1959",53.299167,-50.410556,6.05,6.84],["PGC013294",53.986667,-45.191389,7.98,1.43],["NGC1400",54.878333,-18.688056,24.5,26.71],["KKH22",56.235833,72.064444,3.5,1.49],["KK35",56.3025,67.863889,3.16,3.91],["IC0342",56.70375,68.095833,3.28,34.25],["UGC02905",59.2525,16.524444,5.83,2.23],["UGCA086",59.95625,67.125278,2.96,9.14],["IC2038",62.225417,-55.992222,19.2,11.14],["NGC1533",62.465833,-56.118333,19.4,20.17],["ESO483-013",63.17125,-23.158889,7.4,3.49],["CamA",66.315,72.805833,3.93,5.07],["NGC1592",67.42,-27.408611,9.1,3.75],["NGC1569",67.704583,64.848056,3.06,5.77],["UGCA092",68.00125,63.613889,3.01,3.56],["NGC1560",68.207917,71.881111,3.45,10.84],["NGC1637",70.3675,-2.858056,9.29,12.12],["CamB",73.27875,67.099167,3.34,1.71],["NGC1705",73.557083,-53.361389,5.11,3.31],["HIPASS J0457-42",74.244583,-42.803889,7.2,2.88],["NGC1744",74.9925,-26.026667,10.0,20.41],["ESO486-021",75.832083,-25.423056,10.0,4.49],["NGC1800",76.607083,-31.954167,8.0,4.59],["UGCA105",78.562917,62.580833,3.15,6.62],["LMC",80.894167,-69.756111,0.05,10.06],["UGC03303",81.247917,4.505,7.14,13.06],["ESO553-046",81.77375,-20.678056,5.07,1.7],["KK49",85.422917,6.681667,5.15,2.89],["Orion",86.258333,5.068333,6.46,11.17],["A0554+07",89.402917,7.491944,5.5,1.94],["KKH34",89.921667,73.4275,4.61,1.55],["ESO364-029",91.439167,-33.081667,7.59,8.06],["HIPASS J0607-34",91.832083,-34.204444,7.4,2.24],["NGC2188",92.539583,-34.106111,7.4,9.82],["ESO121-020",93.977083,-57.726389,6.05,1.68],["LV J0616-5745",94.038333,-57.765278,6.0,0.71],["UGCA127sat",95.228333,-8.650278,8.5,3.51],["UGCA127",95.232083,-8.495556,8.5,27.0],["WHI B0619-07",95.5575,-7.837778,8.4,7.17],["ESO489-056",96.570833,-26.265556,4.99,1.09],["HIPASS J0630+08",97.5375,8.376944,3.55,null],["UGC03475",97.62,39.503889,20.0,14.07],["UGC03476",97.621667,33.301944,7.01,3.59],["ESO490-017",99.485833,-25.999722,4.23,2.22],["CGMW1-260",99.500417,-15.022778,10.8,13.13],["UGC03501",99.66,49.258333,15.5,5.42],["KK55",99.887083,-40.720278,7.65,1.66],["Carina",100.402917,-50.966111,0.1,0.76],["IC2171",101.11375,-17.9325,9.9,7.59],["NGC2283",101.469583,-18.210278,10.0,14.96],["KKSG9",101.737083,-17.941389,10.0,2.17],["KKH37",101.940833,80.123889,3.39,1.2],["KKH38",101.97875,47.513889,19.3,8.24],["UGC03600",103.916667,39.095,7.24,4.19],["HIZSS003",105.122083,-4.208333,1.67,0.66],["FG202",106.32125,-58.520556,4.9,3.01],["HIPASS J0705-20",106.4375,-20.991667,7.23,null],["ESO558-011",106.736667,-22.040556,8.4,6.2],["UGC03698",107.328333,44.38,7.24,2.66],["NGC2337",107.556667,44.456944,7.87,6.77],["UGC03755",108.465833,10.521944,7.41,4.27],["UGC03817",110.685417,45.108333,8.55,4.62],["HIZSS008",111.341667,-24.475278,7.43,10.56],["DDO043",112.071667,40.770278,5.73,2.45],["NGC2366",112.2275,69.205278,3.19,6.68],["HIZSS012",112.534583,-22.016944,7.2,35.87],["ESO059-001",112.830417,-68.186111,4.57,3.23],["DDO044",113.547083,66.886111,3.19,2.72],["AGC174585",114.042917,9.986389,6.1,0.72],["HIZSS014",114.094167,-19.494444,7.35,2.88],["NGC2403",114.214167,65.599444,3.18,26.46],["LV J0737+4724",114.36875,47.409167,15.7,2.03],["DDO046",115.3575,40.1125,6.85,3.71],["DDO047",115.479167,16.800556,8.05,11.22],["KK65",115.63,16.561111,8.02,2.64],["HIZSS021",116.56875,-28.469722,3.0,1.76],["KKH40",116.735,51.296111,6.98,1.4],["CGCG 262-028",116.88375,51.191389,7.1,2.15],["AGC174605",117.590417,7.794444,6.0,0.6],["UGC04115",119.2575,14.390833,7.73,4.29],["HIPASS J0801-21",120.355833,-21.9975,6.34,1.06],["NGC2500",120.471667,50.737222,12.4,12.31],["LV J0812+4836",123.164583,48.6125,12.42,1.88],["NGC2537",123.31125,45.990556,12.2,9.54],["IC2233",123.495417,45.742222,12.2,16.69],["NGC2541",123.667083,49.061667,12.4,26.11],["HolmII",124.766667,70.714167,3.39,9.0],["NGC2552",124.835417,50.009722,12.4,13.83],["ESO006-001",124.847083,-85.145556,6.7,2.55],["ESO495-008",125.252917,-23.781389,17.3,3.68],["KDG052",125.983333,71.029444,3.55,1.32],["KUG 0821+321",126.270833,32.0175,8.15,1.65],["CGMW2-3473",126.30375,-28.140278,7.4,2.04],["DDO052",127.11875,41.856667,10.28,5.23],["DDO053",128.527083,66.179167,3.56,2.13],["ESO495-021",129.063333,-26.409444,7.96,5.31],["UGC04483",129.2625,69.775278,3.21,1.24],["ESO496-010",132.275,-26.32,7.8,2.56],["AGC182595",132.800417,27.88,6.1,0.66],["UMa II",132.875,63.13,0.03,0.25],["NGC2683",133.170417,33.417222,7.73,29.52],["KK69",133.21125,33.797778,7.7,3.15],["KK70",133.841667,33.559167,7.7,1.17],["UGC04704",134.75125,39.21,15.2,18.17],["LSBC D564-08",135.725,20.075278,8.67,1.85],["ESO497-004",135.762917,-23.808333,19.0,7.28],["HIPASS J0905-36",136.5,-36.06,7.93,1.69],["UGC04787",136.895417,33.276667,20.3,14.08],["KKH46",137.1525,5.292222,5.6,1.02],["LSBC D634-03",137.222917,14.581944,9.55,1.34],["KK71",137.295417,-23.367778,9.8,1.41],["DDO056",137.444167,-23.009167,9.8,4.23],["KK72",137.92625,-23.982222,9.8,1.6],["NGC2784 dw01",138.077083,-24.211111,9.8,3.29],["NGC2784",138.080833,-24.171667,9.82,19.27],["KK73",138.122083,-24.241111,9.8,2.22],["UGCA153",138.300417,-19.408611,21.9,15.17],["LV J0913+1937",138.4125,19.618889,4.43,0.7],["AGC198507",138.8575,25.419444,21.7,1.29],["UGC04879",139.009167,52.84,1.36,1.27],["HIPASS J0916-23b",139.241667,-23.279722,10.3,2.11],["NGC2835",139.470417,-22.355278,10.3,28.9],["NGC2787",139.8275,69.203333,7.48,7.99],["LSBC D565-06",139.8725,21.603333,9.08,1.64],["UGC04932",139.892083,51.109167,20.6,10.82],["DDO062",140.364583,-22.500556,18.6,13.67],["AGC198508",140.7375,24.946667,10.4,1.16],["ESO565-003",140.79125,-20.1675,7.52,1.65],["MCG +09-16-010",140.820833,51.973056,7.35,1.98],["UGC04998",141.300417,68.383056,8.24,4.41],["LV J0926+3343",141.539167,33.717778,19.7,4.69],["NGC2915",141.547917,-76.626389,3.78,2.77],["[CKT2009]d0926+70",141.61625,70.506667,3.93,0.56],["UGC05047",142.206667,51.560556,19.68,8.93],["KDG056",142.55375,19.991667,8.9,1.81],["NGC2903-HI-1",142.66625,21.723611,8.9,0.71],["NGC2903",143.04,21.500556,8.87,32.45],["ESO373-007",143.189167,-33.245556,8.3,3.44],["UGC05086",143.20375,21.465,8.9,2.63],["[CKT2009]d0934+70",143.515417,70.215833,3.66,0.87],["CGCG 035-007",143.687083,6.425556,13.0,4.14],["LeoT",143.7225,17.051389,0.42,0.26],["LV J0935-1348",143.84,-13.814444,7.3,0.91],["[CKT2009]d0939+71",144.81625,71.311667,3.63,0.38],["LV J0939-2507",144.895833,-25.126389,6.15,1.17],["KISSB023",145.052917,29.591389,19.8,4.67],["KUG 0937+480",145.081667,47.777222,7.88,1.9],["KDG058",145.1125,0.0425,10.0,2.01],["HolmI",145.134583,71.186389,3.84,5.29],["UGC05186",145.749167,33.264444,8.3,3.18],["LV J0944-2254",146.08375,-22.916111,6.05,0.59],["[CKT2009]d0944+69",146.09375,69.211111,3.98,0.26],["[CKT2009]d0944+71",146.143333,71.4825,3.39,0.89],["IC0559",146.182917,9.615278,9.4,3.66],["F8D1",146.208333,67.475556,3.77,2.7],["UGC05209",146.2675,32.238333,6.56,1.61],["FM1",146.291667,68.765,3.4,0.96],["RKK1610",146.353333,-48.141389,14.9,6.25],["NGC2976",146.815,67.913611,3.56,6.17],["AGC191803",147.024583,7.129167,14.9,3.12],["KK77",147.541667,67.506667,3.48,2.89],["KK78",147.581667,31.456667,7.1,0.84],["DDO064",147.593333,31.4875,7.11,4.45],["UGC05288",147.821667,7.827222,6.85,2.92],["NGC3037",147.85,-27.011111,8.1,3.28],["BK3N",148.452083,68.969167,4.02,0.4],["LV J0954+3620",148.710833,36.333889,15.4,1.51],["KKSG15",148.79375,-6.27,9.7,3.56],["[CKT2009]d0955+70",148.806667,70.408056,3.93,0.48],["MESSIER081",148.889583,69.066667,3.63,31.35],["MESSIER082",148.974583,69.6825,3.53,13.16],["LV J0956-0929",149.156667,-9.486389,5.18,1.48],["DDO068",149.190417,28.825,9.8,5.56],["KDG061",149.26125,68.591667,3.6,1.55],["ClumpI",149.338333,68.715278,3.6,0.2],["A0952+69",149.370833,69.272222,3.87,2.17],["HolmIX",149.385,69.043056,3.61,2.96],["[CKT2009]d0958+66",149.702083,66.849722,4.04,1.06],["LeoA",149.86,30.746389,0.81,1.35],["[CKT2009]d0959+68",149.887917,68.656944,3.6,0.88],["KKSG16",149.947917,-9.343333,9.7,2.67],["SexB",150.000417,5.332222,1.36,2.41],["KKH57",150.066667,63.185,3.91,0.7],["LV J1000+5022",150.10625,50.379167,7.97,1.34],["LV J1000+3032",150.152083,30.536111,7.1,0.58],["ClumpIII",150.168333,68.660278,3.6,0.11],["MCG -01-26-009",150.39,-6.525,9.7,3.24],["KKSG17",150.41,-8.248889,9.7,4.65],["UGCA193",150.650833,-6.011944,9.7,11.23],["NGC3109",150.78,-26.16,1.32,7.66],["NGC3077",150.8375,68.733889,3.82,7.58],["GARLAND",150.925,68.693333,3.82,4.61],["ESO499-038",150.959167,-26.612778,15.3,3.86],["NGC3104",150.989167,40.756944,16.0,16.35],["Antlia",151.016667,-27.331944,1.32,0.81],["BK5N",151.167917,68.255556,3.78,0.93],["UGC05427",151.170833,29.366389,7.11,2.87],["KDG063",151.280417,66.555,3.5,2.18],["NGC3115",151.308333,-7.718611,9.68,24.04],["UGC05423",151.3775,70.364444,8.71,2.88],["KDG065",151.393333,-7.749167,9.7,3.01],["KKSG18",151.423333,-7.981389,9.7,4.45],["[CKT2009]d1006+67",151.6925,67.201111,3.87,0.39],["KDG064",151.757917,67.8275,3.7,2.19],["Segue 1",151.763333,16.073611,0.02,0.05],["UGC05456",151.832083,10.362222,5.6,2.67],["KKH58",151.844583,38.969722,18.4,6.63],["IKN",152.024583,68.399167,3.75,3.15],["LeoI",152.112083,12.308056,0.25,0.73],["[CKT2009]d1009+70",152.395417,70.548611,9.0,2.15],["SexA",152.753333,-4.692778,1.32,2.34],["UGC05497",153.201667,64.1075,3.7,0.96],["SexDSph",153.2625,-1.614444,0.09,0.83],["[CKT2009]d1014+68",153.7325,68.7575,4.57,0.28],["[CKT2009]d1015+69",153.77875,69.0375,4.07,0.31],["KUG 1013+414",154.065,41.166389,11.12,3.58],["NGC3184",154.570833,41.424444,11.12,24.27],["LV J1018+4109",154.5925,41.165833,11.1,1.24],["HIJASS J1021+6842",155.250833,68.7,3.7,null],["HS117",155.355,71.116111,3.96,1.9],["LV J1021+0054",155.412083,0.9,6.78,0.86],["LeoP",155.437917,18.088056,2.0,0.32],["AGC731448",155.9375,27.110833,13.5,1.9],["KKSG19",156.117917,-12.4325,5.11,1.09],["NGC3239",156.270417,17.163611,7.9,11.64],["DDO078",156.61625,67.656667,3.72,2.23],["UGC05672",157.087083,22.571389,11.4,9.95],["IC2574",157.093333,68.416111,4.02,15.39],["LV J1028+4240",157.1375,42.668889,7.55,1.05],["[CKT2009]d1028+70",157.165417,70.233611,4.0,0.85],["AGC749315",157.276667,26.910556,21.5,0.7],["DDO082",157.645833,70.619444,4.0,4.02],["LV J1030+0607",157.684583,6.127222,7.8,1.61],["AGC205156",157.720417,12.446667,10.43,0.49],["AGC731457",157.9825,28.025833,9.2,1.03],["NGC3274",158.07125,27.668611,7.98,5.53],["BK6N",158.632917,66.011667,3.85,1.23],["UMa I",158.72,51.92,0.1,0.5],["AGC202248",158.73375,11.492222,10.4,1.13],["ESO501-023",158.846667,-24.754167,7.0,7.41],["LeG03",158.953333,8.479722,10.4,2.79],["KUG 1033+366B",159.073333,36.425278,8.1,1.4],["NGC3299",159.099167,12.7075,10.4,7.35],["DDO083",159.180417,31.546667,10.9,6.36],["AGC205165",159.27,15.3375,10.4,2.24],["AGC200499",159.533333,10.380833,10.4,2.62],["AGC208397",159.742083,3.874167,26.2,1.32],["UGC05797",159.855,1.718611,7.0,2.57],["LeG04",159.9175,12.735,10.4,1.58],["LeG05",159.930417,12.634444,10.4,1.82],["LeG06",159.982083,13.907778,10.4,1.94],["AGC208399",160.044583,4.908889,20.9,0.99],["UGC05812",160.235833,12.471944,10.4,4.41],["[CKT2009]d1041+70",160.32,70.150833,3.91,0.41],["FS04",160.50125,12.335,10.4,3.0],["LeG09",160.644167,12.150556,10.4,2.19],["DDO084",160.674583,34.448889,8.11,10.64],["AGC205268",160.718333,13.741111,10.4,1.15],["ESO376-016",160.862917,-37.0425,7.1,1.47],["NGC3344",160.875833,24.923611,6.85,15.51],["LeG10",160.980833,12.135278,10.4,0.49],["NGC3351",160.990417,11.703611,10.05,21.39],["LeG11",161.00875,15.588889,10.4,1.08],["LeG12",161.0325,11.533056,10.4,0.67],["AGC205445",161.147083,13.939722,10.4,1.87],["LeG13",161.24,11.916111,10.4,1.25],["LeG14",161.56,12.96,10.4,1.13],["KK93",161.603333,14.025,10.4,1.8],["LeG16",161.625,11.755833,10.4,0.9],["LeG17",161.672917,12.326389,10.4,1.76],["NGC3368",161.690833,11.819722,10.42,27.25],["LeG18",161.722083,12.744444,10.4,0.86],["LeG19",161.728333,12.788056,10.4,1.13],["KK94",161.73875,12.998333,10.4,1.78],["LeG21",161.753333,12.959722,10.4,0.77],["DDO088",161.842917,14.070278,7.73,4.95],["ESO318-013",161.924583,-38.854167,6.5,3.34],["NGC3377",161.926667,13.985556,10.91,16.95],["NGC3379",161.956667,12.581667,11.12,17.86],["NGC3384",162.070417,12.629167,11.38,18.09],["UGC05923",162.281667,6.917222,22.3,8.13],["Willman1",162.3375,51.05,0.04,0.04],["DDO087",162.402083,65.530556,7.45,3.46],["LeG22",162.404583,11.351667,10.4,1.72],["LeG23",162.537917,13.483611,10.4,0.55],["UGC05944",162.579583,13.271944,11.07,3.71],["KK96",162.612917,12.360833,10.4,1.87],["NGC3412",162.722083,13.412222,10.4,12.09],["NGC3413",162.83625,32.766389,12.02,7.72],["LeG26",162.837917,12.849167,10.4,2.14],["AGC205540",162.880833,14.114722,10.4,0.97],["KKH65",162.99625,28.3625,10.0,1.7],["AGC205544",163.02,15.030556,10.4,1.37],["LV J1052+3628",163.022917,36.476667,9.2,1.18],["UGC05983",163.072917,36.593333,9.2,2.91],["AGC202456",163.08125,11.043333,10.4,2.23],["LeG27",163.08375,14.707222,10.4,1.13],["NGC3432",163.129583,36.618889,9.2,13.7],["LV J1052+3639",163.17,36.665,9.2,4.38],["KDG073",163.237917,69.545833,3.7,1.29],["LeG28",163.252917,10.379167,10.4,2.04],["UGC06014",163.427917,9.728056,10.4,3.67],["LSBC D640-12",163.987917,12.338889,10.4,1.34],["LSBC D640-13",164.058333,12.010278,10.4,1.73],["HS1053+3624",164.168333,36.141111,9.2,1.32],["ESO215-009",164.375833,-48.178889,5.25,3.67],["VV747",164.445833,36.260833,9.2,2.92],["CGCG 095-078",164.509167,19.505278,7.37,1.79],["LSBC D640-14",164.54375,11.999167,10.4,1.45],["AGC205278",164.717083,14.129444,10.4,1.63],["NGC3489",165.0775,13.901111,12.08,13.26],["LeG33",165.188333,14.172222,10.4,1.04],["LSBC D640-08",165.217083,13.880833,10.4,2.46],["CGCG 066-109",166.110417,11.755,10.4,3.05],["KKSG20",166.169167,0.058333,10.7,1.68],["MRK0036",166.24375,29.139444,8.02,1.59],["UGC06145",166.395833,-1.863611,10.7,4.42],["NGC3521sat",166.419583,0.120833,10.7,8.13],["NGC3521",166.4525,-0.035833,10.7,34.92],["KKSG22",166.532083,-1.448611,10.7,1.61],["NGC3556",167.879167,55.673889,9.9,13.86],["DDO092",168.35875,53.595,9.9,3.98],["LeoII",168.371667,22.154722,0.21,0.75],["NGC3593",168.649583,12.818611,10.8,18.2],["AGC202256",168.6875,12.6475,11.0,1.27],["IC2684",169.254167,13.099722,10.3,2.47],["NGC3621",169.567083,-32.811667,6.7,25.02],["AGC215354",169.81625,14.290278,10.42,1.52],["NGC3627",170.0625,12.991389,10.28,30.58],["AGC213436",170.6,12.979444,10.3,1.61],["KKH67",170.764583,21.326944,10.0,2.1],["IC2787",170.829583,13.629722,10.3,3.29],["IC2791",170.906667,12.895833,10.3,1.74],["UGC06456",172.0025,78.991389,4.35,1.89],["KDG078",172.475,52.403889,9.0,1.94],["LeoV",172.79,2.22,0.18,0.21],["HIPASS J1131-31",172.896667,-31.672222,6.7,2.04],["LeoIV",173.2375,-0.533333,0.16,0.34],["HIPASS J1133-32",173.295833,-32.961944,6.7,1.05],["UGC06541",173.37125,49.238056,3.89,1.96],["NGC3738",173.9525,54.522778,4.9,4.82],["NGC3741",174.026667,45.285278,3.03,1.3],["ESO320-014",174.4725,-39.220556,6.08,2.74],["UGC06757",176.74625,61.335,2.73,0.88],["KK109",176.796667,43.671944,4.51,0.59],["DDO097",177.238333,23.837778,13.74,6.48],["KKH73",177.526667,55.783333,9.0,1.82],["DDO099",177.720833,38.880556,2.64,3.23],["ESO379-007",178.679167,-33.558056,5.22,1.5],["UGC06881",178.68625,20.055556,16.4,7.7],["MCG +05-28-046",178.847917,28.34,7.45,2.58],["KDG082",178.914167,31.519444,16.6,9.22],["NGC3990",179.398333,55.458611,10.3,5.02],["LV J1157+5638",179.475833,56.638056,7.03,0.99],["LV J1158+1535",179.668333,15.592778,6.27,0.61],["BTS76",179.68375,27.585,5.57,0.98],["ESO572-034",179.742083,-19.03,8.5,3.29],["KUG 1157+315",180.0675,31.225,23.2,5.55],["LV J1203+4739",180.75,47.654167,7.49,2.02],["LV J1203+3257",180.795417,32.956111,7.55,2.09],["NGC4068",181.01,52.588611,4.31,3.67],["NGC4080",181.215833,26.9925,15.0,6.85],["ESO379-024",181.23625,-35.743056,4.88,1.12],["IC2992",181.31625,30.855556,12.7,3.11],["KUG 1202+286",181.347083,28.365556,6.69,1.73],["LV J1205+2813",181.3925,28.232222,6.74,1.37],["MAPS1206+31",181.64375,31.3425,7.43,1.56],["LV J1207+3133",181.958333,31.552222,7.37,1.39],["UGC07131",182.299167,30.906667,16.8,7.71],["NGC4136",182.32375,29.9275,7.9,9.27],["MCG +06-27-017",182.485,36.435278,4.83,1.31],["NGC4144",182.497083,46.457222,7.24,12.37],["IC3023",182.507083,14.366944,7.7,2.51],["NGC4150",182.64,30.401667,13.74,8.77],["NGC4163",183.037083,36.169444,2.94,1.89],["KK127",183.344583,29.921667,17.3,6.8],["NGC4190",183.435833,36.633333,2.82,1.79],["LV J1213+2957",183.451667,29.958889,2.68,0.37],["ESO321-014",183.456667,-38.231389,3.18,1.38],["UGC07242",183.530833,66.092222,5.42,1.91],["VCC0114",183.646667,5.677222,8.2,1.42],["KDG090",183.74125,36.218889,2.86,1.31],["UGC7257",183.7625,35.958611,8.8,3.44],["NGC4204",183.81,20.658611,8.0,10.65],["UGC07267",183.848333,51.35,12.9,7.67],["UGC07271",183.889167,43.434167,18.6,12.59],["NGC4214",183.912083,36.3275,2.94,7.34],["MCG +09-20-131",183.944583,52.3875,4.59,1.36],["VCC0169",183.984167,9.649167,9.4,2.33],["IC3077",183.984583,14.433056,9.1,4.77],["UGC07298",184.119167,52.227222,4.21,1.04],["NGC4236",184.180417,69.465556,4.45,27.39],["LV J1217+4703",184.292083,47.063611,7.8,0.69],["UGC07320",184.36875,44.811389,9.2,3.15],["NGC4244",184.374583,37.8075,4.49,23.76],["NGC4242",184.375833,45.619444,7.9,12.63],["LV J1217+3231",184.383333,32.5325,5.93,1.13],["UGC7321",184.391667,22.540278,17.2,31.02],["KKH78",184.435417,33.345278,4.7,0.61],["NGC4248",184.457917,47.409167,7.4,7.01],["LV J1218+4655",184.54625,46.916944,6.54,1.68],["AGC229053",184.564583,25.568333,17.9,2.54],["KDG098",184.6225,28.645833,9.0,2.02],["IC3104",184.692083,-79.726111,2.27,3.44],["NGC4258",184.739583,47.303889,7.83,41.49],["KK132",184.777083,47.730833,7.8,0.83],["KDG101",184.787917,47.089722,7.24,2.7],["KK133",184.886667,43.386389,8.23,1.12],["KK134",184.890833,47.451667,7.8,0.86],["d1219+4705",184.903333,47.0925,7.8,0.67],["IC 779",184.91125,29.883333,16.67,6.47],["VCC0381",184.975417,6.665833,4.71,1.06],["[KKH2011]S11",185.125417,47.490278,7.8,0.65],["NGC4288",185.15875,46.291667,8.05,5.49],["KK136",185.169167,47.000833,7.8,1.08],["CVnHI",185.180833,46.209167,6.5,null],["KUG 1218+387",185.22875,38.430278,8.03,2.76],["d1220+4649",185.229167,46.829167,7.8,0.58],["DDO120",185.3125,45.811389,7.06,4.89],["KDG104",185.36625,15.024444,9.4,2.25],["KDG105",185.429167,37.987222,7.6,1.83],["UGC7427",185.479167,35.051389,9.7,3.0],["NGC4308",185.487083,30.074167,14.0,3.53],["KK138",185.493333,28.242778,6.3,0.76],["GR34",185.531667,15.799167,8.9,2.45],["VCC0565",185.660417,6.014444,9.6,1.61],["KK141",185.719583,33.828611,7.78,0.9],["IC3247",185.808333,28.893889,24.4,15.84],["BTS132",185.9425,47.658889,7.8,0.89],["IC3308",186.324583,26.714722,12.8,5.58],["KK144",186.36625,28.4825,6.15,1.98],["UGC07512",186.422083,2.158889,10.6,4.42],["AGC749236",186.426667,26.81,19.5,3.48],["VCC0841",186.445833,14.951944,7.9,2.51],["NGC4395",186.4575,33.546111,4.61,17.83],["DDO123",186.53375,58.3225,10.5,8.5],["UGCA281",186.566667,48.491944,5.68,1.73],["IC3341",186.5975,27.745556,14.0,2.74],["SBS 1224+533",186.719167,53.105278,5.35,1.25],["ComaI",186.745833,23.904167,0.04,0.12],["DDO126",186.77125,37.1425,4.88,4.07],["DDO125",186.924167,43.493889,2.74,3.09],["UGC07584",187.012083,22.589444,9.2,2.43],["KKH80",187.0225,22.290833,7.43,1.85],["NGC4449",187.046667,44.094444,4.21,8.3],["DDO127",187.11875,37.233333,6.89,3.21],["UGC07596",187.14125,8.639722,4.6,2.09],["UGC07605",187.1625,35.718056,4.43,1.91],["NGC4455",187.18375,22.8225,8.4,7.67],["DDO129",187.184167,43.224167,8.9,7.37],["LV J1228+4358",187.187083,43.971667,4.07,4.56],["NGC4460",187.190833,44.864444,9.59,11.54],["KK149",187.217917,42.177778,8.9,2.43],["UGC07639",187.470833,47.53,7.14,4.38],["UGC07636",187.504167,7.929444,5.2,1.36],["KK151",187.599167,42.901389,6.56,2.1],["NGC4485",187.63,41.7,5.8,3.98],["NGC4490",187.651667,41.643611,5.8,10.55],["CGCG 014-054",187.765833,1.675833,9.6,3.53],["MAPS1231+42",187.7875,42.094167,5.8,0.56],["DDO131",187.994167,29.709722,8.1,2.72],["UGC7678",188.001667,39.831944,6.9,3.53],["UGC07690",188.112083,42.704167,11.2,6.94],["NGC4517",188.189583,0.115,9.7,31.95],["UGC07699",188.2,37.621667,14.5,16.11],["DDO133",188.220833,31.539167,4.85,5.01],["NGC4509",188.278333,32.091667,10.1,2.68],["BTS142",188.280833,38.116111,10.0,0.97],["KDG155",188.283333,-0.533056,8.11,2.86],["KK152",188.35375,33.351389,6.9,2.12],["UGC7719",188.5025,39.019444,9.2,5.53],["NGC4534",188.522917,35.518333,9.8,8.56],["UGC7751",188.799167,41.060833,7.9,2.73],["LV J1235-1104",188.914167,-11.067222,10.0,1.29],["NGC4559",188.990417,27.959722,8.1,25.37],["UGC07774",189.09375,40.005278,22.6,19.61],["VCC1675",189.145833,8.054722,7.5,3.09],["IC3583",189.18125,13.259444,7.6,6.47],["MAPS1236+33",189.205833,33.613333,11.7,1.88],["IC3591",189.2625,6.926667,9.8,3.68],["KKSG29",189.30875,-10.4975,7.7,3.14],["Arp211",189.33875,38.745278,6.61,1.63],["VCC1713",189.37125,4.751389,7.2,1.21],["KKSG30",189.399583,-8.867222,9.1,2.31],["VCC1725",189.421667,8.559167,8.5,2.9],["KKSG31",189.640417,-10.490278,9.3,2.22],["UGCA292",189.666667,32.766667,3.61,1.08],["UGC07827",189.912083,44.820833,8.5,3.08],["KKSG32",189.979167,-11.746667,9.3,1.72],["KDG177",189.99375,13.781389,8.2,2.13],["NGC4594",189.99625,-11.623056,9.3,32.46],["NGC4605",190.00125,61.608056,5.47,9.55],["AGC749241",190.007083,26.321944,9.2,0.91],["BTS146",190.00875,38.000556,8.5,0.83],["SUCD1",190.012917,-11.667778,9.3,0.27],["KKSG33",190.037083,-12.364722,9.3,1.44],["VCC1822",190.043333,6.846944,8.1,1.95],["NGC4597",190.05375,-5.799167,10.1,16.22],["NGC4600",190.095833,3.117778,7.35,3.49],["KKSG34",190.32875,-11.9275,9.3,1.99],["NGC4618",190.386667,41.150833,7.9,9.68],["LV J1241+3251",190.447083,32.857778,7.3,1.68],["NGC4625",190.469583,41.273889,7.9,3.84],["NGC4627",190.49875,32.573611,7.3,3.89],["NGC4631",190.533333,32.541389,7.38,33.69],["IC3687",190.562917,38.501944,4.57,6.92],["BTS151",190.8525,32.482222,7.3,1.65],["LV J1243+3232",190.935833,32.534444,7.3,0.75],["KDG192",190.9375,53.958889,7.45,2.31],["LV J1243+4127",190.982083,41.456944,6.09,2.4],["KK160",190.989167,43.661389,4.31,0.75],["NGC4656",190.99,32.170278,5.4,19.0],["[KK2000] 51",191.089583,-42.939722,3.6,0.6],["DDO143",191.104583,34.386389,9.1,5.79],["UGCA294",191.15875,28.4725,9.9,3.13],["ESO381-018",191.177917,-35.966667,5.32,1.28],["IC3718",191.191667,12.351389,6.8,4.98],["ESO381-020",191.501667,-33.838056,5.45,4.57],["VCC2033",191.51875,8.476389,9.8,1.59],["VCC2037",191.56375,10.203333,7.4,2.57],["UGCA298",191.730833,26.564167,11.0,2.86],["UGC07950",191.735,51.613056,8.9,3.58],["DDO147",191.749167,36.476389,5.4,2.29],["FGC1497",191.7525,32.651389,23.4,6.88],["HIPASS J1247-77",191.885833,-77.583611,3.16,1.18],["NGC4707",192.095417,51.164722,5.8,3.53],["DDO148",192.179583,-5.253889,9.0,6.22],["KK165",192.219583,31.970278,5.4,1.15],["NGC4700",192.281667,-11.411389,7.3,8.49],["KK166",192.305417,35.6125,4.74,0.83],["MAPS1249+44",192.379167,44.359167,7.84,1.06],["UGC07983",192.445833,3.842222,9.4,2.28],["UGC07990",192.613333,28.352778,20.4,6.88],["NGC4736",192.722917,41.119444,4.66,20.68],["BTS157",192.805417,47.070833,8.83,1.38],["KK167",192.935,26.110556,9.2,2.27],["IC3840",192.942083,21.735278,5.5,1.54],["NGC4765",193.31,4.463056,9.7,5.39],["KKSG38",193.381667,-5.927778,10.4,2.64],["DDO153",193.489583,-12.108611,8.0,5.93],["DDO154",193.521667,27.148611,4.04,2.5],["UGC08030",193.6225,26.305,15.3,5.4],["ESO443-009",193.723333,-28.340833,5.78,1.25],["KDG215",193.91875,19.209167,5.5,1.87],["ESO219-010",194.04,-50.143889,4.29,1.11],["KDG216",194.104167,15.085833,6.0,1.99],["UGC08061",194.180833,11.931111,6.49,1.6],["NGC4826",194.184167,21.684722,4.37,17.75],["CVnII",194.291667,34.320833,0.16,0.11],["MCG-02-33-075",194.617917,-10.576944,8.7,7.62],["GR8",194.668333,14.2175,2.13,1.05],["HIPASS J1258-04",194.706667,-4.888611,6.5,1.59],["NGC4861",194.758333,34.860278,7.3,7.48],["KK176",194.984583,-19.413056,6.9,3.01],["UGCA319",195.56,-17.2375,7.3,2.84],["KK177",195.674583,21.9975,4.4,1.03],["DDO161",195.82,-17.423056,7.3,16.77],["ESO269-037",195.89,-46.584167,3.48,1.36],["KK180",196.124583,17.758889,4.4,1.15],["KK182",196.262083,-40.082778,5.78,1.65],["NGC4945",196.35875,-49.471111,3.8,34.38],["KDG218",196.433333,-7.755556,5.0,2.73],["IC4182",196.455417,37.605833,4.7,9.12],["DDO165",196.611667,67.704167,4.57,5.4],["MCG -03-34-002",196.985833,-16.689167,7.9,2.99],["UGC08215",197.015,46.828056,4.55,1.12],["UGC08245",197.1425,78.936944,1.99,1.23],["MCG -04-31-038",197.4025,-27.140556,7.8,2.45],["ESO269-058",197.637083,-46.990833,3.8,5.6],["[KK2000] 53",197.809167,-38.906111,3.6,0.93],["NGC5023",198.049583,44.038611,6.61,12.97],["KK189",198.1875,-41.831944,4.21,0.84],["CGCG 217-018",198.215833,40.543056,8.33,2.42],["KKH82",198.244583,41.786667,8.06,2.7],["ESO269-066",198.288333,-44.89,3.82,2.58],["NGC5011C",198.299583,-43.265556,3.6,1.35],["DDO167",198.345,46.319722,4.19,1.32],["KK191",198.415417,42.044167,6.0,0.74],["DDO168",198.619167,45.919444,4.33,4.79],["DDO169NW",198.83375,47.543611,4.2,0.94],["DDO169",198.877917,47.496389,4.41,3.65],["KK193",198.88,41.501389,8.9,1.47],["NGC5055",198.955417,42.029167,8.99,42.22],["CGCG 189-050",199.270417,37.9525,5.04,1.25],["KK194",199.33125,44.396667,10.0,1.82],["NGC5068",199.730417,-21.039167,5.45,17.33],["AGC732602",200.27,24.143333,7.2,1.26],["KK195",200.284167,-31.529722,5.22,1.11],["[KK2000] 54",200.385,-31.886389,4.6,0.93],["KK196",200.44625,-45.063333,3.98,1.08],["NGC5102",200.490833,-36.629722,3.4,13.44],["KK197",200.5075,-42.535556,3.87,2.15],["[KK2000] 55",200.551667,-42.730833,3.94,1.09],["KK198",200.73375,-33.572778,4.6,0.73],["AM1320-230",200.874583,-23.393056,4.6,1.0],["KK200",201.15,-30.972222,4.63,1.55],["NGC5128",201.370417,-43.016667,3.75,42.65],["IC4247",201.685,-30.3625,4.97,2.45],["KK203",201.867083,-45.3525,3.6,0.58],["ESO324-024",201.905833,-41.480556,3.73,3.93],["CVnI",202.014583,33.555833,0.22,0.93],["LV J1328+4937",202.13,49.627222,8.02,1.03],["PGC170257",202.3375,-21.179167,6.5,1.93],["NGC5204",202.401667,58.417778,4.66,6.88],["NGC5194",202.469583,47.234444,8.4,39.25],["NGC5195",202.494583,47.268056,7.66,15.79],["UGC08508",202.685,54.91,2.69,1.66],["AGC238890",203.12625,25.123611,6.8,1.64],["UGCA361",203.150833,49.830278,8.0,2.24],["NGC5206",203.432917,-48.151111,3.47,4.35],["NGC5229",203.512083,47.915278,8.0,7.39],["NGC5238",203.677917,51.613889,4.51,2.75],["ESO270-017",203.697083,-45.5475,3.6,16.92],["UGCA365",204.128333,-29.236389,5.25,2.46],["KK208",204.147917,-29.570833,4.68,8.19],["MCG +08-25-028",204.186667,44.599167,7.74,2.13],["NGC5236",204.250417,-29.867778,4.92,28.19],["HIDEEP J1337-33",204.2525,-33.363056,4.37,0.26],["ESO444-084",204.334167,-28.046111,4.61,1.91],["HIPASS J1337-39",204.354583,-39.897778,4.83,0.78],["NGC5237",204.412083,-42.8475,3.4,2.14],["UGC08638",204.830833,24.775833,4.27,2.05],["DDO181",204.974167,40.739167,3.01,2.06],["NGC5253",204.9825,-31.64,3.56,7.27],["IC4316",205.075417,-28.894444,4.41,2.71],["NGC5264",205.404167,-29.913889,4.53,4.69],["[KK2000] 57",205.40875,-42.581944,3.93,0.7],["KK211",205.523333,-45.205,3.58,1.41],["LV J1342+4840",205.58375,48.6825,7.44,1.68],["DDO182",205.635833,39.658333,8.9,3.4],["KK213",205.899167,-43.769167,3.63,0.56],["ESO325-011",206.253333,-41.858889,3.4,3.3],["[KK2000] 58",206.503333,-36.328889,3.6,1.04],["KK217",206.571667,-45.684722,3.84,0.83],["KK218",206.664583,-29.979167,4.6,1.14],["ESO174-001",206.990417,-53.351111,3.6,3.94],["CenN",207.038333,-47.565,3.66,0.96],["HIPASS J1348-37",207.14125,-37.9675,5.75,0.83],["KK221",207.193333,-46.996944,3.98,1.96],["ESO383-087",207.328333,-36.061389,3.45,5.98],["DDO183",207.712917,38.021111,3.22,2.18],["HIPASS J1351-47",207.841667,-47.0,5.73,1.05],["KDG229",208.423333,60.051111,8.0,1.96],["KKH86",208.64,4.243056,2.59,0.65],["HolmIV",208.687917,53.904722,7.21,8.25],["UGC08833",208.702917,35.8375,3.08,1.06],["GBT 1355+5439",208.710833,54.647222,7.41,null],["KK227",209.042083,40.303333,10.0,2.06],["ESO384-016",209.256667,-35.333889,4.53,1.83],["BootesIII",209.280833,26.775,0.05,0.77],["UGC08882",209.310833,54.100833,8.32,2.58],["BootesII",209.5,12.833333,0.04,0.08],["BootesI",210.0,14.5,0.07,0.38],["NGC5398",210.3425,-33.064444,8.1,8.65],["MESSIER101",210.803333,54.350556,7.38,65.2],["NGC5408",210.839583,-41.376389,4.81,4.06],["NGC5474",211.25875,53.663056,7.2,10.09],["NGC5477",211.387917,54.460833,7.7,4.57],["KK230",211.794583,35.060278,2.14,0.47],["CIRCINUS",213.28875,-65.339167,4.2,20.28],["KKH87",213.789167,57.0875,7.2,2.28],["DDO187",213.985417,23.055278,2.2,1.1],["KKR08",214.811667,3.123889,8.0,1.35],["NGC5585",214.95125,56.730278,5.7,9.74],["DDO190",216.18125,44.525833,2.74,1.92],["PGC051659",217.015417,-46.301667,3.58,2.11],["Centaurus A-dE5",217.520833,-33.479167,9.0,1.44],["ESO222-010",218.7625,-49.421667,5.8,0.91],["DDO194",218.8525,57.256667,8.02,4.83],["MRK0475",219.7725,36.806111,9.2,1.19],["HIPASS J1441-62",220.427917,-62.767222,6.02,1.79],["ESO272-025",220.85625,-44.705278,5.88,3.06],["ESO273-014",224.62625,-47.698611,9.9,14.39],["ESO223-009",225.285417,-48.2925,6.49,6.3],["UGC09660",225.28875,44.698056,7.4,2.56],["UMin",227.297083,67.214444,0.06,0.53],["ESO274-001",228.55625,-46.8125,3.09,14.06],["HIPASS J1526-51",231.595417,-51.175278,5.68,null],["UGC09992",235.449167,67.254167,7.3,3.58],["KKR25",243.448333,54.371111,1.86,0.59],["ESO137-018",245.247083,-60.4875,6.4,7.76],["Hercules",247.758333,12.791667,0.15,0.6],["KDG235",255.105417,70.29,10.6,4.07],["Draco",260.005833,57.909444,0.08,0.84],["Milky Way",266.416667,-29.007778,0.01,null],["IC4662",266.77625,-64.640278,2.44,2.09],["NGC6503",267.365,70.144722,5.27,10.72],["IC4710",277.158333,-66.982222,7.94,9.23],["NGC6684",282.24125,-65.173333,8.7,10.45],["Sag dSph",283.762917,-30.478333,0.02,3.08],["ESO104-022",283.921667,-64.810833,6.7,3.07],["[KK2000] 70",286.745417,-63.965833,8.3,1.37],["UGC11411",287.17625,70.283889,4.73,1.2],["[KK2000] 71",287.183333,-63.731389,8.3,4.41],["NGC6744",287.44125,-63.857778,8.3,52.75],["ESO104-044",287.84625,-64.219167,8.3,4.37],["[KK2000] 72",288.095417,-63.856111,8.3,1.36],["NGC6789",289.174167,63.972778,3.63,1.58],["Sag dIr",292.495833,-17.678056,1.04,0.97],["IC4870",294.406667,-65.811944,7.3,4.01],["NGC6822",296.240417,-14.803056,0.5,3.44],["LV J1952+1428",298.049167,14.473333,7.13,0.79],["KK246",300.989167,-31.681667,7.83,2.65],["IC4951",302.3825,-61.850556,9.8,8.94],["UGC11583",307.56375,60.440278,5.89,4.71],["KK251",307.633333,60.353611,5.89,3.48],["KK252",307.885833,60.813333,5.89,2.33],["NGC6946",308.712917,60.154167,5.89,34.68],["KKR55",311.336667,60.411111,5.89,1.92],["DDO210",311.715833,-12.848056,0.94,0.73],["KKR56",312.100417,58.618333,5.89,2.35],["Cepheus1",312.790417,56.89,6.0,12.32],["IC5052",313.025833,-69.203889,6.03,13.81],["KKR59",315.850833,57.287222,5.89,8.87],["KKR60",316.470833,57.205278,5.9,3.22],["Segue 3",320.379167,19.117222,0.02,0.01],["NGC7090",324.119167,-54.557222,6.7,19.03],["IC5152",330.674583,-51.295278,1.97,4.07],["IC5201",335.239167,-46.034167,8.8,21.85],["ESO238-005",335.625417,-48.405,7.8,6.98],["AM2220-460",335.929167,-45.882222,8.8,2.3],["And XXVIII",338.171667,31.216111,0.65,0.34],["KK258",340.182917,-30.799722,2.0,0.98],["Tucana",340.454167,-64.42,0.88,0.73],["PiscesII",344.629167,5.9525,0.18,0.1],["NGC7462",345.696667,-40.835,10.1,15.2],["ApplesI",348.76375,-42.539444,8.32,0.24],["NGC7640",350.5275,40.845556,7.9,24.98],["UGC12588",351.176667,41.348056,7.9,4.87],["UGCA438",351.614583,-32.390556,2.18,1.36],["Cas dSph",351.6325,50.675556,0.79,0.89],["ESO347-017",351.73375,-37.346944,7.6,4.1],["Pegasus",352.142083,14.746667,0.76,1.26],["DDO217",352.494583,40.990278,9.7,16.8],["IC5332",353.614583,-36.101667,7.8,19.05],["LV J2335-3713",353.767083,-37.220556,7.8,1.3],["NGC7713",354.0625,-37.938889,7.8,15.03],["UGC12713",354.560417,30.709167,12.2,6.49],["UGCA442",355.941667,-31.959167,4.27,7.35],["KKH98",356.391667,38.717778,2.45,0.82],["ESO348-009",357.3475,-37.773611,11.5,7.45],["Peg dSph",357.943333,24.586111,0.82,1.0],["ESO149-003",358.011667,-52.5775,5.9,4.27],["And XXI",358.69875,42.470833,0.86,1.53],["NGC7793",359.455833,-32.59,3.91,16.09],["And XXIX",359.731667,30.755556,0.73,0.59]]</script>
+  <script>
+  (()=>{
+    'use strict';
+    const root=document.getElementById('kn-galaxie-mapa');
+    const get=id=>root.querySelector('#'+id);
+    const canvas=get('kn-map-canvas'),ctx=canvas.getContext('2d');
+    const zoom=get('kn-map-zoom'), all=get('kn-all-catalog'), select=get('kn-map-picker');
+    const fmt=n=>n.toLocaleString('cs-CZ',{maximumFractionDigits:2});
+    const kpc=3261.56/1e6;
 const milkyWay={name:'Mléčná dráha',xyz_mly:[8.2*kpc,0,0],distance_mly:8.2*kpc,kind:'local'};
 const sun={name:'Slunce v Mléčné dráze',xyz_mly:[0,0,0],distance_mly:0,kind:'origin'};
 const galaxyModels={
@@ -27,8 +87,6 @@ const galaxyModels={
   'NGC 253 – oblast Sochaře': {size:14, shape:'bar', arms:2, i:78, pa:52, tone:'#ffd7aa', note:'Referenční galaxie NGC 253. Sklon asi 78°, poziční úhel 52°. Bližší strana, okraj a poloha příčky jsou v mapě názorné.', source:'https://doi.org/10.1051/0004-6361/202451615'},
   'Kupa v Panně – směr M87': {size:12, shape:'elliptical', axes:[1,.845,.722], tone:'#ffe0b9', note:'Model patří obří eliptické galaxii M87. Tři různé délky os vycházejí z modelu pohybu hvězd (poměr 1 : 0,845 : 0,722). Natočení a rozsah tělesa jsou názorné.', source:'https://arxiv.org/abs/2302.07884'}
 };
-const allGalaxies=[milkyWay,...data.galaxies];
-for(const item of allGalaxies){const tr=document.createElement('tr');for(const value of [item===milkyWay?item.name+' – galaktický střed':item.name,fmt(item.distance_mly)]){const td=document.createElement('td');td.textContent=value;tr.append(td)}const td=document.createElement('td'),a=document.createElement('a'),source=item.distance_source??galaxyModels[item.name].source;a.textContent=source.includes('svs.gsfc')?'NASA SVS':source.includes('chandra')?'Chandra':item===milkyWay?'Bland-Hawthorn a Gerhard':'NASA/Hubble';a.href=source;td.append(a);tr.append(td);document.getElementById('rows').append(tr)}
 const radians = degrees => degrees * Math.PI / 180;
 const galactic = vector => [
   [-.0548755604,-.8734370902,-.4838350155],
@@ -46,12 +104,6 @@ function diskFrame(item, model) {
   const normal=major.map((_,k)=>major[(k+1)%3]*minor[(k+2)%3]-major[(k+2)%3]*minor[(k+1)%3]);
   return {major,minor,normal};
 }
-const andromeda=allGalaxies.find(item=>item.name==='Andromeda (M31)');
-let active=andromeda;
-const picker=document.getElementById('object-picker');
-picker.replaceChildren(...[sun,...allGalaxies].map(item=>new Option(item.name,item.name)));
-picker.value=active.name;
-
 function particles(spec,index){
   let seed=314159+891*index;
   const random=()=>{seed=(Math.imul(1664525,seed)+1013904223)>>>0;return seed/4294967296};
@@ -92,34 +144,24 @@ function particles(spec,index){
     return [a*u,b*v,c*z,1-r*.76,random()];
   });
 }
-const profiles=new Map(allGalaxies.map((item,index)=>{
-  const spec=galaxyModels[item.name];
-  const frame=item===milkyWay?{major:[1,0,0],minor:[0,1,0],normal:[0,0,1]}:
-    diskFrame(item,{positionAngle:spec.pa??0,inclination:spec.i??0,nearSide:spec.side??-1});
-  return [item.name,{...spec,...frame,radius:spec.size*kpc,stars:particles(spec,index)}];
-}));
 function drawDisk(item, model, project, scale, displayRadius=model.radius) {
   const point=(u,v,z=0)=>project(item.xyz_mly.map((n,k)=>n+displayRadius*(u*model.major[k]+v*model.minor[k]+z*model.normal[k])));
   const centre=point(0,0), radius=displayRadius*scale;
   ctx.save();
   const isMilkyWay=item===milkyWay;
-  if(!isMilkyWay&&!['cloud','elliptical','dust'].includes(model.shape)){
-  ctx.beginPath();
-  for(let j=0;j<=96;j++){
-    const theta=j*Math.PI/48;
-    const xy=point(Math.cos(theta),Math.sin(theta));
-    if(j===0)ctx.moveTo(...xy);else ctx.lineTo(...xy);
-  }
-  ctx.closePath();
-  ctx.fillStyle='rgba(106,147,219,.17)';ctx.fill();
-  ctx.strokeStyle='rgba(151,200,251,.62)';ctx.stroke();
-  }
   for(const [u,v,z,brightness,s] of model.stars){
     const [x,y]=point(u,v,z);
-    ctx.fillStyle=s>(isMilkyWay ? .70 : .82)?'#ffd5a4':model.tone;
+    ctx.fillStyle=s>(isMilkyWay ? .70 : .82)?amber():model.tone;
     ctx.globalAlpha=brightness*(.25+s*.66);
     const size=Math.max(.65,Math.min(2.8,radius*(.004+s*.008)));
-    ctx.fillRect(x-size/2,y-size/2,size,size);
+    if(radius>42){
+      const tone=ctx.fillStyle;
+      const halo=Math.min(18,Math.max(3,radius*(.019+s*.03)));
+      ctx.globalAlpha=brightness*(.32+s*.42);
+      ctx.drawImage(stellarGlow(tone),x-halo/2,y-halo/2,halo,halo);
+      if(s>.66){ctx.globalAlpha=brightness*.65;circle(ctx,x,y,size*.38);ctx.fill()}
+    }else{circle(ctx,x,y,size*.48);ctx.fill()}
+
   }
   ctx.globalAlpha=1;
   const core=ctx.createRadialGradient(...centre,0,...centre,Math.max(1,radius*.18));
@@ -137,68 +179,228 @@ function drawDisk(item, model, project, scale, displayRadius=model.radius) {
   }
   ctx.restore();
 }
-function openGalaxy(item,fromSun=false) {
-  const focusSun=item===sun;
-  if(focusSun)item=milkyWay;
-  active=item;picker.value=focusSun?sun.name:item.name;view.value='detail';zoom.value='1';
-  const vector=item.xyz_mly.map(x=>-x/item.distance_mly);
-  yaw=fromSun?Math.atan2(vector[0],vector[1]):.60;
-  pitch=fromSun?Math.asin(Math.max(-1,Math.min(1,vector[2]))):item===milkyWay?1.18:.53;
-  document.getElementById('selection').textContent=focusSun
-    ?'Slunce je vyznačené uvnitř disku Mléčné dráhy. Od středu Galaxie je vzdálené asi 26 700 světelných let.'
-    :item===milkyWay
-      ?'Mléčná dráha – průměr zobrazeného disku přibližně 98 000 světelných let. Slunce leží asi 26 700 světelných let od galaktického středu.'
-      :item.name+' – '+fmt(item.distance_mly)+' mil. světelných let od Slunce.'+(fromSun?' Pohled od Slunce.':'');
-  const model=profiles.get(item.name);
-  document.getElementById('model-description').textContent=model.note;
-  document.getElementById('model-source').href=model.source;
-  document.getElementById('model-info').hidden=false;
-  draw();
-}
-function state(){return {yaw,pitch,view:view.value,zoom:+zoom.value}}
-function draw(){const w=canvas.clientWidth,h=canvas.clientHeight,dpr=devicePixelRatio||1;canvas.width=w*dpr;canvas.height=h*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);ctx.fillStyle='#0b1424';ctx.fillRect(0,0,w,h);const limit={satellite:.25,local:3.5,wide:60,detail:profiles.get(active.name).radius*1.32}[view.value],scale=Math.min(w,h)*.34/limit*+zoom.value;
-const detail=view.value==='detail',physical=detail||document.getElementById('physical-size').checked,origin=detail?active.xyz_mly:[0,0,0];
-function project(v){const [x,y,z]=v.map((n,k)=>n-origin[k]),a=x*Math.cos(yaw)-y*Math.sin(yaw),b=x*Math.sin(yaw)+y*Math.cos(yaw);return [w*.5+a*scale,h*.50+(b*Math.sin(pitch)-z*Math.cos(pitch))*scale]}
-const occupied=[];ctx.lineWidth=1;ctx.font='13px system-ui';ctx.textBaseline='middle';ctx.strokeStyle='#43536b';
-if(!detail) for(let i=0;i<3;i++){const a=[0,0,0],b=[0,0,0];a[i]=-limit;b[i]=limit;const p=project(a),q=project(b);ctx.beginPath();ctx.moveTo(...p);ctx.lineTo(...q);ctx.stroke();ctx.fillStyle='#7dcfff';ctx.fillText(['X','Y','Z'][i],q[0]+5,q[1]);occupied.push({x:q[0]+3,y:q[1]-8,w:16,h:16});for(const t of [-.5,.5]){a[i]=limit*t;const u=project(a);ctx.fillStyle='#bac8db';ctx.fillText(fmt(limit*t),u[0]+4,u[1]+12);occupied.push({x:u[0]+2,y:u[1]+4,w:ctx.measureText(fmt(limit*t)).width+4,h:16})}}
-let rows=data.galaxies.filter(a=>view.value==='satellite'?a.kind==='satellite':view.value==='local'?['satellite','local'].includes(a.kind):['group','cluster'].includes(a.kind));rows=detail?[active]:[sun,...(view.value==='wide'?[]:[milkyWay]),...rows];points=[];
-for(const [i,a] of rows.entries()){const [x,y]=project(a.xyz_mly);const model=profiles.get(a.name);const showDisk=model&&(!physical||detail||model.radius*scale>=7);if(showDisk){const minimum=a.kind==='satellite'&&view.value==='local'?8:13;drawDisk(a,model,project,scale,physical?model.radius:Math.max(model.radius,minimum/scale));}if(detail)continue;ctx.strokeStyle='#263c55';ctx.beginPath();ctx.moveTo(w*.5,h*.5);ctx.lineTo(x,y);ctx.stroke();ctx.fillStyle=a.kind==='origin'?'#ffd287':a.kind==='satellite'?'#8de0b1':'#7dcfff';if(!showDisk){ctx.beginPath();ctx.arc(x,y,6,0,Math.PI*2);ctx.fill()}points.push({x,y,a});ctx.font='14px system-ui';const label=(a.kind==='origin'?'Slunce':a.name).replace('Galaxie v Trojúhelníku (M33)','M33').replace('Velký Magellanův oblak','Velký oblak').replace('Malý Magellanův oblak','Malý oblak').split(' – ')[0];const tw=ctx.measureText(label).width;let lx,ly;outer:for(const rr of [24,48,72,96,120,144]){for(const sign of [1,-1]){for(const dy of [-rr,rr,0]){const xx=Math.max(8,Math.min(w-tw-8,x+sign*(rr+8)-(sign<0?tw:0))),yy=Math.max(38,Math.min(h-25,y+dy));if(occupied.some(b=>xx<b.x+b.w+8&&xx+tw+8>b.x&&yy-9<b.y+b.h+8&&yy+9>b.y))continue;lx=xx;ly=yy;break outer}}}if(lx===undefined){lx=8;ly=42+i*24}points.at(-1).label={x:lx-5,y:ly-12,w:tw+10,h:24};occupied.push({x:lx,y:ly-9,w:tw,h:18});ctx.strokeStyle='#61748b';ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(Math.max(lx,Math.min(lx+tw,x)),ly);ctx.stroke();ctx.fillStyle='#0b1424';ctx.fillRect(lx-3,ly-10,tw+6,20);ctx.fillStyle=a.kind==='origin'?'#ffd287':a.kind==='satellite'?'#8de0b1':'#7dcfff';ctx.fillText(label,lx,ly)}
-if(!detail){const [sx,sy]=project(sun.xyz_mly);ctx.fillStyle='#ffd287';ctx.beginPath();ctx.arc(sx,sy,3,0,2*Math.PI);ctx.fill();}
-ctx.fillStyle='#edf4ff';ctx.font='14px system-ui';ctx.fillText(detail?active.name+' · prostorový model':'Osy: miliony světelných let',12,18);if(detail){const step=profiles.get(active.name).size>=10?20000:5000,bar=step/1e6*scale;ctx.strokeStyle='#bac8db';ctx.beginPath();ctx.moveTo(14,h-28);ctx.lineTo(14+bar,h-28);ctx.stroke();ctx.fillText(fmt(step)+' světelných let',14,h-13);if(active===milkyWay){const [sx,sy]=project(sun.xyz_mly);ctx.fillStyle='#ffd287';ctx.beginPath();ctx.arc(sx,sy,4,0,2*Math.PI);ctx.fill();ctx.fillText('Slunce',sx+9,sy)}}canvas.dataset.state=JSON.stringify(state())}
-function showObject(item){openGalaxy(item);}
-function showPickedObject(){
-  const item=[sun,...allGalaxies].find(item=>item.name===picker.value);
-  if(item)showObject(item);
-}
-picker.addEventListener('change',showPickedObject);
-document.getElementById('show-object').onclick=showPickedObject;
-canvas.addEventListener('pointerdown',e=>{
-  if(e.button!==0)return;
-  drag={x:e.clientX,y:e.clientY,yaw,pitch};moved=false;
-  canvas.setPointerCapture(e.pointerId);
+
+    const rows=JSON.parse(get('kn-catalog-inline').textContent);
+const aliases={MESSIER031:'Andromeda (M31)',MESSIER033:'Galaxie v Trojúhelníku (M33)',
+  LMC:'Velký Magellanův oblak',SMC:'Malý Magellanův oblak',MESSIER081:'M81',NGC5128:'Centaurus A',NGC0253:'NGC 253',
+  'Sag dSph':'Trpasličí galaxie ve Střelci',UMin:'Ursa Minor','UMa II':'Ursa Major II',
+  'UMa I':'Ursa Major I',BootesI:'Boötes I',BootesII:'Boötes II',BootesIII:'Boötes III',
+  ComaI:'Coma Berenices',CVnI:'Canes Venatici I',CVnII:'Canes Venatici II',Willman1:'Willman 1'};
+galaxyModels.M81=galaxyModels['M81 – okolí skupiny M81'];
+galaxyModels['Centaurus A']=galaxyModels['Centaurus A – okolní skupina'];
+galaxyModels['NGC 253']=galaxyModels['NGC 253 – oblast Sochaře'];
+// The Milky Way's dedicated model replaces its catalogue centre marker.
+const galaxies=rows.filter(([id])=>id!=='Milky Way').map(([id,ra,dec,mpc,diameter])=>{
+  const a=radians(ra), d=radians(dec), distance_mly=mpc*3.26156;
+  const unit=[Math.cos(a)*Math.cos(d),Math.sin(a)*Math.cos(d),Math.sin(d)];
+  return {id,name:aliases[id]??id,ra_deg:ra,dec_deg:dec,distance_mly,mpc,diameter,
+    xyz_mly:galactic(unit).map(n=>n*distance_mly)};
 });
-canvas.addEventListener('pointermove',e=>{
-  if(!drag)return;
-  const dx=e.clientX-drag.x,dy=e.clientY-drag.y;
-  if(!moved&&Math.hypot(dx,dy)<7)return;
-  moved=true;yaw=drag.yaw+dx*.008;
-  pitch=Math.max(-1.3,Math.min(1.3,drag.pitch+dy*.008));draw();
+milkyWay.id='MW'; milkyWay.mpc=0; milkyWay.diameter=30;
+const items=[milkyWay,...galaxies];
+const profiles=new Map(items.flatMap((item,index)=>{
+  const spec=galaxyModels[item.name];
+  if(!spec)return [];
+  const frame=item===milkyWay?{major:[1,0,0],minor:[0,1,0],normal:[0,0,1]}:
+    diskFrame(item,{positionAngle:spec.pa??0,inclination:spec.i??0,nearSide:spec.side??-1});
+  return [[item.id,{...spec,...frame,radius:spec.size*kpc,stars:particles(spec,index)}]];
+}));
+const prominent=['MW','MESSIER031','MESSIER033','LMC','SMC','MESSIER081','NGC5128','NGC0253'];
+const white=()=>'#eef4ff';
+const faint=()=>'#8e9cae';
+const bg=()=>'#0a111e';
+const galaxyLight=()=>'#e0ebff';
+const amber=()=>'#ffd77c';
+const minExtent=.007, maxExtent=92;
+let origin=milkyWay.xyz_mly, active=milkyWay, extent=31, yaw=.67, pitch=.48, frame=0, drag=null, hits=[];
+const length=(...a)=>Math.hypot(...a);
+const separation=item=>length(...item.xyz_mly.map((n,k)=>n-origin[k]));
+const logZoom=ext=>1000*Math.log(maxExtent/ext)/Math.log(maxExtent/minExtent);
+const displayed=()=>items.filter(item=>all.checked||item.mpc<=9);
+function picker(){
+  select.replaceChildren(...displayed().sort((a,b)=>a.mpc-b.mpc).map(item=>new Option(item.name,item.id)));
+  select.value=active.id;
+}
+function setExtent(value){extent=value;zoom.value=logZoom(value);updateZoomLabel()}
+function updateZoomLabel(){zoom.setAttribute('aria-valuetext',`${fmt(extent)} milionu světelných let v poloviční šířce mapy`)}
+function schedule(){if(!frame)frame=requestAnimationFrame(()=>{frame=0;draw()})}
+function setPicked(item, withZoom=true){
+  active=item;select.value=item.id;origin=item.xyz_mly;
+  if(withZoom){const model=profiles.get(item.id);setExtent(model?model.radius*1.1:Math.max(.024,(item.diameter??7)*kpc*1.7));}
+  const note=get('kn-model-note'), link=get('kn-model-source'), model=profiles.get(item.id);
+  note.textContent=model?.note??'Zobrazen je katalogový bod. Pro tuto galaxii prototyp nemá prostorový model.';
+  link.hidden=!model; if(model)link.href=model.source;
+  const distance=item===milkyWay?'Slunce leží 26 700 světelných let od středu.':`${fmt(item.distance_mly)} mil. světelných let od Slunce`;
+  get('kn-selected-info').textContent=`${item.name} · ${distance}${item.diameter&&item!==milkyWay?` · katalogový průměr ${fmt(item.diameter)} kpc`:''}`;
+  schedule();
+}
+function preset(mode){
+  setPicked(milkyWay,false); yaw=.67; pitch=.48;
+  if(mode==='mw')pitch=Math.PI/2;
+  setExtent({all:all.checked?88:31,group:4,sat:.3,mw:.054}[mode]);schedule();
+}
+function rotated(v){
+  const [x,y,z]=v, c=Math.cos(yaw), s=Math.sin(yaw), t=Math.cos(pitch), u=Math.sin(pitch);
+  const b=x*s+y*c;
+  return [x*c-y*s,b*u-z*t,b*t+z*u];
+}
+function circle(context,x,y,r){context.beginPath();context.arc(x,y,r,0,2*Math.PI);}
+
+const glowSprites=new Map();
+function stellarGlow(tone){
+  if(glowSprites.has(tone))return glowSprites.get(tone);
+  const sprite=document.createElement('canvas');sprite.width=sprite.height=24;
+  const c=sprite.getContext('2d'),g=c.createRadialGradient(12,12,0,12,12,12);
+  c.fillStyle=tone;const channel=c.fillStyle.match(/^#([0-9a-f]{6})$/i);
+  const rgb=channel?[0,2,4].map(i=>parseInt(channel[1].slice(i,i+2),16)).join(','):'164,205,252';
+  g.addColorStop(0,`rgba(${rgb},.7)`);g.addColorStop(.28,`rgba(${rgb},.34)`);g.addColorStop(1,`rgba(${rgb},0)`);
+  c.fillStyle=g;c.fillRect(0,0,24,24);glowSprites.set(tone,sprite);return sprite;
+}
+
+// Orthographic hemispheres show direction from the current origin; a separate distance scale applies only to the large map.
+const skyHits=new Map();
+function sky(visible){
+  const dirs=visible.filter(item=>item!==active).map(item=>{
+    const v=item.xyz_mly.map((n,k)=>n-origin[k]);const d=length(...v);
+    return {item,d,dir:rotated(v).map(n=>n/d)};
+  });
+  for(const [id,sign] of [['kn-sky-near',1],['kn-sky-far',-1]]){
+    const panel=get(id),c=panel.getContext('2d');c.clearRect(0,0,116,116);c.strokeStyle=faint();
+    circle(c,58,58,51);c.fillStyle=bg();c.fill();c.globalAlpha=.6;c.stroke();c.globalAlpha=1;
+    const hits=[];skyHits.set(panel,hits);
+    for(const {item,d,dir:[x,y,z]} of dirs){
+      if(sign*z<0)continue;
+      const key=prominent.includes(item.id);
+      c.fillStyle=key?amber():galaxyLight();c.globalAlpha=key?1:.72;
+      circle(c,58+x*51,58+y*51,key?2.7:1.04);c.fill();
+      hits.push({item,d,x:58+x*51,y:58+y*51,key});
+    }
+    c.globalAlpha=1;
+  }
+}
+function identifyDirection(event){
+  const panel=event.currentTarget, b=panel.getBoundingClientRect();
+  const x=(event.clientX-b.left)*116/b.width,y=(event.clientY-b.top)*116/b.height;
+  let best=8,pick;
+  for(const mark of skyHits.get(panel)??[]){
+    const delta=length(mark.x-x,mark.y-y)-(mark.key?2:0);
+    if(delta<best){best=delta;pick=mark;}
+  }
+  get('kn-sky-name').textContent=pick?`${pick.item.name} · ${fmt(pick.d)} mil. světelných let` : '';
+}
+for(const id of ['kn-sky-near','kn-sky-far']){
+  const panel=get(id);
+  panel.addEventListener('pointermove',identifyDirection);
+  panel.addEventListener('click',identifyDirection);
+}
+function draw(){
+  const {width:w,height:h}=canvas.getBoundingClientRect();if(!w||!h)return;
+  const dpr=Math.min(window.devicePixelRatio||1,2);
+  canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);ctx.setTransform(dpr,0,0,dpr,0,0);
+  ctx.fillStyle=bg();ctx.fillRect(0,0,w,h);
+  const scale=Math.min(w,h*1.12)*.46/extent;
+  const project=v=>{const [x,y,z]=rotated(v.map((n,k)=>n-origin[k]));return [w/2+x*scale,h/2+y*scale,z]};
+  const visible=displayed(); hits=[];
+  if(extent>.26){
+    const span=[.1,.25,.5,1,2,5,10,20,50,100].find(n=>n>extent*.85)??100;
+    ctx.strokeStyle=faint();ctx.globalAlpha=.25;
+    for(let i=0;i<3;i++){
+      const p=project(origin.map((n,k)=>n-(i===k?span:0))),q=project(origin.map((n,k)=>n+(i===k?span:0)));
+      ctx.beginPath();ctx.moveTo(p[0],p[1]);ctx.lineTo(q[0],q[1]);ctx.stroke();
+    }
+    ctx.globalAlpha=1;
+  }
+  const placed=[],labels=[];
+  const depth=extent<5?Math.max(.26,extent*2):Infinity;
+  const local=visible.map(item=>({item,distance:separation(item)})).filter(({distance})=>distance<=depth);
+  const points=local.map(row=>({...row,position:project(row.item.xyz_mly)})).sort((a,b)=>a.position[2]-b.position[2]);
+  for(const {item,distance,position:[x,y]} of points){
+    const model=profiles.get(item.id), radius=model?model.radius*scale:0;
+    if(x<-radius||x>w+radius||y<-radius||y>h+radius)continue;
+    const key=prominent.includes(item.id),isActive=item===active;
+    if(radius>7)drawDisk(item,model,v=>project(v).slice(0,2),scale);
+    else {
+      const r=1.25+Math.min(5.5,Math.log1p(item.diameter??0)*1.12);
+      ctx.fillStyle=key?amber():galaxyLight();ctx.globalAlpha=key?1:.84;
+      circle(ctx,x,y,r);if(item.diameter)ctx.fill();else{ctx.strokeStyle=ctx.fillStyle;ctx.stroke();}ctx.globalAlpha=1;
+    }
+    hits.push({item,x,y,r:Math.max(radius*.68,12)});
+    if(isActive||key||(extent<.65&&distance<=.65))labels.push({item,x,y,radius,key:isActive||key,distance});
+  }
+  labels.sort((a,b)=>Number(b.key)-Number(a.key)||a.distance-b.distance);
+  const labeled=[];
+  for(const {item,x,y,radius} of labels){
+    if(labeled.length>=(w<420?9:17))break;
+    const label=item.id==='LMC'?'Velký oblak':item.id==='SMC'?'Malý oblak':item.id==='MESSIER033'?'M33':item.name;
+    if(radius>60||x<4||y<30||x>w-4||y>h-34)continue;
+    ctx.font='13px system-ui'; const tw=ctx.measureText(label).width;
+    const dx=Math.min(w-tw-8,x+11);
+    const dy=[y-11,y+20,y-29].find(t=>t>33&&t<h-32&&!placed.some(([a,b,c])=>dx<a+c+5&&dx+tw>a-5&&Math.abs(t-b)<16));
+    if(dy===undefined)continue;
+    labeled.push(item.id);
+    ctx.strokeStyle=faint();ctx.globalAlpha=.6;ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(dx-2,dy-3);ctx.stroke();ctx.globalAlpha=1;
+    placed.push([dx,dy,tw]);ctx.strokeStyle=bg();ctx.lineWidth=3;ctx.strokeText(label,dx,dy);
+    ctx.fillStyle=white();ctx.fillText(label,dx,dy);ctx.lineWidth=1;
+  }
+  if(extent<.15&&active===milkyWay){
+    const [x,y]=project(sun.xyz_mly);ctx.fillStyle=amber();circle(ctx,x,y,3.8);ctx.fill();
+    ctx.font='13px system-ui';ctx.strokeStyle=bg();ctx.lineWidth=3;ctx.strokeText('Slunce',x+8,y-7);
+    ctx.fillStyle=white();ctx.fillText('Slunce',x+8,y-7);ctx.lineWidth=1;
+  }
+  ctx.fillStyle=white();ctx.font='13px system-ui';
+  ctx.fillText(Number.isFinite(depth)?`Okolí do ${fmt(depth)} mil. světelných let od středu mapy`:`${visible.length} objektů ve zvoleném rozsahu`,12,21);
+  const bar=[.001,.002,.005,.01,.02,.05,.1,.2,.5,1,2,5,10,20,50].filter(n=>n*scale<Math.min(145,w*.30)).at(-1)??.001;
+  ctx.strokeStyle=white();ctx.beginPath();ctx.moveTo(12,h-30);ctx.lineTo(12+bar*scale,h-30);ctx.stroke();
+  ctx.fillText(bar<1?`${fmt(bar*1000000)} světelných let`:`${fmt(bar)} mil. světelných let`,12,h-12);
+  get('kn-sky-row').hidden=extent>=1;
+  if(extent<1)sky(visible);
+  canvas.dataset.view=JSON.stringify({extent,yaw,pitch,centre:active.id,objects:visible.length,labels:labeled,
+    modelDiameter:(profiles.get(active.id)?.radius??0)*scale*2});
+}
+zoom.addEventListener('input',()=>{extent=maxExtent*(minExtent/maxExtent)**(+zoom.value/1000);updateZoomLabel();schedule()});
+select.addEventListener('change',()=>setPicked(items.find(item=>item.id===select.value)));
+all.addEventListener('change',()=>{if(!all.checked&&active.mpc>9)setPicked(milkyWay,false);picker();preset('all')});
+root.querySelectorAll('[data-preset]').forEach(button=>button.onclick=()=>preset(button.dataset.preset));
+root.querySelectorAll('[data-angle]').forEach(button=>button.onclick=()=>{
+  const angle=button.dataset.angle;
+  if(angle==='top'||angle==='side'){
+    const model=profiles.get(active.id)??profiles.get('MW');
+    const [x,y,z]=angle==='top'?model.normal:model.minor;
+    if(length(x,y)>1e-8)yaw=Math.atan2(x,y);
+    pitch=Math.asin(Math.max(-1,Math.min(1,z)));
+  }else yaw+=angle==='left'?-.25:.25;
+  schedule();
 });
-canvas.addEventListener('pointerup',e=>{
+canvas.addEventListener('wheel',event=>{
+  event.preventDefault();setExtent(Math.max(minExtent,Math.min(maxExtent,extent*Math.exp(event.deltaY*.0019))));schedule();
+},{passive:false});
+canvas.addEventListener('pointerdown',event=>{
+  if(event.button!==0)return;
+  drag={x:event.clientX,y:event.clientY,yaw,pitch,moved:false};canvas.setPointerCapture(event.pointerId);
+});
+canvas.addEventListener('pointermove',event=>{
   if(!drag)return;
+  const x=event.clientX-drag.x,y=event.clientY-drag.y;
+  if(length(x,y)<5&&!drag.moved)return;
+  drag.moved=true;yaw=drag.yaw+x*.008;pitch=Math.max(-Math.PI/2,Math.min(Math.PI/2,drag.pitch+y*.008));schedule();
+});
+canvas.addEventListener('pointerup',event=>{
+  if(drag&&!drag.moved){
+    const box=canvas.getBoundingClientRect();let best=Infinity, picked;
+    for(const {item,x,y,r} of hits){const delta=length(event.clientX-box.left-x,event.clientY-box.top-y);if(delta<Math.min(r,best)){best=delta;picked=item;}}
+    if(picked)setPicked(picked);
+  }
   drag=null;
-  if(moved)return;
-  const box=canvas.getBoundingClientRect(),x=e.clientX-box.left,y=e.clientY-box.top;
-  const labelHit=points.find(({label:b})=>b&&x>=b.x&&x<=b.x+b.w&&y>=b.y&&y<=b.y+b.h);
-  const dotHit=points.reduce((closest,p)=>{
-    const distance=Math.hypot(p.x-x,p.y-y);
-    return distance<(closest?.distance??24)?{p,distance}:closest;
-  },null)?.p;
-  const hit=labelHit||dotHit;
-  if(hit)showObject(hit.a);
 });
 canvas.addEventListener('pointercancel',()=>{drag=null});
-view.addEventListener('change',()=>{if(view.value==='detail'){openGalaxy(active);return}document.getElementById('model-info').hidden=true;zoom.value='1';document.getElementById('selection').textContent='Kliknutím na galaxii otevřete její detail a údaje.';draw()});const pickedGalaxy=()=>[sun,...allGalaxies].find(item=>item.name===picker.value)??active;
-document.getElementById('sun').onclick=()=>openGalaxy(pickedGalaxy(),true);
-document.getElementById('andromeda-detail').onclick=()=>openGalaxy(pickedGalaxy());zoom.addEventListener('input',draw);document.getElementById('physical-size').addEventListener('change',draw);document.getElementById('left').onclick=()=>{yaw-=.25;draw()};document.getElementById('right').onclick=()=>{yaw+=.25;draw()};document.getElementById('reset').onclick=()=>{view.value='local';yaw=.60;pitch=.43;zoom.value='1';document.getElementById('model-info').hidden=true;document.getElementById('selection').textContent='Kliknutím na bod nebo název otevřete detail galaxie.';draw()};new ResizeObserver(draw).observe(canvas);draw();
-</script></body></html>
+new ResizeObserver(schedule).observe(canvas);
+new MutationObserver(schedule).observe(document.documentElement,{attributes:true,attributeFilter:['class','style','data-theme']});
+picker();preset('all');
+
+  })();
+  </script>
+</div>
+
+<noscript><p>Pro otáčení a přibližování mapy zapněte JavaScript. Přehled vzdáleností je také v tématu v Kosmopedii.</p></noscript>
+<footer class="text-small">Vlastní zobrazení Kosmologických novinek · <a href="/pouziti-obrazku.html">Pravidla použití obrázků KN</a></footer>
+</main></body></html>
