@@ -5091,7 +5091,7 @@
       },
       {
         "heading": "Prostorová mapa: kterým směrem sousedé leží?",
-        "body": "[**Otevřít otočnou mapu nejbližších hvězd**](https://kosmonovinky.cz/assets/kosmopedie/nejblizsi-hvezdy.html). Slunce je v jejím středu a osy udávají vzdálenost ve světelných letech. Polohy vycházejí z katalogových směrů a vzdáleností stejných hvězd jako v přehledu výše. Pohled lze otáčet tažením a přibližovat posuvníkem.\n\nTěsné dvojice Alfa Centauri A/B, Sirius A/B a BL/UV Ceti představuje společný bod s uvedením obou složek. Proxima je vyznačena samostatně; její polohu vůči dvojici A/B lépe ukáže přepnutí na detail soustavy Alfa Centauri. V tomto detailu je počátek u dvojice A/B, zatímco hlavní pohled má počátek u Slunce. Barvy rozlišují základní druhy hvězd stejně jako původní graf; velikost značek je názorná."
+        "body": "V [otočné mapě nejbližších hvězd](https://kosmonovinky.cz/assets/kosmopedie/nejblizsi-hvezdy.html) je Slunce uprostřed hlavního pohledu. Osy udávají vzdálenost ve světelných letech. Mapu můžete otáčet tažením a přibližovat posuvníkem.\n\nBarva značek odpovídá spektrální třídě a jejich velikost vychází z poloměru hvězdy. Kliknutím na značku zjistíte poloměr a vzdálenost od Slunce. Těsné dvojice mají dvě značky vedle sebe u společné polohy. Přepnutím na detail soustavy Alfa Centauri uvidíte, kde leží Proxima vůči dvojici Alfa Centauri A a B."
       },
       {
         "heading": "Proxima a dvojice Alfa Centauri A a B",

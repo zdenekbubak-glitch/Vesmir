@@ -271,6 +271,21 @@ def order_group(theme, entries):
     return entries
 
 
+
+def interactive_map_card(map_url, image, width, height, title, description):
+    return (
+        f'      <a href="{map_url}" '
+        'style="display:block;margin:1.25rem 0;padding:12px;border:1px solid #587594;'
+        'border-radius:12px;background:#14263c;color:#edf4ff;text-decoration:none">'
+        f'<img src="{image}" alt="" width="{width}" height="{height}" '
+        'style="display:block;width:100%;height:auto;border-radius:8px">'
+        '<span style="display:block;padding:10px 4px 3px">'
+        f'<strong style="color:#91d6ff;text-decoration:underline">{title} →</strong><br>'
+        f'{description}'
+        '</span></a>\n'
+    )
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--site-dir', default='.')
@@ -320,16 +335,22 @@ def main():
             map_url = '/assets/kosmopedie/galakticke-okoli.html'
             map_image_links = dict.fromkeys(('schema-mistni-skupina-3d', 'schema-galakticke-okoli-3d'),
                                             (map_url, 'Otevřít interaktivní 3D mapu galaxií'))
-            map_card = (
-                f'      <a href="{map_url}" '
-                'style="display:block;margin:1.25rem 0;padding:12px;border:1px solid #587594;'
-                'border-radius:12px;background:#14263c;color:#edf4ff;text-decoration:none">'
-                '<img src="/assets/article-images/schema-mistni-skupina-3d.jpg" alt="" '
-                'width="1200" height="630" style="display:block;width:100%;height:auto;border-radius:8px">'
-                '<span style="display:block;padding:10px 4px 3px">'
-                '<strong style="color:#91d6ff;text-decoration:underline">Otevřít interaktivní 3D mapu →</strong><br>'
-                'Otočte si Místní skupinu a prohlédněte si prostorový model Andromedy.'
-                '</span></a>\n'
+            map_card = interactive_map_card(
+                map_url, '/assets/article-images/schema-mistni-skupina-3d.jpg', 1200, 630,
+                'Otevřít interaktivní 3D mapu',
+                'Otočte si Místní skupinu a prohlédněte si prostorový model Andromedy.',
+            )
+        elif ex['id'] == 'exp-099':
+            map_card = interactive_map_card(
+                '/assets/kosmopedie/nejblizsi-hvezdy.html',
+                '/assets/kosmopedie/nejblizsi-hvezdy-nahled.webp', 820, 450,
+                'Otevřít 3D mapu nejbližších hvězd',
+                'Otočte si okolí Slunce a porovnejte barvy i velikosti hvězd.',
+            )
+            map_card += (
+                '      <p class="meta">Náhled mapy · Kosmologické novinky · '
+                '<a href="/pouziti-obrazku.html">Pravidla použití obrázků KN</a> · '
+                '<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>\n'
             )
         sec_html = ''
         section_images = []
