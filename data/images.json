@@ -1,5 +1,26 @@
 [
   {
+    "id": "apod-2026-12-03",
+    "title": "Dračí vejce",
+    "caption": "Na snímku je zachycena krásná emisní mlhovina zvaná Dračí vejce, jejíž plyn vyvrhla centrální hvězda a ionizuje jej svým zářením. Ve skutečnosti jde o těsnou binární soustavu dvou hmotných hvězd typu O, které obíhají tak blízko sebe, že je lze rozlišit pouze pomocí spektroskopie. Výzkum mlhoviny Dračí vejce tak astronomům pomáhá rozšiřovat poznatky o vlastnostech a osudech hmotných hvězd.",
+    "thumb": "assets/gallery/apod-2026-12-03.jpg",
+    "image": "assets/gallery/apod-2026-12-03.jpg",
+    "source": "NASA APOD",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/",
+    "published": "2026-12-03",
+    "credit": "Anirudh Shastry",
+    "creator": {
+      "@type": "Person",
+      "name": "Anirudh Shastry"
+    },
+    "copyrightNotice": "Anirudh Shastry",
+    "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/",
+    "original_title": "The Dragon&#039;s Egg",
+    "lang": "cs",
+    "needs_translation": false,
+    "inserted_at": "2026-12-03T08:30:13.761728+00:00"
+  },
+  {
     "id": "apod-2026-12-02",
     "title": "Podivný případ Abell 35",
     "caption": "Podivný objekt Abell 35 z katalogu planetárních mlhovin George Abella se zcela vymyká běžným vlastnostem těchto těles. Ultrafialové světlo z bílého trpaslíka v centrální dvojhvězdě budí okolní kyslík a vodík k modrému a červenému záření, přičemž pohyb systému mezihvězdným plynem tvaruje kyslík do struktury připomínající rázovou vlnu. Přesná podstata a klasifikace Abell 35 tak stále zůstává otevřenou otázkou – zda jde o planetární mlhovinu, rázovou vlnu, nebo Strömgrenovu kouli.",
@@ -1610,17 +1631,5 @@
     "original_thumb": "https://apod.nasa.gov/apod/image/2609/2026-09-09ZodiacalLightHSP1024.jpg",
     "image_recovery_source": "https://www.astro.cz/apod_data/2026/09/2026-09-09ZodiacalLightHSP.jpg",
     "archive_url": "https://www.astro.cz/apod/ap260919.html"
-  },
-  {
-    "id": "apod-2026-09-18",
-    "title": "Messier 33: Galaxie v Trojúhelníku",
-    "caption": "Malé severní souhvězdí Trojúhelníku ukrývá tuto nádhernou spirální galaxii Messier 33, která je k nám natočená čelem. Mezi její známá označení patří Galaxie Větrník nebo jednoduše Galaxie v Trojúhelníku. S průměrem přes 50 000 světelných let je po galaxii v Andromedě (M31) a naší Mléčné dráze třetí největší v Místní skupině galaxií, nacházející se asi 3 miliony světelných let od nás.",
-    "thumb": "assets/gallery/apod-2026-09-18.jpg",
-    "image": "assets/gallery/apod-2026-09-18.jpg",
-    "source": "NASA APOD",
-    "url": "https://apod.nasa.gov/apod/ap260918.html",
-    "published": "2026-09-18",
-    "credit": "George Chatzifrantzis",
-    "inserted_at": "2026-09-19T12:00:50.070267+00:00"
   }
 ]

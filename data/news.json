@@ -1,5 +1,103 @@
 [
   {
+    "id": "2612.02659v1",
+    "title": "Sonda Gaia změřila časová zpoždění světla u čočkovaných kvazarů",
+    "summary": "Výzkumný tým ověřil, zda lze ze čtvrtého vydání dat vesmírné sondy Gaia (Gaia Data Release 4, zkráceně Gaia-DR4) získat přesná časová zpoždění světla mezi obrazy gravitačně čočkovaných kvazarů. Jde o jev, kdy gravitace popřední galaxie rozštěpí světlo vzdáleného jasného jádra galaxie (kvazaru) do více samostatných obrazů. Protože světlo každého obrazu letí odlišnou dráhou v časoprostoru, dorazí změny jeho jasnosti k detektorům s časovým odstupem.\n\nK analýze světelných křivek – tedy časových záznamů změn jasnosti – nasbíraných za 66 měsíců vyvinuli autoři dvě metody. Obě zohledňují i mikročočkování, což jsou odchylky jasnosti způsobené jednotlivými objekty v čočkující galaxii. Vědci určili časová zpoždění u 45 párů obrazů s nejistotou pod 20 procent, přičemž u 22 párů jde o první měření v historii. U 17 párů dosáhla nejistota méně než 5 procent, což z nich dělá cenná data pro kosmologické využití; šest z těchto velmi přesných odhadů je nových.\n\nProč je to zajímavé: Přesné určení časových zpoždění u čočkovaných kvazarů představuje nezávislou metodu pro měření tempa rozpínání vesmíru. Výsledky tak mohou pomoci zodpovědět otázku takzvaného Hubbleova napětí, tedy vysvětlit nesrovnalosti mezi různými způsoby měření rychlosti rozpínání kosmu.",
+    "url": "http://arxiv.org/abs/2612.02659v1",
+    "source": "arXiv",
+    "original_title": "Gaia Data Release 4: Time delays in lensed quasars",
+    "published": "2026-12-01T19:33:33+00:00",
+    "inserted_at": "2026-12-03T08:27:42.825646+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Čtvrté vydání dat ze sondy Gaia (Gaia-DR4) umožnilo přesně změřit časová zpoždění světla u 45 párů obrazů gravitačně čočkovaných kvazarů.",
+      "Vědci vyvinuli dvě nové metody zpracování světelných křivek a u 17 párů dosáhli nejistoty měření pod 5 procent, přičemž 22 měření ze všech 45 párů bylo získáno vůbec poprvé.",
+      "Tato přesná data o dráze světla v časoprostoru představují nezávislý nástroj k určování tempa rozpínání vesmíru."
+    ],
+    "daily_card_selected": true
+  },
+  {
+    "id": "2612.03771v1",
+    "title": "Sonda SCOPE jako mobilní laboratoř pro testování obecné relativity",
+    "summary": "Nová studie vyhodnocuje relativistické jevy u plánované mise SCOPE (Solar Close Observations and Proximity Experiments). Sonda se má pohybovat po vysoce eliptické dráze s periheliem pouze 4,95 slunečního poloměru, kde dosáhne zrychlení až 30 g a rychlosti 271 km/s. Autoři ukázali, že tato extrémní dráha vytvoří z přístroje ideální mobilní laboratoř pro prověřování časoprostoru, tedy fyzikálního kontinua spojujícího prostor a čas.\n\nAnalýza odhalila, že gravitační pole Slunce způsobí u obousměrného mikrovlnného spojení Shapirovu časovou prodlevu (zpoždění šíření signálu procházejícího gravitačním polem) přibližně 149 mikrosekund, což vyžaduje přímou korekci při určování dráhy. Gravitační rudý posuv – posun frekvence záření vlivu gravitačního potenciálu a rychlosti sondy – zase umožní přesně rekonstruovat konvektivní pohyby a teplotu slunečního povrchu. V silném poli dosáhne geodetická precese (stáčení pohybující se osy v zakřiveném časoprostoru) 0,88 úhlové vteřiny za den a měřitelné bude i strhávání časoprostoru (Lenseho-Thirringův jev), při němž rotující Slunce strhává okolní časoprostor.\n\nProč je to zajímavé: Práce ukazuje, jak lze extrémní průlet v blízkosti Slunce využít k přesnému testování gravitačních teorií a jak získávané korekce pomohou při vysoce přesné navigaci a časové synchronizaci budoucích misí v hlubokém vesmíru.",
+    "url": "http://arxiv.org/abs/2612.03771v1",
+    "source": "arXiv",
+    "original_title": "Analysis of General Relativistic Effects in the SCOPE Mission",
+    "published": "2026-12-02T12:56:10+00:00",
+    "inserted_at": "2026-12-03T08:27:42.825646+00:00",
+    "lang": "cs",
+    "needs_translation": false
+  },
+  {
+    "id": "2612.03606v1",
+    "title": "Jak tepelné prostředí mění osud primordiálních černých děr",
+    "summary": "Vědci ve studii zkoumali Hawkingovo odpařování černých děr – proces, při němž černá díra kvůli kvantovým jevům vyzařuje energii a postupně ztrácí hmotnost – v prostředí tepelné lázně s okolní teplotou namísto běžně uvažovaného kvantového vakua. Autoři odhalili existenci kritické hmotnosti. Černé díry pod touto hranicí se nakonec odpaří, zatímco díry s hmotností nad touto prahovou hodnotou neomezeně rostou.\n\nPrimordiální černé díry vzniklé v raném vesmíru během éry záření se zrodily výrazně chladnější než okolní prostředí. Vznikly však těsně pod kritickým prahem, přičemž odchylku určuje účinnost kolapsu, tedy míra efektivity, s jakou se hmota zhroutila. Tyto černé díry proto nejprve pohlcují okolní záření, dosáhnou maximální hmotnosti a odpařovat se začnou až s velkým zpožděním. Tento proces výrazně prodlužuje jejich životnost a podle autorů by mohly sloužit jako zárodky supermasivních černých děr.\n\nProč je to zajímavé: Práce pomáhá zodpovědět otázku, jak mohly v raném vesmíru vzniknout zárodky obřích supermasivních černých děr. Ukazuje totiž, že dočasný růst primordiálních černých děr v horké éře záření mohl jejich odpařování odložit a umožnit jim dosáhnout potřebné velikosti.",
+    "url": "http://arxiv.org/abs/2612.03606v1",
+    "source": "arXiv",
+    "original_title": "Black Holes in Thermal Environments: From Primordial to Supermassive",
+    "published": "2026-12-02T10:59:31+00:00",
+    "inserted_at": "2026-12-03T08:27:42.825646+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Nová studie ukazuje, že primordiální černé díry v horkém prostředí raného vesmíru nejprve rostly, místo aby se ihned odpařovaly.",
+      "Díky pohlcování okolního záření v éře záření dosáhly vyšší hmotnosti a výrazně se prodloužila jejich životnost.",
+      "Tento proces naznačuje, jak mohly vzniknout zárodky pro pozdější obří supermasivní černé díry."
+    ]
+  },
+  {
+    "id": "2612.02588v1",
+    "title": "Srážky galaxií zrychlují krmení supermasivních černých děr",
+    "summary": "Vědci zkoumali, jak srážky galaxií ovlivňují krmení a růst supermasivních černých děr v jejich centrech. Analýzou blízko ležících párů galaxií z přehlídky Sloan Digital Sky Survey při rudém posuvu z < 0,2 měřili akreční rychlost, tedy tempo, jakým černé díry pohlcují okolní plyn. Ve vzorku se zaměřili na aktivní galaktická jádra se širokými čárami — zářivá centra galaxií s pohlcující černou dírou, u nichž rychlý pohyb plynu rozšiřuje čáry ve spektru. K určení hmotnosti černých děr použili jednosnímkovou viriálovou metodu, která odhaduje hmotnost z jediného spektra na základě pohybu plynu.\n\nZ měření vyplynulo, že medián Eddingtonova poměru (ukazatele rychlosti pohlcování hmoty vůči teoretickému maximu) je u černých děr ve srážejících se galaxiích 1,2krát vyšší než u samostatných galaxií. Nejvyšší hodnoty vykazují černé díry při velkých fúzích srovnatelně velkých galaxií, v sekundárních galaxiích a u černých děr, které jsou podprůměrně hmotné vůči hvězdné výdutí své galaxie. Během jedné akreční epizody při srážce vzroste hmotnost černé díry v mediánu o 22 %, což zvyšuje typický hmotnostní poměr černé díry vůči galaxii o 4 %.\n\nProč je to zajímavé:\nPráce odpovídá na otázku, jak srážky galaxií zrychlují růst černých děr a jak tento proces mění jejich vlastnosti. Vyšší akrece by mohla vést k vyšším rotacím černých děr, silnějším gravitačním vlnám z binárních systémů detekovatelným přístrojem LISA či sítí pro časování pulsarů a mohl by vysvětlit vznik nečekaně hmotných černých děr na vysokém rudém posuvu pozorovaných Vesmírným dalekohledem Jamese Webba.",
+    "url": "http://arxiv.org/abs/2612.02588v1",
+    "source": "arXiv",
+    "original_title": "Supermassive Black Hole Accretion Rates and Mass Growth During Galaxy Mergers",
+    "published": "2026-12-01T19:00:05+00:00",
+    "inserted_at": "2026-12-03T08:27:42.825646+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Astronomové zkoumali, jak srážky galaxií ovlivňují krmení a růst supermasivních černých děr v jejich centrech.",
+      "Data z přehlídky Sloan Digital Sky Survey ukázala, že černé díry při srážkách galaxií pohlcují hmotu v mediánu 1,2krát rychleji vůči teoretickému limitu než v samostatných galaxiích.",
+      "Tento výzkum pomáhá vysvětlit vznik nečekaně obřích černých děr v raném vesmíru i vlastnosti gravitačních vln vznikajících při fúzích."
+    ]
+  },
+  {
+    "id": "2612.03968v1",
+    "title": "Umělá inteligence pomáhá objasnit vznik primordiálních černých děr",
+    "summary": "Vědci zautomatizovali výzkum raného vesmíru pomocí rozhraní AgenticEvolve, které využívá velké jazykové modely. Cílem práce bylo nalézt modely inflace s jediným polem, jež dokážou vygenerovat primordiální (prvotní) černé díry jako kandidáty na temnou hmotu a současně zůstávají v souladu s přesnými pozorováními reliktního záření (CMB). Autorský tým zjistil, že AI agenti dokázali samostatně navrhnout a v numerickém simulátoru ověřit desítky nových potenciálů inflačního pole.\n\nBěhem výpočtů agenti pracovali v paralelních relacích na takzvaných ostrovech, kde navrhovali matematické vzorce na základě publikované literatury a dále je upravovali. K hodnocení využívali rozhraní numerického řešiče, který počítal vývoj raného vesmíru, spektrum poruch zakřivení časoprostoru i hmotnostní funkci primordiálních černých děr. Výsledné modely úspěšně vytvářejí černé díry o hmotnostech asteroidů a zároveň odpovídají omezením pro spektrální index nₛ získaným z dat kosmické sondy Planck a přístroje Atacama Cosmology Telescope (ACT DR6).\n\nInflace s jediným polem představuje hypotetickou fázi zrychleného rozpínání vesmíru řízenou jedním skalárním polem. Spektrální index nₛ udává, jak se mění síla prvotních hustotních odchylek v závislosti na měřítku. Hmotnostní funkce určuje zastoupení vzniklých černých děr podle jejich hmotnosti.\n\nProč je to zajímavé:\nPráce pomáhá zodpovědět otázku, zda mohou primordiální černé díry tvořit veškerou temnou hmotu bez nutnosti zavádět složitější vícepolové modely inflace. Ukazuje totiž, že i relativně jednoduchá jednopolová inflace nabízí dostatek dosud neobjevených řešení splňujících pozorování.",
+    "url": "http://arxiv.org/abs/2612.03968v1",
+    "source": "arXiv",
+    "original_title": "Agentic program search for primordial black hole models in single-field inflation",
+    "published": "2026-12-02T15:03:48+00:00",
+    "inserted_at": "2026-12-03T08:27:42.825646+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Vědci použili autonomní systém AgenticEvolve s velkými jazykovými modely k hledání nových fyzikálních modelů raného vesmíru.",
+      "Agenti objevili desítky teoretických potenciálů inflačního pole, které umožňují vznik primordiálních černých děr o hmotnosti asteroidů představujících temnou hmotu.",
+      "Výsledky ukazují, že i jednoduché kosmologické modely mohou vyhovovat přísným pozorovacím datům ze satelitu Planck a projektu ACT DR6."
+    ]
+  },
+  {
+    "id": "2612.04193v1",
+    "title": "Gravitační vlny mohou odhalit vlastnosti exotické kvarkové hmoty",
+    "summary": "Vědci navrhli metodu, jak ze signálu gravitačních vln při spirálovitém přibližování dvojhvězd rekonstruovat stavovou rovnici samovázaných kvarkových hvězd. Stavová rovnice předpovídá chování hmoty za extrémních hustot. Výzkum ukázal, že hmotnosti a slapová deformovatelnost (míra tělesného přizpůsobení gravitaci průvodce) u lehkých kvarkových hvězd s hmotností pod hranicí hmotnosti Slunce určují především hustotu hmoty, zatímco velmi hmotné konfigurace vymezují rychlost zvuku v kvarkové hmotě.\n\nAutoři využili symbolickou regresi, tedy algoritmus vyhledávající přímo matematické vzorce v datech, a propoili pozorovatelné vlastnosti gravitačních vln s parametry stavové rovnice s průměrnou relativní chybou pod 0,5 %. Pomocí Bayesovské inference (statistické metody pro odhad vlastností modelu) následně prokázali, že síť LIGO-Virgo-KAGRA v plánované fázi O5 i detektory třetí generace Einstein Telescope a Cosmic Explorer dokážou stavovou rovnici určit, pokud zachytí srážky jak velmi lehkých, tak hmotných kvarkových hvězd. Dvojice takových událostí navíc umožňuje otestovat samotnou hypotézu existenci kvarkových hvězd oproti běžnému nukleonovému modelu.\n\nProč je to zajímavé: Práce pomáhá zodpovědět otázku, zda hmota v nitru extrémně hustých objektů zůstává vázána v protonujech a neutronu, nebo zda vytváří stav volně vázaných kvarků. Pokud budoucí detektory zachytí signály ze srážek lehkých i těžkých objektů, navržený postup by mohl hypotézu kvarkových hvězd přímo prověřit.",
+    "url": "http://arxiv.org/abs/2612.04193v1",
+    "source": "arXiv",
+    "original_title": "Gravitational-wave reconstruction of quark-matter equation of state",
+    "published": "2026-12-02T17:20:06+00:00",
+    "inserted_at": "2026-12-03T08:27:42.825646+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Gravitační vlny ze srážek exotických kvarkových hvězd by mohly vědcům umožnit nahlédnout do nitra hmoty za nejhustších podmínek ve vesmíru.",
+      "Nové simulace ukazují, že kombinace pozorování lehkých a velmi hmotných hvězd pomocí příští generace detektorů dokáže určit hustotu i rychlost zvuku v kvarkové hmotě s chybou pod polovicí procenta.",
+      "Vědci tak získávají postup, jak ověřit, zda v nitru hustých těles dochází k uvolnění samotných kvarků."
+    ]
+  },
+  {
     "id": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm",
     "title": "Hvězda před 850 lety vybuchla jako supernova, její střed však přežil",
     "summary": "Astronomové získali dosud nejdetailnější pohled na mlhovinu Pa 30, pravděpodobný pozůstatek supernovy, jejíž výbuch byl zaznamenán v roce 1181. Vědci zjistili, že velkolepé paprsky připomínající ohňostroj ve skutečnosti tvoří řetězce obřích plynových uzlů, jež vypadají jako perly na šňůře. Každý z těchto uzlů svou šířkou několikanásobně přesahuje rozsah planetární oblasti naší Sluneční soustavy.\n\nTéměř přesně ve středu celého útvaru se nachází takzvaná „zombie hvězda“. Jde o neobvyklý hvězdný pozůstatek, který katastrofickou explozi supernovy přežil a nebyl při ní zcela zničen. Tento přežívající objekt poskytuje astronomům klíčové stopy k objasnění průběhu této vzácné hvězdné exploze.\n\nProč je to zajímavé: Výzkum pomáhá zodpovědět otázku, za jakých podmínek může hvězda částečně přežít výbuch supernovy. Detailní struktura uzlů i přítomnost centrální zombie hvězdy nabízí jedinečnou příležitost pochopit fyzikální procesy u málo prozkoumaných typů stelárních explozí.",
