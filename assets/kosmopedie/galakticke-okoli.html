@@ -38,10 +38,10 @@ body.kn-galaxy-page main{max-width:900px}
   </style>
   <h1>Blízké galaxie ve 3D</h1>
   <div class="kn-map-controls" role="group" aria-label="Měřítko mapy">
-    <button class="btn btn-primary" type="button" data-preset="all">Do 9 Mpc</button>
-    <button class="btn" type="button" data-preset="group">Místní skupina</button>
-    <button class="btn" type="button" data-preset="sat">Magellanovy oblaky</button>
-    <button class="btn" type="button" data-preset="mw">Mléčná dráha</button>
+    <button class="btn btn-primary" type="button" data-preset="all" aria-pressed="true">Do 9 Mpc</button>
+    <button class="btn" type="button" data-preset="group" aria-pressed="false">Místní skupina</button>
+    <button class="btn" type="button" data-preset="sat" aria-pressed="false">Magellanovy oblaky</button>
+    <button class="btn" type="button" data-preset="mw" aria-pressed="false">Mléčná dráha</button>
   </div>
   <div class="kn-map-fields">
     <label class="form-label">Galaxie <select class="form-select" id="kn-map-picker" aria-label="Přiblížit galaxii"></select></label>
@@ -219,6 +219,9 @@ const bg=()=>'#0a111e';
 const galaxyLight=()=>'#e0ebff';
 const amber=()=>'#ffd77c';
 const minExtent=.007, maxExtent=92;
+const presetExtents={all:31,group:4,sat:.3,mw:.054};
+const presetButtons=[...root.querySelectorAll('[data-preset]')];
+const presetExtent=mode=>mode==='all' && all.checked ? 88 : presetExtents[mode];
 let origin=milkyWay.xyz_mly, active=milkyWay, extent=31, yaw=.67, pitch=.48, frame=0, drag=null, hits=[];
 let sheetView=false, priorExtent=31, selectedAngle='';
 const length=(...a)=>Math.hypot(...a);
@@ -278,7 +281,16 @@ function setPicked(item, withZoom=true){
 function preset(mode){
   setPicked(milkyWay,false); yaw=.67; pitch=.48;
   if(mode==='mw')pitch=Math.PI/2;
-  setExtent({all:all.checked?88:31,group:4,sat:.3,mw:.054}[mode]);schedule();
+  setExtent(presetExtent(mode));schedule();
+}
+function updatePresets(){
+  for(const button of presetButtons){
+    const mode=button.dataset.preset;
+    const selected=!sheetView && active===milkyWay && Math.abs(extent-presetExtent(mode))<1e-8;
+    if(mode==='all')button.textContent=all.checked?'Přehled katalogu':'Do 9 Mpc';
+    button.classList.toggle('btn-primary',selected);
+    button.setAttribute('aria-pressed',String(selected));
+  }
 }
 function rotated(v){
   const [x,y,z]=sheetView?sheetBasis.map(axis=>dot(axis,v)):v;
@@ -336,6 +348,7 @@ for(const id of ['kn-sky-near','kn-sky-far']){
   panel.addEventListener('click',identifyDirection);
 }
 function draw(){
+  updatePresets();
   const {width:w,height:h}=canvas.getBoundingClientRect();if(!w||!h)return;
   const dpr=Math.min(window.devicePixelRatio||1,2);
   canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);ctx.setTransform(dpr,0,0,dpr,0,0);
@@ -410,7 +423,7 @@ function draw(){
 zoom.addEventListener('input',()=>{extent=maxExtent*(minExtent/maxExtent)**(+zoom.value/1000);updateZoomLabel();schedule()});
 select.addEventListener('change',()=>setPicked(items.find(item=>item.id===select.value)));
 all.addEventListener('change',()=>{if(!all.checked&&active.mpc>9)setPicked(milkyWay,false);picker();preset('all')});
-root.querySelectorAll('[data-preset]').forEach(button=>button.onclick=()=>preset(button.dataset.preset));
+presetButtons.forEach(button=>button.onclick=()=>preset(button.dataset.preset));
 root.querySelectorAll('[data-angle]').forEach(button=>button.onclick=()=>{
   const angle=button.dataset.angle;
   if(angle.startsWith('sheet-')){
