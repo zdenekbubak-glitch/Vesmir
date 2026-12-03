@@ -24,6 +24,7 @@ from pathlib import Path
 from urllib.parse import urljoin, urlsplit, urlencode, quote
 from assign_article_images import prepare as prepare_images, lookup as lookup_image, figure as image_figure, image_schema, gallery_image_schema, image_url, thumbnail, load_catalog, usage_link
 from image_rights import IMAGE_USAGE_PATH
+from research_labels import article_metadata
 
 MESICE_GEN = ["ledna", "února", "března", "dubna", "května", "června", "července",
               "srpna", "září", "října", "listopadu", "prosince"]
@@ -847,7 +848,7 @@ def search_title(title, limit=65):
     return cut.rstrip(" ,;:–—-") + "…"
 
 
-def page_head(title, description, canonical, og_image=None, jsonld=None):
+def page_head(title, description, canonical, og_image=None, jsonld=None, *, extra_css=''):
     base = canonical.split('/', 3)[:3]
     base = '/'.join(base)
     has_content_image = bool(og_image and not og_image.endswith('/assets/logo-icon-square.png'))
@@ -906,7 +907,7 @@ def page_head(title, description, canonical, og_image=None, jsonld=None):
   <meta property="og:url" content="{esc(canonical)}">
   <meta property="og:type" content="{og_type}">
   <meta property="og:site_name" content="Kosmologické novinky">
-  {og}<style>{CSS}</style>
+  {og}<style>{CSS}{extra_css}</style>
   <link rel="stylesheet" href="/assets/article-previews.css?v=20261115-3">
   <link rel="stylesheet" href="/assets/navigation.css">
   <script defer src="/assets/analytics.js"></script>
@@ -1159,9 +1160,12 @@ def main():
             "mainEntityOfPage": url,
             "image": image_schema(article_image, base),
         }
+        metadata_html, metadata_css = article_metadata(
+            item, f'Publikováno: {fmt_date(item.get("published"))} · Zdroj: {esc(item.get("source"))}',
+        )
         page = page_head(
             f'{item.get("title")} – Kosmologické novinky', description, url,
-            og_image=article_image_url, jsonld=jsonld,
+            og_image=article_image_url, jsonld=jsonld, extra_css=metadata_css,
         )
         title_txt = esc(item.get("title"))
         crumb_title = title_txt if len(title_txt) <= 45 else title_txt[:45].rstrip() + "…"
@@ -1169,7 +1173,7 @@ def main():
     <article class="post">
       <div class="theme-badge"><a href="/temata/{theme_slug}.html">{esc(theme_label)}</a></div>
       <h1>{esc(item.get("title"))}</h1>
-      <p class="meta">Publikováno: {fmt_date(item.get("published"))} · Zdroj: {esc(item.get("source"))}</p>
+      {metadata_html}
       {image_figure(article_image)}
       {summary_html}
 {lang_note}      <a class="original-source" href="{esc(item.get("original_source_url") or item.get("url"))}" target="_blank" rel="noopener">Původní zdroj →</a>
