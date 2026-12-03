@@ -257,7 +257,7 @@ def image_url(entry,base=''):
     if not entry:return None
     return base+'/assets/article-images/'+entry['id']+'.jpg'+('?v='+str(entry['revision']) if entry.get('revision') else '')
 
-def figure(entry, zoom=True, *, lazy=False):
+def figure(entry, zoom=True, *, lazy=False, image_link=None):
     from html import escape as esc
     if not entry:return ''
     loading = ' loading="lazy" decoding="async"' if lazy else ''
@@ -267,12 +267,18 @@ def figure(entry, zoom=True, *, lazy=False):
             '<figcaption style="font-size:.85rem;color:var(--muted)">'+esc(entry['caption'])+'<br>© / kredit: '+
             credit_html(entry, modifications)+'.</figcaption></figure>\n')
 
+    opening = ''
     if zoom:
         link = ('<a href="' + esc(image_url(entry), quote=True) + '" target="_blank" rel="noopener" '
                 'class="article-image-zoom" aria-label="Zvětšit obrázek: ' + esc(entry['title'], quote=True) + '">')
-        result = result.replace('<img ', link + '<img ', 1).replace('<figcaption', '</a><figcaption', 1)
+        opening = link
         caption = '<figcaption style="font-size:.85rem;color:var(--muted)">'
         result = result.replace(caption, caption + link + 'Zvětšit obrázek</a><br>', 1)
+    if image_link:
+        href, label = image_link
+        opening = f'<a href="{esc(href, quote=True)}" aria-label="{esc(label, quote=True)}">'
+    if opening:
+        result = result.replace('<img ', opening + '<img ', 1).replace('<figcaption', '</a><figcaption', 1)
     return result
 
 

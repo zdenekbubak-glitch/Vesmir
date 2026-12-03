@@ -231,8 +231,8 @@ def paging(previous, following):
             ''.join(links) + '</nav>\n') if links else ''
 
 
-def section_image_figure(entry):
-    return image_figure(entry, lazy=True)
+def section_image_figure(entry, *, image_link=None):
+    return image_figure(entry, lazy=True, image_link=image_link)
 
 
 # Approximate historical sequence of the contributions covered by each profile.
@@ -315,9 +315,13 @@ def main():
         description = ex.get('description') or ex.get('perex', '')[:158]
 
         map_card = ''
+        map_image_links = {}
         if ex['id'] == 'exp-101':
+            map_url = '/assets/kosmopedie/galakticke-okoli.html'
+            map_image_links = dict.fromkeys(('schema-mistni-skupina-3d', 'schema-galakticke-okoli-3d'),
+                                            (map_url, 'Otevřít interaktivní 3D mapu galaxií'))
             map_card = (
-                '      <a href="/assets/kosmopedie/galakticke-okoli.html" '
+                f'      <a href="{map_url}" '
                 'style="display:block;margin:1.25rem 0;padding:12px;border:1px solid #587594;'
                 'border-radius:12px;background:#14263c;color:#edf4ff;text-decoration:none">'
                 '<img src="/assets/article-images/schema-mistni-skupina-3d.jpg" alt="" '
@@ -342,7 +346,7 @@ def main():
                 section_image = image_library[1].get(sec['image_id'])
                 if section_image is None:
                     raise ValueError(f"{ex['id']}: nedostupný obrázek oddílu {sec['image_id']}")
-                section += section_image_figure(section_image)
+                section += section_image_figure(section_image, image_link=map_image_links.get(section_image['id']))
                 section_images.append(section_image)
             if sources:
                 section = '<section class="article-sources">\n' + section + '</section>\n'
@@ -387,6 +391,7 @@ def main():
 
         article_image = lookup_image(ex, "explainery", image_library)
         article_image_url = image_url(article_image, base)
+        lead_image_link = map_image_links.get(article_image['id']) if article_image else None
         article_images = [article_image] if article_image else []
         for section_image in section_images:
             if not any(image['id'] == section_image['id'] for image in article_images):
@@ -415,7 +420,7 @@ def main():
                  f"      <p class=\"meta\">Kosmopedie · Aktualizováno: {fmt_date(ex.get('updated') or ex.get('published'))}</p>\n"
                  f"      <p class=\"explainer-perex\" data-search-block>{esc(ex.get('perex'))}</p>\n"
                  '      <p id="kosmopedie-detail-search-status" class="search-status" role="status" hidden></p>\n'
-                 + map_card + image_figure(article_image) + sec_html + why_html + rel_html + rel_ex_html + NEWSLETTER_CTA + feedback_link(ex['title'], url) +
+                 + map_card + image_figure(article_image, image_link=lead_image_link) + sec_html + why_html + rel_html + rel_ex_html + NEWSLETTER_CTA + feedback_link(ex['title'], url) +
                  paging(*neighbours[ex['_slug']]) +
                  '    </article>\n'
                  '    <p class=\"back\"><a data-search-back href=\"/kosmopedie/\">← Celá Kosmopedie</a> · <a href=\"/temata/\">Rubriky</a></p>\n'
