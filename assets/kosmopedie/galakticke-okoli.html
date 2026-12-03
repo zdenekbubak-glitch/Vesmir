@@ -58,8 +58,8 @@ body.kn-galaxy-page main{max-width:900px}
     <button class="btn" type="button" data-angle="sheet-top" aria-pressed="false">Místní vrstva galaxií shora</button>
     <button class="btn" type="button" data-angle="sheet-side" aria-pressed="false">Místní vrstva galaxií zboku</button>
   </div>
+  <p id="kn-sheet-note" class="text-small" hidden><strong>Tyrkysový kroužek</strong> označuje objekt uvnitř pásu Místní vrstvy. Pás má tloušťku 0,5 Mpc a průměr 14,8 Mpc. <a href="https://arxiv.org/pdf/2308.04245#page=3">Rovina podle Peeblese</a></p>
   <div id="map"><canvas id="kn-map-canvas" role="img" aria-label="Prostorové polohy blízkých galaxií. Tažením po mapě se pohled otáčí. Galaxie lze vybrat i v seznamu."></canvas></div>
-  <p id="kn-sheet-note" class="text-small" hidden>Obrys označuje objekty v pásu o tloušťce 0,5 Mpc a průměru 14,8 Mpc. Jde o výběr z katalogu mapy podle roviny popsané v <a href="https://arxiv.org/pdf/2308.04245#page=3">práci Peeblese</a>.</p>
   <p id="kn-selected-info" aria-live="polite"></p>
   <div id="kn-sky-row" hidden>
     <span class="text-small">Směry k sousedním galaxiím<br>z právě vybraného středu</span>
@@ -202,6 +202,7 @@ const galaxies=rows.filter(([id])=>id!=='Milky Way').map(([id,ra,dec,mpc,diamete
     xyz_mly:galactic(unit).map(n=>n*distance_mly)};
 });
 milkyWay.id='MW'; milkyWay.mpc=0; milkyWay.diameter=30;
+sun.id='Sun';
 const items=[milkyWay,...galaxies];
 const profiles=new Map(items.flatMap((item,index)=>{
   const spec=galaxyModels[item.name];
@@ -372,25 +373,30 @@ function draw(){
     hits.push({item,x,y,r:Math.max(radius*.68,12)});
     if(isActive||key||(extent<.65&&distance<=.65))labels.push({item,x,y,radius,key:isActive||key,distance});
   }
-  labels.sort((a,b)=>Number(b.key)-Number(a.key)||a.distance-b.distance);
+  if(extent<.65&&separation(sun)<=depth){
+    const [x,y]=project(sun.xyz_mly);
+    if(x>=4&&x<=w-4&&y>=30&&y<=h-34){
+      ctx.fillStyle=amber();circle(ctx,x,y,4.2);ctx.fill();
+      ctx.strokeStyle=white();ctx.stroke();
+      labels.push({item:sun,x,y,radius:0,key:true,distance:0});
+    }
+  }
+  const priority=row=>row.item===milkyWay?3:row.item===sun?2:Number(row.key);
+  labels.sort((a,b)=>priority(b)-priority(a)||a.distance-b.distance);
   const labeled=[];
   for(const {item,x,y,radius} of labels){
     if(labeled.length>=(w<420?9:17))break;
-    const label=item.id==='LMC'?'Velký oblak':item.id==='SMC'?'Malý oblak':item.id==='MESSIER033'?'M33':item.name;
-    if(radius>60||x<4||y<30||x>w-4||y>h-34)continue;
+    const label=item===sun?'Slunce':item.id==='LMC'?'Velký oblak':item.id==='SMC'?'Malý oblak':item.id==='MESSIER033'?'M33':item.name;
+    if((radius>60&&item!==milkyWay)||x<4||y<30||x>w-4||y>h-34)continue;
     ctx.font='13px system-ui'; const tw=ctx.measureText(label).width;
-    const dx=Math.min(w-tw-8,x+11);
-    const dy=[y-11,y+20,y-29].find(t=>t>33&&t<h-32&&!placed.some(([a,b,c])=>dx<a+c+5&&dx+tw>a-5&&Math.abs(t-b)<16));
+    const offset=item===milkyWay&&radius>60?Math.min(w*.24,radius*.73):11;
+    const dx=Math.min(w-tw-8,x+offset);
+    const dy=[y-11,y+20,y-29,y+39].find(t=>t>33&&t<h-32&&!placed.some(([a,b,c])=>dx<a+c+5&&dx+tw>a-5&&Math.abs(t-b)<16));
     if(dy===undefined)continue;
     labeled.push(item.id);
     ctx.strokeStyle=faint();ctx.globalAlpha=.6;ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(dx-2,dy-3);ctx.stroke();ctx.globalAlpha=1;
     placed.push([dx,dy,tw]);ctx.strokeStyle=bg();ctx.lineWidth=3;ctx.strokeText(label,dx,dy);
     ctx.fillStyle=white();ctx.fillText(label,dx,dy);ctx.lineWidth=1;
-  }
-  if(extent<.15&&active===milkyWay&&!sheetView){
-    const [x,y]=project(sun.xyz_mly);ctx.fillStyle=amber();circle(ctx,x,y,3.8);ctx.fill();
-    ctx.font='13px system-ui';ctx.strokeStyle=bg();ctx.lineWidth=3;ctx.strokeText('Slunce',x+8,y-7);
-    ctx.fillStyle=white();ctx.fillText('Slunce',x+8,y-7);ctx.lineWidth=1;
   }
   ctx.fillStyle=white();ctx.font='13px system-ui';
   const layerCount=sheetView?visible.filter(inSheet).length:0;
