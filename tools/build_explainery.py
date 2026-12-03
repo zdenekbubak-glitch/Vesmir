@@ -272,17 +272,23 @@ def order_group(theme, entries):
 
 
 
-def interactive_map_card(map_url, image, width, height, title, description):
+def interactive_map_card(map_url, image, width, height, title, description, *, text_first=False):
+    preview = (
+        f'<img src="{image}" alt="" width="{width}" height="{height}" '
+        'style="display:block;width:100%;height:auto;border-radius:8px">'
+    )
+    padding = '4px 4px 10px' if text_first else '10px 4px 3px'
+    caption = (
+        f'<span style="display:block;padding:{padding}">'
+        f'<strong style="color:#91d6ff;text-decoration:underline">{title} →</strong><br>'
+        f'{description}</span>'
+    )
     return (
         f'      <a href="{map_url}" '
         'style="display:block;margin:1.25rem 0;padding:12px;border:1px solid #587594;'
         'border-radius:12px;background:#14263c;color:#edf4ff;text-decoration:none">'
-        f'<img src="{image}" alt="" width="{width}" height="{height}" '
-        'style="display:block;width:100%;height:auto;border-radius:8px">'
-        '<span style="display:block;padding:10px 4px 3px">'
-        f'<strong style="color:#91d6ff;text-decoration:underline">{title} →</strong><br>'
-        f'{description}'
-        '</span></a>\n'
+        + (caption + preview if text_first else preview + caption)
+        + '</a>\n'
     )
 
 
@@ -346,6 +352,7 @@ def main():
                 '/assets/kosmopedie/nejblizsi-hvezdy-nahled.webp', 820, 450,
                 'Otevřít 3D mapu nejbližších hvězd',
                 'Otočte si okolí Slunce a porovnejte barvy i velikosti hvězd.',
+                text_first=True,
             )
             map_card += (
                 '      <p class="meta">Náhled mapy · Kosmologické novinky · '
