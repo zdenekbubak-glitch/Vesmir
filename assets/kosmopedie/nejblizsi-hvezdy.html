@@ -172,6 +172,12 @@ canvas.addEventListener('pointercancel',()=>drag=null);
 view.addEventListener('change',()=>{zoom.value='1';selection.textContent=selectionHint;draw()});
 zoom.addEventListener('input',draw);
 document.getElementById('left').onclick=()=>{yaw-=.25;draw()};document.getElementById('right').onclick=()=>{yaw+=.25;draw()};
-document.getElementById('reset').onclick=()=>{yaw=.6;pitch=.43;zoom.value='1';draw()};
+document.getElementById('reset').onclick=()=>{
+ yaw=.6;
+ pitch=.43;
+ zoom.value='1';
+ selection.textContent=selectionHint;
+ draw();
+};
 new ResizeObserver(draw).observe(canvas);draw();
 </script></body></html>
