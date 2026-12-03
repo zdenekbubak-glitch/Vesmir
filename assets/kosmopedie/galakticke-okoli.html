@@ -58,7 +58,7 @@ body.kn-galaxy-page main{max-width:900px}
     <button class="btn" type="button" data-angle="sheet-top" aria-pressed="false">Místní vrstva galaxií shora</button>
     <button class="btn" type="button" data-angle="sheet-side" aria-pressed="false">Místní vrstva galaxií zboku</button>
   </div>
-  <p id="kn-sheet-note" class="text-small" hidden><strong>Tyrkysový kroužek</strong> označuje objekt uvnitř pásu Místní vrstvy. Pás má tloušťku 0,5 Mpc a průměr 14,8 Mpc. <a href="https://arxiv.org/pdf/2308.04245#page=3">Rovina podle Peeblese</a></p>
+  <p id="kn-sheet-note" class="text-small" hidden><strong>Jasné objekty</strong> leží uvnitř pásu Místní vrstvy. Tlumené objekty leží mimo něj. Pás má tloušťku 0,5 Mpc a průměr 14,8 Mpc. <a href="https://arxiv.org/pdf/2308.04245#page=3">Rovina podle Peeblese</a></p>
   <div id="map"><canvas id="kn-map-canvas" role="img" aria-label="Prostorové polohy blízkých galaxií. Tažením po mapě se pohled otáčí. Galaxie lze vybrat i v seznamu."></canvas></div>
   <p id="kn-selected-info" aria-live="polite"></p>
   <div id="kn-sky-row" hidden>
@@ -149,7 +149,8 @@ function particles(spec,index){
     return [a*u,b*v,c*z,1-r*.76,random()];
   });
 }
-function drawDisk(item, model, project, scale, displayRadius=model.radius) {
+function drawDisk(item, model, project, scale, opacity=1) {
+  const displayRadius=model.radius;
   const point=(u,v,z=0)=>project(item.xyz_mly.map((n,k)=>n+displayRadius*(u*model.major[k]+v*model.minor[k]+z*model.normal[k])));
   const centre=point(0,0), radius=displayRadius*scale;
   ctx.save();
@@ -157,18 +158,18 @@ function drawDisk(item, model, project, scale, displayRadius=model.radius) {
   for(const [u,v,z,brightness,s] of model.stars){
     const [x,y]=point(u,v,z);
     ctx.fillStyle=s>(isMilkyWay ? .70 : .82)?amber():model.tone;
-    ctx.globalAlpha=brightness*(.25+s*.66);
+    ctx.globalAlpha=opacity*brightness*(.25+s*.66);
     const size=Math.max(.65,Math.min(2.8,radius*(.004+s*.008)));
     if(radius>42){
       const tone=ctx.fillStyle;
       const halo=Math.min(18,Math.max(3,radius*(.019+s*.03)));
-      ctx.globalAlpha=brightness*(.32+s*.42);
+      ctx.globalAlpha=opacity*brightness*(.32+s*.42);
       ctx.drawImage(stellarGlow(tone),x-halo/2,y-halo/2,halo,halo);
-      if(s>.66){ctx.globalAlpha=brightness*.65;circle(ctx,x,y,size*.38);ctx.fill()}
+      if(s>.66){ctx.globalAlpha=opacity*brightness*.65;circle(ctx,x,y,size*.38);ctx.fill()}
     }else{circle(ctx,x,y,size*.48);ctx.fill()}
 
   }
-  ctx.globalAlpha=1;
+  ctx.globalAlpha=opacity;
   const core=ctx.createRadialGradient(...centre,0,...centre,Math.max(1,radius*.18));
   core.addColorStop(0,isMilkyWay?'rgba(255,236,197,.55)':'#fff1cb');
   core.addColorStop(.2,isMilkyWay?'rgba(255,206,149,.24)':'rgba(255,206,149,.8)');core.addColorStop(1,'rgba(249,172,115,0)');
@@ -228,7 +229,6 @@ const sheetLon=radians(48),sheetLat=radians(1);
 const sheetNormal=[Math.cos(sheetLat)*Math.cos(sheetLon),Math.cos(sheetLat)*Math.sin(sheetLon),Math.sin(sheetLat)];
 const sheetEast=[-Math.sin(sheetLon),Math.cos(sheetLon),0];
 const sheetBasis=[sheetEast,cross(sheetNormal,sheetEast),sheetNormal];
-const sheetColor='#76ddd6';
 const localSampleRadius=9.1;
 function inSheet(item){
   const height=Math.abs(dot(item.xyz_mly,sheetNormal))/3.26156;
@@ -360,15 +360,12 @@ function draw(){
     const model=profiles.get(item.id), radius=model?model.radius*scale:0;
     if(x<-radius||x>w+radius||y<-radius||y>h+radius)continue;
     const key=prominent.includes(item.id),isActive=item===active;
-    if(radius>7)drawDisk(item,model,v=>project(v).slice(0,2),scale);
+    const opacity=sheetView && !inSheet(item) ? .42 : 1;
+    if(radius>7)drawDisk(item,model,v=>project(v).slice(0,2),scale,opacity);
     else {
       const r=1.25+Math.min(5.5,Math.log1p(item.diameter??0)*1.12);
-      ctx.fillStyle=key?amber():galaxyLight();ctx.globalAlpha=key?1:.84;
-      circle(ctx,x,y,r);if(item.diameter)ctx.fill();else{ctx.strokeStyle=ctx.fillStyle;ctx.stroke();}ctx.globalAlpha=1;
-    }
-    if(sheetView&&inSheet(item)){
-      ctx.strokeStyle=sheetColor;ctx.globalAlpha=.85;
-      circle(ctx,x,y,3.8+Math.min(5.5,Math.log1p(item.diameter??0)*1.12));ctx.stroke();ctx.globalAlpha=1;
+      ctx.fillStyle=key?amber():galaxyLight();ctx.globalAlpha=opacity*(key?1:.84);
+      circle(ctx,x,y,r);ctx.fill();ctx.globalAlpha=1;
     }
     hits.push({item,x,y,r:Math.max(radius*.68,12)});
     if(isActive||key||(extent<.65&&distance<=.65))labels.push({item,x,y,radius,key:isActive||key,distance});
@@ -377,7 +374,6 @@ function draw(){
     const [x,y]=project(sun.xyz_mly);
     if(x>=4&&x<=w-4&&y>=30&&y<=h-34){
       ctx.fillStyle=amber();circle(ctx,x,y,4.2);ctx.fill();
-      ctx.strokeStyle=white();ctx.stroke();
       labels.push({item:sun,x,y,radius:0,key:true,distance:0});
     }
   }
