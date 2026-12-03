@@ -1592,5 +1592,47 @@
     "status": "sent",
     "target": "https://kosmonovinky.cz/",
     "recorded_at": "2026-12-03T09:01:22.590560+00:00"
+  },
+  {
+    "source": "facebook",
+    "kind": "map",
+    "key": "facebook_map_galaxie",
+    "title": "Kde v Mléčné dráze leží Slunce?",
+    "platform_id": "2283590725521411",
+    "status": "published",
+    "target": "https://kosmonovinky.cz/assets/kosmopedie/galakticke-okoli.html",
+    "recorded_at": "2026-12-03T17:56:00+01:00",
+    "publication_time_approximate": true
+  },
+  {
+    "source": "x",
+    "kind": "map",
+    "key": "x_map_galaxie",
+    "title": "Kde v Mléčné dráze leží Slunce?",
+    "platform_id": "2128535011326648762",
+    "status": "published",
+    "target": "https://kosmonovinky.cz/assets/kosmopedie/galakticke-okoli.html",
+    "recorded_at": "2026-12-03T18:01:07.625000+01:00"
+  },
+  {
+    "source": "linkedin",
+    "kind": "map",
+    "key": "linkedin_map_kosmicke-okoli",
+    "title": "Kde leží Proxima Centauri vůči Slunci a Andromeda vůči Mléčné dráze?",
+    "platform_id": "urn:li:ugcPost:7534301587255791616",
+    "status": "published",
+    "target": "https://kosmonovinky.cz/assets/kosmopedie/galakticke-okoli.html",
+    "recorded_at": "2026-12-03T18:04:38.956000+01:00",
+    "publication_time_approximate": true
+  },
+  {
+    "source": "bluesky",
+    "kind": "map",
+    "key": "bluesky_map_galaxie",
+    "title": "Kde v Mléčné dráze leží Slunce?",
+    "platform_id": "at://did:plc:u4vdq6dadnb6fa2hhajck26f/app.bsky.feed.post/3n3rrbmabak2i",
+    "status": "published",
+    "target": "https://kosmonovinky.cz/assets/kosmopedie/galakticke-okoli.html",
+    "recorded_at": "2026-12-03T17:08:32.161000+00:00"
   }
 ]
