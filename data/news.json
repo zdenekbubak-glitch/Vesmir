@@ -1,5 +1,120 @@
 [
   {
+    "id": "2612.05683v1",
+    "title": "Katalog GravLens z dat Gaia DR4 pomáhá objevit silně čočkované kvasary",
+    "summary": "Vědci představili druhou generaci katalogu GravLens v rámci čtvrtého datového vydání vesmírné observatoře Gaia (Gaia DR4). Výzkum se zaměřil na vyhledávání silně čočkovaných kvasarů – vzdálených extrémně zářivých jader galaxií, jejichž světlo je gravitací popřední galaxie ohnuto a rozštěpeno do více samostatných obrazů. Standardní astronomické katalogy jsou při malých úhlových vzdálenostech mezi složkami neúplné, což spolehlivé rozlišení těchto systémů ztěžuje.\n\nAutoři proto zpracovali pozorování na úrovni jednotlivých průchodů objektů detektorem (tranzitní data) u 4,6 milionu kvasarů a jejich kandidátů. Pro každou rozpoznanou složku určili astrometrické i fotometrické vlastnosti, průměrná spektra a poprvé analyzovali fotometrické časové řady k odhalení vzájemně svázané proměnnosti. Na základě těchto ukazatelů vědci identifikovali 63 vysoce spolehlivých kandidátů na silně čočkované kvasary a u 27 z nich vypočítali odhad časového zpoždění, tedy rozdílu v době doručení světla z jednotlivých obrazů.\n\nProč je to zajímavé:\nSilně čočkované kvasary představují klíčový nástroj k určování rozložení hmoty v galaxiích a zpřesňování kosmologických parametrů. Vytvořený katalog navíc poskytuje důležitý podklad pro budoucí výzkumy s vesmírným dalekohledem Euclid a observatoří Vera C. Rubin Observatory/LSST.",
+    "url": "http://arxiv.org/abs/2612.05683v1",
+    "source": "arXiv",
+    "original_title": "Gaia Data Release 4: A catalogue of sources around quasars to search for strongly lensed quasars",
+    "published": "2026-12-03T13:35:23+00:00",
+    "inserted_at": "2026-12-04T08:27:38.607553+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Vědci využili data z observatoře Gaia a sestavili nový katalog GravLens k vyhledávání silně čočkovaných kvasarů.",
+      "Detailní analýza jednotlivých průletů objektů detektorem odhalila 63 vysoce spolehlivých kandidátů na tyto vzácné systémy a u 27 z nich umožnila odhadnout časové zpoždění světelných paprsků.",
+      "Získaná data pomohou přesněji mapovat rozložení hmoty v galaxiích a poslouží nadcházejícím velkým přehlídkám oblohy."
+    ],
+    "daily_card_selected": true
+  },
+  {
+    "id": "2612.04947v1",
+    "title": "Diagnostika temné energie po DESI: Od prokládání dat k fyzikálním testům",
+    "summary": "Přehledová studie vyhodnocuje nová měření baryonových akustických oscilací (BAO) – tedy otisků zvukových vln z raného vesmíru zachovaných v rozložení galaxií – získaná ze spektroskopického přístroje DESI (Dark Energy Spectroscopic Instrument). Autorský tým zkoumal, zda je zrychlené rozpínání vesmíru způsobeno neměnnou kosmologickou konstantou, nebo novou fyzikou v temném sektoru, gravitaci či v raném vesmíru.\n\nSamotná data z přístroje DESI jsou sice v souladu se standardním kosmologickým modelem ΛCDM, jejich kombinace s reliktním zářením a pozorováními supernov však ukazuje mírnou preferenci pro proměnnou temnou energii s překročením takzvané fantomové hranice. Autoři zdůrazňují, že výsledek nelze chápat jako definitivní objev vyvíjející se temné energie. Naměřený signál totiž odkrývá vzájemnou zaměnitelnost více možností: dynamické temné energie, interakcí v temném sektoru, úprav gravitace, kalibrace hmotnosti neutrin i nepoznaných systematických chyb. Výzkum rozebírá, jak měření jako Hubbleovo napětí (rozpor v určení rychlosti rozpínání) či napětí v parametru S₈ (nesoulad v shlukování hmoty) fungují jako testy konzistence celého kosmologického modelu. Kosmologie se tak posouvá od pouhého prokládání dat modelem – tedy přizpůsobování parametrů datům – ke komplexní fyzikální diagnóze.\n\nProč je to zajímavé:\nPráce pomáhá odpovídat na otázku, zda zrychlené rozpínání vesmíru pohání pravá kosmologická konstanta, nebo dosud neznámé dynamické procesy. Ukazuje, jak zapojení budoucích pozorování geometrie a růstu struktur pomůže rozlišit skutečné fyzikální mechanizmy od náhodných statistických výkyvů a měřicích chyb.",
+    "url": "http://arxiv.org/abs/2612.04947v1",
+    "source": "arXiv",
+    "original_title": "Diagnosing dark energy in the post-DESI era: From effective dynamics to multi-probe consistency tests",
+    "published": "2026-12-03T04:13:22+00:00",
+    "inserted_at": "2026-12-04T08:27:38.607553+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Nová měření ze spektroskopického přístroje DESI v kombinaci s dalšími daty naznačují, že by se temná energie mohla v čase měnit.",
+      "Autoři přehledové studie však varují před předčasnými závěry, protože pozorované odchylky mohou pramenit z úprav gravitace nebo skrytých měřicích chyb.",
+      "Výzkum ukazuje, že se moderní kosmologie posouvá od pouhého přizpůsobování parametrů k prověřování vesmíru pomocí více nezávislých testů současně."
+    ]
+  },
+  {
+    "id": "2612.05932v1",
+    "title": "Hubbleova konstanta pod drobnohledem: Nové měření souhlasí s raným vesmírem",
+    "summary": "Vědci v nové studii prověřili nejistoty měření Hubbleovy konstanty, která udává rychlost rozpínání vesmíru. Využili k tomu žebříček vzdáleností tvořený supernovami typu Ia, kalibrovaný pomocí hrotu větve červených obrů (TRGB). Aby zamezili podvědomému ovlivnění výsledku, použili zaslepenou analýzu – postup, při němž zůstávají finální kosmologické hodnoty během zpracování dat výzkumníkům skryty. Tým dospěl k referenční hodnotě Hubbleovy konstanty 68,65 ± 0,98 (stat) ± 1,21 (sys, SN) ± 1,2 (sys, TRGB) km/s/Mpc. Tento výsledek vykazuje shodu s hodnotami vyvozenými z pozorování raného vesmíru v rámci standardního kosmologického modelu ΛCDM s odchylkou pouze 0,6 σ.\n\nHrot větve červených obrů (TRGB) představuje metodu měření vzdáleností využívající konstantní maximální svítivost červených obrů těsně před zapálením fúze helia v jejich jádře. Kalibrace 153 supernov v blízkém Hubbleově toku (oblasti, kde pohybu galaxií dominuje samotné rozpínání vesmíru) pomocí 27 supernov ve 23 galaxiích ukázala, že největší systematické posuny vznikají při rozdělení dat do menších podvzorků podle vlastností světelných křivek či barvy supernov. Pro dosažení 1% přesnosti bude zapotřebí rozsáhlejší vzorek kalibračních galaxií.\n\nProč je to zajímavé: Práce pomáhá zodpovědět otázku, zda je takzvané Hubbleovo napětí – dlouhotrvající rozpor mezi přímým měřením rozpínání v pozdním vesmíru a hodnotami z raného vesmíru – způsobeno novou fyzikou, nebo dosud nedostatečně podchycenými systematickými chybami v měřicím žebříčku.",
+    "url": "http://arxiv.org/abs/2612.05932v1",
+    "source": "arXiv",
+    "original_title": "How Uncertain is $H_0$?: A blinded estimate from the Type Ia supernova distance ladder and consistency with the standard cosmological model",
+    "published": "2026-12-03T15:40:09+00:00",
+    "inserted_at": "2026-12-04T08:27:38.607553+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Nová zaslepená analýza supernov typu Ia a červených obrů přinesla hodnotu Hubbleovy konstanty 68,65 km/s/Mpc.",
+      "Tento výsledek ukazuje překvapivě dobrou shodu s měřeními raného vesmíru a nevyskytuje se v něm výrazný rozpor.",
+      "K dosáhnutí jednoprocentní přesnosti však bude nutné prozkoumat ještě větší vzorek kalibračních galaxií."
+    ]
+  },
+  {
+    "id": "2612.04630v1",
+    "title": "Stejná energie, jiný osud: Fáze gravitačních vln určuje průběh inflace",
+    "summary": "Nová teoretická studie ukazuje, že dva vesmíry se zcela shodným rozložením energie v každém bodě mohou projít odlišnou kosmickou inflací — tedy obdobím extrémně rychlého rozpínání na samotném počátku vesmíru. Autoři zjistili, že klíčovým faktorem určujícím spuštění a trvání inflace je fáze gravitačních vln, která popisuje časový posun kmitu vlnění časoprostoru.\n\nVědci v simulacích sestavili dvojčata vesmírů, jejichž data se přesně shodovala v každém bodě i členu takzvané Hamiltonovy podmínky. Tato podmínka v obecné relativitě svazuje hustotu energie s geometrickým zakřivením časoprostoru. Obě verze se lišily výhradně fází vlnění. V 36 třírozměrných simulacích Starobinského inflace — známého kosmologického modelu předpokládajícího pozvolnou plošinu potenciálu inflačního pole — posunula fáze potřebnou počáteční hodnotu pole pro dosažení 60 e-foldů až o 3,1 × 10⁻² Planckových hmotností (Mₚₗ). Jeden e-fold představuje míru exponenciálního rozpínání, při níž se rozměry vesmíru zvětší přibližně 2,72krát. U potenciálu s krátkou plošinou se centrum jednoho dvojčete rozpínalo po dobu 60 e-foldů, zatímco druhé dosáhlo pouze 2 e-foldů. Fáze gravitačních vln je tak rovnocennou počáteční podmínkou jako samotná energetická bilance.\n\nProč je to zajímavé: Výzkum pomáhá zodpovědět otázku, jaké počáteční podmínky jsou nezbytné pro spuštění dostatečně dlouhé kosmické inflace. Ukazuje se, že pro předpověď vývoje raného vesmíru nestačí znát pouze rozložení energie, ale je nutné brát v úvahu i jemné vlastnosti zakřivení časoprostoru, jako je fáze gravitačních vln.",
+    "url": "http://arxiv.org/abs/2612.04630v1",
+    "source": "arXiv",
+    "original_title": "Same energy, different fate: gravitational-wave phase shifts the threshold for inflation",
+    "published": "2026-12-02T21:03:44+00:00",
+    "inserted_at": "2026-12-04T08:27:38.607553+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Může mít vesmír se stejným množstvím energie v každém bodě úplně odlišný osud?",
+      "Nové počítačové simulace ukázaly, že o délce rané kosmické inflace rozhoduje nejen rozložení energie, ale také fáze gravitačních vln v časoprostoru.",
+      "V některých případech způsobil pouhý posun fáze vlnění to, že se jeden modelovaný vesmír rozepnul do obřích rozměrů, zatímco druhý rozpínání téměř okamžitě ukončil."
+    ]
+  },
+  {
+    "id": "2612.04512v1",
+    "title": "Binární černá díra OJ 287 stanovuje limity pro ultralehké vektorové bosony",
+    "summary": "Vědci využili více než sto let pozorování binární černé díry OJ 287, tvořené dvěma supermasivními černými dírami obíhajícími kolem sebe, k přesné analýze poklesu její oběžné dráhy. Na základě výpočtů brzdného účinku odvodili první pozorovatelská omezení pro hypotetické ultralehké vektorové bosony, označované také jako Proca bosony.\n\nRotující primární černá díra může procesem zvaným superradiance – při němž předává svou rotační energii částicovému poli – vytvořit mrak z těchto lehkých částic. Průchod sekundární černé díry tímto mrakem vyvolává dynamické tření, což je brzdný odpor vyvolaný gravitačním působením okolního prostředí. Autoři požadovali, aby výkon tohoto tření tvořil jen zanedbatelný zlomek energie vyzařované gravitačními vlnami. Pro nasycený mrak ve stavu |1011> analýza vylučuje hmotnosti vektorových bosonů v rozmezí 2,3×10⁻²² eV až 7,2×10⁻²² eV. U samostatně obsazeného stavu |2122> výzkum testuje hmotnosti 1,3×10⁻²¹ eV až 1,44×10⁻²¹ eV. Vektorové mraky rostou rychleji a jsou kompaktnější než mraky skalárních částic, takže jejich brzdný účinek působí při menších vzdálenostech.\n\nProč je to zajímavé: Existují ve vesmíru dosud neobjevené ultralehké částice? Tato studie ukazuje, že sledování dynamiky obřích binárních černých děr představuje zcela nový způsob, jak na tyto otazníky odpovídat a testovat fyziku za hranicemi standardního modelu.",
+    "url": "http://arxiv.org/abs/2612.04512v1",
+    "source": "arXiv",
+    "original_title": "Ultralight Vector Boson Constraints from Supermassive Black Hole Binary OJ 287",
+    "published": "2026-12-02T19:00:06+00:00",
+    "inserted_at": "2026-12-04T08:27:38.607553+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Astronomové využili více než století pozorování binární černé díry OJ 287 k ověření existence hypotetických ultralehkých vektorových bosonů.",
+      "Analýzou poklesu oběžné dráhy a brzdného účinku částicového mraku se jim podařilo vyloučit konkrétní hmotnostní rozsahy těchto částic.",
+      "Tento přístup otevírá nový způsob, jak zkoumat fyziku částic pomocí pohybu obřích černých děr."
+    ]
+  },
+  {
+    "id": "2612.05800v1",
+    "title": "MIRI odhalil žhavý prach v Malé červené tečce z období kosmického poledne",
+    "summary": "Vědci zkoumali objekt UNCOVER-A2744-20698 (U20698), který patří mezi malé červené tečky – kompaktní červené objekty pozorované v raném vesmíru. Cílem bylo zjistit, zda červené záření tohoto objektu při rudém posuvu z = 2,41 v období kosmického poledne vzniká v chladné pseudofotosféře obklopující černou díru, jak předpokládá model hvězdy s černou dírou.\n\nAutoři analyzovali spektra z přístroje NIRSpec a nová pozorování z přístroje MIRI (střední infračervený kamerový systém na JWST) až do vlnové délky 18 μm. Místo očekávaného poklesu záření objavili silný infračervený přebytek 9 až 16 σ nad modelem fotosféry. Tento signál vyžaduje přítomnost žhavého prachu o teplotě přibližně 846 K v oblasti o rozměru asi 0,1 parseku. Původní model pseudofotosféry takto svítivý prach nedokáže energizovat. Naměřeným datům naopak nejlépe odpovídá super-Eddingtonův akreční disk – tedy černá díra pohlcující materiál extrémně vysokou rychlostí překračující běžný limit –, který je zakrytý prachem a pozorovaný z boku pod vysokým úhlem sklonu.\n\nProč je to zajímavé:\nVýzkum pomáhá zodpovědět otázku, zda v malých červených tečkách chybí žhavý prach. Zjištěné infračervené záření odpovídá spektrům blízkých Seyfertových galaxií typu 1, což naznačuje, že tyto záhadné objekty v raném vesmíru mohou obsahovat žhavý prach a skrývat intenzivně se krmící supermasivní černé díry.",
+    "url": "http://arxiv.org/abs/2612.05800v1",
+    "source": "arXiv",
+    "original_title": "Hot-dust obscuration after all: MIRI reveals the nature of the Little Red Dot A2744-20698 at Cosmic Noon",
+    "published": "2026-12-03T14:27:54+00:00",
+    "inserted_at": "2026-12-04T08:27:38.607553+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Pozorování Vesmírného dalekohledu Jamese Webba odhalila u záhadného objektu U20698 z raného vesmíru silný přebytek infračerveného záření.",
+      "Tento signál způsobuje žhavý prach obklopující černou díru, která pohlcuje hmotu extrémní rychlostí.",
+      "Výsledek naznačuje, že takzvané malé červené tečky nemusí být bezprachové, jak si astronomové dosud mysleli."
+    ]
+  },
+  {
+    "id": "2612.04504v1",
+    "title": "Slabší a modřejší galaxie produkují ionizující záření účinněji",
+    "summary": "Vědci zkoumali účinnost produkce ionizujícího záření u 144 galaxií s rudým posuvem 0,5 až 2,4 v rámci programu GLASS-JWST ERS. Sledovali, jak efektivně tyto systémy vytvářejí ultrafialové fotony schopné ionizovat okolní vodíkový plyn. Zjištění z pozorování z zemských i vesmírných přístrojů ukazují, že méně hmotné, rozměrově menší a modřejší galaxie uvolňují toto záření s vyšší účinností než jejich masivnější sousedé.\n\nAutoři využili efekt gravitační čočky a bezštěrbinovou spektroskopii Vesmírného dalekohledu Jamese Webba (JWST) pro spolehlivé určení zářivosti v ultrafialovém spektru a čáře Hα. Pro galaxie s hmotností v rozmezí 10⁷ až 10⁹,⁵ hmotností Slunce naměřili mediánové hodnoty logaritmu účinnosti ionizace log(ξ_ion/[Hz erg⁻¹]) rovnou 24,95 ± 0,42 u podvýběru s nižším rudým posuvem (0,5 < z < 1,5) a 25,23 ± 0,38 u podvýběru s vyšším rudým posuvem (1,5 < z < 2,4).\n\nVýzkum odhalil významnou vzájemnou závislost (na úrovni přibližně 3 σ): modřejší galaxie se sklonem ultrafialového kontinua β_UV ≲ −2 dosahují vyšších hodnot ξ_ion, což pravděpodobně způsobuje kombinace překotného tvoření hvězd a nižšího množství prachu. V období kosmického poledne (rudý posuv 1,5 až 2,4) účinnost postupně rostla směrem k méně hmotným a slabším galaxiím. Výsledky navíc ukazují jasnou pozitivní korelaci se vzdáleností od hlavní posloupnosti tvoření hvězd, což naznačuje, že nedávná období překotné tvorby hvězd účinnost produkce ionizujícího záření dále zvyšují.\n\nProč je to zajímavé: Výzkum pomáhá odpovědět na otázku, které zdroje byly hlavním motorem kosmické reionizace v rané historii vesmíru. Výsledky přinášejí přímé důkazy o tom, že klíčovou roli v ionizaci mezigalaktického plynu hrály právě četné, ale velmi slabé a nízkohmotné galaxie.",
+    "url": "http://arxiv.org/abs/2612.04504v1",
+    "source": "arXiv",
+    "original_title": "Directly Measured Evidence for the Ionizing Production Efficiency of Galaxies at $0.5 < z < 2.4$: Increased Efficiency in Low-Mass, Blue-UV Galaxies",
+    "published": "2026-12-02T19:00:05+00:00",
+    "inserted_at": "2026-12-04T08:27:38.607553+00:00",
+    "lang": "cs",
+    "needs_translation": false
+  },
+  {
     "id": "2612.02659v1",
     "title": "Sonda Gaia změřila časová zpoždění světla u čočkovaných kvazarů",
     "summary": "Výzkumný tým ověřil, zda lze ze čtvrtého vydání dat vesmírné sondy Gaia (Gaia Data Release 4, zkráceně Gaia-DR4) získat přesná časová zpoždění světla mezi obrazy gravitačně čočkovaných kvazarů. Jde o jev, kdy hmota galaxie v popředí ohýbá světlo vzdáleného kvazaru a vytváří několik jeho obrazů. Protože světlo každého obrazu letí odlišnou dráhou v časoprostoru, dorazí změny jeho jasnosti k detektorům s časovým odstupem.\n\nK analýze světelných křivek – tedy časových záznamů změn jasnosti – nasbíraných za 66 měsíců vyvinuli autoři dvě metody. Obě zohledňují i mikročočkování, což jsou odchylky jasnosti způsobené jednotlivými objekty v čočkující galaxii. Vědci určili časová zpoždění u 45 párů obrazů s nejistotou pod 20 procent, přičemž u 22 párů jde o první měření v historii. U 17 párů byla nejistota 5 % nebo méně. Tato měření jsou zvlášť vhodná pro kosmologické využití. Šest z těchto přesných odhadů je nových.\n\nProč je to zajímavé: Přesné určení časových zpoždění u čočkovaných kvazarů představuje nezávislou metodu pro měření tempa rozpínání vesmíru. Výsledky tak mohou pomoci zodpovědět otázku takzvaného Hubbleova napětí, tedy vysvětlit nesrovnalosti mezi různými způsoby měření rychlosti rozpínání kosmu.",

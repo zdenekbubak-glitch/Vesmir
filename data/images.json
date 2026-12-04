@@ -1,5 +1,25 @@
 [
   {
+    "id": "apod-2026-12-04",
+    "title": "Severní Merkur ze sondy BepiColombo",
+    "caption": "Monitorovací kamera sondy BepiColombo zachytila 8. ledna 2025 během svého šestého průletu stíny zahalenou severní polární oblast Merkuru. Vlevo od jednoho ze solárních panelů jsou podél terminátoru patrné velké krátery, jejichž stěny vrhají trvalý stín a vytvářejí jedny z nejchladnějších míst ve Sluneční soustavě. Po osmileté cestě vstoupila sonda 21. listopadu na oběžnou dráhu Merkuru a stala se tak po misi MESSENGER teprve druhou sondou ze Země, které se to podařilo.",
+    "thumb": "assets/gallery/apod-2026-12-04.jpg",
+    "image": "assets/gallery/apod-2026-12-04.jpg",
+    "source": "NASA APOD",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
+    "published": "2026-12-04",
+    "credit": "ESA/BepiColombo/MTM License: CC BY-SA 3.0 IGO",
+    "creator": {
+      "@type": "Organization",
+      "name": "ESA/BepiColombo/MTM License: CC BY-SA 3.0 IGO"
+    },
+    "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
+    "original_title": "Northern Mercury from BepiColombo",
+    "lang": "cs",
+    "needs_translation": false,
+    "inserted_at": "2026-12-04T08:30:39.912821+00:00"
+  },
+  {
     "id": "apod-2026-12-03",
     "title": "Dračí vejce",
     "caption": "Na snímku je zachycena krásná emisní mlhovina zvaná Dračí vejce, jejíž plyn vyvrhla centrální hvězda a ionizuje jej svým zářením. Ve skutečnosti jde o těsnou binární soustavu dvou hmotných hvězd typu O, které obíhají tak blízko sebe, že je lze rozlišit pouze pomocí spektroskopie. Výzkum mlhoviny Dračí vejce tak astronomům pomáhá rozšiřovat poznatky o vlastnostech a osudech hmotných hvězd.",
@@ -1615,21 +1635,5 @@
     "published": "2026-09-20",
     "credit": "Giuseppe Petricca",
     "inserted_at": "2026-09-20T07:05:29.488523+00:00"
-  },
-  {
-    "id": "apod-2026-09-19",
-    "title": "Zodiakální noc",
-    "caption": "Nad rezervací tmavé oblohy Hanle v indickém Ladakhu stoupá nápadný pruh zodiakálního světla, kterému se také říká falešný úsvit. Záběr vznikl těsně před začátkem ranního astronomického svítání. Pozorovací místo leží přibližně 4 500 metrů nad mořem.",
-    "thumb": "assets/gallery/apod-2026-09-19.jpg",
-    "image": "assets/gallery/apod-2026-09-19.jpg",
-    "source": "NASA APOD",
-    "url": "https://apod.nasa.gov/apod/ap260919.html",
-    "published": "2026-09-19",
-    "credit": "Neelam and Ajay Talwar",
-    "inserted_at": "2026-09-19T12:00:50.070267+00:00",
-    "original_image": "https://apod.nasa.gov/apod/image/2609/2026-09-09ZodiacalLightHSP.jpg",
-    "original_thumb": "https://apod.nasa.gov/apod/image/2609/2026-09-09ZodiacalLightHSP1024.jpg",
-    "image_recovery_source": "https://www.astro.cz/apod_data/2026/09/2026-09-09ZodiacalLightHSP.jpg",
-    "archive_url": "https://www.astro.cz/apod/ap260919.html"
   }
 ]
