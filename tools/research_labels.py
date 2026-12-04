@@ -48,7 +48,7 @@ def validated_suggestion(result, abstract):
     evidence = ' '.join(excerpt.split())
     if not 5 <= len(evidence.split()) <= 22 or len(evidence) > 180 or evidence not in ' '.join(abstract.split()):
         return {}
-    return {'research_method': method, 'research_method_evidence': evidence}
+    return {'method': method, 'evidence': evidence}
 
 
 def has_publication_source(value):

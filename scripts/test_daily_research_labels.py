@@ -1,5 +1,7 @@
 """Offline replay of the actual daily reader, translation and news writing."""
 import json
+from contextlib import redirect_stdout
+from io import StringIO
 import os
 from pathlib import Path
 import tempfile
@@ -27,7 +29,7 @@ LEGACY = {'id': 'old', 'title': 'Starší článek', 'inserted_at': '2026-09-10'
 
 
 class DailyResearchLabelsTests(unittest.TestCase):
-    def replay(self, article, reply, *, edit_and_repeat=False):
+    def replay(self, article, reply, *, edit_and_repeat=False, public_runner=False, unsafe_dir=False):
         client = Mock()
         rating = dict(id='0', accessibility=5, wow=5, technicality=1, hype_risk=1,
                       evidence_type='observation', topic_tag='dark matter and energy', reason='Měření')
@@ -35,11 +37,21 @@ class DailyResearchLabelsTests(unittest.TestCase):
         send = client.chats.create.return_value.send_message
         send.return_value = SimpleNamespace(text=json.dumps(reply))
         with tempfile.TemporaryDirectory() as tmp:
-            data_file = Path(tmp) / 'news.json'
+            root = Path(tmp)
+            site = root / 'site'
+            data_file = site / 'data/news.json'
+            data_file.parent.mkdir(parents=True)
+            local = site if unsafe_dir else root / 'profile'
+            outbox = local / 'KN-redakce'
+            outbox.mkdir(parents=True)
             data_file.write_text(json.dumps([LEGACY]), encoding='utf-8')
             data_file.with_name('glossary_cs.json').write_text('[]', encoding='utf-8')
+            environment = {'GEMINI_API_KEY': 'offline', 'DRY_RUN': '0', 'CI': '',
+                           'GITHUB_ACTIONS': 'true' if public_runner else '',
+                           'LOCALAPPDATA': str(local), 'KN_PRIVATE_RESEARCH_OUTBOX': str(outbox)}
+            logs = StringIO()
             with patch('socket.socket.connect', side_effect=AssertionError('No network in offline test')), \
-                 patch.dict(os.environ, {'GEMINI_API_KEY': 'offline', 'DRY_RUN': '0'}), \
+                 patch.dict(os.environ, environment), redirect_stdout(logs), \
                  patch.object(fetch, 'DATA_FILE', data_file), patch.object(fetch.time, 'sleep'), \
                  patch.object(fetch.genai, 'Client', return_value=client), \
                  patch.object(fetch, 'fetch_arxiv', side_effect=lambda ids, **kwargs:
@@ -51,24 +63,40 @@ class DailyResearchLabelsTests(unittest.TestCase):
                 if edit_and_repeat:
                     posts = fetch.load_history()
                     posts[0]['research_method'] = 'modeling'
-                    posts[0].pop('research_method_evidence')
                     fetch.save_history(posts)
                     before = data_file.read_bytes()
                     fetch.main()
                     self.assertEqual(data_file.read_bytes(), before)
-                result = fetch.load_history()
+                    confirmed = fetch.load_history()
+                    posts[0].pop('research_method')
+                    fetch.save_history(posts)
+                    before = data_file.read_bytes()
+                    fetch.main()
+                    self.assertEqual(data_file.read_bytes(), before)
+                    self.assertNotIn('research_method', fetch.load_history()[0])
+                result = confirmed if edit_and_repeat else fetch.load_history()
+            raw_public = data_file.read_text(encoding='utf-8')
+            self.assertNotIn('internal_research_suggestion', raw_public)
+            self.assertNotIn('research_method_evidence', raw_public)
+            evidence = reply.get('research_method_evidence')
+            if evidence:
+                self.assertNotIn(evidence, raw_public)
+                self.assertNotIn(evidence, logs.getvalue())
+            self.assertEqual({'news.json', 'glossary_cs.json'}, {p.name for p in site.rglob('*.json')})
+            suggestions = [json.loads(p.read_text(encoding='utf-8')) for p in outbox.glob('*.json')]
         self.assertEqual(send.call_count, 1)
         self.assertEqual(client.models.generate_content.call_count, 1)
         self.assertEqual(result[1], LEGACY)
         self.assertEqual(result[0]['lang'], 'cs')
         self.assertEqual(result[0]['facebook_cs'], REPLY['facebook_cs'])
-        return result[0], send.call_args.args[0]
+        return result[0], send.call_args.args[0], suggestions
 
     def test_primary_abstract_supplies_one_method_in_existing_call(self):
-        post, prompt = self.replay(ARTICLE, REPLY)
+        post, prompt, suggestions = self.replay(ARTICLE, REPLY)
         self.assertIn('research_method_evidence', prompt)
-        self.assertEqual(post['research_method'], 'observation')
-        self.assertEqual(post['research_method_evidence'], REPLY['research_method_evidence'])
+        self.assertNotIn('research_method', post)
+        self.assertEqual(suggestions, [dict(article_id=ARTICLE['id'], source_url=ARTICLE['url'],
+                                            method='observation', evidence=REPLY['research_method_evidence'])])
         self.assertNotIn('publication_status', post)
         self.assertNotIn('publication_status_source', post)
 
@@ -81,9 +109,10 @@ class DailyResearchLabelsTests(unittest.TestCase):
             dict(REPLY, research_method_evidence=None),
         ):
             with self.subTest(method=reply['research_method'], evidence=reply['research_method_evidence']):
-                post, _ = self.replay(ARTICLE, reply)
+                post, _, suggestions = self.replay(ARTICLE, reply)
                 self.assertNotIn('research_method', post)
                 self.assertNotIn('research_method_evidence', post)
+                self.assertEqual(suggestions, [])
 
     def test_secondary_source_and_lookalike_domain_stay_unlabeled(self):
         for article in (
@@ -91,14 +120,41 @@ class DailyResearchLabelsTests(unittest.TestCase):
             dict(ARTICLE, url='https://arxiv.org.invalid/abs/2612.11111v1'),
         ):
             with self.subTest(url=article['url']):
-                post, prompt = self.replay(article, REPLY)
+                post, prompt, suggestions = self.replay(article, REPLY)
                 self.assertNotIn('research_method_evidence', prompt)
                 self.assertNotIn('research_method', post)
+                self.assertEqual(suggestions, [])
 
     def test_editorial_correction_survives_repeat(self):
-        post, _ = self.replay(ARTICLE, REPLY, edit_and_repeat=True)
+        post, _, suggestions = self.replay(ARTICLE, REPLY, edit_and_repeat=True)
         self.assertEqual(post['research_method'], 'modeling')
         self.assertIn('Modelování', article_metadata(post, 'Zdroj: arXiv')[0])
+        self.assertEqual(len(suggestions), 1)
+
+    def test_public_actions_and_site_outboxes_are_disabled(self):
+        for options in ({'public_runner': True}, {'unsafe_dir': True}):
+            with self.subTest(**options):
+                post, prompt, suggestions = self.replay(ARTICLE, REPLY, **options)
+                self.assertNotIn('research_method_evidence', prompt)
+                self.assertNotIn('research_method', post)
+                self.assertEqual(suggestions, [])
+
+    def test_real_quote_with_wrong_category_stays_off_public_page(self):
+        for article_id, evidence in (
+            ('2612.02659v1', 'We investigated whether they can be used to obtain precise estimates'),
+            ('2612.03771v1', 'This study presents a systematic assessment of the relativistic effects anticipated during the SCOPE mission.'),
+            ('test-modeling', 'The mechanism may affect future surveys in several ways.'),
+        ):
+            with self.subTest(article_id=article_id):
+                paper_id = ARTICLE['url'].rsplit('/', 1)[-1] if article_id.startswith('test-') else article_id
+                abstract = 'We simulate a population of stars using a synthetic survey. ' + evidence if article_id.startswith('test-') else evidence
+                article = dict(ARTICLE, id=article_id, url='https://arxiv.org/abs/' + paper_id, abstract=abstract)
+                reply = dict(REPLY, research_method='observation', research_method_evidence=evidence)
+                post, _, suggestions = self.replay(article, reply)
+                self.assertNotIn('research_method', post)
+                self.assertEqual(suggestions[0]['method'], 'observation')
+                self.assertEqual(suggestions[0]['evidence'], evidence)
+                self.assertNotIn('research-label', article_metadata(post, 'Zdroj: arXiv')[0])
 
     def test_publication_requires_editorial_provenance_and_is_independent(self):
         article = {'research_method': ['modeling'], 'publication_status': 'preprint'}

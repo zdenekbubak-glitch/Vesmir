@@ -12,6 +12,7 @@ import arxiv
 import feedparser
 from google import genai
 from dateutil import parser as date_parser
+from research_outbox import private_outbox, write_suggestion
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools'))
 from research_labels import RESEARCH_INSTRUCTION, accepts_research_suggestion, validated_suggestion
@@ -188,7 +189,9 @@ Schválený slovníček:
             if facebook and isinstance(data.get("facebook_cs"), list):
                 result["facebook_cs"] = data["facebook_cs"]
             if research:
-                result.update(validated_suggestion(data, abstract))
+                suggestion = validated_suggestion(data, abstract)
+                if suggestion:
+                    result["internal_research_suggestion"] = suggestion
             return result
         except DailyQuotaExhausted:
             raise
@@ -420,6 +423,7 @@ def load_editorial_candidates(history: list) -> tuple[list, set]:
 
 def main():
     print("Spouštím denní aktualizaci kosmologických novinek…")
+    outbox = private_outbox(DATA_FILE)
     history = load_history()
     image_queue = Path(".github/daily-images-pending.json")
     waiting = []
@@ -486,7 +490,7 @@ def main():
                 item["abstract"],
                 item["url"],
                 facebook=True,
-                research=accepts_research_suggestion(item),
+                research=outbox is not None and accepts_research_suggestion(item),
             )
         except DailyQuotaExhausted:
             print("Denní kvóta Gemini je vyčerpaná – zbytek uložím anglicky.")
@@ -510,9 +514,8 @@ def main():
         }
         if summary.get("facebook_cs"):
             post["facebook_cs"] = summary["facebook_cs"]
-        if "research_method" in summary:
-            post["research_method"] = summary["research_method"]
-            post["research_method_evidence"] = summary["research_method_evidence"]
+        if outbox is not None and summary.get("internal_research_suggestion"):
+            write_suggestion(outbox, item, summary["internal_research_suggestion"])
         new_posts.append(post)
         time.sleep(1.5)
 
