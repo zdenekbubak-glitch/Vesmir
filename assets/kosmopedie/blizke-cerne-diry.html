@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mapa vybraných černých děr v okolí Slunce s přehledem vzdáleností, hmotností a zdrojů.">
+  <title>Blízké černé díry v Mléčné dráze – Kosmopedie</title>
+  <link rel="stylesheet" href="blizke-cerne-diry.css">
+  <script defer src="blizke-cerne-diry.js"></script>
+</head>
+<body>
+<main>
+  <header>
+    <a class="back" href="../../kosmopedie/co-je-cerna-dira-a-jak-vznika.html">← Zpět do Kosmopedie</a>
+    <h1>Blízké černé díry v Mléčné dráze</h1>
+    <p class="lead">Od Slunce k nejbližším systémům Gaia a k černé díře ve středu Galaxie. Mapa ukazuje výběr známých objektů a silných kandidátů.</p>
+  </header>
+
+  <div id="interactive" hidden>
+    <div class="toolbar" aria-label="Ovládání mapy">
+      <div class="controls">
+        <button id="local" type="button" aria-pressed="true">Okolí Slunce</button>
+        <button id="galaxy" type="button" aria-pressed="false">Celá Galaxie</button>
+      </div>
+      <div class="controls secondary">
+        <button id="overhead" type="button" aria-pressed="true">Shora</button>
+        <button id="side" type="button" aria-pressed="false">Zboku</button>
+        <button id="zoom-out" type="button" class="zoom" aria-label="Oddálit">−</button>
+        <button id="zoom-in" type="button" class="zoom" aria-label="Přiblížit">+</button>
+        <button id="reset" type="button">Zpět ke Slunci</button>
+      </div>
+    </div>
+
+    <div class="map-layout">
+      <section id="quick" class="panel quick" aria-label="Rychlý přehled vybraného objektu">
+        <p id="quick-hint" class="small">Klikněte na značku a tady se objeví vzdálenost, hmotnost a srovnání velikosti.</p>
+        <div id="quick-object" hidden>
+          <h2 id="quick-name" tabindex="-1"></h2>
+          <p class="study-state small" id="quick-state"></p>
+          <p class="quick-metrics" id="quick-metrics"></p>
+          <div class="quick-bars" id="quick-sizes"></div>
+          <a class="small" href="#selected-name">Všechny údaje a zdroje ↓</a>
+        </div>
+      </section>
+      <div class="plot" id="plot">
+        <canvas id="map" tabindex="0" role="img" aria-label="Prostorová mapa černých děr v Mléčné dráze" aria-describedby="instructions projection">
+          Polohy a údaje najdete v seznamu objektů pod mapou.
+        </canvas>
+        <span class="plot-mode" id="mode" aria-hidden="true">Okolí Slunce</span>
+        <span class="orientation" aria-hidden="true">X ke středu Galaxie</span>
+        <div class="ruler" aria-hidden="true"><i id="ruler-line"></i><span id="ruler-label"></span></div>
+      </div>
+    </div>
+
+    <p class="small" id="instructions">Mapu otočíte tažením nebo šipkami. Se Shiftem tažením či šipkami mapu posunete. Přibližujte kolečkem, dvěma prsty nebo tlačítky + a −. Klávesa Home vrátí výchozí pohled.</p>
+    <div class="legend" aria-label="Legenda mapy">
+      <span><i class="sun-mark"></i>Slunce</span>
+      <span><i class="marker small-mark"></i>&lt; 10 M☉</span>
+      <span><i class="marker medium-mark"></i>10 až &lt; 30 M☉</span>
+      <span><i class="marker large-mark"></i>≥ 30 M☉</span>
+      <span><i class="marker candidate"></i>kandidát</span>
+    </div>
+    <p class="small"><strong>M☉</strong> je hmotnost Slunce. Značka ☉ označuje Slunce.</p>
+    <p class="small" id="projection">Slunce je počátkem souřadnic. Osa X míří ke středu Galaxie, Y k galaktické délce 90° a Z kolmo k disku směrem k severnímu galaktickému pólu. Při naklonění vedou čárkované spojnice od objektů k rovině procházející Sluncem. Velikost značek není v měřítku.</p>
+  </div>
+
+  <p id="status" class="small" role="status">Načítám přehled černých děr.</p>
+  <div class="cards" id="details" hidden>
+    <section class="panel" aria-labelledby="selected-name">
+      <h2 id="selected-name" tabindex="-1"></h2>
+      <p class="study-state" id="study-state"></p>
+      <dl id="measurements"></dl>
+      <p id="distance-method" class="small"></p>
+      <ul class="sources" id="sources" aria-label="Zdroje vybraného objektu"></ul>
+    </section>
+    <section class="panel comparison" aria-labelledby="comparison-heading">
+      <h2 id="comparison-heading">Srovnání rozměrů</h2>
+      <p class="small">Obě úsečky mají společné lineární měřítko.</p>
+      <div id="sizes"></div>
+      <p class="small">Spin popisuje rotaci černé díry. Nulový spin znamená, že černá díra nerotuje. U vybraných objektů spin neznáme, proto průměr počítáme pro případ bez rotace. Vztah D = 4GM/c² dává přibližně 5,91 km na jednu hmotnost Slunce.</p>
+      <p class="small" id="reference-source"></p>
+    </section>
+  </div>
+
+  <section class="panel catalogue" aria-labelledby="catalogue-title">
+    <h2 id="catalogue-title">Objekty podle vzdálenosti od Slunce</h2>
+    <ol id="objects"></ol>
+    <noscript>
+      <p>Interaktivní mapa vyžaduje JavaScript. Vybrané objekty a zdroje:</p>
+      <ol>
+        <li><a href="https://arxiv.org/html/2612.05617v1#S3.T2">Gaia BH27</a> · 422 ± 4 světelných let · silný kandidát, preprint</li>
+        <li><a href="https://arxiv.org/html/2612.04279v1#S3.T1">Gaia BH21</a> · přibližně 650 světelných let · silný kandidát, preprint</li>
+        <li><a href="https://arxiv.org/html/2612.04279v1#S3.T1">Gaia BH26</a> · přibližně 963 světelných let · silný kandidát, preprint</li>
+        <li><a href="https://doi.org/10.1093/mnras/stac3140">Gaia BH1</a> · přibližně 1 543 světelných let</li>
+        <li><a href="https://arxiv.org/html/2612.04279v1#S3.T1">Gaia BH12</a> · přibližně 1 794 světelných let · silný kandidát, preprint</li>
+        <li><a href="https://arxiv.org/abs/2404.10486">Gaia BH3</a> · přibližně 1 902 světelných let</li>
+        <li><a href="https://arxiv.org/html/2112.07478#S4">Sagittarius A*</a> · přibližně 27 000 světelných let</li>
+      </ol>
+    </noscript>
+  </section>
+
+  <footer class="small">
+    <p>Podklad Galaxie je vlastní schéma KN se zjednodušenými rameny a přibližným průměrem hvězdného disku 100 000 světelných let. Odkazy k podkladu a datům:</p>
+    <a href="https://science.nasa.gov/exoplanets/what-is-a-light-year/">Přibližný rozměr Mléčné dráhy podle NASA</a>
+    · <a href="../../pouziti-obrazku.html">Pravidla použití obrázků KN</a>
+    · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+    · <a href="../../data/blizke-cerne-diry-2026-12-04.json">Datový soubor a prameny</a>
+  </footer>
+</main>
+</body>
+</html>

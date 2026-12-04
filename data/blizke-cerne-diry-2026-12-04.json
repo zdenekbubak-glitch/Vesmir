@@ -1,0 +1,348 @@
+{
+  "version": 1,
+  "checked": "2026-12-04",
+  "pc_in_light_years": 3.261563777,
+  "disk_radius_ly": 50000,
+  "objects": [
+    {
+      "id": "gaia-bh27",
+      "name": "Gaia BH27",
+      "source_id": "4557629495620225792",
+      "checked": "2026-12-04",
+      "coordinates": {
+        "ra_deg": 264.28527986781813,
+        "dec_deg": 24.33983412252217,
+        "frame": "ICRS",
+        "epoch": 2017.5,
+        "l_deg": 48.12080413876785,
+        "b_deg": 26.501767713721893
+      },
+      "distance_pc": {
+        "value": 129.4,
+        "minus": 1.3,
+        "plus": 1.3
+      },
+      "distance_method": "Vzdálenost ze společného vyhodnocení měření Gaia a pozemní astrometrie, tabulka 2.",
+      "mass_solar": {
+        "value": 8.88,
+        "minus": 0.26,
+        "plus": 0.26
+      },
+      "spin": null,
+      "companion": "magnetický bílý trpaslík",
+      "method": "Oběžný pohyb bílého trpaslíka z astrometrie Gaia a pozemních přehlídek.",
+      "candidate": true,
+      "sources": [
+        {
+          "label": "El-Badry a kol., tabulka 2 (preprint)",
+          "url": "https://arxiv.org/html/2612.05617v1#S3.T2"
+        },
+        {
+          "label": "Gaia DR4 v archivu ARI",
+          "url": "https://gaia.ari.uni-heidelberg.de/singlesource.html"
+        },
+        {
+          "label": "Gaia DR4 · souřadnice (CSV)",
+          "url": "https://gaia.ari.uni-heidelberg.de/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2Cra%2Cdec%2Cl%2Cb%2Cref_epoch+FROM+gaiadr4.gaia_source+WHERE+source_id%3D4557629495620225792"
+        }
+      ],
+      "status": "Silný kandidát · preprint"
+    },
+    {
+      "id": "gaia-bh21",
+      "name": "Gaia BH21",
+      "source_id": "4967649197068254080",
+      "checked": "2026-12-04",
+      "coordinates": {
+        "ra_deg": 32.14816042809326,
+        "dec_deg": -37.37584652952994,
+        "frame": "ICRS",
+        "epoch": 2017.5,
+        "l_deg": 249.99220303479837,
+        "b_deg": -70.79500583033452
+      },
+      "distance_pc": {
+        "value": 199.242877,
+        "minus": 4.425032,
+        "plus": 4.630721
+      },
+      "distance_method": "Převrácená hodnota paralaxy opravené o systematický posun, tabulka 1 Gaia DR4. Meze vycházejí z nejistoty uvedené paralaxy.",
+      "mass_solar": {
+        "value": 10.24,
+        "minus": 0.73,
+        "plus": 0.79
+      },
+      "spin": null,
+      "companion": "bílý trpaslík",
+      "method": "Oběžný pohyb viditelné hvězdy změřený astrometrií Gaia.",
+      "candidate": true,
+      "sources": [
+        {
+          "label": "Gaia Collaboration, tabulka 1 (preprint)",
+          "url": "https://arxiv.org/html/2612.04279v1#S3.T1"
+        },
+        {
+          "label": "Gaia DR4 v archivu ARI",
+          "url": "https://gaia.ari.uni-heidelberg.de/singlesource.html"
+        },
+        {
+          "label": "Gaia DR4 · souřadnice (CSV)",
+          "url": "https://gaia.ari.uni-heidelberg.de/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2Cra%2Cdec%2Cl%2Cb%2Cref_epoch+FROM+gaiadr4.gaia_source+WHERE+source_id%3D4967649197068254080"
+        }
+      ],
+      "status": "Silný kandidát · preprint",
+      "corrected_parallax_mas": {
+        "value": 5.019,
+        "minus": 0.114,
+        "plus": 0.114
+      }
+    },
+    {
+      "id": "gaia-bh26",
+      "name": "Gaia BH26",
+      "source_id": "6905816175086865792",
+      "checked": "2026-12-04",
+      "coordinates": {
+        "ra_deg": 306.6239520615992,
+        "dec_deg": -8.834402295575025,
+        "frame": "ICRS",
+        "epoch": 2017.5,
+        "l_deg": 35.77348061539541,
+        "b_deg": -25.113973917823962
+      },
+      "distance_pc": {
+        "value": 295.246531,
+        "minus": 1.215364,
+        "plus": 1.225453
+      },
+      "distance_method": "Převrácená hodnota paralaxy opravené o systematický posun, tabulka 1 Gaia DR4. Meze vycházejí z nejistoty uvedené paralaxy.",
+      "mass_solar": {
+        "value": 8.13,
+        "minus": 0.79,
+        "plus": 0.87
+      },
+      "spin": null,
+      "companion": "hvězda hlavní posloupnosti",
+      "method": "Oběžný pohyb hvězdy z astrometrie Gaia a měření radiální rychlosti.",
+      "candidate": true,
+      "sources": [
+        {
+          "label": "Gaia Collaboration, tabulka 1 (preprint)",
+          "url": "https://arxiv.org/html/2612.04279v1#S3.T1"
+        },
+        {
+          "label": "Gaia DR4 v archivu ARI",
+          "url": "https://gaia.ari.uni-heidelberg.de/singlesource.html"
+        },
+        {
+          "label": "Gaia DR4 · souřadnice (CSV)",
+          "url": "https://gaia.ari.uni-heidelberg.de/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2Cra%2Cdec%2Cl%2Cb%2Cref_epoch+FROM+gaiadr4.gaia_source+WHERE+source_id%3D6905816175086865792"
+        }
+      ],
+      "status": "Silný kandidát · preprint",
+      "corrected_parallax_mas": {
+        "value": 3.387,
+        "minus": 0.014,
+        "plus": 0.014
+      }
+    },
+    {
+      "id": "gaia-bh1",
+      "name": "Gaia BH1",
+      "source_id": "4373465352415301632",
+      "checked": "2026-12-04",
+      "coordinates": {
+        "ra_deg": 262.1712048245581,
+        "dec_deg": -0.5811027231268827,
+        "frame": "ICRS",
+        "epoch": 2017.5,
+        "l_deg": 22.62563113860604,
+        "b_deg": 18.045808648576322
+      },
+      "distance_pc": {
+        "value": 473.036897,
+        "minus": 2.670011,
+        "plus": 2.700496
+      },
+      "distance_method": "Převrácená hodnota paralaxy opravené o systematický posun, tabulka 1 Gaia DR4. Meze vycházejí z nejistoty uvedené paralaxy.",
+      "mass_solar": {
+        "value": 8.69,
+        "minus": 0.2,
+        "plus": 0.2
+      },
+      "spin": null,
+      "companion": "hvězda podobná Slunci",
+      "method": "Oběžný pohyb viditelné hvězdy změřený astrometrií Gaia.",
+      "candidate": false,
+      "sources": [
+        {
+          "label": "Gaia Collaboration, tabulka 1 (preprint)",
+          "url": "https://arxiv.org/html/2612.04279v1#S3.T1"
+        },
+        {
+          "label": "Původní publikace objevu",
+          "url": "https://doi.org/10.1093/mnras/stac3140"
+        },
+        {
+          "label": "Gaia DR4 v archivu ARI",
+          "url": "https://gaia.ari.uni-heidelberg.de/singlesource.html"
+        },
+        {
+          "label": "Gaia DR4 · souřadnice (CSV)",
+          "url": "https://gaia.ari.uni-heidelberg.de/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2Cra%2Cdec%2Cl%2Cb%2Cref_epoch+FROM+gaiadr4.gaia_source+WHERE+source_id%3D4373465352415301632"
+        }
+      ],
+      "status": "Publikovaný objev · hodnoty z preprintu DR4",
+      "corrected_parallax_mas": {
+        "value": 2.114,
+        "minus": 0.012,
+        "plus": 0.012
+      }
+    },
+    {
+      "id": "gaia-bh12",
+      "name": "Gaia BH12",
+      "source_id": "2898663433685425024",
+      "checked": "2026-12-04",
+      "coordinates": {
+        "ra_deg": 97.0011513583391,
+        "dec_deg": -28.051221181747042,
+        "frame": "ICRS",
+        "epoch": 2017.5,
+        "l_deg": 236.19670974055862,
+        "b_deg": -17.13356967426318
+      },
+      "distance_pc": {
+        "value": 550.055006,
+        "minus": 1.508653,
+        "plus": 1.516975
+      },
+      "distance_method": "Převrácená hodnota paralaxy opravené o systematický posun, tabulka 1 Gaia DR4. Meze vycházejí z nejistoty uvedené paralaxy.",
+      "mass_solar": {
+        "value": 9.4,
+        "minus": 0.41,
+        "plus": 0.42
+      },
+      "spin": null,
+      "companion": "hvězda hlavní posloupnosti",
+      "method": "Oběžný pohyb hvězdy z astrometrie Gaia a měření radiální rychlosti.",
+      "candidate": true,
+      "sources": [
+        {
+          "label": "Gaia Collaboration, tabulka 1 (preprint)",
+          "url": "https://arxiv.org/html/2612.04279v1#S3.T1"
+        },
+        {
+          "label": "Gaia DR4 v archivu ARI",
+          "url": "https://gaia.ari.uni-heidelberg.de/singlesource.html"
+        },
+        {
+          "label": "Gaia DR4 · souřadnice (CSV)",
+          "url": "https://gaia.ari.uni-heidelberg.de/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2Cra%2Cdec%2Cl%2Cb%2Cref_epoch+FROM+gaiadr4.gaia_source+WHERE+source_id%3D2898663433685425024"
+        }
+      ],
+      "status": "Silný kandidát · preprint",
+      "corrected_parallax_mas": {
+        "value": 1.818,
+        "minus": 0.005,
+        "plus": 0.005
+      }
+    },
+    {
+      "id": "gaia-bh3",
+      "name": "Gaia BH3",
+      "source_id": "4318465066420528000",
+      "checked": "2026-12-04",
+      "coordinates": {
+        "ra_deg": 294.82785023817934,
+        "dec_deg": 14.930919070461693,
+        "frame": "ICRS",
+        "epoch": 2017.5,
+        "l_deg": 51.67166330754935,
+        "b_deg": -3.488084218263
+      },
+      "distance_pc": {
+        "value": 583.090379,
+        "minus": 4.051583,
+        "plus": 4.108681
+      },
+      "distance_method": "Převrácená hodnota paralaxy opravené o systematický posun, tabulka 1 Gaia DR4. Meze vycházejí z nejistoty uvedené paralaxy.",
+      "mass_solar": {
+        "value": 31.11,
+        "minus": 0.6,
+        "plus": 0.62
+      },
+      "spin": null,
+      "companion": "obr chudý na těžké prvky",
+      "method": "Oběžný pohyb hvězdy z astrometrie Gaia a měření radiální rychlosti.",
+      "candidate": false,
+      "sources": [
+        {
+          "label": "Gaia Collaboration, tabulka 1 (preprint)",
+          "url": "https://arxiv.org/html/2612.04279v1#S3.T1"
+        },
+        {
+          "label": "Původní publikace objevu",
+          "url": "https://arxiv.org/abs/2404.10486"
+        },
+        {
+          "label": "Gaia DR4 v archivu ARI",
+          "url": "https://gaia.ari.uni-heidelberg.de/singlesource.html"
+        },
+        {
+          "label": "Gaia DR4 · souřadnice (CSV)",
+          "url": "https://gaia.ari.uni-heidelberg.de/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2Cra%2Cdec%2Cl%2Cb%2Cref_epoch+FROM+gaiadr4.gaia_source+WHERE+source_id%3D4318465066420528000"
+        }
+      ],
+      "status": "Publikovaný objev · hodnoty z preprintu DR4",
+      "corrected_parallax_mas": {
+        "value": 1.715,
+        "minus": 0.012,
+        "plus": 0.012
+      }
+    },
+    {
+      "id": "sgr-a",
+      "name": "Sagittarius A*",
+      "checked": "2026-12-04",
+      "coordinates": {
+        "ra_deg": 266.4168085291667,
+        "dec_deg": -29.007837780555555,
+        "frame": "ICRF3 (J2000)",
+        "epoch": 2015.0,
+        "l_deg": 359.94421484821845,
+        "b_deg": -0.04615776662584335
+      },
+      "distance_pc": {
+        "value": 8277,
+        "minus": 9,
+        "plus": 9
+      },
+      "distance_method": "Z drah čtyř blízkých hvězd. Uvedeny statistické nejistoty odhadu GRAVITY.",
+      "mass_solar": {
+        "value": 4297000,
+        "minus": 12000,
+        "plus": 12000
+      },
+      "spin": null,
+      "companion": "Supermasivní černá díra ve středu Galaxie. V okolí obíhají hvězdy.",
+      "method": "Hmotnost a vzdálenost z drah hvězd měřených interferometrem VLTI/GRAVITY. Oblast u horizontu pozorovala síť EHT.",
+      "candidate": false,
+      "status": "Potvrzená · recenzovaná studie",
+      "sources": [
+        {
+          "label": "GRAVITY Collaboration, výsledky a hodnoty",
+          "url": "https://arxiv.org/html/2112.07478#S4"
+        },
+        {
+          "label": "Poloha Sgr A* z rádiové interferometrie",
+          "url": "https://arxiv.org/abs/2212.00632"
+        },
+        {
+          "label": "Event Horizon Telescope, snímek oblasti u horizontu",
+          "url": "https://arxiv.org/abs/2311.09479"
+        }
+      ]
+    }
+  ]
+}

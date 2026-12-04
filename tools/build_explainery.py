@@ -272,9 +272,9 @@ def order_group(theme, entries):
 
 
 
-def interactive_map_card(map_url, image, width, height, title, description, *, text_first=False):
+def interactive_map_card(map_url, image, width, height, title, description, *, text_first=False, alt=''):
     preview = (
-        f'<img src="{image}" alt="" width="{width}" height="{height}" '
+        f'<img src="{image}" alt="{esc(alt)}" width="{width}" height="{height}" '
         'style="display:block;width:100%;height:auto;border-radius:8px">'
     )
     padding = '4px 4px 10px' if text_first else '10px 4px 3px'
@@ -345,6 +345,20 @@ def main():
                 map_url, '/assets/article-images/schema-mistni-skupina-3d.jpg', 1200, 630,
                 'Otevřít interaktivní 3D mapu',
                 'Otočte si Místní skupinu a prohlédněte si prostorový model Andromedy.',
+            )
+        elif ex['id'] == 'exp-005':
+            map_card = interactive_map_card(
+                '/assets/kosmopedie/blizke-cerne-diry.html',
+                '/assets/kosmopedie/blizke-cerne-diry-nahled.webp', 820, 450,
+                'Otevřít mapu blízkých černých děr',
+                'Prozkoumejte okolí Slunce a porovnejte vzdálenosti a hmotnosti vybraných černých děr.',
+                text_first=True,
+                alt='Výřez mapy okolí Slunce. Vybrané systémy Gaia označují tmavé kotoučky se zlatým obrysem.',
+            )
+            map_card += (
+                '      <p class="meta">Náhled mapy · Kosmologické novinky · '
+                '<a href="/pouziti-obrazku.html">Pravidla použití obrázků KN</a> · '
+                '<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>\n'
             )
         elif ex['id'] == 'exp-099':
             map_card = interactive_map_card(
