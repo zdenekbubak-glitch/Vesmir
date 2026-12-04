@@ -3,6 +3,7 @@
 import re
 import json
 import os
+import sys
 import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -11,6 +12,9 @@ import arxiv
 import feedparser
 from google import genai
 from dateutil import parser as date_parser
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools'))
+from research_labels import RESEARCH_INSTRUCTION, accepts_research_suggestion, validated_suggestion
 
 # Konfigurace
 DATA_FILE = Path("data/news.json")
@@ -126,7 +130,7 @@ def translation_glossary() -> str:
     return "\n".join(lines)
 
 
-def summarize_czech(client, title: str, abstract: str, url: str, *, facebook=False) -> dict | None:
+def summarize_czech(client, title: str, abstract: str, url: str, *, facebook=False, research=False) -> dict | None:
     facebook_field = ',\n  "facebook_cs": ["...", "..."]' if facebook else ''
     facebook_instruction = (
         '\n13. Do pole facebook_cs napiš samostatný příspěvek pro Facebook jako pole dvou nebo tří '
@@ -136,6 +140,8 @@ def summarize_czech(client, title: str, abstract: str, url: str, *, facebook=Fal
         'větu zakonči interpunkcí. Nepřidávej odkaz, hashtagy ani výzvu ke kliknutí.'
         if facebook else ''
     )
+    research_fields = ',\n  "research_method": "...",\n  "research_method_evidence": "..."' if research else ''
+    research_instruction = RESEARCH_INSTRUCTION if research else ''
     prompt = f"""Jsi odborný popularizátor kosmologie. Napiš krátký článek v češtině pro laickou i odbornou veřejnost.
 
 Titulek originálu: {title}
@@ -160,8 +166,8 @@ Schválený slovníček:
 12. Vrať POUZE validní JSON v tomto formátu (žádný markdown):
 {{
   "title_cs": "...",
-  "summary_cs": "..."{facebook_field}
-}}{facebook_instruction}
+  "summary_cs": "..."{facebook_field}{research_fields}
+}}{facebook_instruction}{research_instruction}
 """
     for attempt in range(1, 3):  # max 2 pokusy
         try:
@@ -181,6 +187,8 @@ Schválený slovníček:
             result = {"title_cs": title_cs, "summary_cs": summary_cs}
             if facebook and isinstance(data.get("facebook_cs"), list):
                 result["facebook_cs"] = data["facebook_cs"]
+            if research:
+                result.update(validated_suggestion(data, abstract))
             return result
         except DailyQuotaExhausted:
             raise
@@ -478,6 +486,7 @@ def main():
                 item["abstract"],
                 item["url"],
                 facebook=True,
+                research=accepts_research_suggestion(item),
             )
         except DailyQuotaExhausted:
             print("Denní kvóta Gemini je vyčerpaná – zbytek uložím anglicky.")
@@ -501,6 +510,9 @@ def main():
         }
         if summary.get("facebook_cs"):
             post["facebook_cs"] = summary["facebook_cs"]
+        if "research_method" in summary:
+            post["research_method"] = summary["research_method"]
+            post["research_method_evidence"] = summary["research_method_evidence"]
         new_posts.append(post)
         time.sleep(1.5)
 
