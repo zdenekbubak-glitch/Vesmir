@@ -1,5 +1,48 @@
 [
   {
+    "id": "editorial-20261204-sn2026ahvu",
+    "title": "Blízkou supernovu SN 2026ahvu astronomové zachytili ještě při zjasňování",
+    "summary": "Přehlídka ATLAS 2. listopadu 2026 zaznamenala nový světelný bod ve spirální galaxii s příčkou NGC 1433, vzdálené asi 50 milionů světelných let. Spektrum pořízené krátce po objevu ukázalo, že jde o supernovu typu Ia. Kamera DECam na čtyřmetrovém dalekohledu Víctora M. Blanca a dalekohled Gemini South v Chile poté pořídily snímky ještě v době, kdy supernova zjasňovala. Na starších snímcích z přehlídky Dark Energy Survey v místě výbuchu tento jasný bod chybí.\n\nSupernovy typu Ia vznikají termonukleárním výbuchem bílého trpaslíka. Jaké hvězdné dvojice k takovému výbuchu vedou a jak přesně se zapálí, zůstává předmětem výzkumu. Opakované snímkování ukazuje, jak rychle se mění jasnost a barva zdroje, zatímco spektra pomáhají zkoumat složení a pohyb vyvrženého materiálu. Pozorování krátce po objevu mohou zachytit i přechodné stopy působení průvodní hvězdy nebo okolního plynu.\n\nProč je to zajímavé:\nAstronomové používají supernovy typu Ia k určování vzdáleností. Po zohlednění průběhu jejich jasnosti a barvy lze porovnat jejich odhadnutou svítivost s tím, jak jasně vypadají ze Země. Podrobná pozorování blízké supernovy pomáhají zjistit, jak se jednotlivé výbuchy liší a co je potřeba při měření vzdáleností zohlednit.",
+    "url": "https://noirlab.edu/public/news/noirlab2628/",
+    "source": "NSF NOIRLab",
+    "original_title": "NSF NOIRLab-operated Facilities Capture Brightening Nearby Supernova",
+    "research_method": "observation",
+    "related_explainers": [
+      "exp-080",
+      "exp-025"
+    ],
+    "related_news": [
+      "editorial-esa-webb-weic2624",
+      "https://www.sciencedaily.com/releases/2026/11/261130004243.htm"
+    ],
+    "published": "2026-12-04T17:09:01+00:00",
+    "inserted_at": "2026-12-04T17:09:01+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "permalink_title": "Blízkou supernovu SN 2026ahvu astronomové zachytili ještě při zjasňování"
+  },
+  {
+    "id": "editorial-20261204-roman-rubin",
+    "title": "Co odhalí společná pozorování dalekohledu Roman a observatoře Rubinové?",
+    "summary": "Pozemní observatoř Very C. Rubinové v Chile bude opakovaně snímkovat velkou část oblohy převážně ve viditelném světle. Připravovaný vesmírný dalekohled Nancy Grace Romanové bude pozorovat v blízkém infračerveném oboru a na překrývajících se plochách nabídne ostřejší obraz. Pozemní observatoř ukáže, co se na rozsáhlé ploše v čase mění. Roman pomůže rozlišit jednotlivé zdroje a doplní měření v dalších vlnových délkách.\n\nNa snímcích ze Země se kvůli neklidu atmosféry mohou obrazy dvou těsně sousedících zdrojů slít. Ostřejší snímky z vesmíru umožní na společných plochách ověřit, které skvrny světla patří několika objektům. Takové srovnání pomůže vylepšit postupy, kterými astronomové oddělují překrývající se obrazy v rozsáhlejších datech observatoře Rubinové. Kombinace viditelných a infračervených měření také může zpřesnit odhady rudých posuvů ze zaznamenaných barev.\n\nProč je to zajímavé:\nPři slabém gravitačním čočkování hmota mezi námi a vzdálenými galaxiemi nepatrně mění jejich zdánlivé tvary. Ze statistiky těchto změn lze usuzovat na rozložení hmoty a na to, jak se struktury ve vesmíru vyvíjely. Společná pozorování pomohou ověřit, nakolik měření tvarů ovlivňuje atmosféra, přístroj nebo překryv více galaxií.",
+    "url": "https://science.nasa.gov/svs/nasas-roman-mission-gets-cosmic-sneak-peek-from-supercomputers-2/",
+    "source": "NASA Science",
+    "original_title": "NASA’s Roman Mission Gets Cosmic ‘Sneak Peek’ From Supercomputers",
+    "related_explainers": [
+      "exp-028",
+      "exp-004"
+    ],
+    "related_news": [
+      "2611.25317v1",
+      "https://www.sciencedaily.com/releases/2026/10/261016070630.htm"
+    ],
+    "published": "2026-12-04T17:09:01+00:00",
+    "inserted_at": "2026-12-04T17:09:01+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "permalink_title": "Co odhalí společná pozorování dalekohledu Roman a observatoře Rubinové?"
+  },
+  {
     "id": "2612.05683v1",
     "title": "Katalog GravLens z dat Gaia DR4 pomáhá objevit silně čočkované kvasary",
     "summary": "Vědci představili druhou generaci katalogu GravLens v rámci čtvrtého datového vydání vesmírné observatoře Gaia (Gaia DR4). Výzkum se zaměřil na vyhledávání silně čočkovaných kvasarů – vzdálených extrémně zářivých jader galaxií, jejichž světlo je gravitací popřední galaxie ohnuto a rozštěpeno do více samostatných obrazů. Standardní astronomické katalogy jsou při malých úhlových vzdálenostech mezi složkami neúplné, což spolehlivé rozlišení těchto systémů ztěžuje.\n\nAutoři proto zpracovali pozorování na úrovni jednotlivých průchodů objektů detektorem (tranzitní data) u 4,6 milionu kvasarů a jejich kandidátů. Pro každou rozpoznanou složku určili astrometrické i fotometrické vlastnosti, průměrná spektra a poprvé analyzovali fotometrické časové řady k odhalení vzájemně svázané proměnnosti. Na základě těchto ukazatelů vědci identifikovali 63 vysoce spolehlivých kandidátů na silně čočkované kvasary a u 27 z nich vypočítali odhad časového zpoždění, tedy rozdílu v době doručení světla z jednotlivých obrazů.\n\nProč je to zajímavé:\nSilně čočkované kvasary představují klíčový nástroj k určování rozložení hmoty v galaxiích a zpřesňování kosmologických parametrů. Vytvořený katalog navíc poskytuje důležitý podklad pro budoucí výzkumy s vesmírným dalekohledem Euclid a s přehlídkou LSST Observatoře Very C. Rubinové.",

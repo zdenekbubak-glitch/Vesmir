@@ -1160,6 +1160,48 @@
       "thumbnail_modifications": "zmenšení bez výřezu",
       "source_master": "assets/article-images/sources/kn-ob-393.jpg",
       "thumbnail": "assets/article-images/thumbs/kn-ob-393.webp"
+    },
+    {
+      "id": "noirlab2628b",
+      "topic": "galaxie",
+      "kind": "kompozitní snímek",
+      "title": "Supernova SN 2026ahvu v galaxii NGC 1433",
+      "alt": "Snímek spirální galaxie NGC 1433 se supernovou jako jasným bodem vpravo a mírně pod jádrem.",
+      "caption": "Supernova SN 2026ahvu je jasný bod vpravo a mírně pod jádrem galaxie NGC 1433. Kompozit kamery DECam spojuje pozorování po objevu supernovy se staršími snímky z let 2013 až 2018.",
+      "credit": "CTIO/NOIRLab/NSF/AURA Acknowledgment: PIs: G. Narayan & T. Murphey (University of Illinois at Urbana-Champaign) Image processing: M. Zamani & D. de Martin (NSF NOIRLab)",
+      "source": "https://noirlab.edu/public/images/noirlab2628b/",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "width": 1800,
+      "height": 1260,
+      "manual_only": true,
+      "revision": 1,
+      "thumbnail_revision": 1,
+      "source_master": "assets/article-images/sources/noirlab2628b.jpg",
+      "thumbnail": "assets/article-images/thumbs/noirlab2628b.webp",
+      "thumbnail_fit": "contain",
+      "modifications": "zmenšení bez výřezu"
+    },
+    {
+      "id": "nasa-roman-rubin-svs14604",
+      "topic": "vesmirne-teleskopy",
+      "kind": "simulace",
+      "title": "Srovnání simulovaných snímků observatoří Rubinové a Romanové",
+      "alt": "Dva simulované pohledy na stejné pole galaxií. Obraz observatoře Rubinové vlevo je méně ostrý než obraz dalekohledu Romanové vpravo.",
+      "caption": "Simulované snímky stejné oblasti oblohy. Vlevo observatoř Very C. Rubinové, vpravo vesmírný dalekohled Nancy Grace Romanové. V simulaci Roman rozliší více detailů u těsně sousedících objektů.",
+      "credit": "J. Chiang (SLAC), C. Hirata (OSU) and NASA's Goddard Space Flight Center",
+      "source": "https://science.nasa.gov/svs/nasas-roman-mission-gets-cosmic-sneak-peek-from-supercomputers-2/",
+      "license": "NASA Media Guidelines",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "width": 1800,
+      "height": 900,
+      "manual_only": true,
+      "revision": 1,
+      "thumbnail_revision": 1,
+      "source_master": "assets/article-images/sources/nasa-roman-rubin-svs14604.jpg",
+      "thumbnail": "assets/article-images/thumbs/nasa-roman-rubin-svs14604.webp",
+      "thumbnail_fit": "contain",
+      "modifications": "zmenšení bez výřezu"
     }
   ],
   "news": {
@@ -1237,6 +1279,8 @@
     "2610.02104v1": "kn-ob-381",
     "2609.40125": "kn-ob-393",
     "2609.40125v1": "kn-ob-393",
-    "2609.40363v1": "schema-velky-tresk-reionization"
+    "2609.40363v1": "schema-velky-tresk-reionization",
+    "editorial-20261204-sn2026ahvu": "noirlab2628b",
+    "editorial-20261204-roman-rubin": "nasa-roman-rubin-svs14604"
   }
 }

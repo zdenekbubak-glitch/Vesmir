@@ -496,9 +496,21 @@ def explainer_match_score(item, identity):
 
 
 def related_explainers(item, catalog, limit=2):
+    if item.get('related_explainers'):
+        return selected_related(item, 'related_explainers', catalog)[:limit]
     ranked = [(explainer_match_score(item, entry.get('id')), entry) for entry in catalog]
     ranked = [(score, entry) for score, entry in ranked if score]
     return [entry for score, entry in sorted(ranked, key=lambda row: (-row[0], row[1]['id']))[:limit]]
+
+
+def selected_related(item, field, entries):
+    by_id = {entry.get('id'): entry for entry in entries}
+    selected = []
+    for identity in item[field]:
+        if identity not in by_id:
+            raise ValueError(f"{item['id']}: neplatný odkaz v {field}: {identity}")
+        selected.append(by_id[identity])
+    return selected
 
 
 def related_news_for_explainer(entry, news, limit=3):
@@ -1124,7 +1136,10 @@ def main():
             )
             summary_html = first + '\n      ' + map_link + separator + remaining
         description = truncate(summary)
-        related = [r for r in by_theme.get(theme_slug, []) if r["_path"] != item["_path"]][:3]
+        if item.get('related_news'):
+            related = selected_related(item, 'related_news', news)[:3]
+        else:
+            related = [r for r in by_theme.get(theme_slug, []) if r["_path"] != item["_path"]][:3]
         rel_html = ""
         if related:
             lis = "\n".join(f'          <li><a href="/{r["_path"]}">{esc(r.get("title"))}</a> <span class="meta">({fmt_date(r.get("published"))})</span></li>' for r in related)
