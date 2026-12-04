@@ -882,7 +882,7 @@
     "status": "stored_pending_visibility",
     "target": "https://kosmonovinky.cz/clanky/castice-z-tmaveho-sektoru-by-mohly-vysvetlit-zahadne-signaly-z-2611173281.html",
     "recorded_at": "2026-11-13T08:25:44.956120+00:00",
-    "last_check_attempt_at": "2026-12-03T08:32:22.263292+00:00",
+    "last_check_attempt_at": "2026-12-04T08:33:03.807109+00:00",
     "publication_check_result": "unavailable"
   },
   {
@@ -1594,6 +1594,16 @@
     "recorded_at": "2026-12-03T09:01:22.590560+00:00"
   },
   {
+    "source": "bluesky",
+    "kind": "map",
+    "key": "bluesky_map_galaxie",
+    "title": "Kde v Mléčné dráze leží Slunce?",
+    "platform_id": "at://did:plc:u4vdq6dadnb6fa2hhajck26f/app.bsky.feed.post/3n3rrbmabak2i",
+    "status": "published",
+    "target": "https://kosmonovinky.cz/assets/kosmopedie/galakticke-okoli.html",
+    "recorded_at": "2026-12-03T17:08:32.161000+00:00"
+  },
+  {
     "source": "facebook",
     "kind": "map",
     "key": "facebook_map_galaxie",
@@ -1626,13 +1636,33 @@
     "publication_time_approximate": true
   },
   {
+    "source": "x",
+    "kind": "daily",
+    "key": "x_daily_e90c73e27bd79b14730c",
+    "title": "Katalog GravLens z dat Gaia DR4 pomáhá objevit silně čočkované kvasary",
+    "platform_id": "6b127a948bc82fb2c61b4b1f",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/clanky/katalog-gravlens-z-dat-gaia-dr4-pomaha-objevit-silne-cockovane-2612056831.html",
+    "recorded_at": "2026-12-04T08:32:23.078798+00:00"
+  },
+  {
+    "source": "facebook",
+    "kind": "daily",
+    "key": "facebook_daily_e90c73e27bd79b14730c",
+    "title": "Katalog GravLens z dat Gaia DR4 pomáhá objevit silně čočkované kvasary",
+    "platform_id": "6b127a9acdf2d3a04140d175",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/clanky/katalog-gravlens-z-dat-gaia-dr4-pomaha-objevit-silne-cockovane-2612056831.html",
+    "recorded_at": "2026-12-04T08:32:31.548394+00:00"
+  },
+  {
     "source": "bluesky",
-    "kind": "map",
-    "key": "bluesky_map_galaxie",
-    "title": "Kde v Mléčné dráze leží Slunce?",
-    "platform_id": "at://did:plc:u4vdq6dadnb6fa2hhajck26f/app.bsky.feed.post/3n3rrbmabak2i",
-    "status": "published",
-    "target": "https://kosmonovinky.cz/assets/kosmopedie/galakticke-okoli.html",
-    "recorded_at": "2026-12-03T17:08:32.161000+00:00"
+    "kind": "daily",
+    "key": "bluesky_daily_e90c73e27bd79b14730c",
+    "title": "Katalog GravLens z dat Gaia DR4 pomáhá objevit silně čočkované kvasary",
+    "platform_id": "at://did:plc:u4vdq6dadnb6fa2hhajck26f/app.bsky.feed.post/3n3sibefc22ep",
+    "status": "stored_pending_visibility",
+    "target": "https://kosmonovinky.cz/clanky/katalog-gravlens-z-dat-gaia-dr4-pomaha-objevit-silne-cockovane-2612056831.html",
+    "recorded_at": "2026-12-04T08:33:03.918036+00:00"
   }
 ]
