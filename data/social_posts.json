@@ -1661,8 +1661,22 @@
     "key": "bluesky_daily_e90c73e27bd79b14730c",
     "title": "Katalog GravLens z dat Gaia DR4 pomáhá objevit silně čočkované kvasary",
     "platform_id": "at://did:plc:u4vdq6dadnb6fa2hhajck26f/app.bsky.feed.post/3n3sibefc22ep",
-    "status": "stored_pending_visibility",
+    "status": "published",
     "target": "https://kosmonovinky.cz/clanky/katalog-gravlens-z-dat-gaia-dr4-pomaha-objevit-silne-cockovane-2612056831.html",
-    "recorded_at": "2026-12-04T08:33:03.918036+00:00"
+    "recorded_at": "2026-12-04T08:33:03.918036+00:00",
+    "last_check_attempt_at": "2026-12-04T09:01:30.193047+00:00",
+    "publication_checked_at": "2026-12-04T09:01:30.193047+00:00",
+    "publication_check_source": "bluesky",
+    "publication_check_result": "verified"
+  },
+  {
+    "source": "x",
+    "kind": "quote",
+    "key": "x_quote_f0166c2cb74656a1d36d",
+    "title": "👉 https://t.co/MwwlIMMUjT Teleskop Gaia odhalil 23 dosud neznámé spící černé díry v Mléčné dráze, jednu z nich jen asi 650 světelných let od Země. https://t.co/PMhTBHbaP2",
+    "platform_id": "6b128168e76b3bcd56c95473",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/",
+    "recorded_at": "2026-12-04T09:01:30.441815+00:00"
   }
 ]
