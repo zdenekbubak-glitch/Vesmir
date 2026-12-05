@@ -1,5 +1,88 @@
 [
   {
+    "id": "2612.06246v1",
+    "title": "Odhalí výbuchy černých děr časoprostor bez singularity?",
+    "summary": "Schwarzschildova metrika, která popisuje časoprostor nerotující nenabité černé díry, obsahuje ve svém středu singularitu zakřivení – bod s nekonečnou hustotou, v němž selhávají fyzikální zákony. Teoretické návrhy takzvaných regulárních černých děr tuto singularitu odstraňují, čímž upravují vlastnosti horizontu událostí i předpovězené spektrum Hawkingova záření, tedy kvantového záření, jímž se černé díry postupně odpařují a na konci své existence vybuchují.\n\nVědci v nové studii simulovali očekávaná fotonová spektra pro čtyři metriky časoprostoru regulárních černých děr (Bardeenovu, Haywardovu, Simpsonovu-Visserovu a D'Ambrosio-Rovelliho) za předpokladu sebepodobného nebo reliktního vývoje. Následně spočítali omezení, která by na tyto modely položilo pozorování vybuchující černé díry pomocí gama observatoří HAWC a CTA South, což jsou pozemní detektory vysoce energetického záření. Podle simulací by výbuch ve vzdálenosti 0,01 až 1 parseku umožnil testovat regularizační parametry l ≥ 0,1 v sebepodobném scénáři a hmotnost zbytku Mₑₓₜ ≥ 10⁶ gramů v scénáři reliktním.\n\nProč je to zajímavé: Práce pomáhá odpovědět na otázku, zda lze pozorovaným fotonovým spektrem ověřit teoretické modely černých děr bez centrální singularity. Výpočty ukazují, že případná detekce záblesku z odpařující se černé díry by poskytla konkrétní fyzikální hranice pro testování hypotéz kvantové gravitace.",
+    "url": "http://arxiv.org/abs/2612.06246v1",
+    "source": "arXiv",
+    "original_title": "Probing Regular Black Holes Through Their Explosions",
+    "published": "2026-12-03T18:41:01+00:00",
+    "inserted_at": "2026-12-05T08:25:02.685328+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Mohou výbuchy zanikajících černých děr prozradit, zda v jejich centru skutečně leží nekonečně hustá singularita?",
+      "Vědci pomocí simulací spočítali, že pokud gama observatoře HAWC nebo CTA South zachytí výbuch odpařující se černé díry v naší blízkosti, umožní to otestovat teoretické metriky časoprostoru bez singularity.",
+      "Měření fotonového spektra by tak mohlo stanovit konkrétní fyzikální limity pro různé modely regulárních černých děr."
+    ]
+  },
+  {
+    "id": "2612.06011v1",
+    "title": "Nové paralaxy Gaia DR4 zpřesňují vliv kovnatosti cefeid na Hubbleovu konstantu",
+    "summary": "Vědci v rámci projektu C-MetaLL analyzovali 326 klasických cefeid (pulzujících proměnných hvězd sloužících jako standardní svíčky pro měření vzdáleností v kosmologii) a pomocí přesných paralax ze čtvrtého vydání katalogu evropské sondy Gaia (Gaia DR4) zkoumali, jak chemické složení těchto hvězd ovlivňuje jejich svítivost. Autoři zjistili, že závislost svítivosti na kovnatosti (zastoupení prvků těžších než hélium v atmosféře hvězdy) je mírnější, než ukazovala starší data Gaia DR3. Konkrétně pro kombinovaný optický a blízký infračervený index WcHVI odvodili koeficient závislosti γ = −0,382 ± 0,059 mag/dex.\n\nAby vědci eliminovali zkreslení způsobené mezihvězdným prachem, použili takzvané Wesenheitovy magnitudy – fotometrické indexy zkombinované tak, aby byly odolné vůči mezihvězdnému zčervenání spektra. Při prokládání dat modelem použili Cauchyho pravděpodobnostní funkci, která efektivně potlačuje vliv odlehlých měření. Test nových vztahů na vzorku přibližně 4500 cefeid ve Velkém Magellanově oblaku potvrdil výbornou shodu s přímými geometrickými měřeními vzdáleností.\n\nRevize vlivu kovnatosti vede k posunu lokální hodnoty Hubbleovy konstanty (rychlosti rozpínání vesmíru) získané projektem SH0ES z dosavadních 73,04 ± 1,04 km/s/Mpc o −0,53 % (−0,39 km/s/Mpc) na 72,65 km/s/Mpc. Dodatečná nejistota v opravě nulového bodu paralax přispívá hodnotou ±0,20 % (±0,14 km/s/Mpc).\n\nProč je to zajímavé:\nI když tento posun sám o sobě nedokáže vyřešit Hubbleovo napětí (přetrvávající rozpor mezi rychlostí rozpínání vesmíru určenou z lokálních cefeid a supernov oproti předpovědi z raného vesmíru), samotná korekce kovnatosti představuje téměř 40 % celkové směrodatné odchylky měření projektu SH0ES. Práce tak pomáhá zpřesnit základní stupeň kosmologického žebříku vzdáleností a zmenšit jeho systematické chyby.",
+    "url": "http://arxiv.org/abs/2612.06011v1",
+    "source": "arXiv",
+    "original_title": "Cepheid Metallicity in the Leavitt Law (C--MetaLL) survey - XI. Metallicity dependence of period-Wesenheit relations based on Gaia DR4 parallaxes",
+    "published": "2026-12-03T16:22:40+00:00",
+    "inserted_at": "2026-12-05T08:25:02.685328+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Nové paralaxy ze satelitu Gaia ukazují, že chemické složení cefeid ovlivňuje jejich jasnost mírněji, než udávala předchozí měření.",
+      "Tato zpřesněná kalibrace posouvá hodnotu Hubbleovy konstanty z projektu SH0ES na 72,65 km/s/Mpc. Ačkoliv to Hubbleovo napětí zcela nevyřeší, samotný posun představuje téměř 40 % dosavadní nejistoty měření."
+    ]
+  },
+  {
+    "id": "2612.04815v1",
+    "title": "Jak zkoumat kvantovou inflaci vesmíru v supravodivém obvodu",
+    "summary": "Podle standardní kosmologie vznikly velké struktury vesmíru z kvantových fluktuací během kosmické inflace, což je hypotetická fáze prudkého rozpínání raného vesmíru. Tuto kvantovou podstatu se však z přímých astronomických pozorování dosud nepodařilo ověřit. Autoři nové studie proto navrhli laboratorní analogii inflace využívající supravodivý obvod tvořený prstencovým polem stejnosměrných SQUIDů, tedy supravodivých kvantových interferometrických součástek citlivých na magnetické pole.\n\nModulací magnetického toku v tomto poli lze v jednorozměrném obvodu reprodukovat takzvanou Mukhanovovu-Sasakiho dynamiku. Tento teoretický model popisuje vývoj fluktuací ve čtyřrozměrném časoprostoru během inflace, včetně zesilování a stlačování vakuových fluktuací, což jsou drobné náhodné změny energie v prázdném prostoru. Vědci odvodili vztah kvantové konzistence, který propojuje kosmologicky pozorovatelné Výkonové spektrum s kvantovým provázáním. Zároveň ukázali, že obě veličiny lze detekovat pomocí dvouportového mikrovlnného kvadraturního měření, jež analyzuje vlastnosti mikrovlnného signálu ve dvou kanálech obvodu.\n\nProč je to zajímavé: Práce nabízí způsob, jak odpovídat na otázku, zda struktury dnešního vesmíru skutečně vznikly z kvantových procesů. Navržený experiment by mohl umožnit testování kvantových vlastností inflace v kontrolovatelných laboratorních podmínkách, což je při přímém pozorování vesmíru extrémně obtížné.",
+    "url": "http://arxiv.org/abs/2612.04815v1",
+    "source": "arXiv",
+    "original_title": "Probing the Quantum Nature of Inflation with a Superconducting-Circuit Analogue",
+    "published": "2026-12-03T01:51:56+00:00",
+    "inserted_at": "2026-12-05T08:25:02.685328+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Vědci navrhli laboratorní supravodivý obvod ze SQUIDů, který dokáže napodobit kvantové procesy z období kosmické inflace raného vesmíru.",
+      "Pomocí přesného měření mikrovlnného záření v obvodu by mělo být možné ověřit souvislost mezi kvantovým provázáním a strukturou vesmíru, kterou nelze přímým pozorováním oblohy snadno zachytit."
+    ]
+  },
+  {
+    "id": "2612.05703v1",
+    "title": "Mise Euclid a lineární bod: Nové standardní pravítko pro měření vesmíru",
+    "summary": "Vědci prověřili využití takzvaného lineárního bodu (Linear Point, LP) jako nezávislého kosmologického standardního pravítka pro určování vzdáleností v nadcházejících datech vesmírného dalekohledu Euclid. Analýza rozsáhlé počítačové simulace Flagship I ukázala, že lineární bod umožňuje měřit vzdálenosti galaxií s procentuální přesností, aniž by bylo nutné složitě modelovat nelineární vlivy způsobené pozdním shlukováním hmoty.\n\nStopa baryonových akustických oscilací (zvukových vln z raného vesmíru) vytváří ve dvoubodové korelační funkci (2PCF, což je statistický ukazatel nahloučení galaxií v prostoru) charakteristický rys. Lineární bod definují vědci jako střed mezi vrcholem a poklesem této funkce na vzdálenosti přibližně 100 Mpc/h. Autoři studie otestovali vlastnosti tohoto bodu na snímcích ze simulace v rozmezí rudých posuvů od 0,9 do 1,8, což odpovídá plánovanému spektroskopickému programu mise Euclid. V simulaci rozmístili galaxie do hal temné hmoty (oblastí se zvýšenou hustotou temné hmoty) pomocí modelu rozložení galaxií v halech (HOD), kalibrovaného na spektrální čáru H-alfa. Pomocí modelově nezávislého odhadu ověřili vliv nelineárních efektů v reálném prostoru i v prostorovém zobrazení rudého posuvu a potvrdili, že vlastnosti kovarianční matice dále posilují modelovou nezávislost metody.\n\nProč je to zajímavé:\nPřesné měření kosmických vzdáleností pomáhá odpovědět na otázku, jakým tempem se vesmír rozpíná a jak se v čase mění vliv temné energie. Výzkum potvrdil, že lineární bod představuje spolehlivý nástroj, který z budoucích spektroskopických dat mise Euclid umožní získat přesné vzdálenosti bez zkreslení způsobených nelineárním vývojem kosmických struktur.",
+    "url": "http://arxiv.org/abs/2612.05703v1",
+    "source": "arXiv",
+    "original_title": "Euclid: The Linear Point standard ruler on the Euclid Flagship simulation",
+    "published": "2026-12-03T13:47:00+00:00",
+    "inserted_at": "2026-12-05T08:25:02.685328+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Vědci ověřili novou metodu měření kosmických vzdáleností zvanou lineární bod na rozsáhlé simulaci vytvořené pro vesmírný dalekohled Euclid.",
+      "Tento ukazatel vycházející z baryonových akustických oscilací je pouze minimálně ovlivněn pozdním shlukováním hmoty ve vesmíru.",
+      "Simulace potvrdily, že spektroskopická pozorování mise Euclid umožní určovat vzdálenosti galaxií s procentuální přesností bez nutnosti složitého modelování nelineárních efektů."
+    ]
+  },
+  {
+    "id": "2612.05646v1",
+    "title": "Jak akreující černá díra mění obrazy vzdáleného zdroje světla",
+    "summary": "Vědci ve studii zkoumali silné gravitační čočkování světla ze vzdáleného zdroje akreující černou dírou. Použili přitom dynamický model pohlcování hmoty známý jako incoming-Vaidya černá díra a zjistili, že postupné relativistické obrazy vykazují v čase charakteristické proměny jasu i vzájemného rozestupu.\n\nAstrometrický vývoj obrazů sice odpovídá růstu hmotnosti černé díry, ale diferenční odstup obrazů — tedy rozestup mezi následnými relativistickými obrazy — ukazuje přechodnou špičku. Ta závisí na rychlosti akrece a na zpoždění fotonů v dynamické gravitační potenciálové jamce. Zvětšení primárního obrazu určuje přechodný vrchol Ricciho fokusování (zaostřování světelných paprsků působením hmoty a energie), zatímco obrazy v silném poli podléhají přechodnému poklesu zjasnění úměrnému relativnímu přírůstku hmotnosti Δm během průletu. Polohy obrazů sice fixují pouze poměr hmotnosti M k luminositní vzdálenosti D_L, ale časově oddělená fotometrická odezva jednotlivých obrazů umožňuje získat samostatný údaj o hmotnosti M, a tím i o vzdálenosti D_L.\n\nProč je to zajímavé: Tento teoretický popis dynamického čočkování ukazuje, jak by časově proměnné signály mohly sloužit jako nezávislý nástroj k určení hmotnosti i vzdálenosti černých děr a k mapování jejich akreční historie.",
+    "url": "http://arxiv.org/abs/2612.05646v1",
+    "source": "arXiv",
+    "original_title": "Time-Domain Strong-field Lensing of Background Sources by an Accreting Black Hole",
+    "published": "2026-12-03T13:07:47+00:00",
+    "inserted_at": "2026-12-05T08:25:02.685328+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Rostoucí černé díry vytvářejí při ohybu světla vzdálených objektů charakteristické časové stopy v jasu i polohách obrazů.",
+      "Teoretický výzkum s využitím dynamického modelu černé díry ukázal, že tyto časové fotometrické signály umožňují nezávisle určit hmotnost objektu i jeho vzdálenost.",
+      "Metoda tak otevírá nový způsob, jak v budoucnu zkoumat historii pohlcování hmoty popředňovými černými dírami."
+    ]
+  },
+  {
     "id": "editorial-20261204-sn2026ahvu",
     "title": "Blízkou supernovu SN 2026ahvu astronomové zachytili ještě při zjasňování",
     "summary": "Přehlídka ATLAS 2. listopadu 2026 zaznamenala nový světelný bod ve spirální galaxii s příčkou NGC 1433, vzdálené asi 50 milionů světelných let. Spektrum pořízené krátce po objevu ukázalo, že jde o supernovu typu Ia. Kamera DECam na čtyřmetrovém dalekohledu Víctora M. Blanca a dalekohled Gemini South v Chile poté pořídily snímky ještě v době, kdy supernova zjasňovala. Na starších snímcích z přehlídky Dark Energy Survey v místě výbuchu tento jasný bod chybí.\n\nSupernovy typu Ia vznikají termonukleárním výbuchem bílého trpaslíka. Jaké hvězdné dvojice k takovému výbuchu vedou a jak přesně se zapálí, zůstává předmětem výzkumu. Opakované snímkování ukazuje, jak rychle se mění jasnost a barva zdroje, zatímco spektra pomáhají zkoumat složení a pohyb vyvrženého materiálu. Pozorování krátce po objevu mohou zachytit i přechodné stopy působení průvodní hvězdy nebo okolního plynu.\n\nProč je to zajímavé:\nAstronomové používají supernovy typu Ia k určování vzdáleností. Po zohlednění průběhu jejich jasnosti a barvy lze porovnat jejich odhadnutou svítivost s tím, jak jasně vypadají ze Země. Podrobná pozorování blízké supernovy pomáhají zjistit, jak se jednotlivé výbuchy liší a co je potřeba při měření vzdáleností zohlednit.",
