@@ -41,6 +41,9 @@ CSS = '''
     color:var(--accent); font-size:.86rem; font-weight:600; line-height:1.35; }
   .research-label svg { flex:0 0 1rem; width:1rem; height:1rem; }
   .research-help-link { display:inline-block; color:var(--accent); text-decoration:underline; text-underline-offset:.15em; }
+  a.research-label:hover, a.research-label:focus-visible { text-decoration:underline; text-underline-offset:.15em; }
+  a.research-label:focus-visible, .research-legend dt:target { outline:2px solid var(--accent); outline-offset:3px; }
+  .research-legend dt { scroll-margin-block-start:5rem; }
 '''
 
 
@@ -74,22 +77,29 @@ def has_publication_source(value):
         return False
 
 
-def research_badge(item):
-    method = known_value(METHODS, item.get('research_method'))
+def research_badge(item, *, link_to_legend=True):
+    key = item.get('research_method')
+    method = known_value(METHODS, key)
     if not method:
         return ''
     name, icon = method
-    return ('<span class="research-label"><svg viewBox="0 0 24 24" aria-hidden="true" '
-            'focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" '
-            f'stroke-linecap="round" stroke-linejoin="round">{icon}</svg><span>{name}</span></span>')
+    label = ('<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" '
+             'fill="none" stroke="currentColor" stroke-width="1.7" '
+             f'stroke-linecap="round" stroke-linejoin="round">{icon}</svg><span>{name}</span>')
+    if link_to_legend:
+        return f'<a class="research-label" href="{LEGEND_PATH}#{key}">{label}</a>'
+    return f'<span class="research-label">{label}</span>'
 
 
 def article_metadata(item, existing):
     badge = research_badge(item)
-    publication = (known_value(PUBLICATION_STATES, item.get('publication_status'))
+    publication_key = item.get('publication_status')
+    publication = (known_value(PUBLICATION_STATES, publication_key)
                    if has_publication_source(item.get('publication_status_source')) else None)
     if not badge and not publication:
         return f'<p class="meta">{existing}</p>', ''
 
-    state = f'<p class="meta publication-status">Stav práce: {publication}</p>' if publication else ''
+    state = (f'<p class="meta publication-status">Stav práce: '
+             f'<a class="research-help-link" href="{LEGEND_PATH}#{publication_key}">{publication}</a></p>'
+             if publication else '')
     return (f'<div class="research-meta">{badge}{state}<p class="meta">{existing}</p>{LEGEND_LINK}</div>', CSS)

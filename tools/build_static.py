@@ -1053,15 +1053,15 @@ def build_research_legend(out, base):
         url, extra_css=RESEARCH_LABELS_CSS,
     )
     methods = '\n'.join(
-        f'      <dt>{research_badge({"research_method": key})}</dt><dd>{esc(METHOD_DESCRIPTIONS[key])}</dd>'
+        f'      <dt id="{key}">{research_badge({"research_method": key}, link_to_legend=False)}</dt><dd>{esc(METHOD_DESCRIPTIONS[key])}</dd>'
         for key in METHODS
     )
     states = '\n'.join(
-        f'      <dt><strong>{esc(name)}</strong></dt><dd>{esc(PUBLICATION_DESCRIPTIONS[key])}</dd>'
+        f'      <dt id="{key}"><strong>{esc(name)}</strong></dt><dd>{esc(PUBLICATION_DESCRIPTIONS[key])}</dd>'
         for key, name in PUBLICATION_STATES.items()
     )
     page += f'''    <p class="breadcrumbs"><a href="/">Hlavní stránka</a> › Co znamenají štítky?</p>
-    <article class="post">
+    <article class="post research-legend">
       <h1>Co znamenají štítky?</h1>
       <p>Štítek říká, jak vznikl hlavní výsledek popsaný v článku. Stav práce samostatně říká, zda je doložené vydání po odborné recenzi.</p>
       <h2>Jak výsledek vznikl</h2>
