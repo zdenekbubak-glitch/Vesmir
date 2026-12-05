@@ -704,6 +704,13 @@ def write_gallery_context(site, out, images, news, explainery, library, editor_p
     (folder / 'gallery-context.json').write_text(json.dumps(context, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
 
 
+def article_listing_metadata(item, existing):
+    """Show the same research badge as the detail, if present."""
+    meta_html = f'<p class="meta">{existing}</p>'
+    badge = research_badge(item)
+    return f'<div class="research-meta">{badge}{meta_html}</div>' if badge else meta_html
+
+
 def home_news_teaser(item, href, library):
     """Render the image and its credit as one preview beside the summary."""
     summary = article_summary_html(item.get("summary"))
@@ -1226,15 +1233,16 @@ def main():
             if "body" in item:
                 list_html += editorial.card(item, fmt_date)
                 continue
+            meta = (f'{fmt_date(item.get("published"))} · {esc(item.get("source"))} · '
+                    f'<a href="/temata/{item["_theme"]}.html">{esc(THEME_LABEL.get(item["_theme"], FALLBACK_THEME[1]))}</a>')
             list_html += (f'    <article class="item"><h2><a href="/{item["_path"]}">{esc(item.get("title"))}</a></h2>'
-                          f'<p class="meta">{fmt_date(item.get("published"))} · {esc(item.get("source"))} · '
-                          f'<a href="/temata/{item["_theme"]}.html">{esc(THEME_LABEL.get(item["_theme"], FALLBACK_THEME[1]))}</a></p>'
+                          f'{article_listing_metadata(item, meta)}'
                           f'<div class="article-teaser">'
                           + thumbnail(lookup_image(item,"news",image_library),'/'+item['_path'])
                           + f'<p class="summary">{esc(article_perex(item))}</p></div><a href="/{item["_path"]}">Číst celý článek →</a></article>\n')
     idx = page_head("Přehled článků – Kosmologické novinky",
                     "Kompletní přehled českých souhrnů kosmologických studií a novinek: temná hmota, černé díry, gravitační vlny, galaxie a další.",
-                    f"{base}/clanky/")
+                    f"{base}/clanky/", extra_css=RESEARCH_LABELS_CSS)
     editor_archive_link = '<p><a href="/pohledem-editora/">Pohledem editora — všechny komentáře Zdeňka Bubáka →</a></p>\n' if editor_posts else ""
     idx += f'''    <p class="breadcrumbs"><a href="/">Hlavní stránka</a> › Přehled článků</p>
     <h1 class="section-title" style="font-size:1.4rem;color:var(--text)">Přehled článků ({len(news) + len(editor_posts)})</h1>
@@ -1257,13 +1265,13 @@ def main():
             continue
         url = f"{base}/temata/{slug}.html"
         cards = "".join(f'    <article class="item"><h2><a href="/{it["_path"]}">{esc(it.get("title"))}</a></h2>'
-                        f'<p class="meta">{fmt_date(it.get("published"))} · {esc(it.get("source"))}</p>'
-                        f'<div class="article-teaser">'
+                        + article_listing_metadata(it, f'{fmt_date(it.get("published"))} · {esc(it.get("source"))}')
+                        + '<div class="article-teaser">'
                         + thumbnail(lookup_image(it,"news",image_library),'/'+it['_path'])
                         + f'<p class="summary">{esc(article_perex(it))}</p></div><a href="/{it["_path"]}">Číst celý článek →</a></article>\n' for it in items)
         desc = f"Novinky a souhrny studií z oblasti: {label}. České vysvětlení nejnovějších poznatků kosmologie."
         page = page_head(f"{label} – rubrika – Kosmologické novinky", desc, url,
-                         og_image=f"{base}/assets/logo-icon-square.png")
+                         og_image=f"{base}/assets/logo-icon-square.png", extra_css=RESEARCH_LABELS_CSS)
         page += f'''    <p class="breadcrumbs"><a href="/">Hlavní stránka</a> › <a href="/temata/">Rubriky</a> › {esc(label)}</p>
     <h1 class="section-title" style="font-size:1.4rem;color:var(--text)">{esc(label)} <span class="meta">({len(items)} článků)</span></h1>
 {cards}'''
