@@ -4,12 +4,24 @@ import re
 from urllib.parse import urlsplit
 
 METHODS = {
-    'observation': ('Měření a pozorování', '<path d="m3 13 14-8 3 5-14 8zM13 14v2m0 0-4 5m4-5 4 5M17 5l2-1 3 5-2 1"/>'),
+    'observation': ('Měření | Pozorování', '<path d="m3 13 14-8 3 5-14 8zM13 14v2m0 0-4 5m4-5 4 5M17 5l2-1 3 5-2 1"/>'),
     'data_analysis': ('Analýza dat', '<path d="M4 4v16h16"/><circle cx="8" cy="15" r="1"/><circle cx="12" cy="11" r="1"/><circle cx="17" cy="7" r="1"/><circle cx="18" cy="12" r="1"/>'),
     'modeling': ('Modelování', '<path d="m8 8 8 1M7 10l4 7m5-6-3 6"/><circle cx="6" cy="7" r="2"/><circle cx="18" cy="9" r="2"/><circle cx="12" cy="19" r="2"/>'),
-    'method_instrument': ('Metoda a přístroj', '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 12h2l2-3 2 6 2-3h2M8 19v2m8-2v2"/>'),
+    'method_instrument': ('Metoda | Přístroj', '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 12h2l2-3 2 6 2-3h2M8 19v2m8-2v2"/>'),
+}
+METHOD_DESCRIPTIONS = {
+    'observation': 'Hlavní výsledek vychází z měření nebo pozorování, která autoři pořídili pro tuto studii.',
+    'data_analysis': 'Hlavní výsledek vznikl analýzou dříve pořízených pozorování nebo archivních dat, bez nových měření pro tuto studii.',
+    'modeling': 'Hlavní výsledek přináší teoretický model, simulace nebo předpověď odvozená z modelu.',
+    'method_instrument': 'Hlavním přínosem je návrh nebo ověření metody, přístroje či mise. Nemusí jít o metodu a přístroj zároveň.',
 }
 PUBLICATION_STATES = {'preprint': 'Preprint', 'peer_reviewed': 'Recenzovaná studie'}
+PUBLICATION_DESCRIPTIONS = {
+    'preprint': 'Odkazujeme na veřejně dostupnou verzi práce, u níž nemáme doloženou publikaci po odborné recenzi. Výsledky i závěry se v dalších verzích mohou změnit.',
+    'peer_reviewed': 'Máme doloženo, že práce vyšla po odborné recenzi. Recenze neznamená, že jsou závěry definitivní.',
+}
+LEGEND_PATH = '/stitky.html'
+LEGEND_LINK = f'<a class="meta research-help-link" href="{LEGEND_PATH}">Co znamenají štítky?</a>'
 ARXIV_PAPER = re.compile(r'https?://(?:www\.)?arxiv\.org/abs/(?:[0-9]{4}\.[0-9]{4,5}|[a-z][\w.-]*/[0-9]{7})(?:v[0-9]+)?/?', re.I)
 
 RESEARCH_INSTRUCTION = '''
@@ -28,6 +40,7 @@ CSS = '''
     padding:.3rem .6rem; border:1px solid currentColor; border-radius:.45rem;
     color:var(--accent); font-size:.86rem; font-weight:600; line-height:1.35; }
   .research-label svg { flex:0 0 1rem; width:1rem; height:1rem; }
+  .research-help-link { display:inline-block; color:var(--accent); text-decoration:underline; text-underline-offset:.15em; }
 '''
 
 
@@ -79,4 +92,4 @@ def article_metadata(item, existing):
         return f'<p class="meta">{existing}</p>', ''
 
     state = f'<p class="meta publication-status">Stav práce: {publication}</p>' if publication else ''
-    return (f'<div class="research-meta">{badge}{state}<p class="meta">{existing}</p></div>', CSS)
+    return (f'<div class="research-meta">{badge}{state}<p class="meta">{existing}</p>{LEGEND_LINK}</div>', CSS)

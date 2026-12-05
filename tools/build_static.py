@@ -24,7 +24,10 @@ from pathlib import Path
 from urllib.parse import urljoin, urlsplit, urlencode, quote
 from assign_article_images import prepare as prepare_images, lookup as lookup_image, figure as image_figure, image_schema, gallery_image_schema, image_url, thumbnail, load_catalog, usage_link
 from image_rights import IMAGE_USAGE_PATH
-from research_labels import CSS as RESEARCH_LABELS_CSS, article_metadata, research_badge
+from research_labels import (
+    CSS as RESEARCH_LABELS_CSS, LEGEND_LINK, LEGEND_PATH, METHODS, METHOD_DESCRIPTIONS,
+    PUBLICATION_DESCRIPTIONS, PUBLICATION_STATES, article_metadata, research_badge,
+)
 
 MESICE_GEN = ["ledna", "února", "března", "dubna", "května", "června", "července",
               "srpna", "září", "října", "listopadu", "prosince"]
@@ -782,7 +785,7 @@ def build_home_news(site, out, news, library, links, now=None):
     blocks.append('<p class="empty" id="news-no-match" hidden>Nic se nenašlo. '
                   '<button type="button" id="clear-empty">Vymazat filtr</button></p>')
     blocks.append('<div class="archive-link"><a href="archive.html">Starší příspěvky v archivu →</a></div>')
-    rendered = '\n'.join(blocks)
+    rendered = '\n'.join([f'<p class="meta">{LEGEND_LINK}</p>', *blocks])
     page = re.sub(re.escape(start) + '.*?' + re.escape(end),
                   lambda _: start + '\n' + rendered + '\n' + end, page, flags=re.S)
     (Path(out) / 'index.html').write_text(page, encoding='utf-8')
@@ -1041,6 +1044,42 @@ def image_paging(previous, following):
             ''.join(links) + '</nav>') if links else ''
 
 
+def build_research_legend(out, base):
+    """Build the public legend from the same label names and icons as articles."""
+    url = base + LEGEND_PATH
+    page = page_head(
+        "Co znamenají štítky? – Kosmologické novinky",
+        "Jak číst štítky výzkumných metod a stav odborných prací v Kosmologických novinkách.",
+        url, extra_css=RESEARCH_LABELS_CSS,
+    )
+    methods = '\n'.join(
+        f'      <dt>{research_badge({"research_method": key})}</dt><dd>{esc(METHOD_DESCRIPTIONS[key])}</dd>'
+        for key in METHODS
+    )
+    states = '\n'.join(
+        f'      <dt><strong>{esc(name)}</strong></dt><dd>{esc(PUBLICATION_DESCRIPTIONS[key])}</dd>'
+        for key, name in PUBLICATION_STATES.items()
+    )
+    page += f'''    <p class="breadcrumbs"><a href="/">Hlavní stránka</a> › Co znamenají štítky?</p>
+    <article class="post">
+      <h1>Co znamenají štítky?</h1>
+      <p>Štítek říká, jak vznikl hlavní výsledek popsaný v článku. Stav práce samostatně říká, zda je doložené vydání po odborné recenzi.</p>
+      <h2>Jak výsledek vznikl</h2>
+      <dl>
+{methods}
+      </dl>
+      <p>Jeden článek může popisovat více postupů. Zobrazujeme nejvýš jeden štítek podle hlavního výsledku. Pokud jej nelze jednoznačně určit, štítek nezobrazujeme.</p>
+      <h2>Stav práce</h2>
+      <dl>
+{states}
+      </dl>
+    </article>
+    <p class="back"><a href="/">← Novinky</a> · <a href="/clanky/">Přehled článků</a></p>
+'''
+    (out / LEGEND_PATH.lstrip('/')).write_text(page + FOOT, encoding='utf-8')
+    return url
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--site-dir", default=".")
@@ -1101,6 +1140,7 @@ def main():
 
     write_gallery_context(site, out, images, news, kosmopedie, image_library, editor_posts)
     build_home_news(site, out, news, image_library, home_links)
+    urls.append((build_research_legend(out, base), None))
     urls.append(build_newsletter_example(out, base, news))
 
     # ---- stránky novinek ----
@@ -1247,6 +1287,7 @@ def main():
     idx += f'''    <p class="breadcrumbs"><a href="/">Hlavní stránka</a> › Přehled článků</p>
     <h1 class="section-title" style="font-size:1.4rem;color:var(--text)">Přehled článků ({len(news) + len(editor_posts)})</h1>
     <p class="summary">Všechny články přehledně po měsících, nejnovější nahoře. Kliknutím na titulek otevřete celý text — výběr zúží fulltextové hledání níže.</p>
+<p class="meta">{LEGEND_LINK}</p>
 {collection_switch('articles', 'all')}{editor_archive_link}    <input type="search" id="clanky-search" class="search-box" placeholder="Hledat v článcích a komentářích…" aria-label="Hledat v článcích a komentářích">
     <p id="clanky-search-status" class="search-status" role="status" aria-live="polite"></p>
 {list_html}    <script defer src="/assets/article-search.js?v=20261108"></script>
@@ -1274,6 +1315,7 @@ def main():
                          og_image=f"{base}/assets/logo-icon-square.png", extra_css=RESEARCH_LABELS_CSS)
         page += f'''    <p class="breadcrumbs"><a href="/">Hlavní stránka</a> › <a href="/temata/">Rubriky</a> › {esc(label)}</p>
     <h1 class="section-title" style="font-size:1.4rem;color:var(--text)">{esc(label)} <span class="meta">({len(items)} článků)</span></h1>
+    <p class="meta">{LEGEND_LINK}</p>
 {cards}'''
         page += FOOT
         (out / "temata" / f"{slug}.html").write_text(page, encoding="utf-8")
@@ -1395,7 +1437,8 @@ def main():
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for loc, lm in urls:
-        sm.append(f"  <url><loc>{esc(loc)}</loc><lastmod>{lm}</lastmod></url>")
+        lastmod = f"<lastmod>{lm}</lastmod>" if lm is not None else ""
+        sm.append(f"  <url><loc>{esc(loc)}</loc>{lastmod}</url>")
     sm.append("</urlset>")
     (out / "sitemap.xml").write_text("\n".join(sm), encoding="utf-8")
 
