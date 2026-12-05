@@ -882,7 +882,7 @@
     "status": "stored_pending_visibility",
     "target": "https://kosmonovinky.cz/clanky/castice-z-tmaveho-sektoru-by-mohly-vysvetlit-zahadne-signaly-z-2611173281.html",
     "recorded_at": "2026-11-13T08:25:44.956120+00:00",
-    "last_check_attempt_at": "2026-12-04T08:33:03.807109+00:00",
+    "last_check_attempt_at": "2026-12-05T08:28:57.850386+00:00",
     "publication_check_result": "unavailable"
   },
   {
@@ -1678,5 +1678,25 @@
     "status": "sent",
     "target": "https://kosmonovinky.cz/",
     "recorded_at": "2026-12-04T09:01:30.441815+00:00"
+  },
+  {
+    "source": "facebook",
+    "kind": "daily",
+    "key": "facebook_daily_5f535dda81b1c5d00e38",
+    "title": "Odhalí výbuchy černých děr časoprostor bez singularity?",
+    "platform_id": "6b13cb31eaa13026b653527b",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/clanky/odhali-vybuchy-cernych-der-casoprostor-bez-singularity-2612062461.html",
+    "recorded_at": "2026-12-05T08:28:39.949135+00:00"
+  },
+  {
+    "source": "bluesky",
+    "kind": "daily",
+    "key": "bluesky_daily_5f535dda81b1c5d00e38",
+    "title": "Odhalí výbuchy černých děr časoprostor bez singularity?",
+    "platform_id": "at://did:plc:u4vdq6dadnb6fa2hhajck26f/app.bsky.feed.post/3n3uyqbu222ep",
+    "status": "published",
+    "target": "https://kosmonovinky.cz/clanky/odhali-vybuchy-cernych-der-casoprostor-bez-singularity-2612062461.html",
+    "recorded_at": "2026-12-05T08:28:58.109023+00:00"
   }
 ]
