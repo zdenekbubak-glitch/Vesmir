@@ -24,7 +24,7 @@ from pathlib import Path
 from urllib.parse import urljoin, urlsplit, urlencode, quote
 from assign_article_images import prepare as prepare_images, lookup as lookup_image, figure as image_figure, image_schema, gallery_image_schema, image_url, thumbnail, load_catalog, usage_link
 from image_rights import IMAGE_USAGE_PATH
-from research_labels import article_metadata
+from research_labels import CSS as RESEARCH_LABELS_CSS, article_metadata, research_badge
 
 MESICE_GEN = ["ledna", "února", "března", "dubna", "května", "června", "července",
               "srpna", "září", "října", "listopadu", "prosince"]
@@ -720,6 +720,7 @@ def build_home_news(site, out, news, library, links, now=None):
     if not template.exists():
         return
     page = template.read_text(encoding='utf-8')
+    page = page.replace('<!-- RESEARCH-LABELS:CSS -->', f'<style>{RESEARCH_LABELS_CSS}</style>', 1)
     start, end = '<!-- NEWS:START -->', '<!-- NEWS:END -->'
     if page.count(start) != 1 or page.count(end) != 1:
         raise ValueError('index.html: chybí jednoznačné značky NEWS:START a NEWS:END')
@@ -756,10 +757,14 @@ def build_home_news(site, out, news, library, links, now=None):
             source = str(item.get('url') or '')
             source_link = (f'<a class="original-source" href="{esc(source)}" target="_blank" rel="noopener">Původní zdroj →</a>'
                            if urlsplit(source).scheme in ('http', 'https') else '')
+            badge = research_badge(item)
+            meta_html = f'<div class="meta">{meta}</div>'
+            if badge:
+                meta_html = f'<div class="research-meta">{badge}{meta_html}</div>'
             cards.append(
                 '<article class="post">'
                 f'<h2><a href="{esc(href)}">{esc(item.get("title"))}</a></h2>'
-                f'<div class="meta">{meta}</div>' + note
+                + meta_html + note
                 + home_news_teaser(item, href, library)
                 + context + source_link + '</article>')
         blocks.append('<section class="news-month">'

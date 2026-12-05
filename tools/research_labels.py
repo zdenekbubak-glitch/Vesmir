@@ -1,4 +1,4 @@
-"""Render optional editorial research metadata for news details."""
+"""Render optional editorial research metadata for news cards and details."""
 
 import re
 from urllib.parse import urlsplit
@@ -61,18 +61,22 @@ def has_publication_source(value):
         return False
 
 
-def article_metadata(item, existing):
+def research_badge(item):
     method = known_value(METHODS, item.get('research_method'))
+    if not method:
+        return ''
+    name, icon = method
+    return ('<span class="research-label"><svg viewBox="0 0 24 24" aria-hidden="true" '
+            'focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" '
+            f'stroke-linecap="round" stroke-linejoin="round">{icon}</svg><span>{name}</span></span>')
+
+
+def article_metadata(item, existing):
+    badge = research_badge(item)
     publication = (known_value(PUBLICATION_STATES, item.get('publication_status'))
                    if has_publication_source(item.get('publication_status_source')) else None)
-    if not method and not publication:
+    if not badge and not publication:
         return f'<p class="meta">{existing}</p>', ''
 
-    badge = ''
-    if method:
-        name, icon = method
-        badge = ('<span class="research-label"><svg viewBox="0 0 24 24" aria-hidden="true" '
-                 'focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" '
-                 f'stroke-linecap="round" stroke-linejoin="round">{icon}</svg><span>{name}</span></span>')
     state = f'<p class="meta publication-status">Stav práce: {publication}</p>' if publication else ''
     return (f'<div class="research-meta">{badge}{state}<p class="meta">{existing}</p></div>', CSS)
