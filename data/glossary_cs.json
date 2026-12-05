@@ -438,5 +438,16 @@
     "variants": [],
     "note": "Schváleno v GitHub Issues.",
     "status": "approved"
+  },
+  {
+    "term": "galaxy clustering",
+    "preferred": "shlukování galaxií",
+    "variants": [
+      "nahloučení galaxií",
+      "nahloučením galaxií",
+      "nahloučování galaxií"
+    ],
+    "note": "V kosmologii jde o prostorové shlukování galaxií, nikoli výhradně o vznik kup galaxií. U dvoubodové korelační funkce lze vysvětlit, že míra shlukování závisí na vzájemné vzdálenosti galaxií. Anglické clustering of galaxies překládej stejně.",
+    "status": "approved"
   }
 ]
