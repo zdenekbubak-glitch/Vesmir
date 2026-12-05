@@ -449,5 +449,19 @@
     ],
     "note": "V kosmologii jde o prostorové shlukování galaxií, nikoli výhradně o vznik kup galaxií. U dvoubodové korelační funkce lze vysvětlit, že míra shlukování závisí na vzájemné vzdálenosti galaxií. Anglické clustering of galaxies překládej stejně.",
     "status": "approved"
+  },
+  {
+    "term": "metallicity",
+    "preferred": "metalicita",
+    "variants": [
+      "kovnatost",
+      "kovnatosti",
+      "kovnatostí",
+      "kovnatostech",
+      "kovnatostem"
+    ],
+    "explanation": "zastoupení prvků těžších než hélium",
+    "note": "V astronomii používej metalicita. Značka [Fe/H] vyjadřuje logaritmický poměr železa k vodíku relativně ke Slunci a slouží jako ukazatel metalicity, nikoli jako přímé měření všech těžších prvků. V geologickém kontextu kovnatost rudy tímto pravidlem nepřepisuj.",
+    "status": "approved"
   }
 ]
