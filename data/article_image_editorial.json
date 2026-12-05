@@ -14,7 +14,7 @@
           "url": "https://arxiv.org/abs/2612.04815v1"
         }
       ],
-      "source": "https://kosmonovinky.cz/assets/article-images/sources/schema-squid-inflace.svg",
+      "source": "https://kosmonovinky.cz/assets/article-images/sources/schema-squid-inflace.svg?v=2",
       "reference_urls": [
         "https://arxiv.org/abs/2612.04815v1"
       ],
@@ -26,10 +26,10 @@
       "width": 1200,
       "height": 630,
       "manual_only": true,
-      "revision": 1,
-      "thumbnail_revision": 1,
+      "revision": 2,
+      "thumbnail_revision": 2,
       "source_master": "assets/article-images/sources/schema-squid-inflace.jpg",
-      "source_master_sha256": "de79296789e51c2a110e33bda6a186b3fafb5b842ce17e4e3394ce8252bc50f8",
+      "source_master_sha256": "9ed75a71b917cf5b4c31695de9dd7e4e7528f31c7d85d31dc7b02649ccd383e4",
       "thumbnail": "assets/article-images/thumbs/schema-squid-inflace.webp",
       "thumbnail_fit": "contain",
       "layout": "landscape",
@@ -49,7 +49,7 @@
           "url": "https://arxiv.org/abs/2612.05646v1"
         }
       ],
-      "source": "https://kosmonovinky.cz/assets/article-images/sources/schema-cockovani-akrece.svg",
+      "source": "https://kosmonovinky.cz/assets/article-images/sources/schema-cockovani-akrece.svg?v=2",
       "reference_urls": [
         "https://arxiv.org/abs/2612.05646v1"
       ],
@@ -61,10 +61,10 @@
       "width": 1200,
       "height": 630,
       "manual_only": true,
-      "revision": 1,
-      "thumbnail_revision": 1,
+      "revision": 2,
+      "thumbnail_revision": 2,
       "source_master": "assets/article-images/sources/schema-cockovani-akrece.jpg",
-      "source_master_sha256": "9878d9e8e9ae6a316507d2a65749d794e41448c785ba5e713b71b7d2f6bff968",
+      "source_master_sha256": "21609f454074e37d34d78c7198977194e45803f014c7ba98f216c22014c27049",
       "thumbnail": "assets/article-images/thumbs/schema-cockovani-akrece.webp",
       "thumbnail_fit": "contain",
       "layout": "landscape",
