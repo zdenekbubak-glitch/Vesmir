@@ -1,6 +1,76 @@
 {
   "catalog": [
     {
+      "id": "schema-squid-inflace",
+      "topic": "velky-tresk",
+      "kind": "vlastní schéma",
+      "title": "Prstenec ze supravodivých SQUIDů",
+      "alt": "Prstenec součástek SQUID se znázorněným proměnným magnetickým tokem a dvěma výstupy pro mikrovlnné měření.",
+      "caption": "Změnou magnetického toku v prstenci supravodivých SQUIDů má navržený obvod napodobit dynamiku fluktuací během kosmické inflace. Po skončení modulace by se mikrovlnné signály odečítaly dvěma porty. Jde o schéma návrhu, nikoli o fotografii, skutečný průběh modulace nebo naměřená data.",
+      "credit": "Kosmologické novinky",
+      "credit_links": [
+        {
+          "text": "Odborný podklad",
+          "url": "https://arxiv.org/abs/2612.04815v1"
+        }
+      ],
+      "source": "https://kosmonovinky.cz/assets/article-images/sources/schema-squid-inflace.svg",
+      "reference_urls": [
+        "https://arxiv.org/abs/2612.04815v1"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "rights_url": "https://kosmonovinky.cz/pouziti-obrazku.html",
+      "rights_note": "Vlastní programově vykreslené vektorové schéma, nikoli reprodukce obrázku z preprintu.",
+      "verified_on": "2026-12-05",
+      "width": 1200,
+      "height": 630,
+      "manual_only": true,
+      "revision": 1,
+      "thumbnail_revision": 1,
+      "source_master": "assets/article-images/sources/schema-squid-inflace.jpg",
+      "source_master_sha256": "de79296789e51c2a110e33bda6a186b3fafb5b842ce17e4e3394ce8252bc50f8",
+      "thumbnail": "assets/article-images/thumbs/schema-squid-inflace.webp",
+      "thumbnail_fit": "contain",
+      "layout": "landscape",
+      "modifications": "vlastní schéma bez výřezu"
+    },
+    {
+      "id": "schema-cockovani-akrece",
+      "topic": "cerne-diry",
+      "kind": "vlastní schéma",
+      "title": "Dráhy světla v silném poli akreující černé díry",
+      "alt": "Dvě odlišně zakřivené dráhy vedou od téhož vzdáleného zdroje kolem černé díry k pozorovateli.",
+      "caption": "Světlo téhož vzdáleného zdroje může dorazit k pozorovateli po různých drahách a vytvořit více obrazů. Studie počítá, jak se jejich polohy a jas mění, když černá díra nabírá hmotu. Zakreslené dráhy jsou schematické, nikoli výsledek simulace ani pozorování.",
+      "credit": "Kosmologické novinky",
+      "credit_links": [
+        {
+          "text": "Odborný podklad",
+          "url": "https://arxiv.org/abs/2612.05646v1"
+        }
+      ],
+      "source": "https://kosmonovinky.cz/assets/article-images/sources/schema-cockovani-akrece.svg",
+      "reference_urls": [
+        "https://arxiv.org/abs/2612.05646v1"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "rights_url": "https://kosmonovinky.cz/pouziti-obrazku.html",
+      "rights_note": "Vlastní programově vykreslené vektorové schéma, nikoli reprodukce obrázku z preprintu.",
+      "verified_on": "2026-12-05",
+      "width": 1200,
+      "height": 630,
+      "manual_only": true,
+      "revision": 1,
+      "thumbnail_revision": 1,
+      "source_master": "assets/article-images/sources/schema-cockovani-akrece.jpg",
+      "source_master_sha256": "9878d9e8e9ae6a316507d2a65749d794e41448c785ba5e713b71b7d2f6bff968",
+      "thumbnail": "assets/article-images/thumbs/schema-cockovani-akrece.webp",
+      "thumbnail_fit": "contain",
+      "layout": "landscape",
+      "modifications": "vlastní schéma bez výřezu"
+    },
+    {
       "id": "kn-neutral-editorial-logo",
       "topic": "ostatni",
       "manual_only": true,
@@ -1205,6 +1275,8 @@
     }
   ],
   "news": {
+    "2612.04815v1": "schema-squid-inflace",
+    "2612.05646v1": "schema-cockovani-akrece",
     "2612.06011v1": "schema-leavitt-vzdalenost",
     "2612.05703v1": "schema-temna-energie-bao",
     "2611.33941v1": "schema-kupy-plyn-a-hmota",
