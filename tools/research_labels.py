@@ -44,6 +44,7 @@ CSS = '''
   a.research-label:hover, a.research-label:focus-visible { text-decoration:underline; text-underline-offset:.15em; }
   a.research-label:focus-visible, .research-legend dt:target { outline:2px solid var(--accent); outline-offset:3px; }
   .research-legend dt { scroll-margin-block-start:5rem; }
+  .research-legend dd { margin-block-end: 1rem; }
 '''
 
 
