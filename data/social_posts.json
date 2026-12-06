@@ -882,7 +882,7 @@
     "status": "stored_pending_visibility",
     "target": "https://kosmonovinky.cz/clanky/castice-z-tmaveho-sektoru-by-mohly-vysvetlit-zahadne-signaly-z-2611173281.html",
     "recorded_at": "2026-11-13T08:25:44.956120+00:00",
-    "last_check_attempt_at": "2026-12-05T08:28:57.850386+00:00",
+    "last_check_attempt_at": "2026-12-06T09:01:33.818172+00:00",
     "publication_check_result": "unavailable"
   },
   {
@@ -1698,5 +1698,15 @@
     "status": "published",
     "target": "https://kosmonovinky.cz/clanky/odhali-vybuchy-cernych-der-casoprostor-bez-singularity-2612062461.html",
     "recorded_at": "2026-12-05T08:28:58.109023+00:00"
+  },
+  {
+    "source": "x",
+    "kind": "quote",
+    "key": "x_quote_65a6322191cd782ba497",
+    "title": "Evropská kosmická agentura zveřejnila dosud nejpřesnější trojrozměrnou mapu Mléčné dráhy. Data ze sondy Gaia zachycují miliardy hvězd, pomáhají odhalovat neaktivní černé díry i tisíce možných exoplanet a zpřesňují pohled na sousední galaxie.\nhttps://t.co/hluaft7X6O",
+    "platform_id": "6b15246c1c202fc1dc6dee76",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/",
+    "recorded_at": "2026-12-06T09:01:34.056143+00:00"
   }
 ]
