@@ -1708,5 +1708,15 @@
     "status": "sent",
     "target": "https://kosmonovinky.cz/",
     "recorded_at": "2026-12-06T09:01:34.056143+00:00"
+  },
+  {
+    "source": "facebook",
+    "kind": "weekly-image",
+    "key": "facebook_weekly-image_d78eab89f9220cfd7c87",
+    "title": "Jak přechod planety vytvoří pokles jasnosti",
+    "target": "https://kosmonovinky.cz/images.html?galerie=temata#img-kosmopedie-schema-tranzit-planety",
+    "platform_id": "",
+    "status": "attempt_reserved",
+    "recorded_at": "2026-12-06T19:15:35.626142+01:00"
   }
 ]
