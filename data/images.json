@@ -1,5 +1,26 @@
 [
   {
+    "id": "apod-2026-12-07",
+    "title": "Hluboký snímek galaxie v Andromedě",
+    "caption": "Galaxie v Andromedě (M31) je častým cílem astronomů, ale tento hluboký snímek s celkovou expozicí téměř 250 hodin během dvou let odhaluje neobvyklá vlákna zářícího ionizovaného kyslíku a vodíku. Většina těchto plynných mračen se nachází v popředí v naší Mléčné dráze, avšak některá mračna kolem disku pravděpodobně pocházejí z hvězd v samotné Andromedě.",
+    "thumb": "assets/gallery/apod-2026-12-07.jpg",
+    "image": "assets/gallery/apod-2026-12-07.jpg",
+    "source": "NASA APOD",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
+    "published": "2026-12-07",
+    "credit": "Kay Ogetay",
+    "creator": {
+      "@type": "Person",
+      "name": "Kay Ogetay"
+    },
+    "copyrightNotice": "Kay Ogetay",
+    "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
+    "original_title": "Deep Andromeda",
+    "lang": "cs",
+    "needs_translation": false,
+    "inserted_at": "2026-12-07T08:25:53.565691+00:00"
+  },
+  {
     "id": "apod-2011-10-08",
     "title": "První sluneční den sondy MESSENGER",
     "caption": "Jediný sluneční den na Merkuru trvá zhruba 176 pozemských dnů a během svého prvního takového dne na oběžné dráze od dubna 2011 nasnímala sonda MESSENGER téměř celý povrch této nejvnitřnější planety. Z tisíců pořízených snímků vznikly globální monochromatické i barevné mapy Merkuru, z nichž jsou zde zobrazeny ukázky se středem na 75. poledníku východní délky. Pionýrská mise této první družice Merkuru skončila 30. dubna 2015, kdy sonda po více než čtyřech letech výzkumu záměrně dopadla na povrch planety.",
@@ -1627,21 +1648,5 @@
     "credit": "Petr Horalek /\nInst. Physics Opava",
     "inserted_at": "2026-09-22T07:32:54.436193+00:00",
     "permalink_title": "Náhodné trojité seřazení: Letadlo, vesmírná stanice a Slunce"
-  },
-  {
-    "id": "apod-2026-09-21",
-    "title": "Mlhovina Kokon v širokém zorném poli",
-    "caption": "Kdy vypadá mlhovina jako kometa? V bohatém hvězdném poli v souhvězdí Labutě poutá pozornost mlhovina Kokon (IC 5146), jejíž jasná emisní a reflexní část spolu s dlouhým chvostem mezihvězdného prachu vytváří vzhled připomínající kometu. Jasná hlava mlhoviny měří přibližně 10 světelných let, zatímco její tmavý prachový ohon dosahuje délky téměř 100 světelných let ve vzdálenosti asi 2 500 světelných let od nás.",
-    "thumb": "assets/gallery/apod-2026-09-21.jpg",
-    "image": "assets/gallery/apod-2026-09-21.jpg",
-    "source": "NASA APOD",
-    "url": "https://apod.nasa.gov/apod/ap260921.html",
-    "published": "2026-09-21",
-    "credit": "Piotr Czerski",
-    "inserted_at": "2026-09-22T07:32:54.436193+00:00",
-    "original_image": "https://apod.nasa.gov/apod/image/2609/Cocoon_Czerski_3000.jpg",
-    "original_thumb": "https://apod.nasa.gov/apod/image/2609/Cocoon_Czerski_1080.jpg",
-    "image_recovery_source": "https://www.astro.cz/apod_data/2026/09/Cocoon_Czerski_3000.jpg",
-    "archive_url": "https://www.astro.cz/apod/ap260921.html"
   }
 ]
