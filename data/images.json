@@ -1,5 +1,173 @@
 [
   {
+    "id": "roman-prvni-snimky-2026-carina",
+    "title": "Mlhovina Carina: kolébka i místo zániku hvězd",
+    "caption": "Infračervená mozaika ukazuje plyn, prach a přes dva miliony hvězd v části komplexu mlhoviny Carina. Dalekohled Roman nasnímal tři sousední pole za devět hodin.",
+    "thumb": "assets/gallery/roman-prvni-snimky-2026-carina.jpg",
+    "image": "assets/gallery/roman-prvni-snimky-2026-carina.jpg",
+    "source": "NASA · Nancy Grace Roman Space Telescope",
+    "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/",
+    "published": "2026-12-07",
+    "credit": "NASA, STScI, Caltech/IPAC; Image Processing: Joseph DePasquale (STScI), Alyssa Pagan (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard)",
+    "creator": {
+      "@type": "Organization",
+      "name": "NASA, STScI, Caltech/IPAC"
+    },
+    "rights_metadata_source": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/",
+    "original_title": "NASA's Roman Sees Stellar Melting Pot in Carina Nebula Complex",
+    "lang": "cs",
+    "needs_translation": false,
+    "inserted_at": "2026-12-07T21:12:23.025619+00:00",
+    "gallery_keywords": [
+      "Roman",
+      "První snímky teleskopu Roman"
+    ]
+  },
+  {
+    "id": "roman-prvni-snimky-2026-milky",
+    "title": "Pohled do středu Mléčné dráhy",
+    "caption": "Infračervená mozaika ukazuje husté hvězdné pole a oblaka prachu v centrální oblasti Mléčné dráhy. Jde o pohled na okolí centra Galaxie, nikoli o přímý snímek její černé díry.",
+    "thumb": "assets/gallery/roman-prvni-snimky-2026-milky.jpg",
+    "image": "assets/gallery/roman-prvni-snimky-2026-milky.jpg",
+    "source": "NASA · Nancy Grace Roman Space Telescope",
+    "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+    "published": "2026-12-07",
+    "credit": "NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC)",
+    "creator": {
+      "@type": "Organization",
+      "name": "NASA, STScI, Caltech/IPAC"
+    },
+    "rights_metadata_source": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+    "original_title": "NASA's Roman Reveals Milky Way Heart, Home of Monster Black Hole",
+    "lang": "cs",
+    "needs_translation": false,
+    "inserted_at": "2026-12-07T21:12:23.025619+00:00",
+    "gallery_keywords": [
+      "Roman",
+      "První snímky teleskopu Roman"
+    ]
+  },
+  {
+    "id": "roman-prvni-snimky-2026-abell",
+    "title": "Abell 3128: kupa galaxií na jediném snímku",
+    "caption": "V jediném záběru dalekohled Roman zachytil množství galaxií v kupě Abell 3128, vzdálené přes 800 milionů světelných let. Široké zorné pole ukazuje vedle jednotlivých galaxií i jejich okolí.",
+    "thumb": "assets/gallery/roman-prvni-snimky-2026-abell.jpg",
+    "image": "assets/gallery/roman-prvni-snimky-2026-abell.jpg",
+    "source": "NASA · Nancy Grace Roman Space Telescope",
+    "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/",
+    "published": "2026-12-07",
+    "credit": "NASA, Caltech/IPAC, STScI; Image Processing: Robert Hurt (Caltech/IPAC), Alyssa Pagan (STScI), Joseph DePasquale (STScI), Dario Fadda (STScI), Vihang Mehta (Caltech/IPAC), Maxime Rizzo (NASA-GSFC)",
+    "creator": {
+      "@type": "Organization",
+      "name": "NASA, Caltech/IPAC, STScI"
+    },
+    "rights_metadata_source": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/",
+    "original_title": "NASA's Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
+    "lang": "cs",
+    "needs_translation": false,
+    "inserted_at": "2026-12-07T21:12:23.025619+00:00",
+    "gallery_keywords": [
+      "Roman",
+      "První snímky teleskopu Roman"
+    ]
+  },
+  {
+    "id": "roman-prvni-snimky-2026-orion",
+    "title": "Mlhovina v Orionu: kde se rodí hvězdy",
+    "caption": "Širokoúhlý infračervený snímek ukazuje prostředí, v němž v mlhovině v Orionu vznikají hvězdy. Roman dává do širších souvislostí oblasti, které dřívější dalekohledy zachycovaly v menších výřezech.",
+    "thumb": "assets/gallery/roman-prvni-snimky-2026-orion.jpg",
+    "image": "assets/gallery/roman-prvni-snimky-2026-orion.jpg",
+    "source": "NASA · Nancy Grace Roman Space Telescope",
+    "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
+    "published": "2026-12-07",
+    "credit": "NASA, STScI, Caltech/IPAC; Image Processing: Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Alyssa Pagan (STScI), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC)",
+    "creator": {
+      "@type": "Organization",
+      "name": "NASA, STScI, Caltech/IPAC"
+    },
+    "rights_metadata_source": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
+    "original_title": "NASA's Roman Image of Orion Nebula Showcases Widespread Star Birth",
+    "lang": "cs",
+    "needs_translation": false,
+    "inserted_at": "2026-12-07T21:12:23.025619+00:00",
+    "gallery_keywords": [
+      "Roman",
+      "První snímky teleskopu Roman"
+    ]
+  },
+  {
+    "id": "roman-prvni-snimky-2026-lmc",
+    "title": "Hvězdná příčka Velkého Magellanova oblaku",
+    "caption": "Velký Magellanův oblak je satelitní galaxie Mléčné dráhy. Roman ji původně pozoroval při kalibraci přístroje. Delší série pozorování odkryla hustou hvězdnou příčku a umožnila sledovat změny jasnosti některých hvězd.",
+    "thumb": "assets/gallery/roman-prvni-snimky-2026-lmc.jpg",
+    "image": "assets/gallery/roman-prvni-snimky-2026-lmc.jpg",
+    "source": "NASA · Nancy Grace Roman Space Telescope",
+    "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/",
+    "published": "2026-12-07",
+    "credit": "NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard)",
+    "creator": {
+      "@type": "Organization",
+      "name": "NASA, STScI, Caltech/IPAC"
+    },
+    "rights_metadata_source": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/",
+    "original_title": "NASA's Roman Captures Oddball Stars Blinking in Large Magellanic Cloud",
+    "lang": "cs",
+    "needs_translation": false,
+    "inserted_at": "2026-12-07T21:12:23.025619+00:00",
+    "gallery_keywords": [
+      "Roman",
+      "První snímky teleskopu Roman"
+    ]
+  },
+  {
+    "id": "roman-prvni-snimky-2026-fornax",
+    "title": "Fornax A: galaxie na okraji kupy",
+    "caption": "Široký snímek ukazuje galaxii Fornax A (NGC 1316) a její okolí. V jeho strukturách astronomové hledají stopy dřívějších interakcí s jinými galaxiemi.",
+    "thumb": "assets/gallery/roman-prvni-snimky-2026-fornax.jpg",
+    "image": "assets/gallery/roman-prvni-snimky-2026-fornax.jpg",
+    "source": "NASA · Nancy Grace Roman Space Telescope",
+    "url": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/",
+    "published": "2026-12-07",
+    "credit": "NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard)",
+    "creator": {
+      "@type": "Organization",
+      "name": "NASA, STScI, Caltech/IPAC"
+    },
+    "rights_metadata_source": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/",
+    "original_title": "In Single New Image, NASA's Roman Captures Galaxy in Flux",
+    "lang": "cs",
+    "needs_translation": false,
+    "inserted_at": "2026-12-07T21:12:23.025619+00:00",
+    "gallery_keywords": [
+      "Roman",
+      "První snímky teleskopu Roman"
+    ]
+  },
+  {
+    "id": "roman-prvni-snimky-2026-beta",
+    "title": "Beta Carinae: jak koronograf potlačuje světlo hvězdy",
+    "caption": "Záběr z animace NASA ukazuje test koronografu dalekohledu Roman. Přístroj potlačil záři jasné hvězdy Beta Carinae, aby v budoucnu mohl hledat mnohem slabší planety v těsné blízkosti hvězd. Celou animaci najdete pod odkazem Původní zdroj.",
+    "thumb": "assets/gallery/roman-prvni-snimky-2026-beta.jpg",
+    "image": "assets/gallery/roman-prvni-snimky-2026-beta.jpg",
+    "source": "NASA · Nancy Grace Roman Space Telescope",
+    "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/",
+    "published": "2026-12-07",
+    "credit": "NASA, JPL, Caltech/IPAC, STScI; Image Processing: Garreth Ruane (JPL), Joon Seo (JPL), Robert Hurt (Caltech/IPAC)",
+    "creator": {
+      "@type": "Organization",
+      "name": "NASA, JPL, Caltech/IPAC, STScI"
+    },
+    "rights_metadata_source": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/",
+    "original_title": "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae",
+    "lang": "cs",
+    "needs_translation": false,
+    "inserted_at": "2026-12-07T21:12:23.025619+00:00",
+    "gallery_keywords": [
+      "Roman",
+      "První snímky teleskopu Roman"
+    ]
+  },
+  {
     "id": "apod-2026-12-07",
     "title": "Hluboký snímek galaxie v Andromedě",
     "caption": "Galaxie v Andromedě (M31) je častým cílem astronomů, ale tento hluboký snímek s celkovou expozicí téměř 250 hodin během dvou let odhaluje neobvyklá vlákna zářícího ionizovaného kyslíku a vodíku. Většina těchto plynných mračen se nachází v popředí v naší Mléčné dráze, avšak některá mračna kolem disku pravděpodobně pocházejí z hvězd v samotné Andromedě.",
