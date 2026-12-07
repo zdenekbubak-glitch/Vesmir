@@ -882,7 +882,7 @@
     "status": "stored_pending_visibility",
     "target": "https://kosmonovinky.cz/clanky/castice-z-tmaveho-sektoru-by-mohly-vysvetlit-zahadne-signaly-z-2611173281.html",
     "recorded_at": "2026-11-13T08:25:44.956120+00:00",
-    "last_check_attempt_at": "2026-12-06T09:01:33.818172+00:00",
+    "last_check_attempt_at": "2026-12-07T08:28:08.564771+00:00",
     "publication_check_result": "unavailable"
   },
   {
@@ -1720,5 +1720,25 @@
     "recorded_at": "2026-12-06T19:15:35.626142+01:00",
     "buffer_status": "sent",
     "attachment_status": "confirmed"
+  },
+  {
+    "source": "facebook",
+    "kind": "daily",
+    "key": "facebook_daily_b90a0e1b6b84f3d97343",
+    "title": "Fyzika držící pohromadě atomová jádra by mohla rozpínat vesmír",
+    "platform_id": "6b166df0b395404b3835e5ff",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/clanky/fyzika-drzici-pohromade-atomova-jadra-by-mohla-rozpinat-vesmir-202612261201.html",
+    "recorded_at": "2026-12-07T08:27:35.621481+00:00"
+  },
+  {
+    "source": "bluesky",
+    "kind": "daily",
+    "key": "bluesky_daily_b90a0e1b6b84f3d97343",
+    "title": "Fyzika držící pohromadě atomová jádra by mohla rozpínat vesmír",
+    "platform_id": "at://did:plc:u4vdq6dadnb6fa2hhajck26f/app.bsky.feed.post/3n3zzo4rk22ep",
+    "status": "stored_pending_visibility",
+    "target": "https://kosmonovinky.cz/clanky/fyzika-drzici-pohromade-atomova-jadra-by-mohla-rozpinat-vesmir-202612261201.html",
+    "recorded_at": "2026-12-07T08:28:08.651560+00:00"
   }
 ]
