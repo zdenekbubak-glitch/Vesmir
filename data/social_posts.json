@@ -1737,8 +1737,22 @@
     "key": "bluesky_daily_b90a0e1b6b84f3d97343",
     "title": "Fyzika držící pohromadě atomová jádra by mohla rozpínat vesmír",
     "platform_id": "at://did:plc:u4vdq6dadnb6fa2hhajck26f/app.bsky.feed.post/3n3zzo4rk22ep",
-    "status": "stored_pending_visibility",
+    "status": "published",
     "target": "https://kosmonovinky.cz/clanky/fyzika-drzici-pohromade-atomova-jadra-by-mohla-rozpinat-vesmir-202612261201.html",
-    "recorded_at": "2026-12-07T08:28:08.651560+00:00"
+    "recorded_at": "2026-12-07T08:28:08.651560+00:00",
+    "last_check_attempt_at": "2026-12-07T09:16:00.495932+00:00",
+    "publication_checked_at": "2026-12-07T09:16:00.495932+00:00",
+    "publication_check_source": "bluesky",
+    "publication_check_result": "verified"
+  },
+  {
+    "source": "linkedin",
+    "kind": "weekly",
+    "key": "linkedin_weekly_b90a0e1b6b84f3d97343",
+    "title": "Týdenní výběr Kosmologických novinek: 1. prosince – 7. prosince 2026",
+    "platform_id": "6b16794f540dacba0d76418c",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/",
+    "recorded_at": "2026-12-07T09:16:00.604495+00:00"
   }
 ]
