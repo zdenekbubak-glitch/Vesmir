@@ -173,7 +173,7 @@ def select_for_web(rows, config, *, limit):
             and row["rating"]["evidence_type"] != "mathematical"][:1]
 
 
-def select_for_card(rows, posts, history, day, config):
+def select_for_card(rows, posts, history, day, config, *, on_hype_only=None, x_recorded_yesterday=False):
     today = date.fromisoformat(day)
     yesterday = (today - timedelta(days=1)).isoformat()
     existing = next((post for post in history if post.get("daily_card_selected")
@@ -181,7 +181,7 @@ def select_for_card(rows, posts, history, day, config):
     if existing:
         print(f"Výběr karty {day}: článek už byl dnes vybrán.")
         return None
-    sent_yesterday = any(
+    sent_yesterday = x_recorded_yesterday or any(
         (post.get("inserted_at") or "")[:10] == yesterday
         and post.get("daily_card_selected")
         for post in history
@@ -190,6 +190,7 @@ def select_for_card(rows, posts, history, day, config):
     print(f"Výběr karty {day}: hranice {minimum} bodů, kandidátů {len(posts)}.")
     by_id = {row["id"]: row for row in rows}
     candidates = []
+    hype_only = []
     for post in posts:
         row = by_id[post["id"]]
         rating = row["rating"]
@@ -207,15 +208,20 @@ def select_for_card(rows, posts, history, day, config):
         )
         reasons = ", ".join(reason for failed, reason in checks if failed)
         if reasons:
+            if checks[4][0] and sum(bool(failed) for failed, _ in checks) == 1:
+                hype_only.append(post)
             print(f"  Vyřazeno [{post['id']}] {post['title']} ({row['score']} bodů): {reasons}")
             continue
         print(f"  Způsobilý [{post['id']}] {post['title']} ({row['score']} bodů).")
         candidates.append(post)
-    return max(candidates, key=lambda post: (
-        by_id[post["id"]]["rating"]["evidence_type"] == "observation",
-        by_id[post["id"]]["rating"]["accessibility"],
-        by_id[post["id"]]["score"],
-    ), default=None)
+    def rank(post):
+        rating = by_id[post["id"]]["rating"]
+        return (rating["evidence_type"] == "observation", rating["accessibility"],
+                by_id[post["id"]]["score"])
+    if not candidates and hype_only and on_hype_only is not None:
+        post = max(hype_only, key=rank)
+        on_hype_only(post, by_id[post["id"]])
+    return max(candidates, key=rank, default=None)
 
 
 def metrics(rows):

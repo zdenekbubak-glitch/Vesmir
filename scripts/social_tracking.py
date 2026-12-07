@@ -22,6 +22,17 @@ def post_key(source, kind, identity):
     import hashlib
     return source + '_' + kind + '_' + hashlib.sha256(str(identity).encode()).hexdigest()[:20]
 
+def daily_x_recorded(day, path=Path('data/social_posts.json')):
+    """An existing Buffer id means do not automatically submit a duplicate."""
+    if not path.is_file():
+        return False
+    rows = json.loads(path.read_text(encoding='utf-8'))
+    if not isinstance(rows, list) or not all(isinstance(row, dict) for row in rows):
+        raise ValueError('Invalid social receipts')
+    key = post_key('x', 'daily', day)
+    return any(row.get('key') == key for row in rows)
+
+
 def tracked_url(url, source, kind, key):
     p = urlsplit(url)
     if p.scheme != 'https' or p.hostname != 'kosmonovinky.cz':

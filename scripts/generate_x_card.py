@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Vygeneruje denní X kartu z data/news.json. Schválený vzhled 1200x675."""
+import hashlib
 import json
+import os
 import random
 import re
 from datetime import datetime, timezone
@@ -64,8 +66,8 @@ def wrap(text, font, max_width, draw):
     return lines
 
 
-def pick_item(items):
-    today = datetime.now(timezone.utc).date().isoformat()
+def pick_item(items, day=None):
+    today = day or datetime.now(timezone.utc).date().isoformat()
     return next((item for item in items
                  if (item.get("inserted_at") or "")[:10] == today
                  and item.get("daily_card_selected") is True
@@ -114,7 +116,7 @@ def paste_rounded_logo(img, logo_path, xy, size):
     return base.convert("RGB")
 
 
-def generate(item=None, out_path=OUT_PATH):
+def generate(item=None, out_path=OUT_PATH, *, require_full_copy=False):
     if item is None:
         if not NEWS_FILE.exists():
             print("Chybí data/news.json — karta se nevygenerovala.")
@@ -150,7 +152,10 @@ def generate(item=None, out_path=OUT_PATH):
     draw.text((160, 70), "Kosmologické novinky", font=font_brand, fill=MUTED)
 
     title = item.get("title") or "Denní kosmologická novinka"
-    title_lines = wrap(title, font_title, W - 120, draw)[:3]
+    title_lines = wrap(title, font_title, W - 120, draw)
+    if require_full_copy and len(title_lines) > 3:
+        return None
+    title_lines = title_lines[:3]
     y = 168
     for line in title_lines:
         draw.text((56, y), line, font=font_title, fill=TEXT)
@@ -160,6 +165,8 @@ def generate(item=None, out_path=OUT_PATH):
     max_lines = max(1, (BODY_BOTTOM - body_y) // BODY_LEADING)
     lead = re.split(r"\n\s*\n", item.get("summary") or "", maxsplit=1)[0]
     hook = body_text(lead)
+    if require_full_copy and len(wrap(hook, font_body, BODY_MAX_WIDTH, draw)) > max_lines:
+        return None
     hook_lines = fit_body(hook, font_body, draw, max_lines)
     for line in hook_lines:
         draw.text((56, body_y), line, font=font_body, fill=MUTED)
@@ -178,5 +185,46 @@ def generate(item=None, out_path=OUT_PATH):
     return img
 
 
+def generate_for_workflow(manifest_path):
+    """Bind the rendered JPEG to the exact article and X text for this run."""
+    from social_tracking import daily_x_recorded
+    from x_card_recheck import load_recheck
+    manifest = Path(manifest_path)
+    manifest.unlink(missing_ok=True)
+    if not NEWS_FILE.is_file():
+        return
+    items = json.loads(NEWS_FILE.read_text(encoding="utf-8"))
+    day = datetime.now(timezone.utc).date().isoformat()
+    try:
+        if daily_x_recorded(day):
+            print("Dnešní karta X už má příspěvek v Bufferu; nepřegenerovávám ji.")
+            return
+    except (OSError, ValueError):
+        print("Nelze ověřit dnešní stav X; kartu nepřegenerovávám.")
+        return
+    item = pick_item(items, day)
+    fallback = None
+    if item is None and (fallback := load_recheck(day)):
+        item = next((i for i in items
+                     if i.get("id") == fallback.get("id")
+                     and (i.get("inserted_at") or "")[:10] == day
+                     and i.get("lang") == "cs"
+                     and not i.get("needs_translation")), None)
+    if item is None:
+        print("Žádné novinky pro kartu.")
+        return
+    copy = fallback["copy"] if fallback else None
+    # The normal article and its marker are never modified by the X-only branch.
+    rendered = dict(item, title=copy["card_title"], summary=copy["card_body"]) if copy else item
+    if generate(rendered, OUT_PATH, require_full_copy=bool(copy)) is not None:
+        manifest.write_text(json.dumps({
+            "id": item["id"], "day": day, "copy": copy,
+            "sha256": hashlib.sha256(OUT_PATH.read_bytes()).hexdigest(),
+        }, ensure_ascii=False), encoding="utf-8")
+
+
 if __name__ == "__main__":
-    generate()
+    if manifest_path := os.environ.get("KN_X_CARD_MANIFEST"):
+        generate_for_workflow(manifest_path)
+    else:
+        generate()

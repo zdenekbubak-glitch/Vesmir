@@ -523,7 +523,23 @@ def main():
         print("Žádné nové položky k uložení.")
         return
 
-    lead = select_for_card(selected, new_posts, history, now[:10], config)
+    on_hype_only = None
+    x_recorded_yesterday = False
+    if (recheck_file := os.environ.get("KN_X_RECHECK_FILE")) and os.environ.get("DRY_RUN") != "1":
+        from social_tracking import daily_x_recorded
+        from x_card_recheck import stash_recheck
+
+        try:
+            x_recorded_today = daily_x_recorded(now[:10])
+            x_recorded_yesterday = daily_x_recorded((datetime.fromisoformat(now) - timedelta(days=1)).date().isoformat())
+            if not x_recorded_today:
+                def on_hype_only(post, row):
+                    stash_recheck(post, row, now[:10], client=client, model=GEMINI_MODEL, path=recheck_file)
+        except (OSError, ValueError):
+            print("Nelze načíst stavy publikace X; bez druhého posouzení.")
+
+    lead = select_for_card(selected, new_posts, history, now[:10], config,
+                           on_hype_only=on_hype_only, x_recorded_yesterday=x_recorded_yesterday)
     if lead:
         lead["daily_card_selected"] = True
         print(f"Vybráno pro denní kartu: {lead['title']}")

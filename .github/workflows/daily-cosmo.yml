@@ -38,12 +38,16 @@ jobs:
       - name: Run agent
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          KN_X_RECHECK_FILE: ${{ runner.temp }}/kn-x-copy-${{ github.run_id }}-${{ github.run_attempt }}.json
         run: python -u scripts/fetch_and_update.py
 
       - name: Assign existing catalog images without Gemini
         run: python scripts/publish_daily_images.py
 
       - name: Generate X card
+        env:
+          KN_X_RECHECK_FILE: ${{ runner.temp }}/kn-x-copy-${{ github.run_id }}-${{ github.run_attempt }}.json
+          KN_X_CARD_MANIFEST: ${{ runner.temp }}/kn-x-card-${{ github.run_id }}-${{ github.run_attempt }}.json
         run: python scripts/generate_x_card.py
       
       - name: Fetch gallery images
@@ -241,13 +245,14 @@ jobs:
         continue-on-error: true
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          KN_X_CARD_MANIFEST: ${{ runner.temp }}/kn-x-card-${{ github.run_id }}-${{ github.run_attempt }}.json
         run: |
           export CARD_SHA=$(git rev-parse HEAD)
           python3 << 'EOF'
           import json, os, datetime, requests, time, hashlib, io
           from PIL import Image
-          from scripts.social_tracking import post_key, tracked_url, receipt, article_url
-          from scripts.generate_x_card import pick_item
+          from scripts.social_tracking import post_key, tracked_url, receipt, article_url, daily_x_recorded
+          from scripts.x_card_recheck import valid_copy
           from pathlib import Path
 
           news_path = Path("data/news.json")
@@ -256,16 +261,29 @@ jobs:
               exit(0)
 
           items = json.loads(news_path.read_text())
-          today = datetime.date.today().isoformat()
+          today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
           today_items = [i for i in items if (i.get("inserted_at") or "")[:10] == today]
           if not today_items:
               print("Dnes žádná nová položka – kartu neposílám.")
               exit(0)
 
-          # Stejný výběr jako na obrázku denní karty.
-          item = pick_item(today_items)
-          if not item:
+          # Použij přesně identitu a text, z nichž tento běh vytvořil JPEG.
+          manifest_path = Path(os.environ["KN_X_CARD_MANIFEST"])
+          if not manifest_path.is_file():
               print("Žádný článek pro denní kartu.")
+              exit(0)
+          manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+          if manifest.get("day") != today:
+              raise RuntimeError("Manifest nepatří dnešní kartě X.")
+          item = next((i for i in today_items if i["id"] == manifest["id"]), None)
+          copy = manifest.get("copy")
+          if (not item or item.get("lang") != "cs" or item.get("needs_translation")
+                  or (copy is None and item.get("daily_card_selected") is not True)
+                  or (copy is not None and not valid_copy(copy))):
+              raise RuntimeError("Článek nebo text nesouhlasí s manifestem karty X.")
+          key = post_key("x", "daily", today)
+          if daily_x_recorded(today):
+              print("Dnešní příspěvek X již má záznam v Bufferu; nevytvářím duplicitu.")
               exit(0)
           api_key = os.environ.get("BUFFER_API_KEY")
           if not api_key:
@@ -279,7 +297,7 @@ jobs:
           if len(summary) > 180:
               summary = summary[:177].rsplit(" ", 1)[0] + "…"
 
-          main_text = f"{title}\n\n{summary}" if summary else title
+          main_text = copy["x_text"] if copy else (f"{title}\n\n{summary}" if summary else title)
           # Ověř více veřejných zdrojů proti přesným bajtům dnešní karty.
           card_sha = os.environ["CARD_SHA"]
           card_urls = [
@@ -288,6 +306,8 @@ jobs:
               f"https://cdn.jsdelivr.net/gh/zdenekbubak-glitch/Vesmir@{card_sha}/assets/cards/daily.jpg",
           ]
           expected = hashlib.sha256(Path("assets/cards/daily.jpg").read_bytes()).digest()
+          if expected.hex() != manifest.get("sha256"):
+              raise RuntimeError("Dnešní karta X neodpovídá ověřenému manifestu.")
           card_url = None
           for attempt in range(1, 4):
               for candidate in card_urls:
@@ -342,7 +362,7 @@ jobs:
                       "text": main_text,
                       "assets": [{"image": {"url": card_url}}]
                     },
-                    {"text": tracked_url(target_url, "x", "daily", post_key("x", "daily", today))}
+                    {"text": tracked_url(target_url, "x", "daily", key)}
                   ]
                 }
               }
@@ -367,7 +387,7 @@ jobs:
           status = (post.get("status") or "").lower()
           if not post_id:
               raise RuntimeError("Buffer nevrátil ID příspěvku.")
-          receipt("x", "daily", post_key("x","daily",today), title, post_id, post.get("status"), target=target_url)
+          receipt("x", "daily", key, title, post_id, post.get("status"), target=target_url)
           if status in {"error", "failed"}:
               raise RuntimeError(f"X příspěvek {post_id} má stav {status}. Zkontroluj Buffer a použij Retry Now; celý workflow neopakuj.")
           if status == "sent":
