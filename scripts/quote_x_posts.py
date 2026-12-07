@@ -34,6 +34,55 @@ KEYWORDS_BROAD = (
 # Vlastní účty webu – jejich posty se nikdy necitují
 EXCLUDED_USERNAMES = {"zdenekbubak"}
 
+class XSearchError(RuntimeError):
+    """X rejected the request. Keep diagnostics without credentials or query URLs."""
+
+
+def _check_x_response(response, bearer):
+    if response.ok:
+        return
+    try:
+        problem = response.json()
+    except ValueError:
+        problem = {}
+    if not isinstance(problem, dict):
+        problem = {}
+    parts = []
+    for field in ("title", "detail", "reason"):
+        value = problem.get(field)
+        if isinstance(value, str) and value:
+            if bearer:
+                value = value.replace(bearer, "[redacted]")
+            value = re.sub(r"https?://[^\s]+", "[URL]", value)
+            value = " ".join(value.split())
+            parts.append(value[:240])
+    suffix = " | ".join(dict.fromkeys(parts)) or "X nevrátilo použitelný popis důvodu"
+    raise XSearchError(f"HTTP {response.status_code}: {suffix}")
+
+
+def search_queries(hours=36):
+    filters = "lang:cs -is:retweet -is:reply -from:ZdenekBubak"
+    return [
+        (f"({KEYWORDS}) {filters}", hours, "primární"),
+        (f"({KEYWORDS_BROAD}) {filters}", 72, "záložní"),
+    ]
+
+
+def search_diagnostic(bearer):
+    """Exercise both existing search requests once, without Buffer or state writes."""
+    if not bearer:
+        raise RuntimeError("Chybí X_BEARER_TOKEN")
+    failures = []
+    for query, window, label in search_queries():
+        try:
+            print(f"Test X ({label}): {len(_run_query(bearer, query, window))} kandidátů.")
+        except (XSearchError, requests.RequestException, ValueError) as exc:
+            detail = str(exc) if isinstance(exc, XSearchError) else type(exc).__name__
+            failures.append(f"{label}: {detail}")
+    if failures:
+        raise XSearchError("Test hledání bez publikace: " + "; ".join(failures))
+
+
 def _run_query(bearer: str, query: str, hours: int) -> list:
     """Jedno volání X search; vrátí normalizované posty nebo []."""
     url = "https://api.x.com/2/tweets/search/recent"
@@ -46,7 +95,7 @@ def _run_query(bearer: str, query: str, hours: int) -> list:
     }
     headers = {"Authorization": f"Bearer {bearer}"}
     r = requests.get(url, params=params, headers=headers, timeout=30)
-    r.raise_for_status()
+    _check_x_response(r, bearer)
     data = r.json()
     users = {u["id"]: u for u in data.get("includes", {}).get("users", [])}
     posts = []
@@ -69,15 +118,18 @@ def _run_query(bearer: str, query: str, hours: int) -> list:
     return posts
 
 
+class SearchBatch(list):
+    def __init__(self, items, *, from_broad):
+        super().__init__(items)
+        self.from_broad = from_broad
+
+
 def search_x(bearer: str, hours: int = 36, *, broad_only=False, exclude_ids=()) -> list:
     """Hledá recent posty na X (last 7 days max). Primární přesný dotaz,
     při prázdném výsledku záložní širší dotaz (72 h)."""
     if not bearer:
         raise RuntimeError("Chybí X_BEARER_TOKEN")
-    strategies = [
-        (f"({KEYWORDS}) lang:cs -is:retweet -is:reply -from:ZdenekBubak", hours, "primární"),
-        (f"({KEYWORDS_BROAD}) lang:cs -is:retweet -is:reply -from:ZdenekBubak", 72, "záložní"),
-    ]
+    strategies = search_queries(hours)
     if broad_only:
         strategies = strategies[1:]
     posts = []
@@ -87,18 +139,19 @@ def search_x(bearer: str, hours: int = 36, *, broad_only=False, exclude_ids=()) 
     for query, window, label in strategies:
         try:
             posts = _run_query(bearer, query, window)
-        except Exception as e:
-            print(f"X search selhal ({label}): {e}")
-            search_errors.append(label)
+        except (XSearchError, requests.RequestException, ValueError) as exc:
+            detail = str(exc) if isinstance(exc, XSearchError) else type(exc).__name__
+            print(f"X search selhal ({label}): {detail}")
+            search_errors.append(f"{label}: {detail}")
             continue
         posts = [p for p in posts if p["username"].lower() not in EXCLUDED_USERNAMES]
         print(f"X search ({label}): {len(posts)} kandidátů")
         fresh = [p for p in posts if p["id"] not in used and not recently_rejected(reviewed.get(p["id"]))]
         print(f"Nových k posouzení ({label}): {len(fresh)}")
         if fresh:
-            return fresh
+            return SearchBatch(fresh, from_broad=(label == "záložní"))
     if search_errors:
-        raise RuntimeError("Vyhledávání X selhalo: " + ", ".join(search_errors))
+        raise XSearchError("Vyhledávání X selhalo: " + ", ".join(search_errors))
     if not posts:
         print("::warning::X search nenašel žádné kandidáty – do Bufferu se dnes nic nepřidalo")
         return posts
@@ -430,6 +483,10 @@ def main():
     buffer_key = os.environ.get("BUFFER_API_KEY", "")
     gemini_key = os.environ.get("GEMINI_API_KEY", "")
 
+    if os.environ.get("KN_QUOTE_SEARCH_ONLY") == "true":
+        search_diagnostic(x_bearer)
+        return
+
     if not buffer_key:
         raise RuntimeError("Chybí BUFFER_API_KEY")
 
@@ -448,17 +505,25 @@ def main():
 
     state = load_state()
     relevant = score_relevance(client, posts, recent_expressive_words(state))
-    if not relevant and posts:
+    fallback_error = None
+    if not relevant and posts and not getattr(posts, "from_broad", False):
         print("Primární kandidáti neprošli hodnocením; zkouším širší hledání.")
-        extra = search_x(x_bearer, broad_only=True, exclude_ids={p["id"] for p in posts})
-        relevant = score_relevance(client, extra, recent_expressive_words(state))
-        posts.extend(extra)
+        try:
+            extra = search_x(x_bearer, broad_only=True, exclude_ids={p["id"] for p in posts})
+        except XSearchError as exc:
+            fallback_error = exc
+        else:
+            relevant = score_relevance(client, extra, recent_expressive_words(state))
+            posts.extend(extra)
     for post in posts:
         if post.get('evaluated'):
             state['reviewed'][post['id']] = {"at": datetime.now(timezone.utc).isoformat(),
                 "relevant": post.get('relevant', False) and post.get('score', 0) >= 5,
                 "score": post.get('score', 0)}
     save_state(state)
+    if fallback_error:
+        raise XSearchError("Primární hodnocení uloženo; záložní hledání nedokončeno. "
+                           "Do Bufferu se nic neodeslalo. " + str(fallback_error)) from None
     errors = [p for p in posts if not p.get('evaluated')]
     if not relevant:
         if errors:

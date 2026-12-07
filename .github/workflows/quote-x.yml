@@ -2,6 +2,11 @@ name: Quote X posts (kosmologie)
 
 on:
   workflow_dispatch:
+    inputs:
+      search_only:
+        description: Pouze test obou dotazů X, bez Bufferu a změny stavu
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -28,15 +33,16 @@ jobs:
 
       - name: Search and prepare quotes
         env:
+          KN_QUOTE_SEARCH_ONLY: ${{ inputs.search_only }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
         run: python scripts/quote_x_posts.py
 
       - name: Uložit stav použitých příspěvků
-        if: ${{ always() }}
+        if: ${{ always() && !inputs.search_only }}
         run: python scripts/save_quote_state.py
 
       - name: Uložit výsledky odeslání pro statistiky
-        if: ${{ always() }}
+        if: ${{ always() && !inputs.search_only }}
         run: python scripts/save_social_posts.py
