@@ -1,5 +1,125 @@
 [
   {
+    "id": "2612.11182v1",
+    "title": "Měření reliktního záření vylučují úpravy kosmologie u raných galaxií",
+    "summary": "Vesmírný dalekohled Jamese Webba (JWST) odhalil ve vzdáleném vesmíru při vysokém rudém posuvu nečekaně vysoké zastoupení galaxií. Vědci proto zkoumali, zda tento jev vyžaduje úpravu kosmologického výkonového spektra hmoty na malých měřítkách, nebo zda jej lze vysvětlit změnami v procesech vzniku galaxií. První společná analýza měření reliktního záření (CMB) z teleskopu Atacama Cosmology Telescope (ACT) ukázala, že modifikované spektrum hmoty není jediným vysvětlením tohoto nadbytku, čímž úpravu kosmologie přesvědčivě vyloučila.\n\nVýzkumný tým zkombinoval dvě odlišná pozorování reliktního záření z teleskopu ACT. Prvním je slabé gravitační čočkování reliktního záření, které zachycuje zakřivení dráhy světelných paprsků gravitačním polem a měří tak nahromadění temné hmoty na malých měřítkách. Druhým je nespojitý kinematický Sunjajevův-Zeldovičův efekt (patchy kSZ), který vzniká rozptylem fotonů na volných elektronech v ionizovaném vodíku během reionizace vesmíru a odráží ultrafialovou zářivost galaxií. Výkonové spektrum hmoty přitom vyjadřuje, jak silně je hmota ve vesmíru shlukována na různých rozměrových škálách.\n\nTato kombinovaná analýza stanovila 95% horní limit parametru kosmologické modifikace na malých měřítkách (ve studii označeného b s indexem delta z) na hodnotu nižší než 0,18 při použití optické hloubky z dat družice Planck, respektive nižší než 0,34 při použití dat ze sondy WMAP. Obě tato omezení poprvé pomocí dat reliktního záření jasně dokládají, že změna kosmologického výkonového spektra na malých měřítkách nemůže sama o sobě vysvětlit pozorování z JWST.\n\nProč je to zajímavé: Práce pomáhá zodpovědět otázku, zda pozorovaný nadbytek jasných galaxií v raném vesmíru vyžaduje revizi dosavadního kosmologického modelu a chování temné hmoty na malých měřítkách, nebo zda je důsledkem dosud nedostatečně popsaných astrofyzikálních procesů při samotném vzniku prvních hvězd a galaxií.",
+    "url": "http://arxiv.org/abs/2612.11182v1",
+    "source": "arXiv",
+    "original_title": "CMB Secondary Measurements Rule Out Modified Cosmology for High-Redshift JWST Observations",
+    "published": "2026-12-07T14:26:28+00:00",
+    "inserted_at": "2026-12-08T08:26:56.029391+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Překvapivě vysoký počet jasných galaxií v raném vesmíru, který zachytil Vesmírný dalekohled Jamese Webba, nevyžaduje změnu základního kosmologického modelu.",
+      "Vědci poprvé zkombinovali měření gravitačního čočkování a vlastností reliktního záření z teleskopu ACT, čímž modifikaci vlastností hmoty na malých měřítkách jako jediné vysvětlení vyloučili.",
+      "Příčinu tohoto úkazu tak astronomové musejí hledat přímo v procesech tvorby hvězd a vývoje raných galaxií."
+    ],
+    "daily_card_selected": true
+  },
+  {
+    "id": "2612.10025v1",
+    "title": "Jak snadno určit temnou hmotu v galaxiích: nový přehledný rámec",
+    "summary": "Autoři nové studie navrhli a ověřili minimální, soběstačný výpočetní rámec, který umožňuje zjišťovat podíl a prostorové rozložení temné hmoty v galaxiích a galaktických kupách. Tento postup pracuje přímo s pozorovatelskými soubory dat SPARC (Spitzer Photometry and Accurate Rotation Curves), SARS (Southern Abell Redshift Survey) a daty z kupy galaxií Coma.\n\nUrčování obsahu temné hmoty přímo z pozorování bývá pro nespecialisty složité, protože vyžaduje filtraci dat, výběr modelů a prokládání dat modelem – tedy přizpůsobování teoretického modelu naměřeným hodnotám. Předložený nástroj tyto kroky zjednodušuje a shrnuje do několika přehledných vztahů navazujících na historické myšlenky Fritze Zwickyho a Very Rubinové. Srovnání s pokročilými výpočetními metodami ukázalo, že tento jednoduchý rámec poskytuje kvantitativně spolehlivé a kvalitní výsledky.\n\nProč je to zajímavé: Jak vyučovat základy astrofyziky a kosmologie tak, aby studenti dokázali pracovat s reálnými astronomickými daty i v časově omezených kurzech? Tento přehledný postup pomáhá odpovídat na tuto otázku tím, že umožňuje snadno a přesně určit vlastnosti temné hmoty bez nutnosti procházet nepřehledné množství složité odborné literatury.",
+    "url": "http://arxiv.org/abs/2612.10025v1",
+    "source": "arXiv",
+    "original_title": "Dark Matter estimation as simple as possible",
+    "published": "2026-12-06T21:21:29+00:00",
+    "inserted_at": "2026-12-08T08:26:56.029391+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Vědci navrhli jednoduchý výpočetní postup, který umožňuje snadno zjišťovat podíl a rozložení temné hmoty v galaxiích a jejich kupách přímo z napozorovaných dat.",
+      "Nástroj staví na datech z přehlídek SPARC, SARS či kupy Coma a dosahuje srovnatelně kvalitních výsledků jako výrazně složitější modely.",
+      "Nový metodický rámec má usnadnit výuku v úvodních kurzech astrofyziky a kosmologie."
+    ]
+  },
+  {
+    "id": "2612.11045v1",
+    "title": "Rotace černých děr v otiscích doznívání gravitačních vln",
+    "summary": "Nová přehledová studie zkoumá, jak lze určit rotace černých děr z rozboru doznívání gravitačních vln. Doznívání představuje fázi gravitačních vln uvolňovaných po splynutí binární černé díry (dvojice černých děr), během níž nově vzniklý objekt kmitáním zklidňuje svůj tvar. Autor zhodnotil měření ze sítě detektorů LIGO-Virgo-KAGRA u výjimečných událostí GW150914, GW190521, GW231123 a GW250114 a porovnal různé metody jejich vyhodnocení.\n\nFrekvence a míra tlumení vlnění ve fázi doznívání v sobě nesou informace o hmotnosti a rotaci výsledné černé díry, zatímco jeho amplitudy a fáze obsahují stopy po původních složkách. Výsledky ukazují, že odvozená rotace zásadně závisí na identifikaci kmitočtových módů, času počátku analýzy a předpokladech použitého modelu průběhu signálu, tedy teoretického popisu tvaru vlnění. U signálů GW150914 a GW250114 odpovídá odvozená rotace výsledné černé díry předpovědím z celkového průběhu splynutí. U událostí GW190521 a GW231123 však existují konkurenční interpretace kmitočtových módů, které vedou k podstatně odlišným vlastnostem výsledného objektu.\n\nProč je to zajímavé: Analýza doznívání pomáhá zodpovědět otázku, jak spolehlivě prověřit teoretické modely celkového splynutí černých děr a zda dokážeme přesně určit jejich rotace i z nezávislé závěrečné fáze signálu.",
+    "url": "http://arxiv.org/abs/2612.11045v1",
+    "source": "arXiv",
+    "original_title": "Black Hole Spins from Ringdown Gravitational Waves",
+    "published": "2026-12-07T13:24:55+00:00",
+    "inserted_at": "2026-12-08T08:26:56.029391+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Analýza závěrečného doznívání gravitačních vln nabízí nezávislý způsob, jak změřit rotaci černých děr vzniklých při jejich splynutí.",
+      "Zatímco u událostí GW150914 a GW250114 odpovídá zjištěná rotace celkovým teoretickým modelům, u signálů GW190521 a GW231123 závisí výsledky na zvolené interpretaci kmitočtových módů.",
+      "Výzkum tak zdůrazňuje citlivost odhadovaných vlastností černých děr na metodiku zpracování dat a teoretické předpoklady."
+    ]
+  },
+  {
+    "id": "2612.09251v1",
+    "title": "Gravitace inspirovaná strunami vysvětluje data z DESI i Hubbleovo napětí",
+    "summary": "Vědci ve studii zkoumali šest scénářů takzvané Einsteinovy-Gauss-Bonnetovy gravitace. Jde o teoretickou modifikaci obecné relativity inspirovanou teorií strun, která do popisu gravitace přidává skalární pole — teoretické pole prostupující prostor, jež mění vlastnosti gravitace. Autoři zjistili, že tyto modely dokážou souběžně vysvětlit ranou kosmickou inflaci i současné zrychlené rozpínání vesmíru přisuzované temné energii.\n\nAutoři porovnali předpovědi modelů s nejnovějšími pozorovacími daty. Použili katalog supernov Pantheon+, data reliktního záření, měření Hubbleova parametru a výsledky přehlídky DESI sledující baryonové akustické oscilace — zamrznuté otisky zvukových vln z raného vesmíru v rozložení galaxií. Pokud se skalární pole a jeho potenciál v pozdním vesmíru blíží konstantním hodnotám, vyhovuje všech šest variant pozorováním. Podle ukazatele shody χ² i Akaikeho informačního kritéria, jež hodnotí kvalitu modelu s přihlédnutím k jeho složitosti, dosáhly tyto modely lepší shody s daty než standardní kosmologický model ΛCDM. Zároveň předpovídají vyšší hodnotu současného tempa rozpínání, čímž na úrovni 1σ částečně zmírňují Hubbleovo napětí, tedy nesoulad mezi různými měřeními rychlosti rozpínání vesmíru.\n\nProč je to zajímavé: Práce ukazuje, že modifikovaná gravitace vycházející z teorie strun může být úspěšnější alternativou ke standardnímu modelu ΛCDM. Pomáhá odpovídat na otázku, zda za zrychleným rozpínáním vesmíru stojí kosmologická konstanta, nebo změna samotných zákonů gravitace.",
+    "url": "http://arxiv.org/abs/2612.09251v1",
+    "source": "arXiv",
+    "original_title": "DESI Observationally Compatible String-inspired Gravity",
+    "published": "2026-12-05T23:44:25+00:00",
+    "inserted_at": "2026-12-08T08:26:56.029391+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Nové modely gravitace inspirované teorií strun dokážou lépe popsat vývoj vesmíru než dosavadní standardní model ΛCDM.",
+      "Při testování na nejnovějších datech z přehlídky DESI či katalogu supernov dosáhlo šest variant takzvané Einsteinovy-Gauss-Bonnetovy gravitace vyšší statistické shody s pozorováním.",
+      "Navíc předpovídají rychlejší současné rozpínání vesmíru, čímž částečně snižují takzvané Hubbleovo napětí."
+    ]
+  },
+  {
+    "id": "2612.11083v1",
+    "title": "RockCube: Pradávné minerály jako detektory ultraenergetických neutrin",
+    "summary": "Vědci navrhli nový koncept paleodetektoru s názvem RockCube, který má v pradávných horninách vyhledávat stopy po zásazích jednotlivých kosmických elektronových antineutrin o extrémně vysokých energiích. Minerály totiž dokážou uchovat mikroskopická poškození vzniklá při částicových srážkách po geologické časové škály trvající až miliardy let.\n\nKlíčovou myšlenkou metody je pátrání po prostorově provázaných otiscích, které v mřížce horniny zanechá částicová sprška z takzvané Glashowovy rezonance – tedy ze specifické reakce vysoce energetického antineutrina s elektronem. Autorský tým simuloval tento děj v halitu (kamenné soli), který posloužil jako srovnávací materiál. Počítačové simulace ukázaly, že vzniklé zpětné rázy jáder – tedy odmrštění atomových jáder po srážce, která v mřížce zanechá stopu – tvoří protáhlý vzor soustředěný podél osy spršky. Tento charakteristický otisk poskytuje základ pro budoucí laboratorní testy, jež mají ověřit, zda lze tyto zakonzervované stopy v reálném geologickém záznamu zachytit.\n\nProč je to zajímavé: Současné fyzikální detektory mají omezený objem i dobu provozu, což ztěžuje zachycení nejvzácnějších částic s nejvyššími energiemi. Pokud by se předpovězený vzor v krystalech podařilo experimentálně potvrdit, mohly by metrové vzorky hornin fungovat jako přirozená observatoř s miliardaletou expozicí pro výzkum extrémních vesmírných zdrojů.",
+    "url": "http://arxiv.org/abs/2612.11083v1",
+    "source": "arXiv",
+    "original_title": "RockCube: A meter-scale natural observatory for ultra-high-energy neutrinos with billion-year exposure",
+    "published": "2026-12-07T13:45:02+00:00",
+    "inserted_at": "2026-12-08T08:26:56.029391+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Vědci navrhli nový koncept paleodetektoru RockCube, který má hledat stopy vzácných kosmických neutrin přímo v pradávných horninách.",
+      "Počítačové simulace na kamenné soli ukázaly, že extrémně energetická antineutrina zanechávají v mřížce minerálu charakteristický protáhlý vzor otisků po zpětných rázech jáder.",
+      "Metrový vzorek přírodního krystalu by tak mohl fungovat jako unikátní observatoř s miliardaletou dobou expozice."
+    ]
+  },
+  {
+    "id": "2612.10954v1",
+    "title": "Jak příští generace detektorů gravitačních vln odhalí nitro neutronových hvězd?",
+    "summary": "Výzkum zkoumal, s jakou přesností dokážou detektory gravitačních vln rozlišit různé modely vnitřního složení neutronových hvězd. Klíčovým ukazatelem je slapová deformovatelnost podvojné soustavy, což je měřitelná vlastnost popisující, jak silně se dvě hvězdy navzájem gravitací deformují těsně před splynutím.\n\nPomocí metody Fisherovy matice (statistického nástroje pro odhad nejistot měření) a modelu průběhu signálu TaylorF2, který matematicky popisuje tvar vysílané vlnové křivky, simulovali autoři signál podobný známému splynutí neutronových hvězd GW170817. Testovali tři různé stavové rovnice (teoretické modely popisující vztah mezi tlakem a hustotou ultrahusté hmoty) označené jako Liu, NL3 a QMC. U vylepšeného detektoru druhé generace LIGO A+ byl jasně odlišitelný pouze model NL3, zatímco modely Liu a QMC byly rozlišitelné jen těsně na hranici možností. Plánovaná observatoř třetí generace Einstein Telescope však díky výrazně vyšší citlivosti umožní spolehlivě rozlišit všechny tři modely od sebe. U mezní dvojice Liu a QMC dosáhne LIGO A+ rozlišení na úrovni jedné směrodatné odchylky do vzdálenosti přibližně 100 megaparseků, zatímco Einstein Telescope rozšíří tento dosah až na přibližně 700 megaparseků.\n\nProč je to zajímavé: Práce pomáhá odpovědět na otázku, jak se chová hmota při extrémních hustotách v jádrech neutronových hvězd, které nelze nasimulovat v pozemských laboratořích. Ukazuje, že až detektory třetí generace poskytnou dostatečně přesná data k určení správného teoretického modelu ultrahusté jaderné hmoty.",
+    "url": "http://arxiv.org/abs/2612.10954v1",
+    "source": "arXiv",
+    "original_title": "Distinguishability of Neutron Star Equations of State with Next-Generation Gravitational-Wave Detectors",
+    "published": "2026-12-07T12:26:29+00:00",
+    "inserted_at": "2026-12-08T08:26:56.029391+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Nová studie ukazuje, jak přesně dokážou budoucí detektory gravitačních vln odhalit fyzikální vlastnosti vnitra neutronových hvězd.",
+      "Zatímco chystaný upgrade detektoru LIGO A+ odliší jen výrazně odlišné modely husté hmoty, plánovaná observatoř Einstein Telescope spolehlivě rozliší i velmi podobné teoretické rovnice.",
+      "Astrofyzici tak získají klíčový nástroj k pochopení chování hmoty za podmínek, které na Zemi nelze žádným způsobem napodobit."
+    ]
+  },
+  {
+    "id": "2612.09538v1",
+    "title": "Hledání hmotnosti neutrin: Jak typ temné energie mění odhadované limity",
+    "summary": "Vědci v nové studii zkoumali, jak volba matematického modelu temné energie a použitých pozorovacích dat ovlivňuje stanovení horního limitu pro celkovou hmotnost neutrin. Zjistili, že odvozená hmotnost těchto velmi lehkých částic významně závisí na tom, zda je temná energie vnímána jako neměnná konstanta, nebo jako v čase se měnící veličina.\n\nAutoři zkombinovali pozorování reliktního záření (CMB), data ze tří přehlídek supernov typu Ia (Pantheon+, Union3 a DES-Dovekie) a měření baryových akustických oscilací (BAO). BAO představují otisky zvukových vln v rozložení hmoty raného vesmíru a fungují jako takzvané standardní pravítko, tedy přesné měřítko pro určování vesmírných vzdáleností. Vědci analyzovali standardní model ΛCDM, model wCDM a pět modelů dynamické temné energie (CPL, BA, EXP, JBP a LOG), které předpokládají proměnlivé působení temné energie v čase a liší se způsobem, jakým popisují její vývoj.\n\nHorní limit celkové hmotnosti neutrin dosáhl při 95% spolehlivosti hodnot 0,0683 až 0,0706 elektronvoltů (eV) pro model ΛCDM a 0,0631 až 0,0661 eV pro model wCDM. Mezi dynamickými modely dává nejpřísnější omezení hmotnosti model JBP, naopak nejvolnější limit poskytuje model LOG. Přidání dat z vesmírných chronometrů – metody určující tempo rozpínání vesmíru z měření věku starých galaxií – limity hmotnosti neutrin dále zpřísňuje. Naopak uvolnění efektivního počtu druhů neutrin Nₑff (parametru popisujícího množství reliktních druhů částic) limity oslabuje. Pětiletý simulovaný scénář přesnějších dat BAO snížil limit v modelu ΛCDM až na 0,0618 eV.\n\nProč je to zajímavé:\nVýzkum pomáhá zodpovědět otázku, jaká je skutečná celková hmotnost neutrin a do jaké míry jsou kosmologické odhady zatíženy nejistotami v modelu temné energie. Výsledky ukazují, že přesné určení vlastností neutrin vyžaduje současné zpřesňování fyziky temného sektoru i pozorovací přesnosti supernov.",
+    "url": "http://arxiv.org/abs/2612.09538v1",
+    "source": "arXiv",
+    "original_title": "Cosmological Neutrino-Mass Constraints across Dark-Energy Parameterizations",
+    "published": "2026-12-06T09:10:32+00:00",
+    "inserted_at": "2026-12-08T08:26:56.029391+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Horní limit pro hmotnost neutrin výrazně závisí na tom, jakým způsobem kosmologové popisují temnou energii.",
+      "Nová studie kombinující data z reliktního záření, supernov a měření vzdáleností ukázala, že dynamické modely temné energie dávají odlišné odhady než standardní model.",
+      "Pro přesné určení hmotnosti těchto lehkých částic tak bude klíčové lépe porozumět zrychlenému rozpínání vesmíru."
+    ]
+  },
+  {
     "id": "https://www.sciencedaily.com/releases/2026/12/261201005902.htm",
     "title": "Fyzika držící pohromadě atomová jádra by mohla rozpínat vesmír",
     "summary": "Vědci z Univerzity Britské Kolumbie a Univerzity v Sheffieldu navrhují nové vysvětlení pro zrychlené rozpínání vesmíru. Podle jejich hypotézy by temná energie mohla pramenit ze stejné základní fyziky, která drží pohromadě atomová jádra.\n\nZrychlování kosmické expanze představuje jednu z největších záhad moderní fyziky. Podle modelu by temná energie mohla vznikat jako odezva kvantového vakua na rozpínání vesmíru. Autoři vycházejí z kvantové chromodynamiky, teorie silné interakce mezi kvarky a gluony. Model porovnali s již dostupnými údaji o kosmickém mikrovlnném pozadí, rozložení galaxií a supernovách. Shoda s daty sama o sobě nepotvrzuje, že temná energie má právě tento původ.\n\nProč je to zajímavé:\nPráce se zabývá konkrétní otázkou, jaký je původ temné energie odpovědné za zrychlené rozpínání vesmíru. Naznačuje, že řešení by mohlo spočívat v již známých principech jaderné fyziky bez nutnosti vymýšlet dosud neznámé síly.",

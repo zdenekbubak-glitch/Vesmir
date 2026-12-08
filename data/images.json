@@ -1,5 +1,45 @@
 [
   {
+    "id": "apod-2026-12-08",
+    "title": "Komplex mlhoviny Carina z Vesmírného dalekohledu Nancy Grace Roman",
+    "caption": "Nový Vesmírný dalekohled Nancy Grace Romanové agentury NASA zachytil detailní širokoúhlý pohled na komplex mlhoviny Carina, jedno z nejrušnějších hvězdných sousedství. Tento převážně infračervený snímek odhaluje dosud neviděné detaily v zářícím plynu a temném prachu poblíž mladých hvězd, včetně známých Kosmických útesů. Teleskop se bude k těmto širokým zorným polím opakovaně vracet, aby zkoumal proměnlivost vesmíru, odhaloval tisíce exoplanet a objevoval vzdálené supernovy.",
+    "thumb": "assets/gallery/apod-2026-12-08.jpg",
+    "image": "assets/gallery/apod-2026-12-08.jpg",
+    "source": "NASA APOD",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
+    "published": "2026-12-08",
+    "credit": "NASA , STScI , Caltech/IPAC ; Processing: J. DePasquale (STScI), A. Pagan (STScI), R. Hurt (Caltech/IPAC), D. Fadda (STScI), M. Rizzo (NASA-GSFC)",
+    "creator": {
+      "@type": "Organization",
+      "name": "NASA , STScI , Caltech/IPAC ; Processing: J. DePasquale (STScI), A. Pagan (STScI), R. Hurt (Caltech/IPAC), D. Fadda (STScI), M. Rizzo (NASA-GSFC)"
+    },
+    "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
+    "original_title": "Carina Nebula Complex from Roman Space Telescope",
+    "lang": "cs",
+    "needs_translation": false,
+    "inserted_at": "2026-12-08T08:31:20.432197+00:00"
+  },
+  {
+    "id": "apod-2026-12-05",
+    "title": "První den sondy MESSENGER",
+    "caption": "Jeden sluneční den na Merkuru trvá přibližně 176 pozemských dnů a během svého prvního takového dne na oběžné dráze nasnímala sonda MESSENGER téměř celý povrch této planety. Z tisíců snímků vznikla globální černobílá i barevná mapa, jejichž ukázky vycentrované na 75. poledník východní délky vidíme na tomto obrázku. Průkopnická výzkumná mise první družice Merkuru skončila 30. dubna 2015 plánovaným dopadem na jeho povrch.",
+    "thumb": "assets/gallery/apod-2026-12-05.jpg",
+    "image": "assets/gallery/apod-2026-12-05.jpg",
+    "source": "NASA APOD",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-5-messengers-first-day/",
+    "published": "2026-12-05",
+    "credit": "NASA / JHU APL / CIW",
+    "creator": {
+      "@type": "Organization",
+      "name": "NASA / JHU APL / CIW"
+    },
+    "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2026-december-5-messengers-first-day/",
+    "original_title": "MESSENGER&#039;s First Day",
+    "lang": "cs",
+    "needs_translation": false,
+    "inserted_at": "2026-12-08T08:31:20.432197+00:00"
+  },
+  {
     "id": "roman-prvni-snimky-2026-carina",
     "title": "Mlhovina Carina: kolébka i místo zániku hvězd",
     "caption": "Infračervená mozaika ukazuje plyn, prach a přes dva miliony hvězd v části komplexu mlhoviny Carina. Dalekohled Roman nasnímal tři sousední pole za devět hodin.",
@@ -1685,136 +1725,5 @@
     "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2026-september-4-na-uhane-mahoe-huki-pu-i-ke-ola/",
     "rights_verified_on": "2026-11-04",
     "permalink_title": "Dvojí duchové společně tvořící život"
-  },
-  {
-    "id": "apod-2026-09-03",
-    "title": "Zatmění a čáp",
-    "caption": "Na snímku zachycujícím čápa na hnízdě v Polsku během částečné fáze nedávného zatmění se nabízí otázka, jak zvířata reagují na úplné zatmění Slunce. Během úplné fáze se příroda zahalí do tmy, začnou se ozývat noční tvorové jako cvrčci či žáby a ptáci ztichnou nebo se ukládají ke spánku. Jakmile se sluneční světlo vrátí, zpěvní ptáci přivítají toto nové „ráno“ svým ranním zpěvem.",
-    "thumb": "assets/gallery/apod-2026-09-03.jpg",
-    "image": "assets/gallery/apod-2026-09-03.jpg",
-    "source": "NASA APOD",
-    "url": "https://science.nasa.gov/image-article/apod-2026-september-3-the-eclipse-and-the-stork/",
-    "published": "2026-09-03",
-    "credit": "Włodzimierz Bubak",
-    "original_title": "The Eclipse and the Stork",
-    "lang": "cs",
-    "needs_translation": false,
-    "inserted_at": "2026-10-01T10:43:21.490118+00:00",
-    "creator": {
-      "@type": "Person",
-      "name": "Włodzimierz Bubak"
-    },
-    "copyrightNotice": "Włodzimierz Bubak",
-    "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2026-september-3-the-eclipse-and-the-stork/",
-    "rights_verified_on": "2026-11-04"
-  },
-  {
-    "id": "apod-2026-09-02",
-    "title": "Sluneční zatmění a kultura",
-    "caption": "Představte si, že jste nikdy neslyšeli o zatmění Slunce, a náhle byste byli svědky toho, jak Slunce mizí a zanechává za sebou jen zářivý prstenec. Lidé si tyto úkazy v historii vysvětlovali mnoha způsoby – ve starověkém Řecku zatmění znamenalo hněv bohů a opuštění lidstva, zatímco pro lid Diné představuje tento nebeský úkaz čas obnovy.",
-    "thumb": "assets/gallery/apod-2026-09-02.jpg",
-    "image": "assets/gallery/apod-2026-09-02.jpg",
-    "source": "NASA APOD",
-    "url": "https://science.nasa.gov/image-article/apod-2026-september-2-solar-eclipses-and-culture/",
-    "published": "2026-09-02",
-    "credit": "Javier Castro",
-    "original_title": "Solar Eclipses and Culture",
-    "lang": "cs",
-    "needs_translation": false,
-    "inserted_at": "2026-10-01T10:43:21.490118+00:00",
-    "creator": {
-      "@type": "Person",
-      "name": "Javier Castro"
-    },
-    "copyrightNotice": "Javier Castro",
-    "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2026-september-2-solar-eclipses-and-culture/",
-    "rights_verified_on": "2026-11-04"
-  },
-  {
-    "id": "apod-2026-09-28",
-    "title": "Kosmické latte: Průměrná barva světla galaxií",
-    "caption": "Jakou barvu by měl vesmír, kdybychom rozmazali a smíchali světlo z celé oblohy? Astronomové výpočtem průměrného světla z 200 000 galaxií zjistili, že výsledným odstínem je béžová barva s kódovým označením #FFF8E7, známá jako „kosmické latté“. Tato barva za posledních 10 miliard let výrazně ztrácí modrý nádech, což značí postupný nárůst červenějších hvězd.",
-    "thumb": "assets/gallery/apod-2026-09-28.jpg",
-    "image": "assets/gallery/apod-2026-09-28.jpg",
-    "source": "NASA APOD",
-    "url": "https://apod.nasa.gov/apod/ap260928.html",
-    "published": "2026-09-28",
-    "credit": "NASA / APOD",
-    "inserted_at": "2026-09-28T07:35:31.579688+00:00",
-    "permalink_title": "Kosmické latté: Průměrná barva vesmíru"
-  },
-  {
-    "id": "apod-2026-09-27",
-    "title": "Andromeda před zpracováním snímku",
-    "caption": "Záběr galaxie v Andromedě vznikl složením 223 pětiminutových expozic pořízených v Portugalsku v roce 2019. V původní mozaice jsou patrné stopy letadel a družic, zásahy kosmického záření i vadné pixely. Specializované astronomické programy tyto rušivé stopy při dalším zpracování výrazně potlačily.",
-    "thumb": "assets/gallery/apod-2026-09-27.jpg",
-    "image": "assets/gallery/apod-2026-09-27.jpg",
-    "source": "NASA APOD",
-    "url": "https://apod.nasa.gov/apod/ap260927.html",
-    "published": "2026-09-27",
-    "credit": "NASA / APOD",
-    "inserted_at": "2026-09-27T07:28:17.095117+00:00",
-    "permalink_title": "Andromeda před Photoshopem"
-  },
-  {
-    "id": "apod-2026-09-25",
-    "title": "Kulová hvězdokupa Omega Centauri",
-    "caption": "Kulová hvězdokupa Omega Centauri (NGC 5139) obsahuje v průměru 150 světelných let přibližně 10 milionů hvězd mnohem starších než Slunce. Ve vzdálenosti 15 000 světelných let jde o největší a nejjasnější z asi 200 známých kulových hvězdokup v halu naší Galaxie. Na rozdíl od běžných hvězdokup obsahuje několik různých hvězdných populací, takže se může jednat o pozůstatek jádra malé galaxie pohlcené Mléčnou dráhou.",
-    "thumb": "assets/gallery/apod-2026-09-25.jpg",
-    "image": "assets/gallery/apod-2026-09-25.jpg",
-    "source": "NASA APOD",
-    "url": "https://apod.nasa.gov/apod/ap260925.html",
-    "published": "2026-09-25",
-    "credit": "Javier O. Cadenas Parra",
-    "inserted_at": "2026-09-27T07:28:17.095117+00:00"
-  },
-  {
-    "id": "apod-2026-09-26",
-    "title": "Zrcadlený meteor a Mléčná dráha",
-    "caption": "Dne 15. srpna proťal noční oblohu nad observatoří Roque de los Muchachos na ostrově La Palma tento jasný meteor z roje Perseid. V popředí úchvatné scény s centrem Mléčné dráhy a jejími temnými prachovými mračny se vyjímá 23metrové zrcadlo prototypu teleskopu LST-1. Tento dalekohled sítě Cherenkov Telescope Array Observatory je navržen k detekci extrémně krátkých světelných záblesků v atmosféře.",
-    "thumb": "assets/gallery/apod-2026-09-26.jpg",
-    "image": "assets/gallery/apod-2026-09-26.jpg",
-    "source": "NASA APOD",
-    "url": "https://apod.nasa.gov/apod/ap260926.html",
-    "published": "2026-09-26",
-    "credit": "Jeff Dai",
-    "inserted_at": "2026-09-26T07:29:43.123109+00:00"
-  },
-  {
-    "id": "apod-2026-09-24",
-    "title": "Duchové pěti supernov",
-    "caption": "Snímek z marocké observatoře Oukaïmeden vznikal přibližně 200 hodin. V souhvězdí Vozky zobrazuje pět pozůstatků supernov, včetně mlhoviny Špagety (G180.0−1.7). Červené značí záření vodíku a modré záření kyslíku v jemných vláknech plynu.",
-    "thumb": "assets/gallery/apod-2026-09-24.jpg",
-    "image": "assets/gallery/apod-2026-09-24.jpg",
-    "source": "NASA APOD",
-    "url": "https://apod.nasa.gov/apod/ap260924.html",
-    "published": "2026-09-24",
-    "credit": "Stephane Vetter, Yann Sainty\n Text: \nCecilia Chirenti \n(NASA\nGSFC, \nUMCP, \nCRESST II)",
-    "inserted_at": "2026-09-26T07:29:43.123109+00:00"
-  },
-  {
-    "id": "apod-2026-09-23",
-    "title": "Nový kráter na Měsíci: McGetchin",
-    "caption": "Mezi dubnem a květnem 2024 narazil do Měsíce objekt o velikosti keporkaka a vytvořil kráter McGetchin široký jako dvě fotbalová hřiště. Sonda LRO zachytila unikátní snímky před tímto dopadem i po něm, přičemž ke vzniku kráterů této velikosti dochází v průměru jen jednou za 132 let. Dopad rozvířil měsíční regolit a termální snímkování odhalilo, že událost ovlivnila oblast mnohem větší, než je samotný viditelný kráter.",
-    "thumb": "assets/gallery/apod-2026-09-23.jpg",
-    "image": "assets/gallery/apod-2026-09-23.jpg",
-    "source": "NASA APOD",
-    "url": "https://apod.nasa.gov/apod/ap260923.html",
-    "published": "2026-09-23",
-    "credit": "NASA / APOD",
-    "inserted_at": "2026-09-23T07:34:31.473137+00:00"
-  },
-  {
-    "id": "apod-2026-09-22",
-    "title": "Letadlo a vesmírná stanice před Sluncem",
-    "caption": "Při fotografování z obce Prasek v červnu zachytil Petr Horálek plánovaný přelet Mezinárodní vesmírné stanice přes sluneční kotouč. Během stejné expozice před Sluncem náhodou proletělo letadlo. Na kotouči jsou patrné také sluneční skvrny.",
-    "thumb": "assets/gallery/apod-2026-09-22.jpg",
-    "image": "assets/gallery/apod-2026-09-22.jpg",
-    "source": "NASA APOD",
-    "url": "https://apod.nasa.gov/apod/ap260922.html",
-    "published": "2026-09-22",
-    "credit": "Petr Horalek /\nInst. Physics Opava",
-    "inserted_at": "2026-09-22T07:32:54.436193+00:00",
-    "permalink_title": "Náhodné trojité seřazení: Letadlo, vesmírná stanice a Slunce"
   }
 ]
