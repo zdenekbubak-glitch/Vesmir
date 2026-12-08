@@ -4614,7 +4614,7 @@
     "title": "Jak třídíme hvězdy a co nám jejich označení říká?",
     "theme": "svetlo-a-mereni-vesmiru",
     "published": "2026-10-29",
-    "updated": "2026-11-18",
+    "updated": "2026-12-08",
     "description": "Spektrální třídy OBAFGKM, podtřídy a třídy svítivosti. Jak číst označení Slunce G2 V a rozlišit teplotu, velikost a vývojovou etapu hvězdy.",
     "perex": "Označení G2 V nebo M5 V je stručnou zprávou o vlastnostech hvězdy. Písmena a číslice pomáhají rozpoznat její povrchovou teplotu a odlišit hvězdy hlavní posloupnosti od obrů. Ukážeme si, jak se v tomto třídění vyznat a proč je důležité i při hledání planet.",
     "sections": [
@@ -4715,6 +4715,10 @@
         }
       },
       {
+        "heading": "Magnituda: jak jasná je hvězda?",
+        "body": "**Hvězdná velikost** říká, jak jasná je hvězda na logaritmické stupnici. Její jednotkou je **magnituda (mag)**. Navzdory názvu nejde o rozměr hvězdy a není to ani třída svítivosti: římské V v označení G2 V žádnou magnitudu neudává.\n\nČím menší číslo, tím jasnější hvězda. Ve stejném pásmu světla (například ve stejném filtru) je hvězda s 1 mag přibližně 2,512krát jasnější než hvězda s 2 mag. Rozdíl 5 mag znamená stonásobný poměr jasností.\n\n- **Zdánlivá hvězdná velikost** udává, jak jasnou hvězdu vidíme ze Země. Záleží na tom, kolik světla hvězda vyzařuje v daném pásmu, jak je daleko a kolik světla zeslabí prach po cestě.\n- **Absolutní hvězdná velikost** udává, jaká by byla její zdánlivá hvězdná velikost ze vzdálenosti 10 parseků (asi 32,6 světelného roku), bez zeslabení prachem. Díky stejné referenční vzdálenosti tak můžeme porovnávat hvězdy nezávisle na tom, jak daleko od nás skutečně jsou.\n\nJak pomáhá porovnání obou hodnot měřit vzdálenosti, ukazuje [příklad Leavittové a cefeid](https://kosmonovinky.cz/kosmopedie/jak-henrietta-leavittova-pomohla-zmerit-vesmir.html)."
+      },
+      {
         "heading": "Jak pomáhá H-R diagram",
         "body": "**Hertzsprungův–Russellův diagram**, zkráceně H-R diagram, porovnává povrchovou teplotu a zářivý výkon hvězd. Teplota na vodorovné ose obvykle klesá zleva doprava, výkon roste směrem vzhůru. Podobné hvězdy se seskupují do charakteristických oblastí:\n\n- **Hlavní posloupnost** vede od horkých zářivých hvězd vlevo nahoře k chladným slabším hvězdám vpravo dole.\n- **Obři a veleobři** mají při své teplotě velký vyzařující povrch a vysoký výkon.\n- **Bílí trpaslíci** mají malou vyzařující plochu. I s horkým povrchem proto mohou mít nízký celkový výkon.\n\nUmístění na diagramu popisuje vlastnosti hvězdy v dané době. Její pohyb mezi oblastmi během života se odvozuje z vývojových modelů a porovnávání s pozorováním.",
         "image_id": "schema-hr-diagram"
@@ -4733,7 +4737,7 @@
       },
       {
         "heading": "Zdroje a další čtení",
-        "body": "- [Las Cumbres Observatory: spektrální řada a její historický vznik](https://lco.global/spacebook/stars/types-stars/)\n- [NASA: hvězdy jako hostitelé exoplanet](https://science.nasa.gov/exoplanets/stars/)\n- [NASA SOHO: Slunce jako G2 V](https://soho.nascom.nasa.gov/explore/notsofaq.html)\n- [SIMBAD/CDS: spektrální typy a třídy svítivosti](https://simbad.u-strasbg.fr/Pages/guide/chD.htx)\n- [STScI/MAST: značení různých typů hvězd a pozůstatků](https://archive.stsci.edu/spec_class/spec_class_tables.html)\n- [ESA Gaia: čtení H-R diagramu](https://www.esa.int/ESA_Multimedia/Images/2018/04/Gaia_s_Hertzsprung-Russell_diagram)\n- [NASA: hlavní skupiny hvězd a hnědí trpaslíci](https://science.nasa.gov/universe/stars/types/)"
+        "body": "- [Las Cumbres Observatory: spektrální řada a její historický vznik](https://lco.global/spacebook/stars/types-stars/)\n- [NASA: hvězdy jako hostitelé exoplanet](https://science.nasa.gov/exoplanets/stars/)\n- [NASA SOHO: Slunce jako G2 V](https://soho.nascom.nasa.gov/explore/notsofaq.html)\n- [SIMBAD/CDS: spektrální typy a třídy svítivosti](https://simbad.u-strasbg.fr/Pages/guide/chD.htx)\n- [STScI/MAST: značení různých typů hvězd a pozůstatků](https://archive.stsci.edu/spec_class/spec_class_tables.html)\n- [ESA Gaia: čtení H-R diagramu](https://www.esa.int/ESA_Multimedia/Images/2018/04/Gaia_s_Hertzsprung-Russell_diagram)\n- [NASA: hlavní skupiny hvězd a hnědí trpaslíci](https://science.nasa.gov/universe/stars/types/)\n- [ESO: zdánlivá a absolutní hvězdná velikost](https://www.eso.org/~hboffin/Teaching/CMD.html)"
       }
     ],
     "why_box": "Označení hvězdy propojuje několik údajů, které při čtení astronomických zpráv často potkáváme zvlášť. Když rozumíme G2 V nebo M5 V, snáze si představíme hostitelskou hvězdu planety a víme, které další vlastnosti je potřeba zjistit měřením.",
