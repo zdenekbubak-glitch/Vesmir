@@ -1016,12 +1016,16 @@
     "theme": "galaxie",
     "description": "Galaxie rostou zhušťováním plynu, tvorbou hvězd a slučováním. Jak jejich vývoj souvisí s temnou hmotou a kosmickou sítí?",
     "published": "2026-10-18",
-    "updated": "2026-11-13",
+    "updated": "2026-12-08",
     "perex": "Galaxie rostou přísunem plynu, tvorbou hvězd a slučováním s dalšími soustavami. Jejich vývoj ovlivňují temná hmota, okolní prostředí i aktivita centrálních černých děr. Na větších měřítkách tvoří galaxie rozsáhlou kosmickou síť.",
     "sections": [
       {
         "heading": "Od počátečních nerovností k prvním galaxiím",
         "body": "Malé počáteční hustotní nerovnosti se působením gravitace zesilovaly. Temná hmota vytvářela hala, rozsáhlé koncentrace gravitačně působící hmoty, do nichž se postupně soustřeďoval plyn.\n\nKdyž plyn dokázal účinně chladnout a zhušťovat se, vznikaly hvězdy a první galaxie. Jejich další růst závisí na spojení gravitace, proudění plynu a energie uvolňované hvězdami a aktivními jádry."
+      },
+      {
+        "heading": "Hvězdné populace I, II a III",
+        "body": "Populace hvězd rozlišujeme hlavně podle jejich chemického složení a typického stáří. Astronomové říkají **kovy** všem prvkům těžším než helium, tedy i uhlíku nebo kyslíku. Jejich zastoupení ve hvězdě se nazývá **metalicita**.\n\n- **Populace III** označuje úplně první hvězdy. Vznikaly z prvotního plynu, který tvořily téměř výhradně vodík a helium. Předchozí hvězdy jej ještě nemohly obohatit těžšími prvky.\n- **Populace II** zahrnuje převážně staré hvězdy s nízkou metalicitou. Vznikly z plynu, do něhož se už dostalo malé množství těžších prvků. V Mléčné dráze je najdeme například v jejím halu a v kulových hvězdokupách.\n- **Populace I** zahrnuje hvězdy s vyšší metalicitou, které vznikly z více obohaceného plynu. Patří sem i Slunce a mnoho hvězd v disku Mléčné dráhy.\n\nŘímské číslice nejsou pořadím vzniku: nejstarší je populace III. Nejde ani o tři přesně ohraničené generace. Plyn se v různých částech galaxií obohacoval různou rychlostí."
       },
       {
         "heading": "Sběrači plynu",
@@ -1050,7 +1054,7 @@
       },
       {
         "heading": "Zdroje a další čtení",
-        "body": "- [NASA: velkorozměrové struktury](https://science.nasa.gov/universe/galaxies/large-scale-structures/)\n- [NASA: mapování kosmické sítě](https://science.nasa.gov/mission/hubble/science/science-highlights/mapping-the-cosmic-web/)\n- [ESA: vývoj struktur a první hvězdy](https://www.esa.int/Science_Exploration/Space_Science/Planck/History_of_cosmic_structure_formation)\n- [IllustrisTNG: modelování galaxií a zpětné vazby](https://www.tng-project.org/about/)\n- [UCLA: galaxie a vrchol kosmické hvězdné tvorby](https://cosmicdawn.astro.ucla.edu/cosmic_noon.html)\n- [NASA: vznik Sluneční soustavy před 4,6 miliardy let](https://science.nasa.gov/solar-system/solar-system-facts/)\n- [Planck 2018: parametry základního modelu ΛCDM](https://arxiv.org/abs/1807.06209)\n- [NASA: vývoj galaxií](https://science.nasa.gov/universe/galaxies/evolution/)\n- [NASA: vývoj galaxií a přísun plynu](https://science.nasa.gov/mission/webb/galaxies-over-time/)"
+        "body": "- [NASA: velkorozměrové struktury](https://science.nasa.gov/universe/galaxies/large-scale-structures/)\n- [NASA: mapování kosmické sítě](https://science.nasa.gov/mission/hubble/science/science-highlights/mapping-the-cosmic-web/)\n- [ESA: vývoj struktur a první hvězdy](https://www.esa.int/Science_Exploration/Space_Science/Planck/History_of_cosmic_structure_formation)\n- [IllustrisTNG: modelování galaxií a zpětné vazby](https://www.tng-project.org/about/)\n- [UCLA: galaxie a vrchol kosmické hvězdné tvorby](https://cosmicdawn.astro.ucla.edu/cosmic_noon.html)\n- [NASA: vznik Sluneční soustavy před 4,6 miliardy let](https://science.nasa.gov/solar-system/solar-system-facts/)\n- [Planck 2018: parametry základního modelu ΛCDM](https://arxiv.org/abs/1807.06209)\n- [NASA: vývoj galaxií](https://science.nasa.gov/universe/galaxies/evolution/)\n- [NASA: vývoj galaxií a přísun plynu](https://science.nasa.gov/mission/webb/galaxies-over-time/)\n- [ESO: první hvězdy a značení hvězdných populací (pozn. 1)](https://www.eso.org/public/australia/news/eso1524/)"
       }
     ],
     "why_box": "Mléčná dráha se během miliard let proměňovala a její vývoj pokračuje. Hvězdné proudy, pohyby sousedních galaxií a rozložení plynu nám umožňují rekonstruovat tuto historii a porovnávat ji s modely vzniku kosmických struktur.",
@@ -2510,7 +2514,7 @@
     "theme": "lide-a-objevy",
     "description": "Pravidelné proměny cefeid umožňují určit jejich svítivost. Jak Leavittová objevila tento vztah a proč je potřeba ještě kalibrace vzdáleností?",
     "published": "2026-10-26",
-    "updated": "2026-10-26",
+    "updated": "2026-12-08",
     "perex": "Henrietta Swan Leavittová (1868–1921) objevila pravidelnost, která umožnila měřit vzdálenosti daleko za hranicemi našeho hvězdného okolí. U cefeid souvisí doba změn jasnosti s jejich skutečnou svítivostí. Z pravidelně proměnné hvězdy se tak může stát ukazatel vzdálenosti.",
     "sections": [
       {
@@ -2520,6 +2524,10 @@
       {
         "heading": "Výhoda hvězd přibližně ve stejné vzdálenosti",
         "body": "Když se jedna hvězda na obloze jeví jasnější než druhá, nemusí to znamenat, že vydává více světla — může být jen blíž k nám. Bez znalosti vzdáleností proto nedokážeme z pozorované jasnosti určit, která hvězda má skutečně větší světelný výkon. Cefeidy v jedné vzdálené galaxii jsou však vůči nám přibližně stejně daleko. Rozdíly v jejich pozorované jasnosti proto převážně odrážejí rozdíly ve skutečném světelném výkonu.\n\nLeavittová si všimla, že **cefeidy s delší periodou jsou svítivější**. Vztah naznačila v roce 1908 a podrobněji doložila na 25 hvězdách v roce 1912. Nejde tedy o to, že každá cefeida svítí stejně: právě perioda nám pomáhá rozdíly určit."
+      },
+      {
+        "heading": "Co je hvězdná velikost (magnituda)?",
+        "body": "**Hvězdná velikost** vyjadřuje jasnost na logaritmické stupnici. Jednotka se jmenuje **magnituda** a značí se **mag**. Nejde o rozměr hvězdy: čím menší číslo, tím jasněji se hvězda v daném pásmu jeví. Hvězda s 1 mag je asi 2,512krát jasnější než hvězda s 2 mag měřená ve stejném pásmu. Rozdíl 5 mag znamená stonásobný rozdíl jasnosti.\n\n**Zdánlivá hvězdná velikost** říká, jak jasnou hvězdu vidíme ze Země. **Absolutní hvězdná velikost** říká, jakou zdánlivou hvězdnou velikost by měla ve vzdálenosti 10 parseků (asi 32,6 světelného roku), kdyby její světlo po cestě nezeslaboval prach. Když u cefeidy známe absolutní hvězdnou velikost z její periody, můžeme ji po zohlednění prachu porovnat s naměřenou zdánlivou velikostí a určit vzdálenost."
       },
       {
         "heading": "Jak z periody získáme vzdálenost",
@@ -2536,7 +2544,7 @@
       },
       {
         "heading": "Zdroje a další čtení",
-        "body": "- [Leavittová: Periods of 25 Variable Stars in the Small Magellanic Cloud, 1912](https://articles.adsabs.harvard.edu/pdf/1912HarCi.173....1L)\n- [Jodrell Bank: vznik a význam vztahu perioda–svítivost](https://www.jb.man.ac.uk/~tob/litmus-leavitt.html)\n- [Carnegie: klíč k měření vzdáleností](https://cosmology.carnegiescience.edu/timeline/1912.html)"
+        "body": "- [Leavittová: Periods of 25 Variable Stars in the Small Magellanic Cloud, 1912](https://articles.adsabs.harvard.edu/pdf/1912HarCi.173....1L)\n- [Jodrell Bank: vznik a význam vztahu perioda–svítivost](https://www.jb.man.ac.uk/~tob/litmus-leavitt.html)\n- [Carnegie: klíč k měření vzdáleností](https://cosmology.carnegiescience.edu/timeline/1912.html)\n- [Česká astronomická společnost: magnituda a stupnice jasnosti](https://www.astro.cz/clanky/slunecni-soustava/asteroids-home-fotometrie-planetek.html)\n- [ESO: zdánlivá a absolutní hvězdná velikost](https://www.eso.org/~hboffin/Teaching/CMD.html)"
       }
     ],
     "why_box": "Leavittová objevila vztah mezi periodou a svítivostí cefeid. Teprve jeho kalibrace a porovnání se světlem zachyceným na Zemi umožní určit vzdálenost.",
