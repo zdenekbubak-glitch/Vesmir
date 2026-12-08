@@ -4709,7 +4709,7 @@
     "title": "Slapová deformace dvojice neutronových hvězd",
     "kind": "výtvarná ilustrace s AI",
     "alt": "Slapová deformace dvojice neutronových hvězd",
-    "caption": "V těsné dvojici gravitace protahuje obě neutronové hvězdy směrem k sobě. Výtvarná ilustrace z ImageGenu, bez měřítka; přesná míra deformace není zobrazena.",
+    "caption": "Vzájemná gravitace protahuje neutronové hvězdy podél jejich spojnice. Bílé přerušované kružnice ukazují srovnávací tvar bez deformace; žluté šipky naznačují směr protažení, ne pohyb hvězd. Deformace je pro názornost zvýrazněná. Ilustrace byla vytvořena pomocí ImageGenu.",
     "credit": "Kosmologické novinky / ImageGen",
     "credit_links": [
       {
@@ -4723,19 +4723,20 @@
     "license": "Podmínky OpenAI",
     "license_url": "https://openai.com/policies/terms-of-use/",
     "manual_only": true,
-    "revision": 1,
+    "revision": 2,
     "layout": "contain",
     "preframed": true,
     "thumbnail_fit": "contain",
     "width": 1200,
     "height": 675,
-    "modifications": "zmenšení a převod do JPEG bez výřezu",
+    "modifications": "zvýraznění slapové deformace, zmenšení a převod do JPEG bez výřezu",
     "thumbnail_modifications": "zmenšení bez výřezu",
     "thumbnail": "assets/article-images/thumbs/kn-imagegen-neutronove-hvezdy-slapy.webp",
     "source_master": "assets/article-images/sources/kn-imagegen-neutronove-hvezdy-slapy.jpg",
-    "source_pixel_sha256": "bab3f58146bce73fe1ddc88a6b45ebb9a4ec698d31ed800115bbff624bd12ea6",
-    "source_master_sha256": "f4374cc33ae402738532ab6649c5c054a17f9ab164e0ee173b9f505af25cf6d5",
-    "verified_on": "2026-12-08"
+    "source_pixel_sha256": "cad8f096d1191b638d345dfb699a648bcd1a5fe94dca86d01ce50e8e983c1514",
+    "source_master_sha256": "930a4fd0c0e21d7145859b3dfb8b0076fd95a8ae2dba2282bd21cd71f47fbaaa",
+    "verified_on": "2026-12-08",
+    "thumbnail_revision": 2
   },
   {
     "id": "schema-kvazary-jet",
