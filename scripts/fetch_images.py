@@ -12,6 +12,7 @@ import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools'))
 from image_rights import apply_rights, source_metadata, clean_text
+from gallery_duplicates import duplicate_ids, gallery_signature, remember_duplicate, same_gallery_frame
 
 import feedparser
 import requests
@@ -388,8 +389,10 @@ def main():
         or "Věda NASA" in (item.get("title") or "")
         or (item.get("title") or "").startswith("APOD")
     }
-    new_raw = [c for c in candidates if c["id"] not in existing or c["id"] in bad_ids]
     history = [item for item in history if item.get("id") not in bad_ids]
+    aliases = {source_id for item in history for source_id in duplicate_ids(item)}
+    new_raw = [c for c in candidates
+               if c["id"] not in aliases and (c["id"] not in existing or c["id"] in bad_ids)]
     for bid in bad_ids:
         path = local_path_for(bid)
         if path.exists():
@@ -406,7 +409,29 @@ def main():
 
     now = datetime.now(timezone.utc).isoformat()
     new_items = []
+    visual_history = []
+    for item in history:
+        rel = item.get("image") or item.get("thumb")
+        if isinstance(rel, str) and rel.startswith(GALLERY_DIR.as_posix() + "/"):
+            sig = gallery_signature(rel)
+            if sig is not None:
+                visual_history.append((item, sig))
     for item in new_raw[:MAX_ITEMS]:
+        if item["id"] in aliases:
+            continue
+        if not store_local(item):
+            print(f"Snímek se nepodařilo stáhnout, vynechávám: {item['id']}")
+            continue
+        sig = gallery_signature(item["image"])
+        duplicate = next((previous for previous, candidate_sig in visual_history
+                          if same_gallery_frame(sig, candidate_sig)), None)
+        if duplicate is not None:
+            remember_duplicate(duplicate, item["id"])
+            aliases.add(item["id"])
+            print(f"Shodný snímek: {item['id']} už je v galerii jako {duplicate['id']}")
+            continue
+        if sig is not None:
+            visual_history.append((item, sig))
         enrich_source_metadata(item)
         item["original_title"] = item.get("title") or ""
         translated = translate_cs(client, item["title"], item["caption"]) if client else None
@@ -418,9 +443,6 @@ def main():
             item["lang"] = "en"
             item["needs_translation"] = True
             print(f"Ukládám anglicky: {item['original_title'][:60]}")
-        if not store_local(item):
-            print(f"Snímek se nepodařilo stáhnout, vynechávám: {item['id']}")
-            continue
         item["inserted_at"] = now
         new_items.append(item)
         print(f"Obrázek: {item['title'][:60]}")

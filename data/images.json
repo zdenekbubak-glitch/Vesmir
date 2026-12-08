@@ -1,25 +1,5 @@
 [
   {
-    "id": "apod-2026-12-08",
-    "title": "Komplex mlhoviny Carina z Vesmírného dalekohledu Nancy Grace Roman",
-    "caption": "Nový Vesmírný dalekohled Nancy Grace Romanové agentury NASA zachytil detailní širokoúhlý pohled na komplex mlhoviny Carina, jedno z nejrušnějších hvězdných sousedství. Tento převážně infračervený snímek odhaluje dosud neviděné detaily v zářícím plynu a temném prachu poblíž mladých hvězd, včetně známých Kosmických útesů. Teleskop se bude k těmto širokým zorným polím opakovaně vracet, aby zkoumal proměnlivost vesmíru, odhaloval tisíce exoplanet a objevoval vzdálené supernovy.",
-    "thumb": "assets/gallery/apod-2026-12-08.jpg",
-    "image": "assets/gallery/apod-2026-12-08.jpg",
-    "source": "NASA APOD",
-    "url": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
-    "published": "2026-12-08",
-    "credit": "NASA , STScI , Caltech/IPAC ; Processing: J. DePasquale (STScI), A. Pagan (STScI), R. Hurt (Caltech/IPAC), D. Fadda (STScI), M. Rizzo (NASA-GSFC)",
-    "creator": {
-      "@type": "Organization",
-      "name": "NASA , STScI , Caltech/IPAC ; Processing: J. DePasquale (STScI), A. Pagan (STScI), R. Hurt (Caltech/IPAC), D. Fadda (STScI), M. Rizzo (NASA-GSFC)"
-    },
-    "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
-    "original_title": "Carina Nebula Complex from Roman Space Telescope",
-    "lang": "cs",
-    "needs_translation": false,
-    "inserted_at": "2026-12-08T08:31:20.432197+00:00"
-  },
-  {
     "id": "apod-2026-12-05",
     "title": "První den sondy MESSENGER",
     "caption": "Jeden sluneční den na Merkuru trvá přibližně 176 pozemských dnů a během svého prvního takového dne na oběžné dráze nasnímala sonda MESSENGER téměř celý povrch této planety. Z tisíců snímků vznikla globální černobílá i barevná mapa, jejichž ukázky vycentrované na 75. poledník východní délky vidíme na tomto obrázku. Průkopnická výzkumná mise první družice Merkuru skončila 30. dubna 2015 plánovaným dopadem na jeho povrch.",
@@ -37,7 +17,10 @@
     "original_title": "MESSENGER&#039;s First Day",
     "lang": "cs",
     "needs_translation": false,
-    "inserted_at": "2026-12-08T08:31:20.432197+00:00"
+    "inserted_at": "2026-12-08T08:31:20.432197+00:00",
+    "duplicate_source_ids": [
+      "apod-2011-10-08"
+    ]
   },
   {
     "id": "roman-prvni-snimky-2026-carina",
@@ -61,6 +44,9 @@
     "gallery_keywords": [
       "Roman",
       "První snímky teleskopu Roman"
+    ],
+    "duplicate_source_ids": [
+      "apod-2026-12-08"
     ]
   },
   {
@@ -227,26 +213,6 @@
     "lang": "cs",
     "needs_translation": false,
     "inserted_at": "2026-12-07T08:25:53.565691+00:00"
-  },
-  {
-    "id": "apod-2011-10-08",
-    "title": "První sluneční den sondy MESSENGER",
-    "caption": "Jediný sluneční den na Merkuru trvá zhruba 176 pozemských dnů a během svého prvního takového dne na oběžné dráze od dubna 2011 nasnímala sonda MESSENGER téměř celý povrch této nejvnitřnější planety. Z tisíců pořízených snímků vznikly globální monochromatické i barevné mapy Merkuru, z nichž jsou zde zobrazeny ukázky se středem na 75. poledníku východní délky. Pionýrská mise této první družice Merkuru skončila 30. dubna 2015, kdy sonda po více než čtyřech letech výzkumu záměrně dopadla na povrch planety.",
-    "thumb": "assets/gallery/apod-2011-10-08.jpg",
-    "image": "assets/gallery/apod-2011-10-08.jpg",
-    "source": "NASA APOD",
-    "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
-    "published": "2011-10-08",
-    "credit": "NASA / JHU APL / CIW",
-    "creator": {
-      "@type": "Organization",
-      "name": "NASA / JHU APL / CIW"
-    },
-    "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
-    "original_title": "MESSENGER&#039;s First Day",
-    "lang": "cs",
-    "needs_translation": false,
-    "inserted_at": "2026-12-05T08:27:05.396537+00:00"
   },
   {
     "id": "apod-2026-12-04",
