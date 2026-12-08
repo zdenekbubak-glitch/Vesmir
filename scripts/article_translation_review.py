@@ -32,6 +32,10 @@ zkracování abstraktu ignoruj. Za věcnou opravu považuj i závěr, který jen
 opakuje výzkumnou otázku nebo slibuje, že ji práce pomáhá zodpovědět, pokud
 podklad dává konkrétní výsledek, omezení nebo doložený přínos. Závěr má říct,
 co se zjistilo a případně co ještě nevíme; nepovažuj hypotézu za potvrzenou.
+Oprav i věcně zavádějící formulaci, která vzbuzuje dojem, že studie určitou možnost testovala, přestože ji jen zmiňuje; neopakuj výhrady, které nejsou pro výklad výsledku
+nutné. Pokud podklad uvádí rozhodující podmínku nebo různý výsledek podle
+dat či kritéria, nepropusť závěr, který rozdíl či podmínku zakrývá obecným
+obratem.
 V tomto případě cituj jako source_quote přesný úryvek s výsledkem a jako
 czech_quote přesný úryvek z problematického závěru. Neměň styl ani text
 mimo nutné opravy. Z neúplného RSS nedovozuj rozpor ani chybějící
