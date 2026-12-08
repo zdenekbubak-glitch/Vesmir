@@ -28,7 +28,13 @@ Hledej jen závažné chyby: porušené slovo nebo větu, změněný či opačn�
 chybné číslo, jednotku, znaménko, záměnu veličin či vypuštěnou podmínku,
 bez níž se mění význam. U čísel ověř, ke které veličině a souboru patří
 (např. hvězdná oproti celkové hmotnosti). Zkratky, stylistiku a běžné
-zkracování abstraktu ignoruj. Z neúplného RSS nedovozuj rozpor ani chybějící
+zkracování abstraktu ignoruj. Za věcnou opravu považuj i závěr, který jen
+opakuje výzkumnou otázku nebo slibuje, že ji práce pomáhá zodpovědět, pokud
+podklad dává konkrétní výsledek, omezení nebo doložený přínos. Závěr má říct,
+co se zjistilo a případně co ještě nevíme; nepovažuj hypotézu za potvrzenou.
+V tomto případě cituj jako source_quote přesný úryvek s výsledkem a jako
+czech_quote přesný úryvek z problematického závěru. Neměň styl ani text
+mimo nutné opravy. Z neúplného RSS nedovozuj rozpor ani chybějící
 informaci bez opory v dodaném výňatku. Rozhodni:
 ok = bez doložitelné závažné chyby (reason může být prázdné);
 repair = jasná chyba s jednoznačnou opravou; vrať celý opravený český titulek
