@@ -4704,43 +4704,38 @@
     "height": 907
   },
   {
-    "id": "schema-neutronove-hvezdy-binary",
+    "id": "kn-imagegen-neutronove-hvezdy-slapy",
     "topic": "neutronove-hvezdy",
-    "title": "Dvojice neutronových hvězd",
-    "diagram": "binary",
-    "generated": true,
-    "kind": "vlastní schéma",
-    "subtopics": [
-      "general"
+    "title": "Slapová deformace dvojice neutronových hvězd",
+    "kind": "výtvarná ilustrace s AI",
+    "alt": "Slapová deformace dvojice neutronových hvězd",
+    "caption": "V těsné dvojici gravitace protahuje obě neutronové hvězdy směrem k sobě. Výtvarná ilustrace z ImageGenu, bez měřítka; přesná míra deformace není zobrazena.",
+    "credit": "Kosmologické novinky / ImageGen",
+    "credit_links": [
+      {
+        "text": "Odborný podklad",
+        "url": "https://arxiv.org/abs/2612.10954v1"
+      }
     ],
-    "alt": "Dvojice neutronových hvězd – vlastní kvalitativní schéma, nikoli pozorování",
-    "caption": "Dvojice neutronových hvězd: vlastní kvalitativní schéma. Nejde o naměřená data, fotografii ani výsledek numerické simulace.",
-    "credit": "Kosmologické novinky",
-    "credit_links": [],
-    "source": "https://kosmonovinky.cz/",
-    "source_id": "own-diagram:binary",
-    "license": "CC BY 4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "rights_url": "https://creativecommons.org/licenses/by/4.0/",
-    "rights_note": "Vlastní programově vykreslené schéma, zveřejněné pod CC BY 4.0. Podoba není převzatá z cizího obrázku; zdrojový kód tools/article_image_assets.py.",
-    "verified_on": "2026-10-20",
-    "revision": 3,
-    "layout": "landscape",
+    "source": "https://kosmonovinky.cz/assets/article-images/sources/kn-imagegen-neutronove-hvezdy-slapy.jpg",
+    "source_id": "kn-imagegen-neutronove-hvezdy-slapy",
+    "source_family": "kn-imagegen-neutronove-hvezdy-slapy",
+    "license": "Podmínky OpenAI",
+    "license_url": "https://openai.com/policies/terms-of-use/",
+    "manual_only": true,
+    "revision": 1,
+    "layout": "contain",
+    "preframed": true,
     "thumbnail_fit": "contain",
-    "modifications": "vlastní schéma",
+    "width": 1200,
+    "height": 675,
+    "modifications": "zmenšení a převod do JPEG bez výřezu",
     "thumbnail_modifications": "zmenšení bez výřezu",
-    "thumbnail": "assets/article-images/thumbs/schema-neutronove-hvezdy-binary.webp",
-    "source_master": "assets/article-images/sources/schema-neutronove-hvezdy-binary.jpg",
-    "source_pixel_sha256": "96574dc9aaab8deeb07c8b679a2e15aeac49605631cf77fe96756a8dd53ccdea",
-    "source_master_sha256": "48d4d30afb8ac1d69adee6fdc8dacd72c3ad5c5d01a29b6cda76311e8718a846",
-    "source_family": "own-diagram:binary",
-    "creator": {
-      "@type": "Organization",
-      "name": "Kosmologické novinky",
-      "url": "https://kosmonovinky.cz/"
-    },
-    "copyrightNotice": "Kosmologické novinky",
-    "acquireLicensePage": "https://creativecommons.org/licenses/by/4.0/"
+    "thumbnail": "assets/article-images/thumbs/kn-imagegen-neutronove-hvezdy-slapy.webp",
+    "source_master": "assets/article-images/sources/kn-imagegen-neutronove-hvezdy-slapy.jpg",
+    "source_pixel_sha256": "bab3f58146bce73fe1ddc88a6b45ebb9a4ec698d31ed800115bbff624bd12ea6",
+    "source_master_sha256": "f4374cc33ae402738532ab6649c5c054a17f9ab164e0ee173b9f505af25cf6d5",
+    "verified_on": "2026-12-08"
   },
   {
     "id": "schema-kvazary-jet",
