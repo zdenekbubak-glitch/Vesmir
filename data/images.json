@@ -1,5 +1,25 @@
 [
   {
+    "id": "apod-2026-12-09",
+    "title": "Sonda Gaia objevila tisíce potenciálních exoplanet",
+    "caption": "Tato vizualizace zobrazuje 963 blikajících bodů představujících potenciální exoplanety, které během 5,5 roku pozorování zachytila kosmická mise ESA Gaia tranzitní metodou. Celkově Gaia v Mléčné dráze a Magellanových mračnech odhalila na 9 600 kandidátů na exoplanety, přičemž většinu z nich objevila díky astrometrii měřící drobné kolísání hvězd způsobené gravitací jejich planet. Neustále přibývající objevy exoplanet nám pomáhají lépe pochopit naši vlastní Sluneční soustavu a unikátnost Země.",
+    "thumb": "assets/gallery/apod-2026-12-09.jpg",
+    "image": "assets/gallery/apod-2026-12-09.jpg",
+    "source": "NASA APOD",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/",
+    "published": "2026-12-09",
+    "credit": "Credit: ESA/Gaia/DPAC - CC BY-SA 3.0 IGO . ​​​​​​ Acknowledgement: Patryk Kropacz (Adam Mickiewicz University, Poznań), Lukasz Wyrzykowski (Astronomical Observatory, University of Warsaw, Poland/NCBJ, Warsaw, Poland).",
+    "creator": {
+      "@type": "Organization",
+      "name": "Credit: ESA/Gaia/DPAC - CC BY-SA 3.0 IGO . ​​​​​​ Acknowledgement: Patryk Kropacz (Adam Mickiewicz University, Poznań), Lukasz Wyrzykowski (Astronomical Observatory, University of Warsaw, Poland/NCBJ, Warsaw, Poland)."
+    },
+    "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/",
+    "original_title": "Gaia Discovers Thousands of Potential Exoplanets",
+    "lang": "cs",
+    "needs_translation": false,
+    "inserted_at": "2026-12-09T08:29:43.053515+00:00"
+  },
+  {
     "id": "apod-2026-12-05",
     "title": "První den sondy MESSENGER",
     "caption": "Jeden sluneční den na Merkuru trvá přibližně 176 pozemských dnů a během svého prvního takového dne na oběžné dráze nasnímala sonda MESSENGER téměř celý povrch této planety. Z tisíců snímků vznikla globální černobílá i barevná mapa, jejichž ukázky vycentrované na 75. poledník východní délky vidíme na tomto obrázku. Průkopnická výzkumná mise první družice Merkuru skončila 30. dubna 2015 plánovaným dopadem na jeho povrch.",

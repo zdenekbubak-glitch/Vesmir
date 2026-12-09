@@ -1,5 +1,103 @@
 [
   {
+    "id": "2612.13556v1",
+    "title": "Jak blízko je nejbližší temný objekt? Odpověď dává časování pulsarů",
+    "summary": "Vědci zkoumali, jak blízko k Sluneční soustavě se může nacházet neobjevený temný kompaktní objekt, například černá díra nebo nesvítící neutronová hvězda. Pro jeho vyhledávání navrhli novou metodu využívající síť pro časování pulsarů — systém přesných pozorování rotujících neutronových hvězd, jejichž pravidelné rádiové impulzy fungují jako vesmírné hodiny.\n\nPrůlet hmotného objektu v blízkosti Sluneční soustavy způsobuje zrychlení těžiště Sluneční soustavy. Proměnlivost tohoto zrychlení zanechává charakteristickou stopu v časech dorazu pulsarových signálů. Autoři vyvinuli detekční postup založený na Bayesovské inferenci, což je statistická metoda sloužící k vyhodnocení pravděpodobnosti přítomnosti hledaného signálu v naměřených datech. Následně analyzovali data z 52 pulsarů ze druhé datové řady Mezinárodní sítě pro časování pulsarů (IPTA). Vědci nenalezli žádný signál neznámého tělesa, čímž s 95% věrohodností vyloučili přítomnost objektu o hmotnosti 1 Slunce přibližujícího se radiální rychlostí 100 km/s ve vzdálenosti do 0,14 parseku. Měření se srovnatelnou citlivostí by takový objekt přicházející z 90 % směrů odhalila ve vzdálenosti 0,098 až 0,105 parseku, přibližně 1000 let před jeho případným dospěním k nám.\n\nProč je to zajímavé: Výzkum pomocí sítě pro časování pulsarů stanovil dosud nejpřísnější přímé omezení na vzdálenost neviditelných těles v okolí Sluneční soustavy a vyloučil přítomnost objektu o hmotnosti Slunce přibližujícího se rychlostí 100 km/s ve vzdálenosti do 0,14 parseku.",
+    "url": "http://arxiv.org/abs/2612.13556v1",
+    "source": "arXiv",
+    "original_title": "Alone in the dark? A pulsar-timing limit on the nearest objects to the Solar System",
+    "published": "2026-12-08T17:26:42+00:00",
+    "inserted_at": "2026-12-09T08:27:35.586616+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Nová analýza měření z 52 pulsarů vyloučila přítomnost neznámého temného objektu o hmotnosti Slunce ve vzdálenosti do 0,14 parseku od Sluneční soustavy.",
+      "Vědci k výzkumu využili síť pro časování pulsarů a Bayesovskou inferenci k zachycení odchylek v pohybu těžiště Sluneční soustavy.",
+      "Při odpovídající citlivosti dat dokáže tato metoda odhalit přibližující se neviditelné těleso zhruba 1000 let před jeho průletem."
+    ],
+    "daily_card_selected": true
+  },
+  {
+    "id": "2612.12380v1",
+    "title": "Slyšeli byste splynutí černých děr? Výpočet mapuje hranice sluchu",
+    "summary": "Výzkum prověřoval, zda mohou gravitační vlny – tedy zvlnění časoprostoru – přímo rozkmitat lidské vnitřní ucho. Autor porovnal slapové zrychlení vnitřního ucha způsobené gravitační vlnou s prahem lidského sluchu pro kostní vedení zvuku, při kterém vibrace rozechvějí lebku přímo bez účasti vzduchu. Výpočty ukázaly, že splynutí optimálně natočených dvojhvězd o stejných hmotnostech v rozmezí 2 až 2000 Sluncí by v dostatečné blízkosti byla pro člověka slyšitelná.\n\nZnámé splynutí černých děr GW150914 by bylo slyšitelné do vzdálenosti přibližně 0,7 astronomické jednotky (au, což je průměrná vzdálenost Země od Slunce) a srážka neutronových hvězd GW170817 do 0,9 au. Dvojhvězdy černých děr o hmotnostech 2 až 70 Sluncí dosahují slyšitelnosti ve vzdálenosti 0,5 až 4 au. Na těchto hranicích má signál podobu cvaknutí kratšího než 0,1 sekundy. Ve vzdálenosti do 10⁻³ au se však u lehkých soustav změní ve stoupavý hvizd trvající zhruba sekundu. Splynutí objektů s hmotností nad přibližně 1200 Sluncí vytvářejí infrazvukové vlny ležící pod prahem sluchu.\n\nProč je to zajímavé: Výpočet poprvé kvantitativně stanovil vzdálenosti a trvání, při kterých by lidské ucho dokázalo zachytit gravitační vlny ze srážek kompaktních objektů přímo prostřednictvím kostního vedení vibrací.",
+    "url": "http://arxiv.org/abs/2612.12380v1",
+    "source": "arXiv",
+    "original_title": "Could You Hear a Compact-Binary Merger? An Audibility Map",
+    "published": "2026-12-08T03:16:07+00:00",
+    "inserted_at": "2026-12-09T08:27:35.586616+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Mohly by gravitační vlny ze srážek černých děr rozkmitat lidské ucho přímo přes lebku?",
+      "Teoretický výpočet ukázal, že vlnění časoprostoru ze splynutí hmotných dvojhvězd by v těsné blízkosti bylo slyšitelné díky kostnímu vedení zvuku.",
+      "Slavné splynutí černých děr GW150914 by tak člověk vnímal jako krátké cvaknutí až do vzdálenosti přibližně 0,7 astronomické jednotky."
+    ]
+  },
+  {
+    "id": "2612.13465v1",
+    "title": "Jak změřit rotaci černých děr? Rentgen a gravitační vlny se rozcházejí",
+    "summary": "Nová přehledová práce shrnuje šest vědeckých studií zaměřených na měření rotace (spinu) černých děr pomocí rentgenového spektra, rádiového pozorování a detekce gravitačních vln. Autoři ukazují, že různé metody dávají odlišné výsledky: zatímco rentgenové spektrální analýzy akrečních disků – struktur z plynu obíhajících a padajících do černé díry – u akreujících černých děr často ukazují vysokou rotaci, detekce gravitačních vln ze srážek binárních černých děr naznačují populaci s rotací blízkou nule.\n\nRádiová pozorování pomocí interferometrie s velmi dlouhou základnou (techniky propojující vzdálené radioteleskopy k dosažení vysokého rozlišení) zobrazují těsné okolí supermasivních černých děr. V modelu magneticky zastaveného akrečního disku, ve kterém silná magnetická pole brzdí tok hmoty, dosavadní rádiová data u černé díry M87* mírně zpochybňují nízké hodnoty rotace. Chystané rádiové přístroje i detektory gravitačních vln v budoucnu rozšíří měření rotace na širší rozsah hmotností černých děr.\n\nProč je to zajímavé: Srovnání elektromagnetických pozorování a detekcí gravitačních vln odhalilo rozpor mezi vysokou rotací akreujících černých děr a téměř nulovou rotací splývajících hvězdných binárních černých děr, což umožňuje propojit vlastnosti jednotlivých objektů s historií vývoje celých jejich populací.",
+    "url": "http://arxiv.org/abs/2612.13465v1",
+    "source": "arXiv",
+    "original_title": "Measuring Black Hole Spins: Complementary Approaches Across the Electromagnetic and Gravitational-Wave Spectra",
+    "published": "2026-12-08T16:24:50+00:00",
+    "inserted_at": "2026-12-09T08:27:35.586616+00:00",
+    "lang": "cs",
+    "needs_translation": false
+  },
+  {
+    "id": "2612.11877v1",
+    "title": "Jak z polarizace světla určit rotaci a akreci černých děr",
+    "summary": "Mezinárodní síť radioteleskopů Event Horizon Telescope (EHT) zachytila polarizované záření z těsné blízkosti supermasivních černých děr M87* a Sgr A*. Nová studie vyhodnocuje přínos navržené vesmírné mise Black Hole Explorer (BHEX), která má spojením satelitu s pozemní sítí až třikrát zpřesnit úhlové rozlišení (pod 6 mikrovteřin při frekvenci 230 GHz). Autoři pomocí počítačových simulací zkoumali, jak z polarizace záření na škále horizontu událostí odvodit rotaci černých děr a jejich akreční stav, tedy způsob pohlcování hmoty a sílu přítomných magnetických polí.\n\nPomocí rozhodovacích stromů naučených na syntetických snímcích vědci ukázali, že akreční stav lze spolehlivě určit napříč různými galaktickými jádry. U černých děr pozorovaných zčela ho prozrazuje rotační symetrie lineární polarizace, zatímco u pohledu z hrany rozhoduje Dopplerovo zjasnění srpku záření. Pro samotnou rotaci černé díry neexistuje jediný samostatný ukazatel. Spolehlivý odhad však dává kombinace celkového tvaru jasového prstence a struktury polarizace. Která veličina nese hlavní signál, závisí na takzvané Faradayově tloušťce, tedy na míře, s níž okolní prostředí stáčí rovinu polarizace záření. V prostředí s malou Faradayovou tloušťkou určuje rotaci fáze polarizace, zatímco v prostředí s velkou tloušťkou je informativnější tvar prstence. Vzhledem k turbulencím plazmatu stačí jedno pozorování ke stanovení akrečního stavu, ale pro spolehlivé určení rotace je nutné průměrovat data z více pozorovacích epoch.\n\nProč je to zajímavé:\nStudie na počítačových simulacích dokázala, že zobrazení polarizace na škále horizontu událostí pomocí plánované mise BHEX umožní spolehlivě odlišit akreční stav černých děr a v kombinaci s tvarem zářícího prstence určit i jejich rotaci, vyžaduje k tomu však průměrování dat z několika pozorovacích epoch.",
+    "url": "http://arxiv.org/abs/2612.11877v1",
+    "source": "arXiv",
+    "original_title": "Beyond M87* and Sgr A*: Recovering Accretion States and Spins of Low-Luminosity AGN from Horizon-Scale Polarimetry",
+    "published": "2026-12-07T18:51:58+00:00",
+    "inserted_at": "2026-12-09T08:27:35.586616+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Jak přesně lze z oběžné dráhy poznat rotaci supermasivních černých děr a způsob, jakým pohlcují okolní hmotu?",
+      "Nová simulační studie ukazuje, že plánovaná vesmírná mise Black Hole Explorer dokáže tyto vlastnosti odhalit díky detailnímu mapování polarizace rádiového záření.",
+      "Zatímco režim pohlcování hmoty odhalí už jediné pozorování, spolehlivé určení samotné rotace černé díry vyžaduje průměrování dat z více pozorovacích epoch."
+    ]
+  },
+  {
+    "id": "2612.13687v1",
+    "title": "Digitální dvojče vesmíru propojilo mapování galaxií s reliktním zářením",
+    "summary": "Vědci vytvořili první vázanou simulaci vesmíru vycházející z pozorování zářivých červených galaxií v prvním balíku dat (DR1) spektroskopického přístroje DESI (Dark Energy Spectroscopic Instrument). Vázaná simulace je počítačový model vesmíru, jehož počáteční stav vědci nastavili tak, aby simulovaný vývoj v konkrétních místech přesně odpovídal pozicím reálných galaxií. Masivní zářivé červené galaxie přitom slouží jako spolehlivé značky pro mapování velkorozměrové struktury vesmíru.\n\nK odvození počátečního stavu hmoty autoři použili metodu neuronové rekonstrukce LiFT (Linear Field Transformer), což je algoritmus schopný ze současného rozložení galaxií zpětně dopočítat hustotní pole v raném vesmíru. Následná simulace N těles modelovala gravitační vývoj hmoty a vytvořila předpovědi pro gravitační čočkování reliktního záření (CMB), smyk galaxií i kinetický Sunjajevův-Zel'dovičův efekt (kSZ). Tento efekt označuje drobnou změnu teploty reliktního záření způsobenou rozptylem fotonů na pohybujícím se mezigalaktickém plynu.\n\nPředpověděné modely vědci porovnali s daty z družice Planck, teleskopu ACT a přehlídky HSC. Vzniklá simulovaná struktura vykazovala dosud nejvyšší naměřenou shodu s mapami reliktního záření s poměrem signálu k šumu 16,0 (Planck) a 19,3 (ACT) i se smykem galaxií s poměrem signálu k šumu 28,1. U kinetického efektu kSZ dosáhla shoda poměru signálu k šumu 10,44 pro 825 580 galaxií.\n\nProč je to zajímavé: Výzkum poprvé předvedl, že neuronová rekonstrukce počátečních podmínek z galaktické přehlídky dokáže vytvořit dynamické simulace vesmíru s dosud nejvyšší naměřenou shodou vůči nezávislým mapám reliktního záření a gravitačního čočkování. Tento přístup funguje jako digitální dvojče vesmíru pro spojené analýzy shlukování galaxií, jejich rychlostí a mezigalaktické hmoty.",
+    "url": "http://arxiv.org/abs/2612.13687v1",
+    "source": "arXiv",
+    "original_title": "DESIgning the Multimodal Cosmos: constrained realization of CMB lensing, galaxy weak lensing, and kSZ from neural reconstruction of DESI DR1 LRGs",
+    "published": "2026-12-08T18:57:46+00:00",
+    "inserted_at": "2026-12-09T08:27:35.586616+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Vědci použili umělou inteligenci a data z přehlídky DESI k vytvoření dosud nejpřesnějšího počítačového modelu nášho vesmíru.",
+      "Vzniklá simulace dokázala s rekordní přesností předpovědět gravitační čočkování reliktního záření i deformace tvarů vzdálených galaxií.",
+      "Tento přístup vytváří takzvané digitální dvojče vesmíru, které vědcům umožní lépe zkoumat temnou hmotu a pohyby mezigalaktického plynu."
+    ]
+  },
+  {
+    "id": "2612.12937v1",
+    "title": "Evoluce jasnosti supernov typu Ia nevysvětluje Hubbleovo napětí",
+    "summary": "Vědci v nové studii zkoumali, zda se absolutní magnituda M_B supernov typu Ia mění v závislosti na rudém posuvu, což by mohlo nabízet vysvětlení pro Hubbleovo napětí — tedy rozpor mezi různými metodami měření rychlosti rozpínání vesmíru. Po podrobné analýze veřejných dat z projektů SH0ES a Pantheon+ však dospěli k závěru, že dostupná pozorování žádnou statisticky významnou změnu jasnosti supernov nepodporují.\n\nPro soubor dat SH0ES v rozmezí rudého posuvu 0,0233 < z_HD < 0,15 dává model lineárního posunu koeficient ε = −0,14 ± 0,24 mag z⁻¹ a Hubbleovu konstantu H₀ = 72,80 ± 1,08 km/s/Mpc, což je plně v souladu s konstantní jasností. U vzorku Pantheon+ autoři testovali tři různé modely přechodu jasnosti a zjistili, že jejich zdánlivé signály jsou silně ovlivněny pouhými 62 světelnými křivkami v blízkém rozmezí 0,01 < z_HD < 0,015. Po započtení efektu vícenásobného hledání — tedy opravy na zvýšenou pravděpodobnost, že náhodný statistický výkyv vytvoří falešný signál při testování více možností — žádný model nedosáhl statistické významnosti. Signály navíc slábnou při zvýšení nejistot způsobených pekulárními rychlostmi, což jsou vlastní pohyby galaxií vlivem okolní gravitace.\n\nProč je to zajímavé: Studie vyloučila existenci průkazné evoluce jasnosti supernov typu Ia v analyzovaných datech a ukázala, že tímto efektem nelze vysvětlit Hubbleovo napětí. Výzkum doložil, že dosavadní náznaky změn jasnosti byly způsobeny především citlivostí modelů na malý vzorek blízkých supernov a nejistotami v započtení vlastních pohybů galaxií.",
+    "url": "http://arxiv.org/abs/2612.12937v1",
+    "source": "arXiv",
+    "original_title": "A systematic test of redshift-dependent luminosity evolution in Type Ia supernovae",
+    "published": "2026-12-08T11:04:59+00:00",
+    "inserted_at": "2026-12-09T08:27:35.586616+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Vědci prověřili, zda se svítivost supernov typu Ia mění v závislosti na rudém posuvu a zda tato změna nemůže vysvětlit Hubbleovo napětí.",
+      "Podrobná analýza dat z přehlídek SH0ES a Pantheon+ ukázala, že pro evoluci jasnosti supernov neexistují žádné statisticky významné důkazy.",
+      "Případné odchylky jsou vyvolány jen citlivostí na malý vzorek blízkých supernov a nejistotami v jejich pohybu."
+    ]
+  },
+  {
     "id": "2612.11182v1",
     "title": "Reliktní záření omezuje kosmologické vysvětlení nadbytku raných galaxií",
     "summary": "Webbův dalekohled našel v raném vesmíru více jasných galaxií, než astronomové čekali. Jedno vysvětlení říká, že se tehdy hmota na malých vzdálenostech shlukovala silněji, než předpokládá standardní kosmologický model. V hustších oblastech by pak mohlo vzniknout více galaxií. Nová analýza ale ukazuje, že tak silné shlukování, jaké toto vysvětlení potřebuje, neodpovídá měřením reliktního záření. Slabší změnu přitom data nevylučují.\n\nAutoři využili dvě různé stopy v měřeních z dalekohledu Atacama Cosmology Telescope (ACT). První je gravitační čočkování: hmota na cestě k Zemi mění směr, kterým k nám reliktní záření přichází. Z tohoto zkreslení lze usuzovat na rozložení hmoty. Druhá stopa vzniká rozptylem záření na pohybujících se volných elektronech. Ty se mimo jiné uvolňovaly z vodíku působením záření prvních galaxií. Tato stopa proto nese informaci jak o rozložení hmoty, tak o působení raných galaxií na okolní plyn. Společná analýza umožnila oba vlivy lépe odlišit.\n\nV testovaném modelu by k vysvětlení Webbových pozorování byla potřeba hodnota parametru zesílení shlukování 1,15. Z dat ACT ale autoři odvodili 95% horní mez 0,18 při použití odhadu optické hloubky z družice Planck, nebo 0,34 při použití odhadu ze sondy WMAP. Ani vyšší z obou mezí se potřebné hodnotě neblíží.\n\nProč je to zajímavé: Kdyby se hmota v raném vesmíru shlukovala silněji, mohlo by vzniknout víc míst, kde se rodí galaxie. Tak silné shlukování, jaké by ale bylo potřeba k vysvětlení Webbových pozorování, by zanechalo v reliktním záření výraznější stopu, než jakou astronomové naměřili. Menší změnu měření nevylučují, ale sama by nestačila. Rané galaxie mohly být jasnější například proto, že v nich hvězdy vznikaly účinněji. Zda byly rané galaxie jasnější právě díky účinnější tvorbě hvězd, autoři přímo netestovali.",
