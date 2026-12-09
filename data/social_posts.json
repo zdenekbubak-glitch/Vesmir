@@ -882,7 +882,7 @@
     "status": "stored_pending_visibility",
     "target": "https://kosmonovinky.cz/clanky/castice-z-tmaveho-sektoru-by-mohly-vysvetlit-zahadne-signaly-z-2611173281.html",
     "recorded_at": "2026-11-13T08:25:44.956120+00:00",
-    "last_check_attempt_at": "2026-12-08T08:33:36.717283+00:00",
+    "last_check_attempt_at": "2026-12-09T08:32:03.442788+00:00",
     "publication_check_result": "unavailable"
   },
   {
@@ -1783,6 +1783,38 @@
     "platform_id": "at://did:plc:u4vdq6dadnb6fa2hhajck26f/app.bsky.feed.post/3n44k52ac22ep",
     "status": "stored_pending_visibility",
     "target": "https://kosmonovinky.cz/clanky/mereni-reliktniho-zareni-vylucuji-upravy-kosmologie-u-ranych-galaxii-2612111821.html",
-    "recorded_at": "2026-12-08T08:33:36.890368+00:00"
+    "recorded_at": "2026-12-08T08:33:36.890368+00:00",
+    "last_check_attempt_at": "2026-12-09T08:32:03.442788+00:00",
+    "publication_check_result": "unavailable"
+  },
+  {
+    "source": "x",
+    "kind": "daily",
+    "key": "x_daily_772ec56887c924a0c593",
+    "title": "Jak blízko je nejbližší temný objekt? Odpověď dává časování pulsarů",
+    "platform_id": "6b1911d43df816a45e4dd85f",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/clanky/jak-blizko-je-nejblizsi-temny-objekt-odpoved-dava-casovani-pulsaru-2612135561.html",
+    "recorded_at": "2026-12-09T08:31:18.710853+00:00"
+  },
+  {
+    "source": "facebook",
+    "kind": "daily",
+    "key": "facebook_daily_772ec56887c924a0c593",
+    "title": "Jak blízko je nejbližší temný objekt? Odpověď dává časování pulsarů",
+    "platform_id": "6b1911dca4122246e0ed6063",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/clanky/jak-blizko-je-nejblizsi-temny-objekt-odpoved-dava-casovani-pulsaru-2612135561.html",
+    "recorded_at": "2026-12-09T08:31:30.805554+00:00"
+  },
+  {
+    "source": "bluesky",
+    "kind": "daily",
+    "key": "bluesky_daily_772ec56887c924a0c593",
+    "title": "Jak blízko je nejbližší temný objekt? Odpověď dává časování pulsarů",
+    "platform_id": "at://did:plc:u4vdq6dadnb6fa2hhajck26f/app.bsky.feed.post/3n472lxp222ep",
+    "status": "stored_pending_visibility",
+    "target": "https://kosmonovinky.cz/clanky/jak-blizko-je-nejblizsi-temny-objekt-odpoved-dava-casovani-pulsaru-2612135561.html",
+    "recorded_at": "2026-12-09T08:32:03.737541+00:00"
   }
 ]
