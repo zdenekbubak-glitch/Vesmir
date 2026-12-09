@@ -1275,6 +1275,12 @@
     }
   ],
   "news": {
+    "2612.13556v1": "schema-gravitacni-vlny-pulsar-timing",
+    "2612.12380v1": "schema-gravitacni-vlny-2",
+    "2612.13465v1": "eso1907a",
+    "2612.11877v1": "eso2105a",
+    "2612.13687v1": "planck-cmb-2018",
+    "2612.12937v1": "schema-hubble-dve-cesty",
     "2612.04815v1": "schema-squid-inflace",
     "2612.05646v1": "schema-cockovani-akrece",
     "2612.06011v1": "schema-leavitt-vzdalenost",
