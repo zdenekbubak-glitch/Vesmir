@@ -38,18 +38,13 @@ jobs:
       - name: Run agent
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          KN_DAILY_LEAD_SOURCES: ${{ runner.temp }}/kn-lead-source-${{ github.run_id }}-${{ github.run_attempt }}.json
           KN_X_RECHECK_FILE: ${{ runner.temp }}/kn-x-copy-${{ github.run_id }}-${{ github.run_attempt }}.json
         run: python -u scripts/fetch_and_update.py
 
       - name: Assign existing catalog images without Gemini
         run: python scripts/publish_daily_images.py
 
-      - name: Generate X card
-        env:
-          KN_X_RECHECK_FILE: ${{ runner.temp }}/kn-x-copy-${{ github.run_id }}-${{ github.run_attempt }}.json
-          KN_X_CARD_MANIFEST: ${{ runner.temp }}/kn-x-card-${{ github.run_id }}-${{ github.run_attempt }}.json
-        run: python scripts/generate_x_card.py
-      
       - name: Fetch gallery images
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -58,6 +53,20 @@ jobs:
 
       - name: Prepare thematic article images
         run: python3 tools/assign_article_images.py --site-dir .
+
+      - name: Review daily lead before card
+        continue-on-error: true
+        timeout-minutes: 2
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          KN_DAILY_LEAD_SOURCES: ${{ runner.temp }}/kn-lead-source-${{ github.run_id }}-${{ github.run_attempt }}.json
+        run: python scripts/review_daily_lead.py
+
+      - name: Generate X card
+        env:
+          KN_X_RECHECK_FILE: ${{ runner.temp }}/kn-x-copy-${{ github.run_id }}-${{ github.run_attempt }}.json
+          KN_X_CARD_MANIFEST: ${{ runner.temp }}/kn-x-card-${{ github.run_id }}-${{ github.run_attempt }}.json
+        run: python scripts/generate_x_card.py
 
       - name: Commit and push
         run: |

@@ -548,6 +548,12 @@ def main():
     new_posts.sort(key=lambda post: (post is not lead, post.get("lang") != "cs"))
     history = new_posts + history
     save_history(history)
+    if (lead_sources := os.environ.get("KN_DAILY_LEAD_SOURCES")) and os.environ.get("DRY_RUN") != "1":
+        try:
+            from review_daily_lead import stage_sources
+            stage_sources(lead_sources, selected)
+        except Exception as exc:
+            print(f"Podklady pro kontrolu hlavního článku se neuložily ({type(exc).__name__}).")
     print(f"Přidáno {len(new_posts)} nových příspěvků. Celkem v historii: {len(history)}")
 
 

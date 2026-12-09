@@ -64,7 +64,7 @@ def article_url(item, items):
         return '-'.join(re.sub(r'[^a-z0-9]+', ' ', text).split()[:10]) or 'clanek'
     used = set()
     for row in sorted(items, key=lambda x: x.get('inserted_at') or '', reverse=True):
-        base = slug(row.get('title', 'clanek')) + '-' + (re.sub(r'[^0-9]', '', str(row.get('id')))[:12] or '0')
+        base = slug(row.get('permalink_title') or row.get('title', 'clanek')) + '-' + (re.sub(r'[^0-9]', '', str(row.get('id')))[:12] or '0')
         name, number = base, 2
         while name in used:
             name = base + '-' + str(number)
