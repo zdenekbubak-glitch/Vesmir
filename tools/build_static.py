@@ -26,7 +26,7 @@ from assign_article_images import prepare as prepare_images, lookup as lookup_im
 from image_rights import IMAGE_USAGE_PATH
 from research_labels import (
     CSS as RESEARCH_LABELS_CSS, LEGEND_LINK, LEGEND_PATH, METHODS, METHOD_DESCRIPTIONS,
-    PUBLICATION_DESCRIPTIONS, PUBLICATION_STATES, article_metadata, research_badge,
+    PUBLICATION_DESCRIPTIONS, PUBLICATION_STATES, article_metadata, has_publication_source, research_badge,
 )
 
 MESICE_GEN = ["ledna", "února", "března", "dubna", "května", "června", "července",
@@ -233,6 +233,19 @@ SIGNUP_FORM = """
 
 def esc(s):
     return html.escape(str(s or ""), quote=True)
+
+
+def additional_source_links(item):
+    links = []
+    for source in item.get('additional_sources') or []:
+        if not isinstance(source, dict):
+            continue
+        label, url = source.get('title'), source.get('url')
+        if isinstance(label, str) and label.strip() and has_publication_source(url):
+            links.append(f'<li><a href="{esc(url)}" target="_blank" rel="noopener">{esc(label)}</a></li>')
+    if not links:
+        return ''
+    return '<section class="related"><h2>Další zdroje</h2><ul>' + ''.join(links) + '</ul></section>\n'
 
 
 def slugify(text, max_words=10):
@@ -1244,7 +1257,7 @@ def main():
       {image_figure(article_image)}
       {summary_html}
 {lang_note}      <a class="original-source" href="{esc(item.get("original_source_url") or item.get("url"))}" target="_blank" rel="noopener">Původní zdroj →</a>
-{rel_html}{context_html}{NEWSLETTER_CTA}{feedback_link(item.get('title'), url)}{nav_html}    </article>
+{additional_source_links(item)}{rel_html}{context_html}{NEWSLETTER_CTA}{feedback_link(item.get('title'), url)}{nav_html}    </article>
         <p class="back"><a href="/clanky/">← Přehled článků</a> · <a href="/temata/">Rubriky</a></p>
 '''
         page += FOOT

@@ -1272,6 +1272,43 @@
       "thumbnail": "assets/article-images/thumbs/nasa-roman-rubin-svs14604.webp",
       "thumbnail_fit": "contain",
       "modifications": "zmenšení bez výřezu"
+    },
+    {
+      "id": "webb-qso1-weic2609a",
+      "topic": "cerne-diry",
+      "title": "Tři obrazy objektu Abell2744-QSO1 na snímku Webbova dalekohledu",
+      "credit": "NASA, ESA, CSA, L. Furtak (Ben-Gurion University), R. Maiolino (Cambridge), F. D'Eugenio (Cambridge), I. Juodžbalis (Cambridge), H. Übler (MPE), C. Marconcini (University of Florence). Image processing: A. Pagan",
+      "credit_links": [],
+      "source": "https://esawebb.org/images/weic2609a/",
+      "download": "https://cdn.esawebb.org/archives/images/publicationjpg/weic2609a.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "rights_url": "https://esawebb.org/copyright/",
+      "kind": "snímek",
+      "alt": "Infračervený snímek kupy Abell 2744 s vyznačenými obrazy QSO1A, QSO1B a QSO1C; jejich zvětšené výřezy ukazují tři červené body.",
+      "caption": "Webbova kamera NIRCam zachytila tři obrazy jediného vzdáleného objektu QSO1. Gravitace kupy galaxií Abell 2744 v popředí jeho světlo ohýbá a zesiluje. Vpravo jsou tři výřezy, QSO1A, QSO1B a QSO1C. Červené body ukazují zářící okolí černé díry, nikoli samotný horizont událostí.",
+      "source_id": "weic2609a",
+      "source_type": "Observation",
+      "manual_only": true,
+      "layout": "contain",
+      "thumbnail_fit": "contain",
+      "verified_on": "2026-12-09",
+      "rights_verified_on": "2026-12-09",
+      "revision": 1,
+      "width": 2200,
+      "height": 1650,
+      "modifications": "zmenšení bez výřezu",
+      "thumbnail_modifications": "zmenšení bez výřezu",
+      "thumbnail": "assets/article-images/thumbs/webb-qso1-weic2609a.webp",
+      "source_master": "assets/article-images/sources/webb-qso1-weic2609a.jpg",
+      "source_sha256": "d34172d5fff811b616654ea762ff1f22083b06ddbf2c4887b1360ab2faaee345",
+      "source_pixel_sha256": "4637c26f4c05adc1485ef391a570942800d00b752a2ead7440a6fa2c8a359269",
+      "source_master_sha256": "2c8501cb9fed2bb4687e058bac1f2170070966fa190b3c985916c8908c999970",
+      "reference_urls": [
+        "https://doi.org/10.1038/s41586-026-10579-4",
+        "https://arxiv.org/abs/2611.37914"
+      ],
+      "rights_note": "ESA/Webb uvádí kredit a obecnou licenci CC BY 4.0; na stránce snímku není uvedena výjimka."
     }
   ],
   "news": {
@@ -1361,6 +1398,7 @@
     "2609.40125v1": "kn-ob-393",
     "2609.40363v1": "schema-velky-tresk-reionization",
     "editorial-20261204-sn2026ahvu": "noirlab2628b",
-    "editorial-20261204-roman-rubin": "nasa-roman-rubin-svs14604"
+    "editorial-20261204-roman-rubin": "nasa-roman-rubin-svs14604",
+    "editorial-20261209-qso1": "webb-qso1-weic2609a"
   }
 }

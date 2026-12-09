@@ -1,5 +1,42 @@
 [
   {
+    "id": "editorial-20261209-qso1",
+    "title": "Černá díra QSO1 je nejméně dvakrát hmotnější než hvězdy kolem ní",
+    "permalink_title": "Webb zmeril hmotnost cerne diry QSO1",
+    "perex": "Z pohybu plynu v malé červené tečce QSO1 astronomové odvodili hmotnost černé díry: asi 50 milionů Sluncí. Hvězdy v okolní galaxii dohromady nemohou podle měření vážit víc než 20 milionů Sluncí.",
+    "summary": "Na snímku Webbova dalekohledu vypadají jako tři drobné červené body. Ve skutečnosti jde o tři obrazy téhož objektu Abell2744-QSO1. Gravitace kupy galaxií Abell 2744 v popředí ohýbá světlo z QSO1, vytváří jeho vícenásobný obraz a zároveň ho zvětšuje. Díky této gravitační čočce mohli astronomové podrobněji prozkoumat objekt tak, jak vypadal asi 700 milionů let po velkém třesku.\n\nTým Ignase Juodžbalise a Cosima Marconciniho použil spektrograf NIRSpec na Webbově dalekohledu. V nejjasnějším ze tří obrazů změřil, kde se vodíkový plyn pohybuje směrem k nám a kde od nás. Blíž ke středu obíhal plyn rychleji, podobně jako planety blíž ke Slunci. Průběh rychlosti odpovídal tomu, že se ve středu soustředí asi 50 milionů hmotností Slunce, a neodpovídal modelu kompaktní hvězdokupy. Z pohybu plynu vědci zároveň odvodili, že všechny hvězdy v okolní galaxii dohromady mohou mít nanejvýš asi 20 milionů hmotností Slunce.\n\nPrvní výsledky popsala Quanta v září 2025, kdy byla studie ještě preprintem. Recenzovaná verze vyšla v květnu 2026 v časopise Nature. Další tým v listopadovém preprintu popsal nové rozbory spekter, které svědčí pro velmi hustý plyn s nízkým obsahem těžších prvků kolem černé díry. Označení „nahá černá díra“ tedy neznamená, že kolem ní není žádná hmota. Vyjadřuje, že černá díra výrazně převyšuje hmotnost okolních hvězd.\n\nProč je to zajímavé: Už v době, kdy byl vesmír starý asi 700 milionů let, měla černá díra QSO1 nejméně dvojnásobek hmotnosti všech hvězd ve své hostitelské galaxii. Podle autorů to podporuje možnost, že vyrůstala z už poměrně hmotného zárodku, například vzniklého přímým kolapsem velkého oblaku plynu. Z dnešních pozorování ale nelze určit, jak přesně tento zárodek vznikl.",
+    "url": "https://doi.org/10.1038/s41586-026-10579-4",
+    "source": "Nature",
+    "original_title": "A direct black-hole mass measurement in a little red dot at high redshift",
+    "additional_sources": [
+      {
+        "title": "DAJE-JWST: listopadové pozorování hustého plynu (arXiv, preprint)",
+        "url": "https://arxiv.org/abs/2611.37914"
+      },
+      {
+        "title": "Quanta Magazine: původní článek ze září 2025",
+        "url": "https://www.quantamagazine.org/a-single-naked-black-hole-rewrites-the-history-of-the-universe-20250912/"
+      }
+    ],
+    "research_method": "observation",
+    "publication_status": "peer_reviewed",
+    "publication_status_source": "https://doi.org/10.1038/s41586-026-10579-4",
+    "related_explainers": [
+      "exp-005",
+      "exp-018"
+    ],
+    "related_news": [
+      "2611.12861v1",
+      "2611.26685",
+      "2612.05800v1"
+    ],
+    "published": "2026-12-09T11:38:05+00:00",
+    "inserted_at": "2026-12-09T11:38:05+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "daily_card_selected": false
+  },
+  {
     "id": "2612.13556v1",
     "title": "Jak blízko by mohlo být neviditelné těleso? Časování pulsarů stanovilo mez",
     "summary": "Vědci v záznamech z 52 pulsarů nenašli stopu po blízkém neznámém tělese. Určili ale, jak blízko by se za určitých podmínek mohla nepozorovaně dostat například černá díra nebo neutronová hvězda, jejíž vlastní záření nezachytíme. Pulsary jsou rotující neutronové hvězdy, jejichž pravidelné rádiové impulzy fungují jako přesné hodiny.\n\nHmotné těleso při průletu mění zrychlení těžiště Sluneční soustavy. To se projeví v časech příchodu rádiových impulzů. Autoři hledali tuto stopu ve druhé datové řadě Mezinárodní sítě pro časování pulsarů. Pro typický směr na obloze s 95% věrohodností vyloučili těleso o hmotnosti Slunce, které by se blížilo přímo k nám rychlostí 100 km/s a bylo vzdálené méně než přibližně 0,14 parseku. Data se stejnou citlivostí by takové těleso přilétající z 90 % směrů odhalila ve vzdálenosti 0,098 až 0,105 parseku, tedy zhruba tisíc let před případným průletem.\n\nProč je to zajímavé: I těleso, jehož záření nezachytíme, může svou gravitací nepatrně měnit časy příchodu signálů z pulsarů. Vědci takovou stopu nenašli. Z toho určili, jak blízko by se mohlo dostat těleso o hmotnosti Slunce, které by mířilo přímo k nám rychlostí 100 km/s, aniž by ho v datech zaznamenali.",
