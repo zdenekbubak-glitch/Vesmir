@@ -463,5 +463,12 @@
     "explanation": "zastoupení prvků těžších než hélium",
     "note": "V astronomii používej metalicita. Značka [Fe/H] vyjadřuje logaritmický poměr železa k vodíku relativně ke Slunci a slouží jako ukazatel metalicity, nikoli jako přímé měření všech těžších prvků. V geologickém kontextu kovnatost rudy tímto pravidlem nepřepisuj.",
     "status": "approved"
+  },
+  {
+    "term": "Faraday depth",
+    "preferred": "Faradayova hloubka",
+    "variants": [],
+    "note": "V radioastronomii veličina v rad/m², která popisuje kumulovaný účinek Faradayovy rotace podél zorného paprsku. Závisí na hustotě volných elektronů a na složce magnetického pole ve směru pozorování. Není to geometrická tloušťka; nezaměňovat automaticky s rotation measure (RM). Odborný podklad: Brentjens a de Bruyn, Faraday Rotation Measure Synthesis, § 2.",
+    "status": "approved"
   }
 ]
