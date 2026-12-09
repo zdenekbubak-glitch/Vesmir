@@ -491,7 +491,7 @@ function init(data) {
   show('local');
 }
 
-fetch('../../data/blizke-cerne-diry-2026-12-04.json')
+fetch('../../data/blizke-cerne-diry-2026-12-04.json?v=2')
   .then(response => {
     if (!response.ok) throw new Error('Z katalogu nebyla načtena data.');
     return response.json();
