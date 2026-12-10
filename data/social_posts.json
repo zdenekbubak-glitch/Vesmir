@@ -882,7 +882,7 @@
     "status": "stored_pending_visibility",
     "target": "https://kosmonovinky.cz/clanky/castice-z-tmaveho-sektoru-by-mohly-vysvetlit-zahadne-signaly-z-2611173281.html",
     "recorded_at": "2026-11-13T08:25:44.956120+00:00",
-    "last_check_attempt_at": "2026-12-09T08:32:03.442788+00:00",
+    "last_check_attempt_at": "2026-12-10T08:31:53.717887+00:00",
     "publication_check_result": "unavailable"
   },
   {
@@ -1784,7 +1784,7 @@
     "status": "stored_pending_visibility",
     "target": "https://kosmonovinky.cz/clanky/mereni-reliktniho-zareni-vylucuji-upravy-kosmologie-u-ranych-galaxii-2612111821.html",
     "recorded_at": "2026-12-08T08:33:36.890368+00:00",
-    "last_check_attempt_at": "2026-12-09T08:32:03.442788+00:00",
+    "last_check_attempt_at": "2026-12-10T08:31:53.717887+00:00",
     "publication_check_result": "unavailable"
   },
   {
@@ -1813,8 +1813,42 @@
     "key": "bluesky_daily_772ec56887c924a0c593",
     "title": "Jak blízko je nejbližší temný objekt? Odpověď dává časování pulsarů",
     "platform_id": "at://did:plc:u4vdq6dadnb6fa2hhajck26f/app.bsky.feed.post/3n472lxp222ep",
-    "status": "stored_pending_visibility",
+    "status": "published",
     "target": "https://kosmonovinky.cz/clanky/jak-blizko-je-nejblizsi-temny-objekt-odpoved-dava-casovani-pulsaru-2612135561.html",
-    "recorded_at": "2026-12-09T08:32:03.737541+00:00"
+    "recorded_at": "2026-12-09T08:32:03.737541+00:00",
+    "last_check_attempt_at": "2026-12-10T08:31:53.717887+00:00",
+    "publication_checked_at": "2026-12-10T08:31:53.717887+00:00",
+    "publication_check_source": "bluesky",
+    "publication_check_result": "verified"
+  },
+  {
+    "source": "x",
+    "kind": "daily",
+    "key": "x_daily_5aa6a647a19bb7850d14",
+    "title": "Euclid: Kulové hvězdokupy v trpasličích galaxiích vzdorují pádu do centra",
+    "platform_id": "6b1a634d1c984e8abe1422b4",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/clanky/euclid-kulove-hvezdokupy-v-trpaslicich-galaxiich-vzdoruji-padu-do-centra-2612135391.html",
+    "recorded_at": "2026-12-10T08:31:12.498712+00:00"
+  },
+  {
+    "source": "facebook",
+    "kind": "daily",
+    "key": "facebook_daily_5aa6a647a19bb7850d14",
+    "title": "Euclid: Kulové hvězdokupy v trpasličích galaxiích vzdorují pádu do centra",
+    "platform_id": "6b1a6354ededef7c06ebff12",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/clanky/euclid-kulove-hvezdokupy-v-trpaslicich-galaxiich-vzdoruji-padu-do-centra-2612135391.html",
+    "recorded_at": "2026-12-10T08:31:21.579227+00:00"
+  },
+  {
+    "source": "bluesky",
+    "kind": "daily",
+    "key": "bluesky_daily_5aa6a647a19bb7850d14",
+    "title": "Euclid: Kulové hvězdokupy v trpasličích galaxiích vzdorují pádu do centra",
+    "platform_id": "at://did:plc:u4vdq6dadnb6fa2hhajck26f/app.bsky.feed.post/3n4bl2v5s22ep",
+    "status": "stored_pending_visibility",
+    "target": "https://kosmonovinky.cz/clanky/euclid-kulove-hvezdokupy-v-trpaslicich-galaxiich-vzdoruji-padu-do-centra-2612135391.html",
+    "recorded_at": "2026-12-10T08:31:53.967707+00:00"
   }
 ]
