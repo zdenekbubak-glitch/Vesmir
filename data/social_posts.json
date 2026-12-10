@@ -1850,5 +1850,53 @@
     "status": "stored_pending_visibility",
     "target": "https://kosmonovinky.cz/clanky/euclid-kulove-hvezdokupy-v-trpaslicich-galaxiich-vzdoruji-padu-do-centra-2612135391.html",
     "recorded_at": "2026-12-10T08:31:53.967707+00:00"
+  },
+  {
+    "source": "youtube",
+    "kind": "shorts",
+    "key": "youtube_shorts_sE5vVxNMPB0",
+    "title": "Mlhovina Carina očima teleskopu Romanové | Přes dva miliony hvězd",
+    "platform_id": "sE5vVxNMPB0",
+    "status": "published",
+    "recorded_at": "2026-12-10T23:51:02.879Z",
+    "published_at": "2026-12-10",
+    "publication_checked_at": "2026-12-10T23:51:02.879Z",
+    "publication_check_source": "youtube"
+  },
+  {
+    "source": "youtube",
+    "kind": "shorts",
+    "key": "youtube_shorts_-g1bpY4xz3g",
+    "title": "Jedna supernova, čtyři obrazy | Gravitační čočka",
+    "platform_id": "-g1bpY4xz3g",
+    "status": "published",
+    "recorded_at": "2026-12-10T23:51:02.879Z",
+    "published_at": "2026-12-04",
+    "publication_checked_at": "2026-12-10T23:51:02.879Z",
+    "publication_check_source": "youtube"
+  },
+  {
+    "source": "youtube",
+    "kind": "shorts",
+    "key": "youtube_shorts_rNKtQ8e93K4",
+    "title": "Kde jsou nejbližší hvězdy ke Slunci? | 3D mapa",
+    "platform_id": "rNKtQ8e93K4",
+    "status": "published",
+    "recorded_at": "2026-12-10T23:51:02.879Z",
+    "published_at": "2026-12-04",
+    "publication_checked_at": "2026-12-10T23:51:02.879Z",
+    "publication_check_source": "youtube"
+  },
+  {
+    "source": "youtube",
+    "kind": "shorts",
+    "key": "youtube_shorts_o2J8VCUpsME",
+    "title": "Kde v Mléčné dráze leží Slunce? | 3D mapa galaxií",
+    "platform_id": "o2J8VCUpsME",
+    "status": "published",
+    "recorded_at": "2026-12-10T23:51:02.879Z",
+    "published_at": "2026-12-04",
+    "publication_checked_at": "2026-12-10T23:51:02.879Z",
+    "publication_check_source": "youtube"
   }
 ]
