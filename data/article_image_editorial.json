@@ -1420,6 +1420,48 @@
       "thumbnail": "assets/article-images/thumbs/schema-gravitacni-tah-2612136171.webp",
       "source_master": "assets/article-images/sources/schema-gravitacni-tah-2612136171.jpg",
       "source_master_sha256": "32029c36c29cb2c7c0d28a50e24c6ec4cf8cb96824b40d1a4ea5a0015a01e44b"
+    },
+    {
+      "id": "graf-hubbleovo-napeti-2026-12-16",
+      "topic": "rozpinani-vesmiru",
+      "kind": "vlastní graf",
+      "title": "Vybrané odhady Hubbleovy konstanty",
+      "alt": "Graf pěti odhadů Hubbleovy konstanty. Planck 67,4 ± 0,5, Dhawan a Jang 68,65 ± 1,97, CCHP 70,39 ± 1,94, TDCOSMO 71,1 s nejistotou +2,4 a −2,3, SH0ES 73,18 ± 0,88 km/s/Mpc.",
+      "caption": "Vybrané odhady dnešní Hubbleovy konstanty. Body ukazují odhady Hubbleovy konstanty. Konce úseček vyznačují dolní a horní mez nejistoty každého odhadu. U CCHP a analýzy Dhawana a Janga jsou jednotlivé složky nejistoty sloučeny odmocninou ze součtu čtverců. Některé výsledky využívají společná data.",
+      "credit": "Kosmologické novinky",
+      "source": "https://kosmonovinky.cz/assets/article-images/sources/graf-hubbleovo-napeti-2026-12-16.svg",
+      "reference_urls": [
+        "https://arxiv.org/abs/1807.06209",
+        "https://arxiv.org/abs/2509.01667",
+        "https://iopscience.iop.org/article/10.3847/1538-4357/adce78",
+        "https://arxiv.org/abs/2612.05932",
+        "https://arxiv.org/abs/2612.05933",
+        "https://arxiv.org/abs/2610.14881v2"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "rights_url": "https://kosmonovinky.cz/pouziti-obrazku.html",
+      "source_id": "graf-hubbleovo-napeti-2026-12-16",
+      "source_type": "EditorialDiagram",
+      "manual_only": true,
+      "layout": "contain",
+      "thumbnail_fit": "contain",
+      "verified_on": "2026-12-10",
+      "rights_verified_on": "2026-12-10",
+      "revision": 1,
+      "width": 840,
+      "height": 503,
+      "modifications": "převod do JPG bez výřezu",
+      "thumbnail_modifications": "zmenšení bez výřezu",
+      "thumbnail": "assets/article-images/thumbs/graf-hubbleovo-napeti-2026-12-16.webp",
+      "source_master": "assets/article-images/sources/graf-hubbleovo-napeti-2026-12-16.jpg",
+      "source_master_sha256": "4618e919288ef796fcbad288d131e1c2e1c01c23b267cc914f69012dc778e50d",
+      "credit_links": [
+        {
+          "text": "Podkladové studie",
+          "url": "https://kosmonovinky.cz/pohledem-editora/pohledem-editora-2026-12-16.html#poznamka-1"
+        }
+      ]
     }
   ],
   "news": {

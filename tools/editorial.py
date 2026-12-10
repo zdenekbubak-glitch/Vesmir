@@ -1,7 +1,7 @@
 """Optional editor's column. Standard library only; no changes to news data."""
 import hashlib
 import re
-from datetime import date, datetime
+from datetime import date, datetime, time
 from zoneinfo import ZoneInfo
 from pathlib import Path
 from html import escape
@@ -152,7 +152,7 @@ def paging(previous, following):
 
 def load_posts(site, library):
     posts = []
-    today = datetime.now(ZoneInfo('Europe/Prague')).date()
+    now = datetime.now(ZoneInfo('Europe/Prague'))
     for path in sorted((site / 'content/editorial').glob('*.md')):
         if path.name.startswith(('_', '.')): continue
         raw = path.read_text(encoding='utf-8-sig')
@@ -168,7 +168,8 @@ def load_posts(site, library):
         for key in ('title', 'date', 'perex'):
             if not meta.get(key): raise ValueError(f'{path}: vyplňte {key}')
         published = date.fromisoformat(meta['date'])
-        if published > today: continue
+        publish_time = time.fromisoformat(meta.get('publish_time', '00:00'))
+        if datetime.combine(published, publish_time, tzinfo=now.tzinfo) > now: continue
         slug = path.stem
         if not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', slug):
             raise ValueError(f'{path}: název souboru smí obsahovat malá písmena bez diakritiky, číslice a spojovníky')
@@ -189,7 +190,7 @@ def load_posts(site, library):
     return sorted(posts, key=lambda p:(p['date'],p['slug']), reverse=True)
 
 def card(post, fmt_date, home=False):
-    href = post['href']; title = escape(post['title']); perex = escape(post['perex'])
+    href = post['href']; title = escape(post['title']); perex = escape(LINK.sub(r'\1', post['perex']))
     label = '<a href="/pohledem-editora/">Pohledem editora</a>'
     return (f'<article class="item editorial-card"><p class="meta">{label} · Zdeněk Bubák · {fmt_date(post["date"])}</p>'
             f'<h2><a href="{href}">{title}</a></h2><div class="article-teaser">'
@@ -206,7 +207,8 @@ def build(site, out, base, library, page_head, foot, fmt_date, article_footer=""
         previous = posts[index + 1] if index + 1 < len(posts) else None
         following = posts[index - 1] if index > 0 else None
         url = base + post['href']; entry = post['image_entry']
-        description = description_formatter(post['perex']) if description_formatter else post['perex']
+        plain_perex = LINK.sub(r'\1', post['perex'])
+        description = description_formatter(plain_perex) if description_formatter else plain_perex
         schema = {'@type':'Article','headline':post['title'],'description':description,
                   'datePublished':post['date'],'inLanguage':'cs','mainEntityOfPage':url,
                   'author':{'@type':'Person','name':'Zdeněk Bubák'},'image':image_schema(entry,base)}
@@ -214,7 +216,7 @@ def build(site, out, base, library, page_head, foot, fmt_date, article_footer=""
         page += ('<p class="breadcrumbs"><a href="/">Hlavní stránka</a> › <a href="/pohledem-editora/">Pohledem editora</a></p>'
                  '<article class="post"><p class="theme-badge">Pohledem editora</p>'
                  f'<h1>{escape(post["title"])}</h1><p class="meta">Zdeněk Bubák · {fmt_date(post["date"])}</p>'
-                 f'<p class="summary"><strong>{escape(post["perex"])}</strong></p>'+figure(entry)+post['body']+
+                 f'<p class="summary"><strong>{inline(post["perex"])}</strong></p>'+figure(entry)+post['body']+
                  post['sources']+post['related_news']+post['related_explainery']+article_footer+
                  (feedback_renderer(post['title'], url) if feedback_renderer else '')+paging(previous, following)+
                  '</article><p class="back"><a href="/pohledem-editora/">← Všechny komentáře</a> · <a href="/clanky/">Přehled článků</a></p>'+foot)

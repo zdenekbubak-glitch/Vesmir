@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="503" viewBox="0 0 840 503" role="img" aria-labelledby="tit desc">
+<title id="tit">Jak rychle se dnes rozpíná vesmír?</title><desc id="desc">Pět vybraných odhadů Hubbleovy konstanty s intervaly nejistoty.</desc>
+<rect width="840" height="503" rx="14" fill="#f3f6f7"/>
+<g font-family="system-ui, sans-serif" fill="#172b3b">
+<text x="30" y="52" font-size="32" font-weight="700">Jak rychle se dnes rozpíná vesmír?</text>
+<text x="30" y="82" font-size="17">Vybrané odhady Hubbleovy konstanty a jejich nejistoty</text>
+<rect x="17" y="106" width="806" height="71" rx="9" fill="#f5ebe1"/>
+<line x1="315.00" x2="315.00" y1="113" y2="419" stroke="#c7d2d7"/><text x="315" y="443" text-anchor="middle" font-size="15">65</text>
+<line x1="394.20" x2="394.20" y1="113" y2="419" stroke="#c7d2d7"/><text x="394.2" y="443" text-anchor="middle" font-size="15">67</text>
+<line x1="473.40" x2="473.40" y1="113" y2="419" stroke="#c7d2d7"/><text x="473.4" y="443" text-anchor="middle" font-size="15">69</text>
+<line x1="552.60" x2="552.60" y1="113" y2="419" stroke="#c7d2d7"/><text x="552.6" y="443" text-anchor="middle" font-size="15">71</text>
+<line x1="631.80" x2="631.80" y1="113" y2="419" stroke="#c7d2d7"/><text x="631.8" y="443" text-anchor="middle" font-size="15">73</text>
+<line x1="711.00" x2="711.00" y1="113" y2="419" stroke="#c7d2d7"/><text x="711" y="443" text-anchor="middle" font-size="15">75</text>
+<text x="30" y="137" font-size="19" font-weight="650">Planck · 2020</text><text x="30" y="159" font-size="13.5">Reliktní záření · plochý ΛCDM</text>
+<line x1="390.24" x2="429.84" y1="142" y2="142" stroke="#80482a" stroke-width="3"/><path d="M390.24 135v14 M429.84 135v14" stroke="#80482a" stroke-width="2"/><circle cx="410.04" cy="142" r="6" fill="#80482a"/><text x="808" y="147" font-size="15" font-weight="650" text-anchor="end">67,4 ± 0,5</text>
+<text x="30" y="202" font-size="19" font-weight="650">Dhawan a Jang · 2026</text><text x="30" y="224" font-size="13.5">Červení obři a supernovy Ia · preprint</text>
+<line x1="381.53" x2="537.55" y1="207" y2="207" stroke="#185c79" stroke-width="3"/><path d="M381.53 200v14 M537.55 200v14" stroke="#185c79" stroke-width="2"/><circle cx="459.54" cy="207" r="6" fill="#185c79"/><text x="808" y="212" font-size="15" font-weight="650" text-anchor="end">68,65 ± 1,97</text>
+<text x="30" y="267" font-size="19" font-weight="650">CCHP · 2025</text><text x="30" y="289" font-size="13.5">Červení obři a supernovy Ia</text>
+<line x1="451.62" x2="605.27" y1="272" y2="272" stroke="#185c79" stroke-width="3"/><path d="M451.62 265v14 M605.27 265v14" stroke="#185c79" stroke-width="2"/><circle cx="528.44" cy="272" r="6" fill="#185c79"/><text x="808" y="277" font-size="15" font-weight="650" text-anchor="end">70,39 ± 1,94</text>
+<text x="30" y="332" font-size="19" font-weight="650">TDCOSMO · 2026</text><text x="30" y="354" font-size="13.5">Gravitační čočky · plochý ΛCDM · preprint</text>
+<line x1="465.48" x2="651.60" y1="337" y2="337" stroke="#3a6151" stroke-width="3"/><path d="M465.48 330v14 M651.60 330v14" stroke="#3a6151" stroke-width="2"/><circle cx="556.56" cy="337" r="6" fill="#3a6151"/><text x="808" y="342" font-size="15" font-weight="650" text-anchor="end">71,1 (+2,4 / −2,3)</text>
+<text x="30" y="397" font-size="19" font-weight="650">SH0ES · 2025</text><text x="30" y="419" font-size="13.5">Cefeidy, červení obři a supernovy Ia</text>
+<line x1="604.08" x2="673.78" y1="402" y2="402" stroke="#185c79" stroke-width="3"/><path d="M604.08 395v14 M673.78 395v14" stroke="#185c79" stroke-width="2"/><circle cx="638.93" cy="402" r="6" fill="#185c79"/><text x="808" y="407" font-size="15" font-weight="650" text-anchor="end">73,18 ± 0,88</text>
+<line x1="315.00" x2="711.00" y1="419" y2="419" stroke="#172b3b"/>
+<text x="513" y="475" text-anchor="middle" font-size="18" font-weight="650">H₀ (km/s/Mpc)</text>
+<text x="30" y="475" font-size="13">Kosmologické novinky</text>
+</g></svg>
