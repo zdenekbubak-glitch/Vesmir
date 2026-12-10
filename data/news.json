@@ -1148,7 +1148,13 @@
     "lang": "cs",
     "needs_translation": false,
     "daily_card_selected": true,
-    "permalink_title": "Teleskop Jamese Webba objevil nedotčenou galaxii starou 13 miliard let"
+    "permalink_title": "Teleskop Jamese Webba objevil nedotčenou galaxii starou 13 miliard let",
+    "additional_sources": [
+      {
+        "url": "https://doi.org/10.1038/s41586-026-10374-1",
+        "title": "Původní studie"
+      }
+    ]
   },
   {
     "id": "editorial-esa-webb-weic2624",
