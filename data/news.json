@@ -1,8 +1,8 @@
 [
   {
     "id": "2612.13539v1",
-    "title": "Euclid: Kulové hvězdokupy v trpasličích galaxiích vzdorují pádu do centra",
-    "summary": "Vesmírný teleskop Euclid prověřil takzvaný problém načasování u trpasličích galaxií v blízkém vesmíru. Vědci zkoumali, zda je pozorované rozložení kulových hvězdokup v rozporu s jejich očekávaným spirálovitým pádem do galaktického centra způsobeným dynamickým třením. Analýza přibližně 4 500 kulových hvězdokup v kupách galaxií v Peci (Fornax) a Persei ukázala, že tento problém není ojedinělý: týká se 56 % trpasličích galaxií v kupě v Peci a 35 % v kupě v Persei.\n\nDynamické tření představuje gravitační brzdný účinek, při kterém husté shluky hvězd předávají při pohybu kinetickou energii okolním hvězdám a temné hmotě, což by je mělo postupně svést do středu galaxie. Když však vědci rekonstruovali dráhy hvězdokup v kupě v Persei zpět v čase až do doby s rudým posuvem z = 3, výpočty je umístily několik kiloparseků od center mateřských galaxií. V těchto vnějších oblastech přitom neexistovaly podmínky pro vznik hmotných hvězdokup, což neodpovídá pozorováním vesmírného dalekohledu Jamese Webba ani kosmologickým simulacím. Samotné pohlcování jiných galaxií tento rozpor nevysvětlí, takže značná část hvězdokup musela vzniknout přímo v mateřských galaxiích a proces jejich brzdění musel být potlačen.\n\nProč je to zajímavé: Výzkum na rozsáhlém vzorku dat z teleskopu Euclid potvrdil, že teoretický model postupného pádu hvězdokup do středu galaxií neplatí u desítek procent trpasličích galaxií, což ukazujeme na existenci dosud nepopsaného fyzikálního mechanismu, který mění evoluci jejich drah.",
+    "title": "Euclid našel rozpor mezi polohami kulových hvězdokup a modelem jejich pádu",
+    "summary": "Pozorování dalekohledem Euclid ukázala, že rozložení kulových hvězdokup v mnoha trpasličích galaxiích neodpovídá očekávanému sestupu ke středu. Autoři zkoumali asi 4 500 hvězdokup v kupách galaxií v Peci (Fornax) a Persei. Rozpor našli u 56 % zkoumaných trpasličích galaxií v první kupě a u 35 % ve druhé.\n\nPodle modelu hvězdokupy při průchodu okolní hmotou gravitačně ztrácejí energii, a jejich oběžné dráhy se proto zmenšují. Když autoři tento účinek zahrnuli do výpočtu a sledovali dráhy hvězdokup v kupě v Persei zpět k době s rudým posuvem z = 3, vyšly původní polohy několik kiloparseků od středu mateřských galaxií. To je dál než kompaktní oblasti tvorby hvězdokup, které naznačují simulace a pozorování Webbovým dalekohledem. Prosté přebírání hvězdokup z jiných galaxií podle výpočtů celý rozpor nevysvětluje.\n\nProč je to zajímavé: Zdánlivě zvláštní případ trpasličí galaxie v Peci se ukázal jako rozšířený jev. Výsledky naznačují, že část hvězdokup vznikla v mateřských galaxiích a přežila, přestože by podle použitého modelu měla klesnout níž. Studie neukazuje, který další proces jejich dráhy změnil.",
     "url": "http://arxiv.org/abs/2612.13539v1",
     "source": "arXiv",
     "original_title": "Euclid: Counteracting dynamical-friction-driven inspiral of globular clusters in local Universe dwarf galaxies",
@@ -15,12 +15,16 @@
       "Hvězdokupy by měly vlivem dynamického tření postupně padat do center galaxií, u desítek procent zkoumaných systémů k tomu ale nedochází.",
       "Výsledky ukazují, že na dráhy hvězdokup musejí působit další dosud nepopsané fyzikální procesy."
     ],
-    "daily_card_selected": true
+    "daily_card_selected": true,
+    "permalink_title": "Euclid: Kulové hvězdokupy v trpasličích galaxiích vzdorují pádu do centra",
+    "research_method": "data_analysis",
+    "publication_status": "preprint",
+    "publication_status_source": "https://arxiv.org/abs/2612.13539v1"
   },
   {
     "id": "2612.14011v1",
     "title": "Nobelova cena 2026: Detektor IceCube v antarktickém ledu sleduje vesmír",
-    "summary": "Nobelovu cenu za fyziku za rok 2026 získal Francis Halzen za návrh a realizaci observatoře IceCube u jižního pólu. Tento přístroj využívá přibližně jeden krychlový kilometr antarktického ledu jako detektor k hledání neutrin – neutrálních elementárních částic, které putují vesmírem z astronomických vzdáleností bez jakéhokoli odchýlení dráhy.\n\nHalzen projekt plánoval od 90. let 20. století a jeho výstavba probíhala v antarktických létech mezi roky 2004 a 2011. Do ledu vědci vyvrtali 86 vrtů dosahujících hloubky až 2450 metrů, do nichž instalovali optické senzory. V roce 2013 observatoř IceCube oznámila přesvědčivé důkazy o zachycení 28 vysoce energetických neutrin astrofyzikálního původu s energiemi v řádu PeV (petaelektronvoltů, tedy až 10¹⁵ eV). Od té doby IceCube identifikoval stovky kandidátů na vysokoenergetická neutrina, z nichž některé lze přiřadit ke konkrétním astrofyzikálním zdrojům.\n\nProč je to zajímavé: Blok antarktického ledu vědcům umožnil zachytit neutrina z nejvýkonnějších vzdálených událostí v naší galaxii i mimo ni. Protože neutrina dorážejí ze svých zdrojů v přímé linii bez vychýlení magnetickými poli, poskytují přímé a cenné informace o procesech v hlubokém vesmíru.",
+    "summary": "Nobelovu cenu za fyziku za rok 2026 získal Francis Halzen za rozhodující přínos k vybudování observatoře IceCube a k objevu vysokoenergetických neutrin astrofyzikálního původu. IceCube u jižního pólu využívá zhruba krychlový kilometr antarktického ledu. Optické senzory v něm zachytávají záblesky světla vznikající po interakcích neutrin nebo podél drah částic, které při nich vznikají.\n\nVýstavba probíhala mezi roky 2004 a 2011. Vědci instalovali senzory do 86 vrtů, nejhlouběji přibližně 2 450 metrů pod povrchem. V roce 2013 tým zveřejnil silné důkazy o astrofyzikálním původu části z 28 vysokoenergetických událostí; energie sahaly až do řádu petaelektronvoltů (10¹⁵ eV). Observatoř později zaznamenala stovky dalších kandidátů a u některých prokázala či nalezla statistickou souvislost s konkrétními zdroji.\n\nProč je to zajímavé: Kosmická magnetická pole neutrina nevychylují, protože nenesou elektrický náboj. Jejich příletový směr tak pomáhá hledat velmi energetické zdroje, i když původ jednotlivých událostí často nelze jednoznačně určit.",
     "url": "http://arxiv.org/abs/2612.14011v1",
     "source": "arXiv",
     "original_title": "Physics Nobel Prize 2026: Using deep Antarctic ice to explore outer space",
@@ -32,12 +36,18 @@
       "Nobelovu cenu za fyziku pro rok 2026 získal Francis Halzen za vybudování unikátní observatoře IceCube u jižního pólu.",
       "Detektor zanořený do antarktického ledu až do hloubky 2450 metrů zachycuje vesmírná neutrina přicházející z dalekého vesmíru.",
       "Díky tomu mohou vědci propojit zachycené částice s konkrétními astrofyzikálními zdroji a zkoumat nejvýkonnější děje v naší galaxii i za jejími hranicemi."
+    ],
+    "additional_sources": [
+      {
+        "url": "https://www.nobelprize.org/prizes/physics/2026/press-release/",
+        "title": "Zdůvodnění Nobelovy ceny za fyziku 2026"
+      }
     ]
   },
   {
     "id": "2612.13648v1",
-    "title": "Nové detektory mohou odhalit primordiální černé díry v kosmických prázdnotách",
-    "summary": "Nová studie zkoumá možnost odlišení původu černých děr pomocí detekce jejich srážek v kosmických prázdnotách – rozsáhlých oblastech s podprůměrnou hustotou hmoty a nízkým výskytem galaxií. Autoři ukázali, že pozemní detektory gravitačních vln příští generace dokážou lokalizovat srážky dvojsystémů do dostatečně malého objemu časoprostoru, aby je bylo možné přiřadit ke konkrétním prázdnotám v katalozích galaxií při nízkém rudém posuvu.\n\nProtože astrofyzikální binární černé díry a binární neutronové hvězdy vznikají z vývoje hmotných hvězd, jejich výskyt úzce souvisí s galaxiemi. V kosmických prázdnotách je proto četnost jejich srážek výrazně potlačena. Primordiální černé díry – černé díry vzniklé v raném vesmíru – však kopírují rozložení temné hmoty, jejíž hustota v prázdnotách klesá méně výrazně než zastoupení galaxií. Tento rozdíl umožňuje spolehlivě odlišit astrofyzikální scénář vzniku od primordiálního i u hmotnostních rozsahů černých děr, kde je rozlišení populací obtížné. Jakákoli detekce srážky spojené s kosmickou prázdnotou by tak svědčila proti astrofyzikálnímu původu. Podle výpočtů by přitom pozemní detektory mohly zachytit až několik splynutí primordiálních černých děr za deset let, což je v souladu se současnými pozorovacími limity pro jejich celkové množství.\n\nProč je to zajímavé:\nStudie navrhuje novou metodu pro identifikaci primordiálních černých děr podle polohy jejich srážek v kosmických prázdnotách. Výpočty ukázaly, že detekce splynutí černých děr v těchto řídkých oblastech vesmíru by prakticky vyloučila astrofyzikální původ dvojsystému a ukázala na primordiální černé díry, přičemž současné pozorovací limity umožňují zachytit až několik takových událostí za desetiletí.",
+    "title": "Srážka černých děr v kosmické prázdnotě by mohla napovědět, jak vznikly",
+    "summary": "Autoři spočítali, že budoucí pozemní detektory gravitačních vln by mohly určit polohu některých splynutí natolik přesně, aby je šlo spojit s kosmickými prázdnotami v blízkém vesmíru. Prázdnoty jsou oblasti s nižší hustotou hmoty a s mnohem menším počtem galaxií než v jejich okolí.\n\nDvojice černých děr a neutronových hvězd, které vznikly vývojem hvězd, jsou navázané na galaxie. Jejich splynutí by proto v prázdnotách měla být vzácná. Hypotetické primordiální černé díry by naopak podle zkoumaného modelu sledovaly rozložení temné hmoty, která v prázdnotách není potlačena tak silně jako počty galaxií.\n\nProč je to zajímavé: Splynutí spolehlivě přiřazené ke kosmické prázdnotě by podle výpočtů mluvilo proti běžnému hvězdnému původu, ale samo o sobě by primordiální původ neprokázalo. Se současnými limity na četnost těchto černých děr by bylo slučitelných až několik takových událostí za deset let. Studie zatím žádnou z nich nepozorovala.",
     "url": "http://arxiv.org/abs/2612.13648v1",
     "source": "arXiv",
     "original_title": "On the prospect of identifying primordial black hole mergers in cosmic voids",
@@ -49,12 +59,16 @@
       "Zachycení srážky černých děr uvnitř kosmických prázdnot by mohlo prokázat, že tyto objekty vznikly už v raném vesmíru.",
       "Vědci ve výpočtech ukázali, že v oblastech s nízkou hustotou galaxií je běžný astrofyzikální vznik dvojsystémů výrazně potlačen.",
       "Připravované pozemní detektory gravitačních vln by tak mohly zachytit až několik splynutí primordiálních černých děr za desetiletí."
-    ]
+    ],
+    "permalink_title": "Nové detektory mohou odhalit primordiální černé díry v kosmických prázdnotách",
+    "research_method": "modeling",
+    "publication_status": "preprint",
+    "publication_status_source": "https://arxiv.org/abs/2612.13648v1"
   },
   {
     "id": "2612.13834v1",
-    "title": "Ničí hvězdy zevnitř: Primordiální černé díry a vznik akrečních disků",
-    "summary": "Nová studie zkoumá akreci – tedy pohlcování hmoty – malými černými dírami uvnitř hvězd hlavní posloupnosti a zaměřuje se na vliv rotace hvězdy a pohybu černé díry. Autoři zjistili, že dynamicky zachycená primordiální černá díra zničí hostitelskou hvězdu bez jakéhokoli výrazného zpoždění.\n\nHvězdy hlavní posloupnosti představují běžné hvězdy spalující vodík. Primordiální černé díry jsou hypotetické objekty z raného vesmíru. Pokud by byla černá díra v centru hvězdy statická, při hmotnosti přes 10²² gramů (což odpovídá hmotnosti asteroidu) by se kolem ní vytvořil akreční disk – rotující struktura padající hmoty. Tento disk by zpomalil pohlcování plynu pod takzvanou Bondiho rychlost (teoretickou míru neomezeného vtékání) a prodloužil životnost hvězdy o více než 10⁷ let.\n\nU dynamicky zachycené primordiální černé díry však její vlastní pohyb uvnitř hvězdy snižuje úhlový moment akretované hmoty. Akreční disk se proto tvoří až při výrazně vyšší hmotnosti černé díry přesahující 10²⁶ gramů, kdy už pohlcování znatelně nezpomalí. Hvězdy zachycující takové černé díry jsou proto neodvratně zničeny na rychlé Bondiho časové škále.\n\nProč je to zajímavé: Výpočet ukázal, že pohyb zachycené primordiální černé díry v jádře hvězdy potlačuje včasný vznik akrečního disku, takže pohlcování hmoty není brzděno a hvězda podlehne podstatně rychlejší zkáze.",
+    "title": "Pohyb malé černé díry uvnitř hvězdy může urychlit její zánik",
+    "summary": "Autoři spočítali, jak rotace hvězdy a pohyb malé černé díry v jejím nitru ovlivňují vznik akrečního disku. Takový disk může zpomalit pohlcování hvězdného plynu, a tím prodloužit život hvězdy.\n\nU černé díry nehybné vůči středu hvězdy se disk ve výpočtu vytvořil od hmotnosti přibližně 10²² gramů, pokud úhlový moment v jádře přenáší jen mikroskopická viskozita. Zpomalení pohlcování plynu pak může oddálit zánik hvězdy nejméně o deset milionů let. U pohybující se černé díry, jakou autoři očekávají po zachycení hypotetické primordiální černé díry, má pohlcovaný plyn vzhledem k ní menší moment hybnosti. Disk proto v modelu vzniká až od zhruba 10²⁶ gramů, kdy už příliv plynu výrazně nezpomalí.\n\nProč je to zajímavé: Podle modelu pohyb černé díry brání tomu, aby se disk vytvořil včas a oddálil zánik hvězdy. Nejde o pozorování zániku skutečné hvězdy.",
     "url": "http://arxiv.org/abs/2612.13834v1",
     "source": "arXiv",
     "original_title": "Disk formation and the lifetime of stars hosting small black holes",
@@ -66,12 +80,16 @@
       "Pokud hvězda ve svém jádře zachytí malou primordiální černou díru, její pohyb uvnitř hvězdy potlačí včasnou tvorbu akrečního disku.",
       "Modelový výpočet ukázal, že kvůli tomuto efektu nedojde ke zpomalení pohlcování hmoty, které by jinak hvězdě prodloužilo život.",
       "Hvězda je tak zachyceným objektem o hmotnosti asteroidu neodvratně zničena v krátkém časovém rozmezí."
-    ]
+    ],
+    "permalink_title": "Ničí hvězdy zevnitř: Primordiální černé díry a vznik akrečních disků",
+    "research_method": "modeling",
+    "publication_status": "preprint",
+    "publication_status_source": "https://arxiv.org/abs/2612.13834v1"
   },
   {
     "id": "2612.15478v1",
     "title": "Detektory temné hmoty mohou sloužit jako teleskopy pro gravitační vlny",
-    "summary": "Autoři nové studie navrhli novou strategii pro detekci vysokofrekvenčních gravitačních vln prostřednictvím jejich přeměny na elektromagnetické záření v mikroskopických elektrických polích atomů. Tento fyzikální princip otvírá možnost využít detektory určené k přímému hledání temné hmoty jako teleskopy zachycující gravitační vlny.\n\nFyzikové odvodili účinný průřez této přeměny v atomových terčích a ukázali, že v krystalech probíhá konverze koherentně při splnění Braggovy podmínky – tedy pravidla popisujícího zesílení vlnění odraženého od krystalických rovin. Z analýzy dat experimentů využívajících kapalný xenon získail dosud nejpřísnější laboratorní omezení pro gravitační vlny na rentgenových frekvencích, kde dosáhli citlivosti (Sₕⁿᵒⁱˢᵉ)¹/² ~ 10⁻³⁶ Hz⁻¹/² při frekvenci f ~ 10¹⁹ Hz. Výsledky výrazně překonávají hranice z experimentu CAST, který byl dříve jediným laboratorním měřením omezujícím gravitační vlny nad 10¹⁷ Hz. Studie zkoumala i krystalické detektory SuperCDMS a RES-NOVA, v nichž by Braggova konverze mohla v principu umožnit směrové vyhledávání signálů.\n\nProč je to zajímavé: Výpočet uplatněný na data z xenonových detektorů přinesl dosud nejpřísnější laboratorní limity pro gravitační vlny na rentgenových frekvencích kolem 10¹⁹ Hz a dokázal, že stávající i plánované detektory temné hmoty nabízejí novou cestu k výzkumu vysokofrekvenčních vln mimo dosah běžných interferometrů.",
+    "summary": "Autoři navrhli hledat vysokofrekvenční gravitační vlny pomocí experimentů původně určených k hledání částic temné hmoty. V jejich výpočtu se gravitační vlna může v elektrickém poli atomu přeměnit na elektromagnetické záření.\n\nV krystalu se příspěvky jednotlivých atomů mohou za určitých směrů a frekvencí zesilovat, podobně jako při Braggově difrakci. Když autoři metodu použili na existující data z experimentů s kapalným xenonem, odvodili laboratorní horní mez pro signály o frekvencích kolem 10¹⁹ Hz. U této frekvence vyšla amplitudová spektrální hustota šumu řádově 10⁻³⁶ Hz⁻¹/². Nová mez rozšiřuje výsledky experimentu CAST do vyšších frekvencí. U krystalických detektorů autoři zkoumali i možnost odhadnout směr příchodu.\n\nProč je to zajímavé: Data z xenonových detektorů lze využít k omezení možných gravitačních vln na frekvencích mimo dosah běžných interferometrů. Výsledek je horní mez, ne zachycený signál z vesmíru.",
     "url": "http://arxiv.org/abs/2612.15478v1",
     "source": "arXiv",
     "original_title": "Dark Matter Direct-Detection Experiments as Gravitational-Wave Telescopes at X-Ray Frequencies",
@@ -83,12 +101,15 @@
       "Vědci navrhli využít detektory temné hmoty jako teleskopy pro zachytávání vysokofrekvenčních gravitačních vln.",
       "Měření staví na přeměně těchto vln na elektromagnetické záření v elektrických polích atomů, což autoři doložili analýzou dat z xenonových experimentů.",
       "Tato nová metoda umožňuje testovat vysokoenergetické frekvence v oblasti rentgenového záření, které leží mimo dosah klasických laserových interferometrů."
-    ]
+    ],
+    "research_method": "method_instrument",
+    "publication_status": "preprint",
+    "publication_status_source": "https://arxiv.org/abs/2612.15478v1"
   },
   {
     "id": "2612.13617v1",
-    "title": "Gravitační motor: Vědci spočítali, jak získat trvalý tah z gravitačních vln",
-    "summary": "Výzkum zkoumá možnost vytvoření trvalého tahu pomocí asymetrického vyzařování gravitačních vln a navrhuje teoretický koncept zařízení označeného jako gravitační motor. Gravitační vlny jsou vlnění časoprostoru, které přenášejí hybnost. Pokud zdroj vyzařuje tyto vlny přednostně jedním směrem, dochází k jeho zpětnému rázu. Autoři výzkumu poprvé matematicky popsali kompaktní zdroj schopný udržet stálý tah a zároveň stanovili univerzální limit účinnosti tohoto pohonu.\n\nPrvní navržená konfigurace využívá dvě stejná tělesa (například neutronové hvězdy o hmotnosti 1,4 hmotnosti Slunce) spojená nosnou tyčí na kruhové dráze. Vhodným nastavením jejich vlastní rotace dochází k interferenci mezi hmotovým a proudovým kvadrupólem – dvěma základními složkami gravitačního vyzařování –, což vytváří stálou sílu podél oběžné osy. Při oběžné frekvenci 43,4 Hz a rotaci 100 Hz výpočet ukázal zrychlení přibližně 9,8 m/s².\n\nDále autoři odvodili horní hranici poměru tahu k vyzařovanému výkonu. Čisté kvadrupólové vyzařování dosahuje maximálně dvou třetin limitu fotonové rakety (teoretického maxima účinnosti zářivého pohonu daného hodnotou 1/c, kde c je rychlost světla). Přidáním vyšších multipólů – složitějších geometrických forem vyzařovacího pole – se lze tomuto limitu přiblížit. Vyšších multipólů autoři dosáhli fázovým propojením 16 obíhajících párů těles seřazených nad sebou, čímž v modelu dosáhli až 92,3 % limitu fotonové rakety.\n\nProč je to zajímavé: Výzkum teoretickými výpočty poprvé dokázal, že fyzikální zákony umožňují trvalý a směrovaný pohon pomocí gravitačních vln, i když jeho realizace vyžaduje v současnosti nedosažitelné množství energie a extrémní konstrukční pevnost.",
+    "title": "Teoretický gravitační motor: nerovnoměrné vyzařování by mohlo vytvářet stálý tah",
+    "summary": "Autoři spočítali, že ideální, nepřetržitě poháněná soustava může vyzařovat gravitační vlny více jedním směrem a tím získávat stálý zpětný tah. Gravitační vlny totiž odnášejí hybnost. Přijde-li jí víc na jednu stranu, zdroj je tlačen opačným směrem.\n\nV prvním modelu dvě obíhající tělesa s vlastní rotací vytvářejí dva druhy gravitačního záření. Jejich příspěvky se v jednom směru zesilují a v opačném částečně ruší. Autoři spočítali, že při nejjednodušším typu záření může tah na jednotku vyzářeného výkonu dosáhnout nejvýš dvou třetin hodnoty ideálního fotonového motoru. Ve druhém teoretickém příkladu s více společně poháněnými dvojicemi vyšla hodnota až 92,3 % této hranice. To je srovnání tahu na jednotku vyzářeného výkonu, nikoli účinnost vůči dodané energii.\n\nProč je to zajímavé: Výpočet ukazuje, za jakých předpokladů by mohl vzniknout stálý tah, a dává mez toho, jak velký může být. Žádné takové zařízení ale autoři nepostavili; model vyžaduje krajní příkon a pevnost soustavy.",
     "url": "http://arxiv.org/abs/2612.13617v1",
     "source": "arXiv",
     "original_title": "The Gravitational Engine: Generating Steady Thrust from Asymmetric Gravitational Wave Emission",
@@ -100,12 +121,16 @@
       "Vědci teoreticky prokázali, že asymetrické vyzařování gravitačních vln může sloužit jako trvalý pohon.",
       "Pomocí fyzikálních modelů navrhli takzvaný gravitační motor a dokázali, že vhodným uspořádáním obíhajících těles lze dosáhnout přes 92 % teoretického limitu fotonové rakety.",
       "Ačkoli takový systém vyžaduje nepředstavitelné množství energie a extrémní pevnost materiálu, teoreticky je stálý gravitační tah možný."
-    ]
+    ],
+    "permalink_title": "Gravitační motor: Vědci spočítali, jak získat trvalý tah z gravitačních vln",
+    "research_method": "modeling",
+    "publication_status": "preprint",
+    "publication_status_source": "https://arxiv.org/abs/2612.13617v1"
   },
   {
     "id": "2612.15198v1",
-    "title": "Jazykové modely navrhly lepší kosmologické modely rádiových záblesků",
-    "summary": "Výzkumníci použili víceagentní systém založený na velkých jazykových modelech k hledání nových matematických popisů pro rychlé rádiové záblesky, což jsou krátké a intenzivní rádiové pulzy z hlubokého vesmíru. Vědci zkoumali jejich míru disperze, která v radioastronomii představuje integrál hustoty volných elektronů podél dráhy signálu. Tato veličina umožňuje mapovat běžnou hmotu ve vesmíru, avšak výpočet závisí na přesnosti modelů popisujících mezigalaktické prostředí i mateřské galaxie.\n\nMísto dosavadních pevně předepsaných vzorců zapojili autoři studie dva spolupracující jazykové modely: jeden navrhoval rovnice na základě literatury a druhý prověřoval jejich fyzikální logiku. Návrhy se postupně upravovaly podle toho, jak úspěšně probíhalo prokládání dat modelem na katalogu pozorování. Pro 120 lokalizovaných záblesků vedlo nahrazení mezigalaktického rozdělení z referenčního modelu (kalibrovaného pomocí hydrodynamické simulace IllustrisTNG) za asymetrické rozdělení závislé na rudém posuvu ke zvýšení statistické věrohodnosti (log evidence, ukazatele shody modelu s daty zohledňujícího jeho složitost) o 7,69 ± 0,13. Zapojení asymetrického rozdělení také u mateřských galaxií zvýšilo věrohodnost o dalších 0,99 ± 0,14.\n\nProč je to zajímavé:\nStudie předvedla, že propojení jazykových modelů dokáže přetavit fyzikální úvahy do matematických vzorců a objevit přesnější popisy kosmologických dat než traditionalně používané předepsané funkce.",
+    "title": "Jazykové modely našly lepší popis dat 120 rychlých rádiových záblesků",
+    "summary": "Autoři zapojili dva jazykové modely do hledání matematického popisu rychlých rádiových záblesků. Při průchodu ionizovanou látkou přicházejí nižší rádiové frekvence později než vyšší. Rozdíl vypovídá o množství volných elektronů na trase, ale pro kosmologické výpočty je potřeba oddělit příspěvky mateřské galaxie a mezigalaktického prostoru.\n\nJeden jazykový model navrhoval rovnice z odborné literatury, druhý prověřoval jejich fyzikální interpretaci a navrhoval úpravy. Při porovnání na katalogu 120 záblesků s určenou polohou vedlo asymetrické rozdělení příspěvku mezigalaktického prostředí, závislé na rudém posuvu, ke zvýšení logaritmu bayesovské evidence o 7,69 ± 0,13 oproti referenci kalibrované simulací IllustrisTNG. Když autoři připustili asymetrii i u příspěvku mateřských galaxií, přibylo dalších 0,99 ± 0,14.\n\nProč je to zajímavé: Na tomto katalogu poskytla větší zlepšení změna popisu mezigalaktického prostředí než dodatečná změna popisu mateřských galaxií. Jazykové modely navrhly alternativy; jejich přínos se hodnotil statisticky na pozorovaných datech.",
     "url": "http://arxiv.org/abs/2612.15198v1",
     "source": "arXiv",
     "original_title": "Large Language Models in Fast Radio Burst Cosmology: A Multi-Agent Search for Dispersion Measure Distributions",
@@ -117,7 +142,11 @@
       "Vědci použili víceagentní systém umělé inteligence k hledání přesnějšího popisu toho, jak se rychlé rádiové záblesky šíří vesmírem.",
       "Dva spolupracující jazykové modely dokázaly navrhnout nové matematické vztahy pro míru disperze signálu, které odpovídají reálným pozorováním lépe než dosavadní standardní modely.",
       "Výzkum tak ukazuje nový způsob, jakým může umělá inteligence pomáhat při objevování fyzikálních zákonitostí v astrofyzice."
-    ]
+    ],
+    "permalink_title": "Jazykové modely navrhly lepší kosmologické modely rádiových záblesků",
+    "research_method": "data_analysis",
+    "publication_status": "preprint",
+    "publication_status_source": "https://arxiv.org/abs/2612.15198v1"
   },
   {
     "id": "editorial-20261209-qso1",

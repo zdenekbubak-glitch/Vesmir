@@ -1309,6 +1309,117 @@
         "https://arxiv.org/abs/2611.37914"
       ],
       "rights_note": "ESA/Webb uvádí kredit a obecnou licenci CC BY 4.0; na stránce snímku není uvedena výjimka."
+    },
+    {
+      "id": "schema-frb-disperze-2612151981",
+      "topic": "ostatni",
+      "kind": "vlastní schéma",
+      "title": "Proč rádiový záblesk dorazí postupně",
+      "alt": "Dva schematické průběhy rádiového pulzu, pulz o nižší frekvenci má vrchol později.",
+      "caption": "Nižší frekvence stejného rádiového záblesku přichází později. K rozdílu přispívají volné elektrony v různých částech trasy včetně mateřské galaxie a mezigalaktického prostoru. Křivky jsou schematické a nejsou převzaté z katalogu.",
+      "credit": "Kosmologické novinky",
+      "credit_links": [
+        {
+          "text": "Odborný podklad",
+          "url": "https://arxiv.org/abs/2612.15198v1"
+        }
+      ],
+      "source": "https://kosmonovinky.cz/assets/article-images/sources/schema-frb-disperze-2612151981.jpg",
+      "reference_urls": [
+        "https://arxiv.org/abs/2612.15198v1"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "rights_url": "https://kosmonovinky.cz/pouziti-obrazku.html",
+      "source_id": "schema-frb-disperze-2612151981",
+      "source_type": "EditorialDiagram",
+      "manual_only": true,
+      "layout": "contain",
+      "thumbnail_fit": "contain",
+      "verified_on": "2026-12-10",
+      "rights_verified_on": "2026-12-10",
+      "revision": 1,
+      "width": 1200,
+      "height": 675,
+      "modifications": "zmenšení bez výřezu",
+      "thumbnail_modifications": "zmenšení bez výřezu",
+      "thumbnail": "assets/article-images/thumbs/schema-frb-disperze-2612151981.webp",
+      "source_master": "assets/article-images/sources/schema-frb-disperze-2612151981.jpg",
+      "source_master_sha256": "12dc484f12fd1805550262bd02f268d35ef57db44f9898c0d349a1a4698b1b54"
+    },
+    {
+      "id": "schema-kosmicka-prazdnota-2612136481",
+      "topic": "cerne-diry",
+      "kind": "vlastní schéma",
+      "title": "Kde hledat splynutí v kosmické prázdnotě",
+      "alt": "Schéma řídké kosmické prázdnoty s několika galaxiemi uvnitř a s větší hustotou galaxií na okraji.",
+      "caption": "Schéma rozložení galaxií, nikoli pozorování konkrétní prázdnoty. Studie zkoumá, zda by poloha budoucí detekce splynutí v takové oblasti pomohla rozlišit původ černých děr.",
+      "credit": "Kosmologické novinky",
+      "credit_links": [
+        {
+          "text": "Odborný podklad",
+          "url": "https://arxiv.org/abs/2612.13648v1"
+        }
+      ],
+      "source": "https://kosmonovinky.cz/assets/article-images/sources/schema-kosmicka-prazdnota-2612136481.jpg",
+      "reference_urls": [
+        "https://arxiv.org/abs/2612.13648v1"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "rights_url": "https://kosmonovinky.cz/pouziti-obrazku.html",
+      "source_id": "schema-kosmicka-prazdnota-2612136481",
+      "source_type": "EditorialDiagram",
+      "manual_only": true,
+      "layout": "contain",
+      "thumbnail_fit": "contain",
+      "verified_on": "2026-12-10",
+      "rights_verified_on": "2026-12-10",
+      "revision": 1,
+      "width": 1200,
+      "height": 675,
+      "modifications": "zmenšení bez výřezu",
+      "thumbnail_modifications": "zmenšení bez výřezu",
+      "thumbnail": "assets/article-images/thumbs/schema-kosmicka-prazdnota-2612136481.webp",
+      "source_master": "assets/article-images/sources/schema-kosmicka-prazdnota-2612136481.jpg",
+      "source_master_sha256": "f175496b3e6c3aadec5bce413f5fb6d8f42f973dcdec34db9fe76475576f1923"
+    },
+    {
+      "id": "schema-gravitacni-tah-2612136171",
+      "topic": "gravitacni-vlny",
+      "kind": "vlastní schéma",
+      "title": "Zpětný tah při nerovnoměrném vyzařování",
+      "alt": "Schéma zdroje, silnějšího gravitačního vyzařování doprava a zpětného tahu doleva.",
+      "caption": "Když zdroj vyzáří více hybnosti jedním směrem, zpětný tah působí opačně. Jde o názorné schéma teoretického principu, ne o vyobrazení skutečného zařízení.",
+      "credit": "Kosmologické novinky",
+      "credit_links": [
+        {
+          "text": "Odborný podklad",
+          "url": "https://arxiv.org/abs/2612.13617v1"
+        }
+      ],
+      "source": "https://kosmonovinky.cz/assets/article-images/sources/schema-gravitacni-tah-2612136171.jpg",
+      "reference_urls": [
+        "https://arxiv.org/abs/2612.13617v1"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "rights_url": "https://kosmonovinky.cz/pouziti-obrazku.html",
+      "source_id": "schema-gravitacni-tah-2612136171",
+      "source_type": "EditorialDiagram",
+      "manual_only": true,
+      "layout": "contain",
+      "thumbnail_fit": "contain",
+      "verified_on": "2026-12-10",
+      "rights_verified_on": "2026-12-10",
+      "revision": 1,
+      "width": 1200,
+      "height": 675,
+      "modifications": "zmenšení bez výřezu",
+      "thumbnail_modifications": "zmenšení bez výřezu",
+      "thumbnail": "assets/article-images/thumbs/schema-gravitacni-tah-2612136171.webp",
+      "source_master": "assets/article-images/sources/schema-gravitacni-tah-2612136171.jpg",
+      "source_master_sha256": "32029c36c29cb2c7c0d28a50e24c6ec4cf8cb96824b40d1a4ea5a0015a01e44b"
     }
   ],
   "news": {
@@ -1399,6 +1510,11 @@
     "2609.40363v1": "schema-velky-tresk-reionization",
     "editorial-20261204-sn2026ahvu": "noirlab2628b",
     "editorial-20261204-roman-rubin": "nasa-roman-rubin-svs14604",
-    "editorial-20261209-qso1": "webb-qso1-weic2609a"
+    "editorial-20261209-qso1": "webb-qso1-weic2609a",
+    "2612.15198v1": "schema-frb-disperze-2612151981",
+    "2612.13648v1": "schema-kosmicka-prazdnota-2612136481",
+    "2612.13617v1": "schema-gravitacni-tah-2612136171",
+    "2612.13834v1": "kn-archiv-012",
+    "2612.15478v1": "schema-temna-hmota-dual-signal"
   }
 }
