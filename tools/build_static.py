@@ -235,13 +235,54 @@ def esc(s):
     return html.escape(str(s or ""), quote=True)
 
 
+STUDY_SOURCE_LABELS = ('Původní studie', 'Původní studie (preprint)')
+
+
+def verified_source_pair(item):
+    """Use only the study explicitly identified by an editor."""
+    report = item.get('url')
+    if not has_publication_source(report):
+        return ()
+    studies = [
+        (source['title'], source['url'])
+        for source in item.get('additional_sources') or []
+        if isinstance(source, dict) and source.get('title') in STUDY_SOURCE_LABELS
+        and has_publication_source(source.get('url')) and source['url'] != report
+    ]
+    if not studies:
+        return ()
+    preferred = [study for study in studies if study[0] == STUDY_SOURCE_LABELS[0]] or studies
+    if len(set(preferred)) != 1:
+        return ()
+    study = preferred[0]
+    original = item.get('original_source_url')
+    if original and original not in (report, study[1]):
+        return ()
+    return (study, ('Zdroj zprávy', report))
+
+
+def primary_source_links(item, *, detail=False):
+    pair = verified_source_pair(item)
+
+    def anchor(label, url):
+        return f'<a class="original-source" href="{esc(url)}" target="_blank" rel="noopener">{label} →</a>'
+
+    if pair:
+        return '<p class="verified-sources">' + ' · '.join(anchor(*link) for link in pair) + '</p>'
+    url = (item.get('original_source_url') if detail else None) or item.get('url')
+    if url and urlsplit(url).scheme in ('http', 'https'):
+        return anchor('Původní zdroj', url)
+    return ''
+
+
 def additional_source_links(item):
     links = []
+    primary_urls = {url for _, url in verified_source_pair(item)}
     for source in item.get('additional_sources') or []:
         if not isinstance(source, dict):
             continue
         label, url = source.get('title'), source.get('url')
-        if isinstance(label, str) and label.strip() and has_publication_source(url):
+        if isinstance(label, str) and label.strip() and has_publication_source(url) and url not in primary_urls:
             links.append(f'<li><a href="{esc(url)}" target="_blank" rel="noopener">{esc(label)}</a></li>')
     if not links:
         return ''
@@ -554,6 +595,7 @@ def related_news_for_explainer(entry, news, limit=3):
 
 
 ARTICLE_EXPLAINER_TERMS = {
+    r"Hubbleov(?:o napětí|a napětí|u napětí|ě napětí|ým napětím)": "co-je-hubbleovo-napeti",
     r"rud(?:ý|ého|ému|ém|ým|é|ých|ými) posuv(?:u|em|y|ů|ům|ech)?": "co-je-rudy-posuv-a-jak-se-meri",
     r"(?:(?:standardn(?:í|ího|ímu|ím) kosmologick(?:ý|ého|ému|ém|ým) )?model(?:u|em)? )?ΛCDM": "co-znamena-model-cdm",
     r"reliktní(?:ho|mu|m)? zářen(?:í|ím)": "co-je-reliktni-zareni",
@@ -777,9 +819,7 @@ def build_home_news(site, out, news, library, links, now=None):
             if terms:
                 anchors = ' · '.join(f'<a href="{esc(e["href"])}">{esc(e["label"])}</a>' for e in terms)
                 context = f'<p class="kosmopedie-inline">Pojmy v Kosmopedii: {anchors}</p>'
-            source = str(item.get('url') or '')
-            source_link = (f'<a class="original-source" href="{esc(source)}" target="_blank" rel="noopener">Původní zdroj →</a>'
-                           if urlsplit(source).scheme in ('http', 'https') else '')
+            source_link = primary_source_links(item)
             badge = research_badge(item)
             meta_html = f'<div class="meta">{meta}</div>'
             if badge:
@@ -1256,7 +1296,7 @@ def main():
       {metadata_html}
       {image_figure(article_image)}
       {summary_html}
-{lang_note}      <a class="original-source" href="{esc(item.get("original_source_url") or item.get("url"))}" target="_blank" rel="noopener">Původní zdroj →</a>
+{lang_note}      {primary_source_links(item, detail=True)}
 {additional_source_links(item)}{rel_html}{context_html}{NEWSLETTER_CTA}{feedback_link(item.get('title'), url)}{nav_html}    </article>
         <p class="back"><a href="/clanky/">← Přehled článků</a> · <a href="/temata/">Rubriky</a></p>
 '''
