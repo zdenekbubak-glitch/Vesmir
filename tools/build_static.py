@@ -596,6 +596,8 @@ def related_news_for_explainer(entry, news, limit=3):
 
 ARTICLE_EXPLAINER_TERMS = {
     r"Hubbleov(?:o napětí|a napětí|u napětí|ě napětí|ým napětím)": "co-je-hubbleovo-napeti",
+    r"Hubbleov(?:a\s+konstant[ao]|y\s+konstanty|ě\s+konstantě|u\s+konstantu|ou\s+konstantou)": "co-je-hubbleova-konstanta",
+    r"gravitačn(?:í\s+vln(?:a|y|ě|u|o|ou)|ích\s+vln(?:ách)?|ím\s+vlnám|ími\s+vlnami)": "co-jsou-gravitacni-vlny",
     r"rud(?:ý|ého|ému|ém|ým|é|ých|ými) posuv(?:u|em|y|ů|ům|ech)?": "co-je-rudy-posuv-a-jak-se-meri",
     r"(?:(?:standardn(?:í|ího|ímu|ím) kosmologick(?:ý|ého|ému|ém|ým) )?model(?:u|em)? )?ΛCDM": "co-znamena-model-cdm",
     r"reliktní(?:ho|mu|m)? zářen(?:í|ím)": "co-je-reliktni-zareni",

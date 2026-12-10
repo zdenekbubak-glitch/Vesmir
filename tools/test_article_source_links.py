@@ -52,3 +52,41 @@ class ArticleSourceTests(unittest.TestCase):
                 self.assertEqual(result.count(target), 1)
                 self.assertIn(f'<a href="{target}">{phrase}</a>', result)
         self.assertNotIn(target, article_summary_html('Hubbleova konstanta, Hubbleově toku, Hubbleovou konstantou'))
+
+    def test_exact_czech_cases_for_new_terms(self):
+        examples = {
+            'co-je-hubbleova-konstanta': (
+                'Hubbleova konstanta', 'Hubbleovy konstanty', 'Hubbleově konstantě',
+                'Hubbleovu konstantu', 'Hubbleovou konstantou',
+            ),
+            'co-jsou-gravitacni-vlny': (
+                'gravitační vlna', 'gravitační vlny', 'gravitační vlně',
+                'gravitační vlnu', 'gravitační vlnou', 'gravitačních vln',
+                'gravitačních vlnách', 'gravitačním vlnám', 'GRAVITAČNÍMI VLNAMI',
+            ),
+        }
+        for slug, phrases in examples.items():
+            target = f'/kosmopedie/{slug}.html'
+            for phrase in phrases:
+                with self.subTest(phrase=phrase):
+                    rendered = article_summary_html(f'{phrase}.\n\nProč je to zajímavé: {phrase}.')
+                    self.assertEqual(rendered.count(target), 1)
+                    self.assertIn(f'<a href="{target}">{phrase}</a>', rendered)
+            self.assertNotIn(target, article_summary_html(
+                'Hubbleův dalekohled, Hubbleova konstantní hodnota, gravitační vlnění, gravitační vlnovod.'
+            ))
+
+    def test_distinct_terms_keep_their_own_links(self):
+        rendered = article_summary_html(
+            'Gravitační vlny mohou pomoci zpřesnit měření Hubbleovy konstanty a objasnit Hubbleovo napětí. '
+            'Studie využila rudý posuv. Gravitačních vln a Hubbleovy konstanty se týká i druhá práce.'
+        )
+        for slug, phrase in (
+            ('co-jsou-gravitacni-vlny', 'Gravitační vlny'),
+            ('co-je-hubbleova-konstanta', 'Hubbleovy konstanty'),
+            ('co-je-hubbleovo-napeti', 'Hubbleovo napětí'),
+            ('co-je-rudy-posuv-a-jak-se-meri', 'rudý posuv'),
+        ):
+            target = f'/kosmopedie/{slug}.html'
+            self.assertEqual(rendered.count(target), 1)
+            self.assertIn(f'<a href="{target}">{phrase}</a>', rendered)
