@@ -168,11 +168,13 @@ Schválený slovníček:
 {{
   "title_cs": "...",
   "summary_cs": "..."{facebook_field}{research_fields},
-  "conclusion_review": {{"verdict":"keep nebo repair","category":"limit/reference/condition/time/unsupported_generalization/generic_ending","unclear_excerpt":"přesná slova z původního českého závěru","source_quote":"krátká přesná citace z dodaného abstraktu","replacement":"celý nový závěr bez nadpisu"}}
+  "conclusion_review": {{"verdict":"repair","category":"limit","unclear_excerpt":"přesná slova z původního českého závěru","source_quote":"krátká přesná citace z dodaného abstraktu","replacement":"celý nový závěr bez nadpisu"}}
 }}{facebook_instruction}{research_instruction}
 
 Samostatná kontrola závěru v téže odpovědi: Nejdřív napiš celý článek se závěrem do summary_cs dle původních pravidel. Pole conclusion_review vyplň až potom.
-- Výchozí verdikt je keep. Pokud by nový závěr jen zněl jinak, nepřidávej opravu. Pro repair musíš uvést důležitý nedostatek, přesný český úryvek a souvislou krátkou citaci ze zdroje, která přímo dokládá, co chceš změnit. U keep mohou zbývající pole zůstat prázdná.
+- Přečti vygenerovaný závěr jako samostatný odstavec. Použij právě jednu kategorii.
+- Verdikt musí být repair, pokud: (limit) závěr mluví o přísnější/slabší mezi nebo významně silnějším účinku a neříká, co data ještě dovolují; (reference) chybí, vůči čemu se odhad změnil; (condition) chybí podmínka, bez níž vyzní závěr nepodloženě; (time) není jasné, zda jde o uplynulé měření nebo dobu budoucího sběru dat; (unsupported_generalization) výsledek pro jednu skupinu je připsán všem nebo měření a výpočet nejsou rozlišené; (generic_ending) místo výsledku či přínosu závěr jen znovu klade otázku nebo přidává zbytečný negativní dovětek. Verdikt keep použij u jasného věcného závěru nebo když nejde změnu přímo doložit. Uveď přesný český úryvek a souvislou krátkou citaci z abstraktu, která navrženou změnu dokládá.
+- U oprav meze napiš přímo, co znamená vyšší nebo nižší mez. Modelový příklad formy: „Nový výpočet ještě připouští podíly mezi 10 a 30 %, které starší odhad vylučoval.“ Neopisuj příklad ani jeho čísla. Výrazy „slabší limity“, „příliš přísná omezení“, „silnější účinky“ a „kompletní transport“ nejsou náhradou za konkrétní vysvětlení.
 - U repair přepiš jen závěr ve 2–3 větách. Napiš přímo, co vyšlo a co to znamená. Pokud je důležitý předpoklad, řekni napřed, co model předpovídal, potom co vyšlo z dat a závěr. Uveď, CO se změnilo, KTERÝM směrem a VŮČI ČEMU. U hranice řekni co data ještě dovolují či už vylučují; změna hranice není změna jevu. Nezaměň část vzorku za celek, modelový odhad za pozorování ani roky budoucího sběru dat za datum výsledku. Pokud nový závěr vyžaduje fakt nebo silnější tvrzení, které citace nedokládá, zůstaň u keep. Nahraď žargon obyčejnými slovy, ale nezjednodušuj podstatné podmínky. Obecné negativní dovětky a vágní sliby vypusť jen tehdy, když se smysl nezmění.
 """
     for attempt in range(1, 3):  # max 2 pokusy
@@ -190,9 +192,9 @@ Samostatná kontrola závěru v téže odpovědi: Nejdřív napiš celý článe
             summary_cs = (data.get("summary_cs") or "").strip()
             review = data.get("conclusion_review")
             marker = "Proč je to zajímavé:"
-            if isinstance(review, dict) and review.get("verdict") == "repair" and review.get("category") in {
+            if isinstance(review, dict) and review.get("verdict") == "repair" and review.get("category") in (
                 "limit", "reference", "condition", "time", "unsupported_generalization", "generic_ending"
-            } and summary_cs.count(marker) == 1:
+            ) and summary_cs.count(marker) == 1:
                 body, _, prior = summary_cs.partition(marker)
                 quote, excerpt, closing = (review.get(key) for key in ("source_quote", "unclear_excerpt", "replacement"))
                 if all(isinstance(s, str) and s.strip() for s in (quote, excerpt, closing)):

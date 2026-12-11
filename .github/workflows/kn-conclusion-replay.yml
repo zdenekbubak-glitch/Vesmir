@@ -1,4 +1,4 @@
-name: KN conclusion replay (read-only, evidence gate)
+name: KN conclusion replay (read-only, specific diagnoses)
 on:
   push:
     branches: ['test/kn-zavery-2026-12-11']
