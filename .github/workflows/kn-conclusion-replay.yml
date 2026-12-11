@@ -1,4 +1,4 @@
-name: KN conclusion replay (read-only, pass 3 and holdout)
+name: KN conclusion replay (read-only, separate conclusion)
 on:
   push:
     branches: ['test/kn-zavery-2026-12-11']
@@ -17,7 +17,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m pip install -r requirements.txt
-      - name: Replay three regressions and six unseen inputs without publishing
+      - name: Replay four regressions and five untouched topics without publishing
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python tools/kn_conclusion_replay.py
