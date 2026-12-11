@@ -1,5 +1,124 @@
 [
   {
+    "id": "2612.15671v1",
+    "title": "Observatoř Very Rubinové a nová etika vědecké hojnosti dat",
+    "summary": "Studie zkoumá přehlídku LSST (Legacy Survey of Space and Time, neboli Přehlídku prostoru a času) Observatoře Very C. Rubinové z pohledu takzvané morální ekonomie vědy. Tento pojem označuje systém hodnot, nepsaných pravidel a společenských normativů, které v daném oboru řídí přístup ke zdrojům a spolupráci. Autoři ukazují, že projekt představuje významný sociotechnický posun — tedy změnu, která spájí technologický pokrok s proměnou fungování celé vědecké komunity.\n\nAstronomie se díky projektu Rubin LSST mění ze soutěživého modelu s exkluzivním přístupem k jednotlivým dalekohledům na vědu založenou na hojnosti dat, kdy k obřím databázím získávají přístup tisíce astronomů současně. Tato nová éra bývá považována za cestu k demokratizaci výzkumu, autoři však zdůrazňují, že spravedlivější vědecké prostředí není předem zaručeno. Popisují proto zásady, praktické postupy a výpočetní infrastruktury určené k usnadnění práce s daty Rubin LSST a zároveň upozorňují, že tato opatření nemusejí k vyrovnání podmínek mezi různými týmy stačit.\n\nProč je to zajímavé:\nStudie přináší rozbor pravidel a infrastruktur projektu Rubin LSST a dokládá, že samotná dostupnost obřích datových souborů automaticky nezaručuje rovný přístup k vědeckým objevům.",
+    "url": "http://arxiv.org/abs/2612.15671v1",
+    "source": "arXiv",
+    "original_title": "The Rubin Observatory and the emerging moral economy of data abundance",
+    "published": "2026-12-09T19:00:09+00:00",
+    "inserted_at": "2026-12-11T08:27:42.485022+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Přechod astronomie k obřím sdíleným databázím mění podle nové studie zaběhnutá pravidla a vztahy ve vědecké komunitě.",
+      "Autoři na příkladu přehlídky Rubin LSST ukazují, že samotná hojnost dat k automatické demokratizaci výzkumu nestačí.",
+      "K vyrovnání podmínek mezi výzkumnými týmy jsou nutné cílené postupy, pravidla i příslušná infrastruktura."
+    ],
+    "daily_card_selected": true
+  },
+  {
+    "id": "2612.15663v1",
+    "title": "Modifikovaná newtonovská dynamika: Přehled výzkumu a výzev hypotézy MOND",
+    "summary": "Vědci publikovali souhrnnou přehledovou zprávu o stavu a perspektivách výzkumu modifikované newtonovské dynamiky (MOND, z anglického Modified Newtonian Dynamics či Milgromian Dynamics). MOND je teoretická hypotéza předpokládající, že pozorované odchylky v pohybu galaxií a jejich soustav nezpůsobují neznámé částice, ale nová fyzika působící při velmi nízkých zrychleních pod konstantou a₀ ≈ 10⁻¹⁰ m s⁻². Tato nová fyzika může spočívat v úpravě gravitačního zákona, změně vlastností setrvačnosti nebo v hybridních modelech, kde vlastnosti MOND získávají částice temné hmoty.\n\nPráce shrnuje, že hypotéza MOND úspěšně předpověděla těsný vztah mezi rozložením viditelné hmoty a dynamikou galaxií při nízkém rudém posuvu v dnešním vesmíru i rychlý a raný vznik galaxií a jejich kup při vysokém rudém posuvu. Autorům se podařilo shromáždit výsledky empirických testů ve všech měřítkách – od Sluneční soustavy a dvojhvězd přes galaxie až po kosmickou síť. Teoretický výzkum navíc přinesl relativistické verze MOND, které dokážou reprodukovat výkonové spektrum reliktního záření (CMB) i lineární výkonové spektrum hmoty. Výkonové spektrum v kosmologii představuje veličinu určující, jak výrazné jsou hustotní fluktuace záření či hmoty na různých prostorových a úhlových měřítkách. Významný posun nastal rovněž v N-částicových a hydrodynamických počítačových simulacích.\n\nProč je to zajímavé: Výzkum ukazuje, že MOND představuje životaschopnou alternativu ke standardním modelům, protože dokázala úspěšně předpovědět chování galaxií i jejich rychlý raný vývoj a její nejnovější relativistické verze zvládají vysvětlit i klíčová kosmologická pozorování.",
+    "url": "http://arxiv.org/abs/2612.15663v1",
+    "source": "arXiv",
+    "original_title": "The MOND research program: A white paper on status and prospects",
+    "published": "2026-12-09T19:00:05+00:00",
+    "inserted_at": "2026-12-11T08:27:42.485022+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Zkoumání vesmíru bez nutnosti zavádět neznámou temnou hmotu nabízí hypotéza MOND, která upravuje fyzikální zákony při velmi nízkých zrychleních.",
+      "Nový přehledový článek ukazuje, že tato teorie úspěšně předpověděla dynamiku galaxií i jejich rychlý vznik v raném vesmíru.",
+      "Její nejnovější relativistické modely navíc dokážou vysvětlit i pozorované vlastnosti reliktního záření."
+    ]
+  },
+  {
+    "id": "2612.16870v1",
+    "title": "Společná analýza gravitačních vln a světla zpřesňuje měření bílých trpaslíků",
+    "summary": "Autoři nové studie navrhli jednotný výpočetní rámec, který spojuje analýzu gravitačních vln a optických dat u dvojitých bílých trpaslíků. Víceposlovská pozorování v této studii kombinují gravitační vlny zachytitelné plánovaným vesmírným detektorem LISA (Laser Interferometer Space Antenna) a měření světelných změn. Dosud vědci obě záření vyhodnocovali odděleně, nová metoda však staví na tom, že oba signály sdílejí stejné oběžné hodiny, tedy společnou oběžnou fázi soustavy.\n\nNa simulovaných pozorováních čtyř známých dvojhvězd vědci ověřili, že společný rozbor výrazně zpřesňuje odhad vzdálenosti i hmotnosti chirpu – veličiny, která popisuje hmotnostní parametry dvojhvězdy a určuje rychlost změny frekvence gravitačních vln. U úplně zákrytového systému zpřesnila metoda při ročním optickém pozorování určení hmotnosti chirpu na 0,2 %, což je 2,4krát lepší výsledek než při samostatném kombinování obou datových sad. U nezákrytové dvojhvězdy umožnila společná analýza změřit hmotnost, sklon dráhy i vzdálenost až trojnásobně přesněji než samostatná pozorování. Výpočet navíc ukázal, že optická data umožní určit parametry i u slabých zdrojů ležících pod detekčním prahem samotného detektoru LISA.\n\nProč je to zajímavé: Simulace potvrdily, že propojení gravitačních vln a optických dat prostřednictvím společné oběžné fáze až trojnásobně zpřesňuje měření hmotnosti a vzdálenosti binárních bílých trpaslíků a zpřístupňuje pro vědecké vyhodnocení i zdroje pod detekčním prahem samotného detektoru LISA.",
+    "url": "http://arxiv.org/abs/2612.16870v1",
+    "source": "arXiv",
+    "original_title": "Joint multi-messenger inference of double white dwarfs with LISA",
+    "published": "2026-12-10T14:54:07+00:00",
+    "inserted_at": "2026-12-11T08:27:42.485022+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Vědci navrhli novou metodu, která spojuje pozorování gravitačních vln a viditelného světla z dvojitých bílých trpaslíků do jednoho výpočetního modelu.",
+      "V simulacích ukázali, že využití společného oběžného rytmu obou signálů až trojnásobně zpřesňuje určování hmotnosti a vzdálenosti těchto hvězdných soustav.",
+      "Tento přístup navíc umožňuje analyzovat i slabé zdroje, které by samotný vesmírný detektor LISA nedokázal samostatně zachytit."
+    ]
+  },
+  {
+    "id": "2612.16062v1",
+    "title": "Trpasličí galaxie ukazují limity primordiálních černých děr v temné hmotě",
+    "summary": "Nová studie zkoumá, zda mohou primordiální černé díry – hypotetické černé díry vzniklé v raném vesmíru – s hmotností planetek (10¹⁷ až 10²³ gramů) tvořit veškerou temnou hmotu. Autoři navrhli novou metodu výpočtu založenou na zachycování těchto černých děr hvězdami hlavní posloupnosti (stabilními hvězdami spalujícími vodík v jádře) a na následném pohlcení hvězd.\n\nV prostředí s převahou temné hmoty a nízkou rychlostní disperzí (tedy s malým rozptylem rychlostí pohybu hvězd), jako jsou ultraslabé trpasličí galaxie, zachycují hvězdy černé díry velmi efektivně. Černá díra klesne k centru hvězdy působením dynamického tření (gravitačního brzdění okolní hmotou) a postupně ji pohlcuje. Protože hmotnější hvězdy zachycují černé díry častěji, mělo by to viditelně proměnit zastoupení hvězd různých hmotností v galaxii. Autoři porovnali fotometrická data tří trpasličích galaxií z Hubbleova vesmírného dalekohledu s teoretickými modely a žádné takové stopy po pohlcování hvězd nenalezli. Tím vyloučili, že by primordiální černé díry o hmotnostech kolem 10¹⁹ gramů tvořily více než 78 % temné hmoty na úrovni statistické významnosti 3σ.\n\nProč je to zajímavé: Výzkum nově navrženou metodou vyloučil, že by primordiální černé díry o hmotnosti kolem 10¹⁹ g tvořily více než 78 % temné hmoty, čímž dále zúžil hmotnostní rozsah, ve kterém by primordiální černé díry mohly vysvětlovat veškerou temnou hmotu.",
+    "url": "http://arxiv.org/abs/2612.16062v1",
+    "source": "arXiv",
+    "original_title": "PhD Thesis: Primordial black holes and stars in ultra-faint dwarf galaxies",
+    "published": "2026-12-10T03:50:22+00:00",
+    "inserted_at": "2026-12-11T08:27:42.485022+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Mohou primordiální černé díry o hmotnosti planetek tvořit veškerou temnou hmotu ve vesmíru?",
+      "Nový výzkum zaměřený na zachycování černých děr hvězdami v ultraslabých trpasličích galaxiích ukázal, že primordiální černé díry o hmotnosti kolem 10¹⁹ gramů netvoří více než 78 % temné hmoty.",
+      "Porovnání pozorování z Hubbleova vesmírného dalekohledu s modely totiž neodhalilo žádné stopy po očekávaném požírání hmotnějších hvězd."
+    ]
+  },
+  {
+    "id": "2612.17079v1",
+    "title": "Vysokoenergetická neutrina a neznámé síly: Nové limity z IceCube",
+    "summary": "Vědci zkoumali, jak by teoretické nové interakce ovlivnily vysokoenergetická astrofyzikální neutrina na jejich dlouhé cestě vesmírem. Poprvé nasimulovali kompletní transport těchto částic z mezigalaktického prostoru přes Mléčnou dráhu, okolí Slunce až po průchod Zemí k detektoru IceCube na Jižním pólu. Ve výpočtech zohlednili hypotetickou zprostředkující částici (mediátor) s hmotnostmi od 10⁻³⁰ eV do 1 GeV, která na neutrina působí skrze potenciál běžné hmoty, rozpady i srážky s reliktními neutriny – přetrvávajícími nízkoenergetickými částicemi z raného vesmíru.\n\nTento model vědci testovali na třech třídách teoretických konceptů: symetriích leptonových čísel L_e − L_μ a L_e − L_τ, temném portálu (hypotetické vazbě na temný sektor) a tajných neutrinových interakcích. Výsledné předpovědi srovnali s energetickým spektrem a druhovým složením neutrin (poměrem jejich tří základních typů) naměřeným detektorem IceCube. Zjistili, že odvozená omezení pro tyto modely jsou až o 10 řádů slabší než předchozí odhady, které nepočítaly s plným transportem. Chystané teleskopy mohou limity zpřísnit 2× až 70×, ale tento hlavní závěr nezmění.\n\nProč je to zajímavé: Výzkum ukázal, že bez započtení kompletní dráhy neutrin napříč vesmírem i Zemi byly dosavadní limity pro neznámé síly výrazně nadhodnocené, a nastavil tak přesnější mantinely pro hledání fyziky za hranicemi standardního modelu.",
+    "url": "http://arxiv.org/abs/2612.17079v1",
+    "source": "arXiv",
+    "original_title": "New interactions of high-energy cosmic neutrinos: From the Hubble scale to Earth",
+    "published": "2026-12-10T16:51:34+00:00",
+    "inserted_at": "2026-12-11T08:27:42.485022+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Vědci poprvé detailně nasimulovali kompletní pouť vysokoenergetických neutrin z hlubokého vesmíru až do detektoru IceCube na Jižním pólu.",
+      "Ukázalo se, že zohlednění celého transportu částic výrazně mění dosavadní předpoklady a předchozí limity pro neznámé síly působící na neutrina byly nadhodnocené až o 10 řádů."
+    ]
+  },
+  {
+    "id": "2612.15834v1",
+    "title": "Neutrinové teleskopy mohou odhalit vzácný rozpad nukleonů",
+    "summary": "Nový teoretický návrh ukazuje, že obří neutrinové teleskopy – detektory vesmírných částic umístěné ve vodě nebo v ledovci – lze využít k hledání dosud nepozorovaného rozpadu nukleonů (tedy protonů a neutronů) a jejich dvojic. Autoři výzkumu zjistili, že optické moduly vybavené více fotonásobiči mohou fungovat jako samostatné detektory pro události ve svém těsném okolí. Fotonásobič je citlivý přístroj schopný zaregistrovat i velmi slabé světelné záblesky vznikající při interakci částic a přeměnit je na elektrický signál.\n\nTisíce takových modulů v neutrinových teleskopech dohromady tvoří cílovou hmotu srovnatelnou s největšími podzemními detektory. Navržená metoda je inkluzivní, což znamená, že zaznamenává celkové vyzařované světlo bez nutnosti složitě rekonstruovat přesný konečný stav částic. Tím umožňuje efektivně hledat narušení zachování baryonového čísla, což je hypotetický proces, při kterém by zanikaly nebo se přeměňovaly těžké částice jako protony a neutrony.\n\nPočítačová simulace rušivého pozadí ukázala, že rozpad nukleonu rozsvítí v jednom modulu více fotonásobičů než běžná přirozená radioaktivita prostředí. Podle výpočtů by tato metoda mohla během deseti let provozu dosáhnout citlivosti na dobu života nukleonů až 10³³ let. Praktická realizace si však vyžaduje další vývoj v oblasti filtrování signálů z kosmového záření a přesného optického modelování.\n\nProč je to zajímavé: Simulace a výpočty ukázaly, že stávající i plánované neutrinové teleskopy mohou dosáhnout citlivosti na dobu života nukleonů až 10³³ let, čímž u mnoha teoretických způsobů rozpadu překonávají dosavadní experimentální limity, aniž by bylo nutné stavět nové specializované podzemní detektory.",
+    "url": "http://arxiv.org/abs/2612.15834v1",
+    "source": "arXiv",
+    "original_title": "Towards Inclusive Nucleon and Dinucleon Decay Searches with Neutrino Telescopes",
+    "published": "2026-12-09T21:54:40+00:00",
+    "inserted_at": "2026-12-11T08:27:42.485022+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Neutrinové teleskopy určené k pozorování vesmírných částic by mohly sloužit také k hledání hypotetického rozpadu protonů a neutronů.",
+      "Počítačové simulace ukázaly, že tisíce jejich optických modulů dokážou zachytit charakteristické světelné záblesky z okolního rozpadu a překonat dosavadní limity pro dobu života těchto částic.",
+      "Tento přístup nabízí nový způsob hledání narušení základních fyzikálních zákonů bez nutnosti stavět další nákladné detektory."
+    ]
+  },
+  {
+    "id": "2612.15859v1",
+    "title": "Mohou vlastní pohyby galaxií imitovat fantomovou temnou energii?",
+    "summary": "Vědci zkoumali, zda lze Hubbleovo napětí — tedy nesoulad mezi měřeními rychlosti rozpínání vesmíru v lokálním a vzdáleném vesmíru — i pozorované odchylky od standardního kosmologického modelu ΛCDM vysvětlit pomocí pekulárních pohybů. To jsou vlastní pohyby galaxií vyvolané gravitačním působením okolní hmoty, které se přičítají k celkovému rozpínání časoprostoru. Spojením dat z přehledů DESI, Cosmicflows-4, kosmických chronometrů a lokálních měření SH0ES autoři rekonstruovali průběh rozpínání a zjistili, že tyto pohyby vytvářejí úzký výkyv v odchylce rozpínání při rudém posuvu z ≃ 0,1.\n\nTento jev zanechává současný parametr zpomalení téměř beze změny, ale snižuje lokální parametr jerk, který popisuje změnu zrychlení rozpínání, na hodnotu přibližně 0,72. Pokud by se tato pozorování interpretovala v idealizovaném homogenním vesmíru, jevila by se temná energie tak, že její stavová rovnice opakovaně překračuje fantomovou hranici — teoretický předěl, pod nímž by hustota temné energie s časem rostla. Autoři ukázali, že fyzikálně nefantomový temný sektor, zahrnující dosud neobjasněné složky vesmíru, může díky přeměně energie mezi vákuovou složkou a reliktní temnou tekutinou vyvolat zdánlivě fantomový režim.\n\nProč je to zajímavé:\nStudie ukázala, že vlastní pohyby galaxií mohou v pozorovaných datech vytvářet zdánlivý efekt fantomové temné energie a měnit kosmografické parametry, ačkoliv samy o sobě Hubbleovo napětí zcela neřeší.",
+    "url": "http://arxiv.org/abs/2612.15859v1",
+    "source": "arXiv",
+    "original_title": "Can peculiar flows drive apparent phantom dark energy?",
+    "published": "2026-12-09T22:25:34+00:00",
+    "inserted_at": "2026-12-11T08:27:42.485022+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Vlastní pohyby galaxií vyvolané gravitací mohou v astronomických měřeních vytvářet dojem, že se temná energie chová exotickým, takzvaně fantomovým způsobem.",
+      "Nová analýza kombinující data z přehledů DESI, Cosmicflows-4 a dalších pozorování ukázala, že tyto pohyby vyvolávají výrazný výkyv v odchylkách rozpínání při rudém posuvu z ≃ 0,1.",
+      "I když tento efekt sám o sobě plně neřeší Hubbleovo napětí, navržený model vysvětluje, jak mohou lokální nehomogenity imitovat odchylky od standardního kosmologického modelu ΛCDM."
+    ]
+  },
+  {
     "id": "2612.13539v1",
     "title": "Euclid našel rozpor mezi polohami kulových hvězdokup a modelem jejich pádu",
     "summary": "Pozorování dalekohledem Euclid ukázala, že rozložení kulových hvězdokup v mnoha trpasličích galaxiích neodpovídá očekávanému sestupu ke středu. Autoři zkoumali asi 4 500 hvězdokup v kupách galaxií v Peci (Fornax) a Persei. Rozpor našli u 56 % zkoumaných trpasličích galaxií v první kupě a u 35 % ve druhé.\n\nPodle modelu hvězdokupy při průchodu okolní hmotou gravitačně ztrácejí energii, a jejich oběžné dráhy se proto zmenšují. Když autoři tento účinek zahrnuli do výpočtu a sledovali dráhy hvězdokup v kupě v Persei zpět k době s rudým posuvem z = 3, vyšly původní polohy několik kiloparseků od středu mateřských galaxií. To je dál než kompaktní oblasti tvorby hvězdokup, které naznačují simulace a pozorování Webbovým dalekohledem. Prosté přebírání hvězdokup z jiných galaxií podle výpočtů celý rozpor nevysvětluje.\n\nProč je to zajímavé: Zdánlivě zvláštní případ trpasličí galaxie v Peci se ukázal jako rozšířený jev. Výsledky naznačují, že část hvězdokup vznikla v mateřských galaxiích a přežila, přestože by podle použitého modelu měla klesnout níž. Studie neukazuje, který další proces jejich dráhy změnil.",
