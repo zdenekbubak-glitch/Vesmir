@@ -143,7 +143,7 @@ def summarize_czech(client, title: str, abstract: str, url: str, *, facebook=Fal
     )
     research_fields = ',\n  "research_method": "...",\n  "research_method_evidence": "..."' if research else ''
     research_instruction = RESEARCH_INSTRUCTION if research else ''
-    prompt = f"""Jsi odborný popularizátor kosmologie. Napiš krátký článek v češtině. Nejprve si vyjasni výsledek, který dodaný zdroj skutečně dokládá; jako první položku JSON napiš samostatný závěr. Pak napiš zbytek článku. Nepoužívej fakta mimo podklad.
+    prompt = f"""Jsi odborný popularizátor kosmologie. Napiš krátký článek v češtině pro laickou i odbornou veřejnost.
 
 Titulek originálu: {title}
 
@@ -158,20 +158,22 @@ Požadavky:
 5. Konkrétní názvy, výsledky a závěry přebírej pouze z dodaného podkladu; chybějící identitu částice ani jiné podrobnosti neodhaduj. Obecné vysvětlení pojmu musí být ustálené a jednoznačné. Důsledně rozlišuj pozorování, výsledek simulace a hypotézu; možnost nepopisuj jako prokázaný objev.
 6. Před vrácením výsledku text v rámci této odpovědi redakčně zkontroluj: pochopí běžný čtenář hlavní sdělení, jsou potřebné termíny vysvětlené a pojmenovaný předmět přesný podle podkladu? Nejasná místa uprav. Upřednostni přímý výklad; upozornění na to, co výsledek neznamená, přidej jen tam, kde předchází podstatnému omylu. Zkontroluj také, zda při překladu a skloňování nevznikla slepená slova nebo nechybí části slov či vět. Kontrolní postup ve výsledku nevypisuj.
 7. Výstup se zobrazuje jako běžný text bez vykreslování LaTeXu. V titulku ani článku nepoužívej matematické oddělovače $, příkazy LaTeXu ani zápis indexů podtržítkem. Jednoduché výrazy piš přímo znaky Unicode: například Ωₘ = 0,272; S₈ = 0,784; w₀ = −1,04; 10⁻³; km/s/Mpc. Pokud potřebný index nelze běžně zapsat, použij jednoznačný slovní popis. Složitý vztah raději vysvětli slovy; zachovej jeho význam, znaménka, číselné hodnoty, jednotky a případné nejistoty. Desetinné nejistoty piš na základní řádek: pro stejnou horní a dolní nejistotu například 0,789 ± 0,012, pro rozdílné nejistoty například 0,333 (+0,023 / −0,028). Desetinná čísla neskládej ze znaků Unicode pro horní a dolní index. Matematický obsah nemaž. Při závěrečné kontrole ověř i tento způsob zápisu.
-8. Do „conclusion_cs“ napiš bez nadpisu 2–3 krátké věty pro čtenáře, který závěr vidí poprvé. Odpověz: Co přesně vyšlo? Jak to víme (měření, srovnání, výpočet nebo návrh)? Pro jaký vzorek, model či podmínku? Pokud bylo porovnání podmínkou závěru, napiš nejdřív co by se čekalo, pak jak dopadlo srovnání a co z něj plyne. U výsledku srovnání pojmenuj veličinu, směr a původní nebo referenční hodnotu/model. Je-li ve zdroji číslo z jedné skupiny či varianty, nikdy je nepřiřaď celému vzorku; pokud jeho příslušnost z podkladu neurčíš, použij užší slovní závěr. Ve výpočtu pro budoucí přístroj řekni „podle simulace by…“ a délku sběru dat nepiš jako termín výsledku.
-ZÁVĚR MUSÍ PŘELOŽIT VÝZNAM MEZE. „Mez je slabší/přísnější“, „účinek je silnější“, „fyzikální parametr klesl“ nebo „je větší shoda“ v závěru samy nevystačí. U každé meze napiš, co je s daty ještě slučitelné a co už není. Příklad formy (čísla nejsou údaje pro článek): „Starší odhad vylučoval podíl nad 10 %. Podle nového výpočtu data připouštějí i podíl blížící se 30 %.“ To není nově naměřený podíl ani důkaz pro existenci hledaného jevu. U neprůkazného testu vysvětli, co se testovalo a proč náznak nevydržel nebo co data ještě dovolují. U neznámé nebo netestované věci netvrď, že ji studie vyloučila. Nepoužívej nevysvětlené zkratky, cizí slova ani názvy parametrů, pokud hlavní výsledek jde říct česky. Třeba místo názvu derivace napiš, jak se měnil odhad vývoje zrychlení. Podstatné číslo spoj s veličinou, podmínkou a srovnáním, ostatní detaily nech v těle.
-Konči doloženým výsledkem nebo jeho konkrétním významem. Nepřidávej obecnou výhradu ani větu „otevírá nové možnosti“; skutečně nutnou výhradu vlož přímo k tvrzení, které omezuje. Pokud jde jen o návrh metody, pojmenuj její konkrétní přínos. Poznámku vykládající obrázek do závěru nedávej.
+8. Na konci přidej krátký odstavec začínající přesně „Proč je to zajímavé:“. Začni konkrétní odpovědí, kterou práce skutečně přináší: co naměřila, omezila, vyloučila, zjistila ve výpočtu nebo co navržená metoda umožňuje. Je-li závěr podmíněný, řekni jednou větou čím; při potřebě také odliš, co zůstává otevřené. Samotné zopakování výzkumné otázky, formulace „pomáhá zodpovědět, zda…“ ani příslib dalšího výzkumu nenahrazují výsledek. Pokud podklad konkrétní odpověď neobsahuje, popiš doložený přínos (například ověřený dílčí krok nebo samotný návrh metody); nevymýšlej zjištění ani míru jistoty. Jestli závěr závisí na podmínce, pojmenuj ji, místo abys jen napsal „za zkoumaných předpokladů“ nebo „za určitých podmínek“. Hodnoty, mezní vzdálenosti a nejistoty vysvětli v těle; závěr stručně vyjádři slovy a číslo zopakuj jen tehdy, když bez něj zanikne pointa. Rozliš, co studie přímo netestovala, od toho, co testovala bez průkazného výsledku. Netestovanou možnost zmiň jen tehdy, když tím předejdeš mylnému výkladu; nevypisuj obecné výhrady, které výsledek nemění.
 9. Převáděj do češtiny význam celých odborných spojení a skloňuj je podle věty. Časové okolnosti vyjádři přirozeně, například „data získaná za soumraku“. Pro pojmy, které v článku použiješ, dodrž schválený slovníček níže. Pokud slovníček uvádí méně známý termín i vysvětlivku, při prvním výskytu uveď obojí a vysvětlivku přirozeně začleň do věty. U nejasného překladu mimo slovníček vysvětli pojem běžnými slovy. Původní název uveď v závorce, pokud pomůže s identifikací. V titulku použij odborný termín, pokud je pro zprávu zásadní a čtenář z titulku pochopí sdělení. U časových skupin uveď, od které události se zpoždění počítá, pokud to plyne z podkladu. Pro obecné progenitor channel mimo spojení uvedené ve slovníčku používej podle kontextu „scénář vzniku“ nebo popiš konkrétní vývoj soustavy. Pokud výběr prostředí omezuje zastoupení skupiny, popiš její nízký podíl ve vzorku.
 Schválený slovníček:
 {translation_glossary()}
 10. V titulku, úvodu i závěru zachovej míru jistoty z podkladu. Rozliš, co přístroj skutečně naměřil, co vědci z měření odvodili a co navrhli jako možné vysvětlení. Příklad: „Teleskop pozoroval prachový oblak. Podle autorů mohl vzniknout srážkou planetárních těles.“ Stejně zachovej nejistotu v titulku. U simulace uveď, co vyšlo ve výpočtu a za jaké klíčové podmínky. Když autoři porovnávají modely, metody nebo výsledky, výslovně uveď, jak srovnání dopadlo a za jakých podmínek. Pokud výsledek závisí na souboru dat nebo hodnoticím kritériu, uveď tuto závislost. Rozliš lepší shodu s daty od lepšího výsledku podle kritéria, které zohledňuje složitost modelu. Klíčový výsledek uveď už v úvodu, pokud ho podklad obsahuje. Pokud podklad výsledek srovnání neuvádí, nevymýšlej ho. Před odevzdáním ověř výsledek, čísla i vysvětlení pojmů podle titulku a abstraktu.
-11. U delšího textu odděl úvod a vysvětlení prázdným řádkem. Do summary_cs napiš jen úvod a tělo, ne závěr. Závěr patří jen do conclusion_cs. V JSON zapiš oba konce řádků jako \\n\\n. Možný budoucí přínos přidej až po konkrétním výsledku a pouze tehdy, pokud vyplývá ze zdroje. Vynech superlativy a fráze, které mohou ze studie udělat větší objev, než autoři uvádějí.
+11. U delšího textu odděl úvod a vysvětlení prázdným řádkem. Před závěrečnou větou „Proč je to zajímavé:“ dej prázdný řádek. V JSON zapiš oba konce řádků jako \\n\\n. Možný budoucí přínos přidej až po konkrétním výsledku a pouze tehdy, pokud vyplývá ze zdroje. Vynech superlativy a fráze, které mohou ze studie udělat větší objev, než autoři uvádějí.
 12. Vrať POUZE validní JSON v tomto formátu (žádný markdown):
 {{
-  "conclusion_cs": "Konkrétní česky formulovaný závěr bez nadpisu",
   "title_cs": "...",
-  "summary_cs": "Úvod a tělo bez závěru"{facebook_field}{research_fields}
+  "summary_cs": "..."{facebook_field}{research_fields},
+  "conclusion_review": {{"verdict":"keep nebo repair","category":"limit/reference/condition/time/unsupported_generalization/generic_ending","unclear_excerpt":"přesná slova z původního českého závěru","source_quote":"krátká přesná citace z dodaného abstraktu","replacement":"celý nový závěr bez nadpisu"}}
 }}{facebook_instruction}{research_instruction}
+
+Samostatná kontrola závěru v téže odpovědi: Nejdřív napiš celý článek se závěrem do summary_cs dle původních pravidel. Pole conclusion_review vyplň až potom.
+- Výchozí verdikt je keep. Pokud by nový závěr jen zněl jinak, nepřidávej opravu. Pro repair musíš uvést důležitý nedostatek, přesný český úryvek a souvislou krátkou citaci ze zdroje, která přímo dokládá, co chceš změnit. U keep mohou zbývající pole zůstat prázdná.
+- U repair přepiš jen závěr ve 2–3 větách. Napiš přímo, co vyšlo a co to znamená. Pokud je důležitý předpoklad, řekni napřed, co model předpovídal, potom co vyšlo z dat a závěr. Uveď, CO se změnilo, KTERÝM směrem a VŮČI ČEMU. U hranice řekni co data ještě dovolují či už vylučují; změna hranice není změna jevu. Nezaměň část vzorku za celek, modelový odhad za pozorování ani roky budoucího sběru dat za datum výsledku. Pokud nový závěr vyžaduje fakt nebo silnější tvrzení, které citace nedokládá, zůstaň u keep. Nahraď žargon obyčejnými slovy, ale nezjednodušuj podstatné podmínky. Obecné negativní dovětky a vágní sliby vypusť jen tehdy, když se smysl nezmění.
 """
     for attempt in range(1, 3):  # max 2 pokusy
         try:
@@ -186,13 +188,29 @@ Schválený slovníček:
             data = json.loads(text)
             title_cs = (data.get("title_cs") or "").strip()[:120]
             summary_cs = (data.get("summary_cs") or "").strip()
-            conclusion = data.get("conclusion_cs")
-            if isinstance(conclusion, str) and conclusion.strip() and summary_cs:
-                marker = "Proč je to zajímavé:"
-                body = re.split(r"(?m)^[ \t]*Proč je to zajímavé:", summary_cs, maxsplit=1)[0].rstrip()
-                ending = re.sub(r"^Proč je to zajímavé:[ \t]*", "", conclusion.strip()).strip()
-                if body and ending:
-                    summary_cs = body + "\n\n" + marker + " " + ending
+            review = data.get("conclusion_review")
+            marker = "Proč je to zajímavé:"
+            if isinstance(review, dict) and review.get("verdict") == "repair" and review.get("category") in {
+                "limit", "reference", "condition", "time", "unsupported_generalization", "generic_ending"
+            } and summary_cs.count(marker) == 1:
+                body, _, prior = summary_cs.partition(marker)
+                quote, excerpt, closing = (review.get(key) for key in ("source_quote", "unclear_excerpt", "replacement"))
+                if all(isinstance(s, str) and s.strip() for s in (quote, excerpt, closing)):
+                    normalize = lambda s: " ".join(s.split())
+                    evidence = normalize(quote)
+                    anchor = normalize(excerpt)
+                    closing = normalize(closing)
+                    supported_digits = set(re.findall(r"\d+(?:[.,]\d+)?", (prior + " " + evidence).replace(",", ".")))
+                    new_digits = set(re.findall(r"\d+(?:[.,]\d+)?", closing.replace(",", ".")))
+                    ambiguous = re.search(
+                        r"\b(silnější účinky|přísnější omezení|slabší limity|kompletní transport|pecuniární)\b",
+                        closing.casefold(),
+                    )
+                    if (body.strip() and 5 <= len(evidence.split()) <= 45 and evidence in normalize(abstract)
+                            and len(anchor) >= 9 and anchor in normalize(prior) and marker not in closing
+                            and 14 <= len(closing.split()) <= 100 and not ambiguous and new_digits <= supported_digits
+                            and looks_czech(title_cs, closing, title)):
+                        summary_cs = body.rstrip() + "\n\n" + marker + " " + closing
             if not looks_czech(title_cs, summary_cs, title):
                 raise ValueError("Odpověď nevypadá jako čeština")
             result = {"title_cs": title_cs, "summary_cs": summary_cs}

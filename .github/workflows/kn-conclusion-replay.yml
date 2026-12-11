@@ -1,4 +1,4 @@
-name: KN conclusion replay (read-only, plain-language limits)
+name: KN conclusion replay (read-only, evidence gate)
 on:
   push:
     branches: ['test/kn-zavery-2026-12-11']
@@ -17,7 +17,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m pip install -r requirements.txt
-      - name: Replay troublesome results and five unseen topics without publishing
+      - name: Replay original and checked conclusions in one response without publishing
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python tools/kn_conclusion_replay.py

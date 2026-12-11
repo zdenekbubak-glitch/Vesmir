@@ -7,7 +7,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 import fetch_and_update as production
 
 IDS=("2612.16062v1","2612.17079v1","2612.15859v1","2612.12937v1",
-     "2612.13687v1","2612.05800v1","2612.05683v1","2612.03606v1","2611.40236v1")
+     "2612.11182v1","2612.10025v1","2612.05646v1","2612.10954v1","2612.02588v1")
 PUBLIC_KEY="-----BEGIN PUBLIC KEY-----\nMIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEA41H+grJ/JLgagBYyQU3y\nS4CHmFQyfhz/OqX4GKrHhchZ5W6fiLB8QDc96+uIM0BUyBoOqYlYxF1AL+cpoWLf\nw8JmwKNhq2dCKpglpt2LO1GNLBZ20qnh0Fuu1wz85rR+dZJmmysWKxsqsHQYNsfO\ncU3TUEU889Ke/BT+Ku0Y8LVUFqsb6Ff8IBeiLCSd0Ycw0QiMD9DYt9peJLlMltQT\nJSYne+sJpycEMTiq7c8kC8VwaVGY2XVcpyY8IGfsd63WfxAB3Un77zhV9iscVP2a\niVdCp8xWILbyxu4t4mwmfdkXPZo0hzSakv7/1GKMg4GQUM/tmC2ckwsSone1qSx1\n57E63aUuzPjtDLCQULxa+yUhHyM4YbMVIy90FAs/AbZHamYDW0JidVqd2yYFVnET\nNPIQy2T1kQdMdivkqOvs0Wz2ybtsp2jq9GtIuANCR6WeD7LanjJMADP9zmUuDvZQ\ntAXzDxC9eGhvh1y5pfP/PW5Wtz0/Va24X7d+gfeiyExrAgMBAAE=\n-----END PUBLIC KEY-----\n"
 oaep=["-pkeyopt","rsa_padding_mode:oaep","-pkeyopt","rsa_oaep_md:sha256"]
 def source(paper):
@@ -34,6 +34,10 @@ class CappedChat:
             raise production.DailyQuotaExhausted(type(e).__name__) from None
         m=t.usage_metadata
         self.events.append([getattr(m,k,0) or 0 for k in ("prompt_token_count","candidates_token_count","thoughts_token_count")])
+        try:
+            raw=json.loads(t.text)
+            self.events.append({'initial_summary':raw.get('summary_cs'), 'review':raw.get('conclusion_review')})
+        except (ValueError,TypeError): pass
         return t
 class Cap:
     def __init__(self,c): self.real,self.chats,self.calls,self.events=c,self,0,[]
