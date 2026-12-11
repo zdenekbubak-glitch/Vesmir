@@ -882,7 +882,7 @@
     "status": "stored_pending_visibility",
     "target": "https://kosmonovinky.cz/clanky/castice-z-tmaveho-sektoru-by-mohly-vysvetlit-zahadne-signaly-z-2611173281.html",
     "recorded_at": "2026-11-13T08:25:44.956120+00:00",
-    "last_check_attempt_at": "2026-12-10T08:31:53.717887+00:00",
+    "last_check_attempt_at": "2026-12-11T08:33:38.151662+00:00",
     "publication_check_result": "unavailable"
   },
   {
@@ -1784,7 +1784,7 @@
     "status": "stored_pending_visibility",
     "target": "https://kosmonovinky.cz/clanky/mereni-reliktniho-zareni-vylucuji-upravy-kosmologie-u-ranych-galaxii-2612111821.html",
     "recorded_at": "2026-12-08T08:33:36.890368+00:00",
-    "last_check_attempt_at": "2026-12-10T08:31:53.717887+00:00",
+    "last_check_attempt_at": "2026-12-11T08:33:38.151662+00:00",
     "publication_check_result": "unavailable"
   },
   {
@@ -1847,9 +1847,13 @@
     "key": "bluesky_daily_5aa6a647a19bb7850d14",
     "title": "Euclid: Kulové hvězdokupy v trpasličích galaxiích vzdorují pádu do centra",
     "platform_id": "at://did:plc:u4vdq6dadnb6fa2hhajck26f/app.bsky.feed.post/3n4bl2v5s22ep",
-    "status": "stored_pending_visibility",
+    "status": "published",
     "target": "https://kosmonovinky.cz/clanky/euclid-kulove-hvezdokupy-v-trpaslicich-galaxiich-vzdoruji-padu-do-centra-2612135391.html",
-    "recorded_at": "2026-12-10T08:31:53.967707+00:00"
+    "recorded_at": "2026-12-10T08:31:53.967707+00:00",
+    "last_check_attempt_at": "2026-12-11T08:33:38.151662+00:00",
+    "publication_checked_at": "2026-12-11T08:33:38.151662+00:00",
+    "publication_check_source": "bluesky",
+    "publication_check_result": "verified"
   },
   {
     "source": "youtube",
@@ -1898,5 +1902,35 @@
     "published_at": "2026-12-04",
     "publication_checked_at": "2026-12-10T23:51:02.879Z",
     "publication_check_source": "youtube"
+  },
+  {
+    "source": "x",
+    "kind": "daily",
+    "key": "x_daily_8cf7e84e772af381bbdb",
+    "title": "Observatoř Very Rubinové a nová etika vědecké hojnosti dat",
+    "platform_id": "6b1bb53560700427ded00f9f",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/clanky/observator-very-rubinove-a-nova-etika-vedecke-hojnosti-dat-2612156711.html",
+    "recorded_at": "2026-12-11T08:32:56.324375+00:00"
+  },
+  {
+    "source": "facebook",
+    "kind": "daily",
+    "key": "facebook_daily_8cf7e84e772af381bbdb",
+    "title": "Observatoř Very Rubinové a nová etika vědecké hojnosti dat",
+    "platform_id": "6b1bb53b60700427ded01095",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/clanky/observator-very-rubinove-a-nova-etika-vedecke-hojnosti-dat-2612156711.html",
+    "recorded_at": "2026-12-11T08:33:06.105103+00:00"
+  },
+  {
+    "source": "bluesky",
+    "kind": "daily",
+    "key": "bluesky_daily_8cf7e84e772af381bbdb",
+    "title": "Observatoř Very Rubinové a nová etika vědecké hojnosti dat",
+    "platform_id": "at://did:plc:u4vdq6dadnb6fa2hhajck26f/app.bsky.feed.post/3n4e3jsmk22ep",
+    "status": "stored_pending_visibility",
+    "target": "https://kosmonovinky.cz/clanky/observator-very-rubinove-a-nova-etika-vedecke-hojnosti-dat-2612156711.html",
+    "recorded_at": "2026-12-11T08:33:38.417889+00:00"
   }
 ]
