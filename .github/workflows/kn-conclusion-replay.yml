@@ -1,4 +1,4 @@
-name: KN conclusion replay (read-only)
+name: KN conclusion replay (read-only, pass 2)
 on:
   push:
     branches: ['test/kn-zavery-2026-12-11']
