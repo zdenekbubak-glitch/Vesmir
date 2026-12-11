@@ -360,6 +360,20 @@ def main():
                 '<a href="/pouziti-obrazku.html">Pravidla použití obrázků KN</a> · '
                 '<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>\n'
             )
+        elif ex['id'] == 'exp-015':
+            map_card = interactive_map_card(
+                '/assets/kosmopedie/mapa-exoplanet.html',
+                '/assets/kosmopedie/mapa-exoplanet-nahled.webp', 866, 571,
+                'Otevřít 3D mapu planetárních soustav',
+                'Od okolí Slunce po celou Mléčnou dráhu. Vyberte hvězdu a prohlédněte si její planety.',
+                text_first=True,
+                alt='Mléčná dráha v otočné mapě planetárních soustav. Slunce zvýrazňuje oranžová značka.',
+            )
+            map_card += (
+                '      <p class="meta">Náhled mapy · Kosmologické novinky · '
+                '<a href="/pouziti-obrazku.html">Pravidla použití obrázků KN</a> · '
+                '<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>\n'
+            )
         elif ex['id'] == 'exp-099':
             map_card = interactive_map_card(
                 '/assets/kosmopedie/nejblizsi-hvezdy.html',
