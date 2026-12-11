@@ -6,10 +6,13 @@
 </style></head>
 <body><main><header><p class="brand">Kosmologické novinky</p><h1>Mapa planetárních soustav</h1><p class="muted" id="inventory"></p></header>
 <div class="layout"><section class="card" aria-label="Mapa a ovládání">
-<p style="margin:10px 11px 0;padding:9px 12px;border-left:3px solid var(--aqua);border-radius:5px;background:#1a2e47"><strong>Vyberte hvězdu přímo v mapě.</strong> V panelu se zobrazí její údaje a u hvězd se známými planetami také jejich přehled a schéma soustavy.</p>
+<div style="margin:10px 11px 0;padding:9px 12px;border-left:3px solid var(--aqua);border-radius:5px;background:#1a2e47">
+<p><strong>Otáčejte mapou tažením.</strong> Pohyb do stran mapu otočí, pohyb nahoru nebo dolů změní úhel pohledu. Funguje to myší i prstem.</p>
+<p style="margin-top:5px"><strong>Vyberte hvězdu přímo v mapě.</strong> V panelu se zobrazí její údaje a u hvězd se známými planetami také jejich přehled a schéma soustavy.</p>
+</div>
 <div class="bar"><button id="local">Okolí Slunce</button><button id="galaxy">Celá Galaxie</button><button id="minus" aria-label="Oddálit">−</button><label class="range">Zoom <input id="zoom" type="range" min="0" max="4.85" step=".01"></label><button id="plus" aria-label="Přiblížit">+</button><button id="reset">Srovnat pohled</button></div>
 <div class="view"><canvas id="sky" tabindex="0" aria-label="Otočná mapa. Šipky otáčejí, plus a mínus mění přiblížení. Hvězdy lze vybrat také vyhledáváním."></canvas><div class="badge" id="view-label"></div></div>
-<div class="legend"><span style="color:#ffb36b">● Slunce</span> · <span class="ring"></span> Známé planety · <span class="ring" style="border-color:var(--green)"></span> planeta v odhadované obyvatelné zóně · plná tečka: orientační hvězda.<br>Tažením otočíte, kolečkem nebo dvěma prsty přiblížíte.</div>
+<div class="legend"><span style="color:#ffb36b">● Slunce</span> · <span class="ring"></span> Známé planety · <span class="ring" style="border-color:var(--green)"></span> planeta v odhadované obyvatelné zóně · plná tečka: orientační hvězda.<br>Přiblížení změníte kolečkem myši nebo dvěma prsty.</div>
 <details class="legend"><summary>Jak číst mřížku a měřítko</summary><p>Údaj nahoře říká, jak daleko od sebe leží dvě sousední rovnoběžné čáry mřížky. Při otáčení mapy se jejich skutečný rozestup nemění, i když na obrazovce vypadají blíž u sebe. Úsečka vlevo dole ukazuje měřítko pro objekty ve stejné hloubce jako střed pohledu.</p></details></section>
 <aside class="card side" aria-label="Vyhledávání a údaje soustavy"><div class="search"><label for="search">Najít hvězdu nebo planetu</label><input id="search" type="search" placeholder="Např. Proxima Centauri, TRAPPIST-1 e" autocomplete="off"><div class="search-results" id="results"></div></div>
 <div class="system" id="system"></div></aside></div>
