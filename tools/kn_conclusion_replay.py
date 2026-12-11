@@ -6,8 +6,8 @@ from google import genai
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 import fetch_and_update as production
 
-IDS=("2612.16062v1","2612.17079v1","2612.15859v1","2612.12937v1",
-     "2612.04815v1","2612.05703v1","2612.04504v1","2612.06749","2612.11083v1")
+IDS=("2612.16062v1","2612.17079v1","2612.15834v1","2612.15859v1",
+     "2612.06394","2612.07679","2612.04512v1","2612.05646v1","2612.03771v1")
 PUBLIC_KEY="-----BEGIN PUBLIC KEY-----\nMIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEA41H+grJ/JLgagBYyQU3y\nS4CHmFQyfhz/OqX4GKrHhchZ5W6fiLB8QDc96+uIM0BUyBoOqYlYxF1AL+cpoWLf\nw8JmwKNhq2dCKpglpt2LO1GNLBZ20qnh0Fuu1wz85rR+dZJmmysWKxsqsHQYNsfO\ncU3TUEU889Ke/BT+Ku0Y8LVUFqsb6Ff8IBeiLCSd0Ycw0QiMD9DYt9peJLlMltQT\nJSYne+sJpycEMTiq7c8kC8VwaVGY2XVcpyY8IGfsd63WfxAB3Un77zhV9iscVP2a\niVdCp8xWILbyxu4t4mwmfdkXPZo0hzSakv7/1GKMg4GQUM/tmC2ckwsSone1qSx1\n57E63aUuzPjtDLCQULxa+yUhHyM4YbMVIy90FAs/AbZHamYDW0JidVqd2yYFVnET\nNPIQy2T1kQdMdivkqOvs0Wz2ybtsp2jq9GtIuANCR6WeD7LanjJMADP9zmUuDvZQ\ntAXzDxC9eGhvh1y5pfP/PW5Wtz0/Va24X7d+gfeiyExrAgMBAAE=\n-----END PUBLIC KEY-----\n"
 oaep=["-pkeyopt","rsa_padding_mode:oaep","-pkeyopt","rsa_oaep_md:sha256"]
 def source(paper):
