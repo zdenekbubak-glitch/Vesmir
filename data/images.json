@@ -1,5 +1,26 @@
 [
   {
+    "id": "apod-2026-12-12",
+    "title": "Phaethonovo potomstvo",
+    "caption": "Na základě přesně změřené dráhy je blízkozemní asteroid 3200 Phaethon považován za zdroj meteorického roje Geminid, ačkoli mateřskými tělesy většiny rojů bývají komety. Tento rodinný portrét zachycuje krátkou stopu zanechanou rychlým pohybem Phaethonu mezi hvězdami souhvězdí Persea a také slabé záblesky jeho meteorických potomků.",
+    "thumb": "assets/gallery/apod-2026-12-12.jpg",
+    "image": "assets/gallery/apod-2026-12-12.jpg",
+    "source": "NASA APOD",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
+    "published": "2026-12-12",
+    "credit": "Mikiya Sato ( Nippon Meteor Society )",
+    "creator": {
+      "@type": "Person",
+      "name": "Mikiya Sato ( Nippon Meteor Society )"
+    },
+    "copyrightNotice": "Mikiya Sato ( Nippon Meteor Society )",
+    "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
+    "original_title": "Phaethon&#039;s Brood",
+    "lang": "cs",
+    "needs_translation": false,
+    "inserted_at": "2026-12-12T08:28:21.679994+00:00"
+  },
+  {
     "id": "apod-2026-12-09",
     "title": "Sonda Gaia objevila tisíce potenciálních exoplanet",
     "caption": "Tato vizualizace zobrazuje 963 blikajících bodů představujících potenciální exoplanety, které během 5,5 roku pozorování zachytila kosmická mise ESA Gaia tranzitní metodou. Celkově Gaia v Mléčné dráze a Magellanových mračnech odhalila na 9 600 kandidátů na exoplanety, přičemž většinu z nich objevila díky astrometrii měřící drobné kolísání hvězd způsobené gravitací jejich planet. Neustále přibývající objevy exoplanet nám pomáhají lépe pochopit naši vlastní Sluneční soustavu a unikátnost Země.",

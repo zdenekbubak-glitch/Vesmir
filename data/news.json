@@ -1,5 +1,124 @@
 [
   {
+    "id": "2612.17097v1",
+    "title": "Jak fázový přechod v temném sektoru určuje množství temné hmoty",
+    "summary": "Autoři vědecké studie navrhli nový teoretický scénář, ve kterém současné množství temné hmoty ve vesmíru nezávisí přímo na její dnešní hmotnosti a účinném průřezu anihilace, což je veličina vyjadřující pravděpodobnost vzájemného zániku částic. Podle modelu nejprve nastalo tepelné zamrznutí temné hmoty, tedy okamžik v raném vesmíru, kdy s poklesem teploty částice přestaly účinně anihilovat a jejich počet se ustálil. Následně proběhl v temném sektoru – teoretickém souboru dosud neobjevených částic a interakcí – fázový přechod prvního druhu, při kterém se prudce změnily vlastnosti prostředí a narušila se temná symetrie U(1)'.\n\nJako konkrétní příklad autoři zkoumali temnou hmotu tvořenou Diracovými fermiony, které se Standardním modelem částicové fyziky interagují výhradně přes kinetické směšování, tedy přes vazbu mezi fotonem a novým vektorem temného sektoru. Výsledné množství temné hmoty pak určuje anihilace před fázovým přechodem a poměr hmotností částice před přechodem a po něm, upravený o zředění uvolněnou entropií. Tento přechod zároveň generuje stochastické pozadí gravitačních vln. Výpočty autorů odpovídají signálu zaznamenanému v síti pro časování pulsarů NANOGrav a leží v dosahu plánovaných detektorů LISA a THEIA, jejichž měření by umožnilo určit spodní mez hmotnosti částic temné hmoty.\n\nProč je to zajímavé: Výzkum přináší teoretický model, ve kterém dnešní množství temné hmoty neodpovídá její současné hmotnosti a anihilaci, a ukazuje, že ze spektra stochastického pozadí gravitačních vln lze stanovit spodní hranici hmotnosti těchto částic.",
+    "url": "http://arxiv.org/abs/2612.17097v1",
+    "source": "arXiv",
+    "original_title": "Dark Matter Relic Abundance from a Late First-Order Phase Transition",
+    "published": "2026-12-10T16:57:56+00:00",
+    "inserted_at": "2026-12-12T08:25:44.664744+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Může mít temná hmota jiné vlastnosti, než jaké by odpovídaly jejímu dnešnímu množství ve vesmíru?",
+      "Fyzikové navrhli model, ve kterém výsledné množství temné hmoty po tepelném zamrznutí upravil prudký fázový přechod v temném sektoru.",
+      "Tento proces navíc generuje stochastické pozadí gravitačních vln, z jehož spektra bude možné v budoucnu odvodit spodní mez hmotnosti těchto částic."
+    ],
+    "daily_card_selected": true
+  },
+  {
+    "id": "2612.16611v1",
+    "title": "Čočkované gravitační vlny prozradí původ černých děr u galaktických jader",
+    "summary": "Vědci v nové studii navrhli metodu, jak určit prostředí vzniku binárních černých děr – tedy dvojic černých děr obíhajících kolem společného těžiště – v discích supermasivních černých děr v centrech galaxií. Výzkum ukazuje, že k tomu lze využít čočkované gravitační vlny a odchylku v rudém posuvu způsobenou relativistickými a gravitačními jevy v těsné blízkosti centrální obří černé díry.\n\nPři víceposlovských pozorováních, která kombinují detekci gravitačních vln s elektromagnetickým pozorováním gravitační čočky, lze přesně určit mateřskou galaxii signálu. Pokud binární černá díra zaniká v disku okolo centrální supermasivní černé díry, silné gravitační pole a vysoká rychlost v tomto prostředí vyvolají dodatečný gravitační a relativistický rudý posuv. Tato odchylka v naměřeném rudém posuvu se promítne do určování svítivostní vzdálenosti.\n\nPodle autorů umožňuje tento nesoulad identifikovat binární černé díry vzniklé v takzvaných migračních pastích až do vzdálenosti řádu sta Schwarzschildových poloměrů, což jsou charakteristické poloměry obzoru událostí centrální černé díry. Metoda funguje nezávisle na modelech vývoje hvězdných populací.\n\nProč je to zajímavé: Navržený postup ukazuje, že detektory gravitačních vln příští generace umožní přímým určením polohy splynutí rozlišit scénáře vzniku binárních černých děr v těsné blízkosti centrálních supermasivních černých děr bez závislosti na modelech syntézy hvězdných populací.",
+    "url": "http://arxiv.org/abs/2612.16611v1",
+    "source": "arXiv",
+    "original_title": "Off by a mile? Identifying lensed gravitational waves from binary black holes in supermassive black hole disks by redshift mismatch",
+    "published": "2026-12-10T12:01:16+00:00",
+    "inserted_at": "2026-12-12T08:25:44.664744+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Nová studie ukazuje, že odchylky v rudém posuvu u čočkovaných gravitačních vln mohou odhalit binární černé díry vznikající v discích supermasivních černých děr.",
+      "Kombinací gravitačních vln a elektromagnetického pozorování lze zjišťovat přesný původ těchto objektů nezávisle na teoretických modelech.",
+      "Detektory gravitačních vln příští generace tak umožní rozlišovat jednotlivé scénáře vzniku černých děr přímo z jejich polohy v centrech galaxií."
+    ]
+  },
+  {
+    "id": "2612.16390v1",
+    "title": "Pád kosmických strun do černých děr může vysílat detekovatelné gravitační vlny",
+    "summary": "Nová studie navrhuje způsob hledání kosmických strun pomocí rozboru gravitačních vln, které vznikají při jejich pádu do černých děr. Autoři namodelovali kosmické struny jako poruchy v časoprostoru nerotující černé díry a spočítali, že tento proces může vytvořit signál zachytitelný současnými detektory.\n\nKosmické struny představují hypotetické jednodimenzionální topologické defekty z raného vesmíru, které dosud nebyly přímo pozorovány. Podle teoretických výpočtů mohou struny padající do černých děr hvězdné hmotnosti vytvářet gravitační vlny s poměrem signálu k šumu přesahujícím hodnotu 8. Pro pohyb struny v rovníkové rovině černé díry model ukázal, že křížová polarizace vln zcela mizí, zatímco takzvaná plus polarizace – složka deformující prostor v kolmých osách – nese charakteristický podpis závislý na napětí struny, hmotnosti černé díry a její vzdálenosti.\n\nProč je to zajímavé: Výpočet doložil, že interakce mezi černou dírou a kosmickou strunou vytváří specifický signál v dosahu dnešních detektorů gravitačních vln, což otevírá nový možný způsob, jak tyto struktury z raného vesmíru poprvé objevit.",
+    "url": "http://arxiv.org/abs/2612.16390v1",
+    "source": "arXiv",
+    "original_title": "Gravitational-Wave Signatures of Cosmic Strings Falling into Black Holes",
+    "published": "2026-12-10T09:12:30+00:00",
+    "inserted_at": "2026-12-12T08:25:44.664744+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Mohou kosmické struny z raného vesmíru padat do černých děr a zanechávat v časoprostoru zachytitelné stopy?",
+      "Teoretický model ukázal, že takové události u černých děr hvězdné hmotnosti vytvářejí gravitační vlny v dosahu citlivosti dnešních detektorů.",
+      "Vědci tak navrhli nový způsob, jak tyto dosud nepozorované jednodimenzionální defekty objevit."
+    ]
+  },
+  {
+    "id": "2612.16156v1",
+    "title": "Světlé galaxie kopírují kosmickou síť jinak, než udává běžný model",
+    "summary": "Standardní model propojení galaxií s jejich okolím předpokládá, že zastoupení galaxií v halu temné hmoty závisí výhradně na celkové hmotnosti tohoto hala. Nová studie využívající mapu gravitačního čočkování reliktního záření z přehlídky ACT (Atacama Cosmology Telescope Data Release 6) a vzorek 5,3 milionu galaxií z přehlídky DESI (Dark Energy Spectroscopic Instrument Bright Galaxy Sample) při rudém posuvu z ≈ 0,3 však ukazuje, že tento předpoklad nestačí.\n\nVědci otočili výřezy mapy v okolí galaxií tak, aby místní vlákno kosmické sítě leželo podél společné osy. Z takto poskládaných dat odvodili monopol popisující průměrný hmotnostní profil a kvadrupól, který měří, kolik okolní hmoty leží podél kosmické sítě. Kvadrupól detekovali s vysokou průkazností 12 až 15 σ. Při srovnání s gravitační simulací AbacusSummit vyšel naměřený kvadrupól o 21 % nižší než teoretická předpověď (s ukazatelem shody A = 0,79 ± 0,07 a odchylkou 3,1 σ až 4 σ). Žádný model spoléhající pouze na hmotnost hala temné hmoty dokonce ani při přizpůsobení všem složkám signálu nedokázal tento rozdíl vyrovnat. Světlé galaxie tak ukazují na strukturu kosmické sítě způsobem, který závisí i na dalších vlastnostech prostředí.\n\nGravitační čočkování reliktního záření označuje zakřivení dráhy mikrovlnných fotonů z raného vesmíru působením hmoty. Halo temné hmoty je obří vázaný shluk temné hmoty, v němž galaxie sídlí. Kvadrupól představuje složku signálu popisující stranové odchylky v rozložení hmoty vůči orientaci sítě.\n\nProč je to zajímavé: Měření vyvrátilo předpoklad, že rozložení světlých galaxií v kosmické síti určuje pouze hmotnost jejich hal temné hmoty. Naměřený kvadrupólový signál je o 21 % slabší než předpověď gravitační simulace AbacusSummit na úrovni významnosti 3,1 až 4 σ, což ukazuje na potřebu přesnějších modelů propojujících galaxie s kosmickou sítí.",
+    "url": "http://arxiv.org/abs/2612.16156v1",
+    "source": "arXiv",
+    "original_title": "Beyond halo mass: an oriented CMB lensing test of how DESI galaxies trace the cosmic web with ACT and DESI",
+    "published": "2026-12-10T05:38:52+00:00",
+    "inserted_at": "2026-12-12T08:25:44.664744+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Předpoklad, že zastoupení galaxií v halu temné hmoty závisí výhradně na jeho hmotnosti, podle nových měření neplatí.",
+      "Kombinací dat z teleskopu ACT a spektroskopu DESI vědci zjistili, že soustředění hmoty podél kosmické sítě je o 21 % nižší, než předpovídají gravitační simulace.",
+      "Výsledek ukazuje, že rozložení světlých galaxií v kosmické síti ovlivňují i další vlastnosti jejich prostředí."
+    ]
+  },
+  {
+    "id": "2612.17302v1",
+    "title": "Nové limity pro rozpad axionové temné hmoty z pozorování přístrojem COMAP",
+    "summary": "Vědci se v nové studii zaměřili na prověření hypotézy, podle níž tvoří temnou hmotu axiony – extrémně lehké a dlouho žijící hypotetické částice, které se mohou rozpadat přímo na dva fotony. K hledání tohoto záření poprvé použili techniku zvanou mapování intenzity čar (line intensity mapping, LIM) spojenou s přístrojem COMAP. Tato metoda nerozlišuje jednotlivé vesmírné objekty, ale měří souhrnnou intenzitu vyzařování v určitém frekvenčním pásmu z velkého objemu vesmíru. Výzkum analyzoval klidové frekvence 88–150 GHz v rozsahu rudého posuvu 2,4–3,4, což odpovídá axionům o hmotnostech 0,73–1,25 meV.\n\nPro zvýšení citlivosti tým propojil pozorování s katalogy galaxií HETDEX a DESI, které posloužily jako ukazatele nadměrné hustoty extragalaktické temné hmoty. Data z pozic těchto galaxií následně statisticky sečetli pomocí metody skládání signálu (stacking), která umožňuje zvýraznit i velmi slabé signály. Žádný důkaz o rozpadu temné hmoty vědci neobjevili. V nejcitlivějším rozmezí hmotností axionů 0,8–0,9 meV však stanovili průměrný horní limit na rychlost rozpadu axionů Γ < 3,8 × 10⁻²⁹ s⁻¹, což odpovídá omezení konstanty vazby axionu s fotonem na |gₐᵧᵧ| < 9,0 × 10⁻⁸ GeV⁻¹.\n\nProč je to zajímavé: Výzkum sice neodhalil rozpad axionů, ale přímo z pozorování temné hmoty stanovil dosud nejpřísnější omezení rychlosti jejich rozpadu v rozsahu hmotností 0,73–1,25 meV a současně prokázal, že skládání dat z mapování intenzity čar s katalogy galaxií je účinnou metodou pro hledání rozpadu temné hmoty.",
+    "url": "http://arxiv.org/abs/2612.17302v1",
+    "source": "arXiv",
+    "original_title": "Novel constraints on dark-matter decays using COMAP line intensity mapping",
+    "published": "2026-12-10T18:53:43+00:00",
+    "inserted_at": "2026-12-12T08:25:44.664744+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Vědci použili novou metodu mapování intenzity čar k hledání rozpadu hypotetických částic zvaných axiony, které by mohly tvořit temnou hmotu.",
+      "Přístroj COMAP v kombinaci s katalogy galaxií nezaznamenal žádné známky rozpadu těchto částic na světelné kvanta.",
+      "Tým díky tomu stanovil dosud nejpřísnější přímá pozorovací omezení pro rychlost rozpadu axionové temné hmoty."
+    ]
+  },
+  {
+    "id": "2612.16569v1",
+    "title": "Jak volba modelu temné energie ovlivňuje odhad hmotnosti neutrin",
+    "summary": "Nová studie zkoumá, jak kosmologická omezení celkové hmotnosti neutrin závisí na volbě konkrétního matematického popisu (parametrizace) dynamické temné energie. Vědci porovnali standardní kosmologický model ΛCDM se třemi dvoupametrovými dynamickými modely: Chevallier-Polarski-Linder (CPL), mocninným modelem (PL) a modifikovaným mocninným modelem (MPL). Zjistili, že stanovený horní limit hmotnosti neutrin se významně mění podle použitého modelu i podle zvoleného vzorku supernov typu Ia.\n\nK analýze autoři využili pozorování reliktního záření ze satelitu Planck, měření baryonových akustických oscilací z přehlídky DESI DR2 a tři různé katalogy supernov typu Ia (Pantheon+, DESY5 a Union3). U datové sady Pantheon+ dosáhl horní limit sumy hmotností neutrin na 95% hladině spolehlivosti hodnoty 0,061 eV pro model ΛCDM, 0,071 eV pro model PL, 0,090 eV pro CPL a 0,095 eV pro MPL. Model PL tak poskytl nejpřísnější omezení ze všech dynamických variant. Přestože všechny tři dynamické modely dosáhly při prokládání dat modelem lepší shody (nižší hodnoty ukazatele shody χ²), Bayesovská evidence — statistický ukazatel vyhodnocující pravděpodobnost modelu s ohledem na jeho složitost — je konzistentně neupřednostňuje. U datových sad Pantheon+ a Union3 zůstává preferován model ΛCDM, zatímco u sady DESY5 jsou výsledky nerozhodné s jen nepatrným zvýhodněním dynamické temné energie.\n\nProč je to zajímavé: Výzkum prokázal, že zpřísnění či uvolnění limitů pro hmotnost neutrin přímo závisí na zvolené parametrizaci temné energie a že pouhé zlepšení shody modelu s daty po přidání parametrů automaticky neznamená, že Bayesovská evidence potvrdí existenci dynamické temné energie.",
+    "url": "http://arxiv.org/abs/2612.16569v1",
+    "source": "arXiv",
+    "original_title": "Total neutrino mass bounds and evidence for dynamical dark energy: dependence on parametrization and supernova sample",
+    "published": "2026-12-10T11:30:35+00:00",
+    "inserted_at": "2026-12-12T08:25:44.664744+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Odhady celkové hmotnosti neutrin se mohou výrazně lišit podle toho, jaký matematický model temné energie vědci zvolí.",
+      "Kombinace dat z reliktního záření, akustických oscilací a supernov ukázala, že dynamické modely temné energie sice nabízejí lepší shodu s daty, Bayesovská evidence zohledňující jejich složitost však většinou nadále upřednostňuje standardní model ΛCDM.",
+      "Přesné určení vlastností neutrin tak zůstává úzce provázáno s tím, jakým způsobem popisujeme zrychlující se rozpínání vesmíru."
+    ]
+  },
+  {
+    "id": "2612.16024v1",
+    "title": "Vědci zpřesnili energie a šíření rychlých rádiových záblesků",
+    "summary": "Astronomové prozkoumali vlastnosti rychlých rádiových záblesků (FRB), což jsou milisekundové rádiové přechodné signály z dalekého vesmíru, jejichž přesný fyzikální původ stále není objasněn. Autoři využili druhý katalog z radioteleskopu CHIME doplněný o vzorek 155 záblesků se spektroskopicky potvrzeným rudým posuvem, aby charakterizovali energetické rozdělení této populace, její kosmický vývoj a vlastnosti prostředí, kterým signál prochází.\n\nZ analýzy vyplynulo, že energetické rozdělení záblesků nejlépe popisuje Schechterova funkce, tedy teoretický model vyjadřující zastoupení událostí podle jejich energie. Mocninný index dosahuje −1,84 (+0,07 / −0,06) a charakteristická mezní energie činí 6,8 (+3,0 / −2,0) × 10⁴¹ ergů. Vědci dále určili rozpočet míry disperze, což je integrál hustoty volných elektronů podél dráhy signálu, který udává množství ionizovaného plynu v prostředí. Příspěvek hostitelské galaxie byl stanoven na 142 ± 21 pc cm⁻³, zatímco halo Mléčné dráhy přispívá hodnotou 32 (+9 / −12) pc cm⁻³. Četnost záblesků přitom v kosmickém čase odpovídá historii tvorby hvězd bez náznaků dodatečného vývoje nebo změny energie záblesků.\n\nProč je to zajímavé: Výzkum doložil, že výskyt rychlých rádiových záblesků přímo kopíruje tempo vznikání hvězd napříč kosmickým časem, a zároveň přesně vymezil množství ionizovaného plynu v hostitelských galaxiích i v halu Mléčné dráhy.",
+    "url": "http://arxiv.org/abs/2612.16024v1",
+    "source": "arXiv",
+    "original_title": "Constraints on the Intrinsic Energy Distribution, Cosmic Evolution, and Milky Way Halo Dispersion Measure of Fast Radio Bursts",
+    "published": "2026-12-10T03:05:21+00:00",
+    "inserted_at": "2026-12-12T08:25:44.664744+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Výskyt tajemných rychlých rádiových záblesků v mezigalaktickém prostoru přímo kopíruje celkovou historii vznikání hvězd ve vesmíru.",
+      "Vědci díky datům z radioteleskopu CHIME přesně změřili energetické rozdělení těchto úkazů i množství ionizovaného plynu, kterým záblesky procházejí v halu Mléčné dráhy."
+    ]
+  },
+  {
     "id": "2612.15671v1",
     "title": "Observatoř Very Rubinové a nová etika vědecké hojnosti dat",
     "summary": "Autoři rozebírají, jak přehlídka oblohy LSST Observatoře Very C. Rubinové mění přístup k astronomickému výzkumu. Místo soutěže o omezený čas u dalekohledu mohou tisíce astronomů pracovat souběžně s jedním rozsáhlým souborem dat. Práce se zabývá tím, kdo se podílí na plánování přehlídky, kdo získá přístup k datům a co potřebuje, aby je mohl skutečně využít.\n\nAutoři uvádějí příklad Chile, kde dalekohled stojí. Místní astronomové si místo vyhrazeného podílu pozorovacího času vyjednali účast na rozhodování o přehlídce a plný přístup i k datům, která zatím nejsou veřejná. Stejná data ale neznamenají stejné možnosti: záleží také na dostupném výpočetním zázemí a na tom, zda týmy umějí rozsáhlé soubory zpracovat.\n\nProč je to zajímavé: Přehlídka Rubin LSST otevírá stejná data tisícům astronomů. Rozbor ukazuje, že o tom, kdo z nich bude moci těžit, rozhodují i pravidla přístupu a dostupnost nástrojů pro jejich zpracování.",
