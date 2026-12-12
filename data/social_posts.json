@@ -882,7 +882,7 @@
     "status": "stored_pending_visibility",
     "target": "https://kosmonovinky.cz/clanky/castice-z-tmaveho-sektoru-by-mohly-vysvetlit-zahadne-signaly-z-2611173281.html",
     "recorded_at": "2026-11-13T08:25:44.956120+00:00",
-    "last_check_attempt_at": "2026-12-11T08:33:38.151662+00:00",
+    "last_check_attempt_at": "2026-12-12T08:30:37.573793+00:00",
     "publication_check_result": "unavailable"
   },
   {
@@ -1784,7 +1784,7 @@
     "status": "stored_pending_visibility",
     "target": "https://kosmonovinky.cz/clanky/mereni-reliktniho-zareni-vylucuji-upravy-kosmologie-u-ranych-galaxii-2612111821.html",
     "recorded_at": "2026-12-08T08:33:36.890368+00:00",
-    "last_check_attempt_at": "2026-12-11T08:33:38.151662+00:00",
+    "last_check_attempt_at": "2026-12-12T08:30:37.573793+00:00",
     "publication_check_result": "unavailable"
   },
   {
@@ -1929,8 +1929,42 @@
     "key": "bluesky_daily_8cf7e84e772af381bbdb",
     "title": "Observatoř Very Rubinové a nová etika vědecké hojnosti dat",
     "platform_id": "at://did:plc:u4vdq6dadnb6fa2hhajck26f/app.bsky.feed.post/3n4e3jsmk22ep",
-    "status": "stored_pending_visibility",
+    "status": "published",
     "target": "https://kosmonovinky.cz/clanky/observator-very-rubinove-a-nova-etika-vedecke-hojnosti-dat-2612156711.html",
-    "recorded_at": "2026-12-11T08:33:38.417889+00:00"
+    "recorded_at": "2026-12-11T08:33:38.417889+00:00",
+    "last_check_attempt_at": "2026-12-12T08:30:37.573793+00:00",
+    "publication_checked_at": "2026-12-12T08:30:37.573793+00:00",
+    "publication_check_source": "bluesky",
+    "publication_check_result": "verified"
+  },
+  {
+    "source": "x",
+    "kind": "daily",
+    "key": "x_daily_1fa2d30b1dd63a630937",
+    "title": "Jak fázový přechod v temném sektoru určuje množství temné hmoty",
+    "platform_id": "6b1d05fc6424bceeb206aed6",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/clanky/jak-fazovy-prechod-v-temnem-sektoru-urcuje-mnozstvi-temne-hmoty-2612170971.html",
+    "recorded_at": "2026-12-12T08:29:50.805767+00:00"
+  },
+  {
+    "source": "facebook",
+    "kind": "daily",
+    "key": "facebook_daily_1fa2d30b1dd63a630937",
+    "title": "Jak fázový přechod v temném sektoru určuje množství temné hmoty",
+    "platform_id": "6b1d0602eb81417f37fa1b9c",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/clanky/jak-fazovy-prechod-v-temnem-sektoru-urcuje-mnozstvi-temne-hmoty-2612170971.html",
+    "recorded_at": "2026-12-12T08:30:05.178563+00:00"
+  },
+  {
+    "source": "bluesky",
+    "kind": "daily",
+    "key": "bluesky_daily_1fa2d30b1dd63a630937",
+    "title": "Jak fázový přechod v temném sektoru určuje množství temné hmoty",
+    "platform_id": "at://did:plc:u4vdq6dadnb6fa2hhajck26f/app.bsky.feed.post/3n4glyq3c22ep",
+    "status": "stored_pending_visibility",
+    "target": "https://kosmonovinky.cz/clanky/jak-fazovy-prechod-v-temnem-sektoru-urcuje-mnozstvi-temne-hmoty-2612170971.html",
+    "recorded_at": "2026-12-12T08:30:37.858214+00:00"
   }
 ]
