@@ -470,5 +470,12 @@
     "variants": [],
     "note": "V radioastronomii veličina v rad/m², která popisuje kumulovaný účinek Faradayovy rotace podél zorného paprsku. Závisí na hustotě volných elektronů a na složce magnetického pole ve směru pozorování. Není to geometrická tloušťka; nezaměňovat automaticky s rotation measure (RM). Odborný podklad: Brentjens a de Bruyn, Faraday Rotation Measure Synthesis, § 2.",
     "status": "approved"
+  },
+  {
+    "term": "line intensity mapping",
+    "preferred": "mapování intenzity spektrálních čar",
+    "variants": [],
+    "note": "Schváleno v GitHub Issues.",
+    "status": "approved"
   }
 ]
