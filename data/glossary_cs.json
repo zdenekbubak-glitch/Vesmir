@@ -484,5 +484,14 @@
     "variants": [],
     "note": "Schváleno v GitHub Issues.",
     "status": "approved"
+  },
+  {
+    "term": "event horizon",
+    "preferred": "horizont událostí",
+    "variants": [
+      "obzor událostí"
+    ],
+    "note": "Preferovaný termín KN. Hranice černé díry, zpoza níž nemůže k vzdálenému pozorovateli uniknout ani světlo. Český odborný úzus: https://kdf.mff.cuni.cz/vyuka/FOS/FOS_04_RelAstrofyzika_ver_01a.pdf#page=30",
+    "status": "approved"
   }
 ]
