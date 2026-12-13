@@ -493,5 +493,20 @@
     ],
     "note": "Preferovaný termín KN. Hranice černé díry, zpoza níž nemůže k vzdálenému pozorovateli uniknout ani světlo. Český odborný úzus: https://kdf.mff.cuni.cz/vyuka/FOS/FOS_04_RelAstrofyzika_ver_01a.pdf#page=30",
     "status": "approved"
+  },
+  {
+    "term": "Nancy Grace Roman Space Telescope",
+    "preferred": "vesmírný dalekohled Nancy Grace Romanové",
+    "variants": [
+      "Romanův teleskop",
+      "Romanův kosmický teleskop",
+      "Romanův dalekohled",
+      "Romanův vesmírný teleskop",
+      "Romanův vesmírný dalekohled",
+      "teleskop Římanové",
+      "římský teleskop"
+    ],
+    "note": "Přístroj nese jméno astronomky Nancy Grace Romanové. V češtině je správně i „teleskop Nancy Grace Romanové“, zkráceně „teleskop Romanové“, „dalekohled Romanové“ nebo „teleskop N. Romanové“. Zkratka RST nebo NGRST. U uvedených nesprávných tvarů respektuj pád v české větě. Odborný zdroj: https://www.asu.cas.cz/articles/2607/19/nancy-grace-roman-space-telescope",
+    "status": "approved"
   }
 ]
