@@ -2010,5 +2010,15 @@
     "status": "published",
     "target": "https://kosmonovinky.cz/clanky/romanuv-teleskop-nasa-odhalil-trosky-po-galakticke-srazce-202612261212.html",
     "recorded_at": "2026-12-13T08:23:28.750197+00:00"
+  },
+  {
+    "source": "facebook",
+    "kind": "weekly-image",
+    "key": "facebook_weekly-image_52f364b5991d4f6758f1",
+    "title": "Pulsar jako kosmický maják",
+    "target": "https://kosmonovinky.cz/images.html?galerie=temata#img-kosmopedie-schema-neutronove-hvezdy-pulsar",
+    "platform_id": "",
+    "status": "attempt_reserved",
+    "recorded_at": "2026-12-13T19:15:36.300482+01:00"
   }
 ]
