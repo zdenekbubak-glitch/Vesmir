@@ -1,5 +1,26 @@
 [
   {
+    "id": "apod-2026-12-13",
+    "title": "Meteory Geminid nad teleskopy MAGIC",
+    "caption": "Tato složená širokoúhlá fotografie zachycuje meteory z roje Geminid pocházející z planetky 3200 Phaethon, které zdánlivě vyletují z radiantu v souhvězdí Blíženců na pozadí Mléčné dráhy a Orionu. Do zemské atmosféry však narážejí také kosmické gama paprsky z hlubokého vesmíru, jež vyvolávají spršky vysokoenergetických částic a ještě kratších světelných záblesků. Tyto extrémně rychlé záblesky sledují pozemní gama teleskopy LST-1 a MAGIC na španělském ostrově La Palma, zachycené v popředí snímku.",
+    "thumb": "assets/gallery/apod-2026-12-13.jpg",
+    "image": "assets/gallery/apod-2026-12-13.jpg",
+    "source": "NASA APOD",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
+    "published": "2026-12-13",
+    "credit": "Marcin Rosadziński",
+    "creator": {
+      "@type": "Person",
+      "name": "Marcin Rosadziński"
+    },
+    "copyrightNotice": "Marcin Rosadziński",
+    "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
+    "original_title": "Geminid Meteors over MAGIC Telescopes",
+    "lang": "cs",
+    "needs_translation": false,
+    "inserted_at": "2026-12-13T08:21:58.603949+00:00"
+  },
+  {
     "id": "apod-2026-12-12",
     "title": "Phaethonovo potomstvo",
     "caption": "Na základě přesně změřené dráhy je blízkozemní asteroid 3200 Phaethon považován za zdroj meteorického roje Geminid, ačkoli mateřskými tělesy většiny rojů bývají komety. Tento rodinný portrét zachycuje krátkou stopu zanechanou rychlým pohybem Phaethonu mezi hvězdami souhvězdí Persea a také slabé záblesky jeho meteorických potomků.",
@@ -1716,27 +1737,5 @@
     },
     "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2026-september-5-chasing-the-moons-shadow/",
     "rights_verified_on": "2026-11-04"
-  },
-  {
-    "id": "apod-2026-09-04",
-    "title": "Dvě galaxie v gravitačním objetí",
-    "caption": "Snímek z dalekohledu Gemini North zachycuje dvojici spirálních galaxií NGC 7253, známou také jako Arp 278, asi 200 milionů světelných let daleko v souhvězdí Pegasa. Havajské jméno Nā ʻUhane Māhoe Huki Pū i ke Ola zvolili studenti projektu Hōkūlani. Vyjadřuje představu dvou duchů, kteří společně tvoří život. Gravitační interakce může v oblacích plynu podnítit vznik nových hvězd.",
-    "thumb": "assets/gallery/apod-2026-09-04.jpg",
-    "image": "assets/gallery/apod-2026-09-04.jpg",
-    "source": "NASA APOD",
-    "url": "https://science.nasa.gov/image-article/apod-2026-september-4-na-uhane-mahoe-huki-pu-i-ke-ola/",
-    "published": "2026-09-04",
-    "credit": "Image Credit: International Gemini Observatory / NOIRLab/NSF/AURA Image Processing: J. Miller & M. Rodriguez (International Gemini Observatory/NSF NOIRLab), T.A. Rector (University of Alaska Anchorage/NSF NOIRLab), D. de Martin & M. Zamani (NSF NOIRLab)",
-    "original_title": "Nā ʻUhane Māhoe Huki Pū i ke Ola",
-    "lang": "cs",
-    "needs_translation": false,
-    "inserted_at": "2026-10-01T10:43:21.490118+00:00",
-    "creator": {
-      "@type": "Organization",
-      "name": "International Gemini Observatory / NOIRLab/NSF/AURA Image Processing: J. Miller & M. Rodriguez (International Gemini Observatory/NSF NOIRLab), T.A. Rector (University of Alaska Anchorage/NSF NOIRLab), D. de Martin & M. Zamani (NSF NOIRLab)"
-    },
-    "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2026-september-4-na-uhane-mahoe-huki-pu-i-ke-ola/",
-    "rights_verified_on": "2026-11-04",
-    "permalink_title": "Dvojí duchové společně tvořící život"
   }
 ]
