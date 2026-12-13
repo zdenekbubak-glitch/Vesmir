@@ -2,7 +2,7 @@
   {
     "id": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
     "title": "Romanův teleskop NASA odhalil trosky po galaktické srážce",
-    "summary": "Romanův kosmický teleskop NASA zachytil podrobné následky probíhající galaktické srážky, tedy procesu, při kterém se galaxie postupně spojují. Pozorování získané za pouhých devět hodin odhalilo rozsáhlé proudy vymrštěných hvězd, roztrhanou trpasličí galaxii i aktivní supermasivní černou díru.\n\nTrpasličí galaxie, což je rozměrově i hmotnostně malý galaktický systém, byla během srážky gravitačními silami roztrhána na dlouhé hvězdné proudy. V centru splývající soustavy astronomové zaznamenali také aktivní supermasivní černou díru. Ze zachycené struktury hvězdných troskových proudů mohou vědci rekonstruovat miliardy let kosmické historie zkoumaného systému.\n\nProč je to zajímavé: Pozorování doložilo, že teleskop dokáže během devíti hodin detailně mapovat jemné hvězdné struktury a trosky probíhající galaktické fúze, což astronomům umožňuje rekonstruovat miliardy let její historie.",
+    "summary": "Vesmírný dalekohled Nancy Grace Romanové pořídil za devět hodin panoramatický snímek galaxie Fornax A (NGC 1316). V červeném a infračerveném světle zachytil slabé proudy hvězd a obálky kolem jasného jádra. Tyto struktury jsou stopami slučování galaxií, které podle NASA začalo zhruba před třemi miliardami let a dosud neskončilo.\n\nNa okraji snímku se rýsuje široký oblouk hvězd z trpasličí galaxie, kterou slapové síly roztrhaly. Podél oblouku je patrný i slabý namodralý pozůstatek jejího jádra. V centru Fornax A přitéká plyn k aktivní supermasivní černé díře. Blízká spirální galaxie NGC 1317 má na snímku stále dobře patrná ramena.\n\nProč je to zajímavé: Roman na jediném širokoúhlém snímku rozlišil jednotlivé hvězdy v jemných proudech a obálkách kolem Fornax A. Podle těchto stop mohou astronomové zkoumat, které skupiny hvězd pocházely z různých galaxií ještě před jejich spojením.",
     "url": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
     "source": "RSS",
     "original_title": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
@@ -15,7 +15,8 @@
       "Na snímku vědci odhalili roztrhanou trpasličí galaxii, rozsáhlé hvězdné proudy i aktivní supermasivní černou díru.",
       "Z těchto zachycených struktur mohou astronomové rekonstruovat miliardy let kosmické historie zkoumané soustavy."
     ],
-    "daily_card_selected": true
+    "daily_card_selected": true,
+    "research_method": "observation"
   },
   {
     "id": "2612.17097v1",
