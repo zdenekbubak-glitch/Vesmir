@@ -202,10 +202,10 @@ def prepare(site, download=True, reassign=False):
     return effective,by_id
 
 
-def credit_html(entry, modifications):
+def credit_html(entry, modifications, *, include_credit=True):
     from html import escape as esc
     parts = [
-        esc(entry['credit']),
+        esc(entry['credit']) if include_credit else '',
         '<a href="' + esc(entry['source'], quote=True) + '">Zdroj</a>',
     ]
     parts.extend(
@@ -220,17 +220,28 @@ def credit_html(entry, modifications):
     return ' · '.join(filter(None, parts))
 
 
-def thumbnail(entry, href):
+def thumbnail(entry, href, *, compact_credit=False):
     from html import escape as esc
     if not entry or not entry.get('thumbnail'): return ''
     preview = entry['thumbnail']
     if entry.get('thumbnail_revision'):
         preview += '?v=' + str(entry['thumbnail_revision'])
     label = 'Dočasná redakční náhrada' if entry['id'] == DAILY_NEUTRAL_IMAGE else 'Tematický obrázek'
+    modifications = entry.get('thumbnail_modifications', 'zmenšení')
+    prefix = label + ' · ' + esc(entry['kind'])
+    if compact_credit and entry['credit']:
+        credit_id = 'credit-' + esc(href.rsplit('/', 1)[-1].removesuffix('.html'), quote=True)
+        separator = '<span class="listing-credit-separator"> · </span>'
+        caption = (prefix + separator
+                   + f'<span id="{credit_id}" class="listing-credit-text">{esc(entry["credit"])}</span>'
+                   + f'<button type="button" class="listing-credit-toggle" aria-controls="{credit_id}"'
+                   + ' aria-expanded="false" hidden>Celý kredit</button>'
+                   + separator + credit_html(entry, modifications, include_credit=False))
+    else:
+        caption = prefix + ' · ' + credit_html(entry, modifications)
     return ('<figure class="article-preview"><a href="'+esc(href,quote=True)+'" aria-label="Otevřít článek: '+esc(entry['title'],quote=True)+'">'
             '<img src="/'+esc(preview,quote=True)+'" alt="'+esc(entry['alt'],quote=True)+'" width="288" height="288" loading="lazy" decoding="async"></a>'
-            '<figcaption>'+label+' · '+esc(entry['kind'])+' · '+
-            credit_html(entry, entry.get('thumbnail_modifications','zmenšení'))+'</figcaption></figure>')
+            '<figcaption>'+caption+'</figcaption></figure>')
 
 
 def export_previews(site, assignments, catalog):

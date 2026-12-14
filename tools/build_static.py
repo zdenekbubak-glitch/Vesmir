@@ -1334,7 +1334,7 @@ def main():
             list_html += (f'    <article class="item"><h2><a href="/{item["_path"]}">{esc(item.get("title"))}</a></h2>'
                           f'{article_listing_metadata(item, meta)}'
                           f'<div class="article-teaser">'
-                          + thumbnail(lookup_image(item,"news",image_library),'/'+item['_path'])
+                          + thumbnail(lookup_image(item,"news",image_library),'/'+item['_path'], compact_credit=True)
                           + f'<p class="summary">{esc(article_perex(item))}</p></div><a href="/{item["_path"]}">Číst celý článek →</a></article>\n')
     idx = page_head("Přehled článků – Kosmologické novinky",
                     "Kompletní přehled českých souhrnů kosmologických studií a novinek: temná hmota, černé díry, gravitační vlny, galaxie a další.",
@@ -1346,7 +1346,9 @@ def main():
 <p class="meta">{LEGEND_LINK}</p>
 {collection_switch('articles', 'all')}{editor_archive_link}    <input type="search" id="clanky-search" class="search-box" placeholder="Hledat v článcích a komentářích…" aria-label="Hledat v článcích a komentářích">
     <p id="clanky-search-status" class="search-status" role="status" aria-live="polite"></p>
-{list_html}    <script defer src="/assets/article-search.js?v=20261214"></script>
+{list_html}    <link rel="stylesheet" href="/assets/article-list-credits.css">
+    <script defer src="/assets/article-search.js?v=20261214"></script>
+    <script defer src="/assets/article-list-credits.js"></script>
 '''
     idx += FOOT
     (out / "clanky" / "index.html").write_text(idx, encoding="utf-8")

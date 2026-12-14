@@ -1,0 +1,26 @@
+.listing-credit-toggle { display: none; }
+
+@media (max-width: 520px) {
+  .listing-credits-ready .listing-credit-separator { display: none; }
+  .listing-credits-ready .listing-credit-text {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+  }
+  .listing-credits-ready .listing-credit-expanded .listing-credit-text { display: block; }
+  .listing-credits-ready .listing-credit-toggle:not([hidden]) {
+    display: block;
+    padding: .2em .25em;
+    border: 0;
+    color: var(--accent);
+    background: transparent;
+    font: inherit;
+    text-decoration: underline;
+    cursor: pointer;
+  }
+  .listing-credit-toggle:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 1px;
+  }
+}
