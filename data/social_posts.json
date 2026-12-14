@@ -2032,5 +2032,15 @@
     "status": "sent",
     "target": "https://kosmonovinky.cz/",
     "recorded_at": "2026-12-14T09:01:30.710983+00:00"
+  },
+  {
+    "source": "linkedin",
+    "kind": "weekly",
+    "key": "linkedin_weekly_490ac63d84eae16b467d",
+    "title": "Týdenní výběr Kosmologických novinek: 8. prosince – 14. prosince 2026",
+    "platform_id": "6b1fb3c220aa1767c9a60a0c",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/",
+    "recorded_at": "2026-12-14T09:15:47.535409+00:00"
   }
 ]
