@@ -349,22 +349,35 @@ def search_body(item):
     return ' '.join(str(item.get('summary') or item.get('original_title') or item.get('title') or '').split())
 
 
-def article_perex(item, limit=280):
-    """Short teaser for listings only; never modifies the full detail text."""
-    text = str(item.get('perex') or item.get('summary') or item.get('original_title') or item.get('title') or '')
-    text = re.split(r'\s*Proč\s+je\s+to\s+zajímavé\s*:', text, maxsplit=1, flags=re.IGNORECASE)[0]
-    text = re.sub(r'\s+', ' ', text).strip()
-    parts = re.split(r'(?<=[.!?])\s+(?=[A-ZÁČĎÉĚÍŇÓŘŠŤÚŮÝŽ])', text)
-    result = ''
-    for sentence in parts[:2]:
-        candidate = (result + ' ' + sentence).strip()
-        if len(candidate) > limit:
+def article_perex(item):
+    """Choose a listing teaser from editorial copy or the start of the summary."""
+    target, limit = 180, 280
+    explicit = ' '.join(str(item.get('perex') or '').split())
+    if explicit and len(explicit) <= limit:
+        return explicit
+    summary = str(item.get('summary') or '')
+    summary = re.split(r'\s*Proč\s+je\s+to\s+zajímavé\s*:', summary, maxsplit=1, flags=re.IGNORECASE)[0]
+    text = explicit or ' '.join(summary.split())
+    if not text:
+        text = ' '.join(str(item.get('original_title') or item.get('title') or '').split())
+
+    last_end = 0
+    abbreviations = {'např.', 'tj.', 'tzn.', 'tzv.', 'resp.', 'cca.', 'mj.', 'kol.', 'č.'}
+    boundaries = r'[.!?][“”"»)]*(\s+)(?=[„“"«(]*[A-ZÁČĎÉĚÍŇÓŘŠŤÚŮÝŽ])'
+    for boundary in re.finditer(boundaries, text):
+        end = boundary.start(1)
+        if end > limit:
             break
-        result = candidate
-    if result:
-        return result
+        token = text[:end].rsplit(' ', 1)[-1].strip('„“”"«»()')
+        if token.lower() in abbreviations or re.fullmatch(r'[A-ZÁČĎÉĚÍŇÓŘŠŤÚŮÝŽ]\.', token):
+            continue
+        last_end = end
+        if not explicit and end >= target:
+            return text[:end]
     if len(text) <= limit:
         return text
+    if last_end:
+        return text[:last_end]
     clipped = text[:limit - 1]
     if ' ' in clipped:
         clipped = clipped.rsplit(' ', 1)[0]
