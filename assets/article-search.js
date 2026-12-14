@@ -83,8 +83,13 @@
     return (home ? 'Novinky: ' : 'Články: ') + articles + ' · Komentáře: ' + comments;
   }
   function updateUrl(q) {
-    if (!home) return;
-    try { const url = new URL(location.href); if (q) url.searchParams.set('q', q); else url.searchParams.delete('q'); history.replaceState(null, '', url.pathname + url.search + url.hash); } catch {}
+    const url = new URL(location.href);
+    if ((url.searchParams.get('q') || '') === q) return;
+    if (q) url.searchParams.set('q', q); else url.searchParams.delete('q');
+    const state = {...history.state};
+    delete state.articleSearchReturn;
+    history.replaceState(state, '', url);
+    if (!home) history.scrollRestoration = 'auto';
   }
   function filter(needle, full) {
     let count = 0;
@@ -104,7 +109,7 @@
     headings(); if (empty) empty.hidden = count !== 0;
     return count;
   }
-  async function apply() {
+  async function apply(restore = false) {
     const version = ++generation, q = box.value.trim(), needle = normalized(q).text;
     reset(); updateUrl(q);
     if (clearBtn) clearBtn.style.display = q ? 'inline-flex' : 'none';
@@ -120,6 +125,13 @@
     if (version !== generation) return;
     reset(); const count = filter(needle, true);
     status.textContent = count ? countText() : (home ? 'Žádná novinka ani komentář neodpovídá hledanému textu.' : 'Žádný článek ani komentář neodpovídá hledanému textu.');
+    const saved = restore && history.state?.articleSearchReturn;
+    if (saved && saved.q === q) {
+      const result = cards.find(r => r.href === saved.href && !r.card.hidden);
+      if (result) requestAnimationFrame(() => {
+        if (version === generation) window.scrollBy(0, result.card.getBoundingClientRect().top - saved.top);
+      });
+    }
   }
   function clear() { box.value = ''; clearTimeout(timer); apply(); box.focus(); }
   box.addEventListener('input', () => {generation++; clearTimeout(timer); timer = setTimeout(apply, 150);});
@@ -128,8 +140,30 @@
     const bar = document.getElementById('filter-bar'); bar.hidden = false; bar.style.display = 'block';
     if (clearBtn) clearBtn.addEventListener('click', clear);
     const clearEmpty = document.getElementById('clear-empty'); if (clearEmpty) clearEmpty.addEventListener('click', clear);
-    box.value = new URLSearchParams(location.search).get('q') || '';
-    window.addEventListener('popstate', () => {box.value = new URLSearchParams(location.search).get('q') || ''; apply();});
+  } else {
+    document.addEventListener('click', event => {
+      if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey ||
+          event.shiftKey || event.altKey) return;
+      const link = event.target.closest('article.item a[href]');
+      if (!link || (link.target && link.target !== '_self') || link.hasAttribute('download')) return;
+      const q = new URLSearchParams(location.search).get('q');
+      if (!q) return;
+      const result = cards.find(r => r.card === link.closest('article.item') && r.href === link.pathname);
+      if (!result || link.origin !== location.origin) return;
+      history.replaceState({...history.state, articleSearchReturn: {
+        q, href: result.href, top: result.card.getBoundingClientRect().top,
+      }}, '');
+      history.scrollRestoration = 'manual';
+    });
+    window.addEventListener('pageshow', event => {
+      if (event.persisted && history.state?.articleSearchReturn) readUrl(true);
+    });
   }
-  apply();
+  function readUrl(restore) {
+    clearTimeout(timer);
+    box.value = new URLSearchParams(location.search).get('q') || '';
+    apply(restore);
+  }
+  window.addEventListener('popstate', () => readUrl(!home));
+  readUrl(!home && performance.getEntriesByType('navigation')[0]?.type === 'back_forward');
 })();

@@ -1345,7 +1345,7 @@ def main():
 <p class="meta">{LEGEND_LINK}</p>
 {collection_switch('articles', 'all')}{editor_archive_link}    <input type="search" id="clanky-search" class="search-box" placeholder="Hledat v článcích a komentářích…" aria-label="Hledat v článcích a komentářích">
     <p id="clanky-search-status" class="search-status" role="status" aria-live="polite"></p>
-{list_html}    <script defer src="/assets/article-search.js?v=20261108"></script>
+{list_html}    <script defer src="/assets/article-search.js?v=20261214"></script>
 '''
     idx += FOOT
     (out / "clanky" / "index.html").write_text(idx, encoding="utf-8")
