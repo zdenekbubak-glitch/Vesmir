@@ -1340,7 +1340,7 @@ def main():
         list_html += f'    <h2 class="section-title">{esc(label)}</h2>\n'
         for item in groups[key]:
             if "body" in item:
-                list_html += editorial.card(item, fmt_date)
+                list_html += editorial.card(item, fmt_date, perex_formatter=lambda text: article_perex({'perex': text}))
                 continue
             meta = (f'{fmt_date(item.get("published"))} · {esc(item.get("source"))} · '
                     f'<a href="/temata/{item["_theme"]}.html">{esc(THEME_LABEL.get(item["_theme"], FALLBACK_THEME[1]))}</a>')

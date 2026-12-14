@@ -189,8 +189,10 @@ def load_posts(site, library):
         posts.append(meta)
     return sorted(posts, key=lambda p:(p['date'],p['slug']), reverse=True)
 
-def card(post, fmt_date, home=False):
-    href = post['href']; title = escape(post['title']); perex = escape(LINK.sub(r'\1', post['perex']))
+def card(post, fmt_date, home=False, *, perex_formatter=None):
+    href = post['href']; title = escape(post['title'])
+    perex = LINK.sub(r'\1', post['perex'])
+    perex = escape(perex_formatter(perex) if perex_formatter else perex)
     label = '<a href="/pohledem-editora/">Pohledem editora</a>'
     return (f'<article class="item editorial-card"><p class="meta">{label} · Zdeněk Bubák · {fmt_date(post["date"])}</p>'
             f'<h2><a href="{href}">{title}</a></h2><div class="article-teaser">'
