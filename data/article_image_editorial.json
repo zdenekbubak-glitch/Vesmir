@@ -1675,6 +1675,48 @@
       "source_id": "kn-chandra-mgb2016112-2026",
       "source_master": "assets/article-images/sources/kn-chandra-mgb2016112-2026.jpg",
       "thumbnail": "assets/article-images/thumbs/kn-chandra-mgb2016112-2026.webp"
+    },
+    {
+      "id": "kn-model-kolisani-hodin-2026",
+      "topic": "kvantova-gravitace",
+      "title": "Jak by mohlo kolísat tempo hodin",
+      "kind": "vlastní schéma",
+      "subtopics": [
+        "general"
+      ],
+      "alt": "Teoretické schéma: při kolísání gravitačního potenciálu by hodiny tikaly nepatrně nepravidelně.",
+      "caption": "Vlastní schéma ukazuje, jak by podle modelů spontánního kolapsu vlnové funkce kolísání gravitačního potenciálu ovlivnilo chod hodin. Odchylky jsou záměrně zvětšené; nejde o naměřená data.",
+      "credit": "Kosmologické novinky",
+      "credit_links": [],
+      "source": "https://doi.org/10.1103/p6tj-lg8l",
+      "source_id": "own-diagram:clock-precision-collapse",
+      "source_family": "own-diagram:clock-precision-collapse",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "rights_url": "https://creativecommons.org/licenses/by/4.0/",
+      "rights_note": "Vlastní schéma Kosmologických novinek podle teoretické studie; nepřebírá její obrázky ani data.",
+      "verified_on": "2026-12-14",
+      "revision": 1,
+      "thumbnail_revision": 1,
+      "layout": "landscape",
+      "thumbnail_fit": "contain",
+      "modifications": "vlastní schéma",
+      "thumbnail_modifications": "zmenšení bez výřezu",
+      "thumbnail": "assets/article-images/thumbs/kn-model-kolisani-hodin-2026.webp",
+      "source_master": "assets/article-images/sources/kn-model-kolisani-hodin-2026.jpg",
+      "source_master_sha256": "c8f44f097b7acc4bf567138cebec7c696c7ad21a529b8490367da069ff812f49",
+      "source_pixel_sha256": "7fc7e99b34bd11a0c13e5ade871e5f6e2803fbf641c974bfafb51e569f1d8af0",
+      "creator": {
+        "@type": "Organization",
+        "name": "Kosmologické novinky",
+        "url": "https://kosmonovinky.cz/"
+      },
+      "copyrightNotice": "Kosmologické novinky",
+      "acquireLicensePage": "https://creativecommons.org/licenses/by/4.0/",
+      "manual_only": true,
+      "preframed": true,
+      "width": 1200,
+      "height": 690
     }
   ],
   "news": {
@@ -1784,7 +1826,7 @@
     "2609.20500v1": "kn-ilustrace-kvantova-pena-2026",
     "https://www.sciencedaily.com/releases/2026/12/261212012810.htm": "kn-roman-lmc-2026",
     "https://www.sciencedaily.com/releases/2026/12/261209235644.htm": "kn-chandra-mgb2016112-2026",
-    "https://www.sciencedaily.com/releases/2026/12/261212222916.htm": "schema-kvantova-gravitace-foam",
+    "https://www.sciencedaily.com/releases/2026/12/261212222916.htm": "kn-model-kolisani-hodin-2026",
     "2612.17930": "nasa-roman-rubin-svs14604",
     "2612.18530": "weic2204a",
     "2612.18884": "eso2402a",
