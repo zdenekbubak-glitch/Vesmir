@@ -882,7 +882,7 @@
     "status": "stored_pending_visibility",
     "target": "https://kosmonovinky.cz/clanky/castice-z-tmaveho-sektoru-by-mohly-vysvetlit-zahadne-signaly-z-2611173281.html",
     "recorded_at": "2026-11-13T08:25:44.956120+00:00",
-    "last_check_attempt_at": "2026-12-13T08:23:28.198999+00:00",
+    "last_check_attempt_at": "2026-12-14T09:01:30.301472+00:00",
     "publication_check_result": "unavailable"
   },
   {
@@ -1784,7 +1784,7 @@
     "status": "stored_pending_visibility",
     "target": "https://kosmonovinky.cz/clanky/mereni-reliktniho-zareni-vylucuji-upravy-kosmologie-u-ranych-galaxii-2612111821.html",
     "recorded_at": "2026-12-08T08:33:36.890368+00:00",
-    "last_check_attempt_at": "2026-12-13T08:23:28.198999+00:00",
+    "last_check_attempt_at": "2026-12-14T09:01:30.301472+00:00",
     "publication_check_result": "unavailable"
   },
   {
@@ -2022,5 +2022,15 @@
     "recorded_at": "2026-12-13T19:15:36.300482+01:00",
     "buffer_status": "sent",
     "attachment_status": "confirmed"
+  },
+  {
+    "source": "x",
+    "kind": "quote",
+    "key": "x_quote_8c429ac3607cfb7bdb14",
+    "title": "🕳️ Naše galaxie se možná nachází v kosmické díře...\n\nMohlo by to vysvětlovat Hubbleovo napětí. Simulace naznačuje, že pokud by se náš kousek vesmíru nacházel v oblasti s méně hmotou, může to vysvětlovat rozpínání vesmíru.\n\nVíc hír ► https://t.co/2UqKMcQb0x 📺\n\n#vesmir #veda https://t.co/kY0rD10sr6",
+    "platform_id": "6b1fb069cc218f1d97faffe2",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/",
+    "recorded_at": "2026-12-14T09:01:30.710983+00:00"
   }
 ]
