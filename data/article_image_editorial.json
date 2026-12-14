@@ -1615,6 +1615,66 @@
       "preframed": true,
       "width": 2000,
       "height": 1040
+    },
+    {
+      "id": "kn-roman-lmc-2026",
+      "topic": "galaxie",
+      "kind": "snímek",
+      "title": "Hvězdná příčka Velkého Magellanova oblaku",
+      "alt": "Dlouhá hustá příčka hvězd ve středu Velkého Magellanova oblaku.",
+      "caption": "Střed Velkého Magellanova oblaku v infračervené mozaice teleskopu Romanové. Hustou hvězdnou příčku obklopují hvězdokupy a v pozadí prosvítají vzdálenější galaxie.",
+      "credit": "NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard)",
+      "source": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/",
+      "license": "NASA Media Guidelines",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "rights_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "width": 1200,
+      "height": 716,
+      "manual_only": true,
+      "preframed": true,
+      "revision": 1,
+      "thumbnail_revision": 1,
+      "thumbnail_fit": "contain",
+      "modifications": "zmenšení bez výřezu",
+      "thumbnail_modifications": "zmenšení bez výřezu",
+      "rights_metadata_source": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/",
+      "creator": {
+        "@type": "Organization",
+        "name": "NASA, STScI, Caltech/IPAC"
+      },
+      "source_id": "kn-roman-lmc-2026",
+      "source_master": "assets/article-images/sources/kn-roman-lmc-2026.jpg",
+      "thumbnail": "assets/article-images/thumbs/kn-roman-lmc-2026.webp"
+    },
+    {
+      "id": "kn-chandra-mgb2016112-2026",
+      "topic": "cerne-diry",
+      "kind": "výtvarná představa",
+      "title": "Dvě supermasivní černé díry v soustavě MG B2016+112",
+      "alt": "Výtvarná ilustrace dvou supermasivních černých děr v hustém plynu uvnitř jedné galaxie.",
+      "caption": "Výtvarná představa dvojice v soustavě MG B2016+112; nejedná se o přímý snímek černých děr.",
+      "credit": "NASA/CXC/SAO/M. Weiss",
+      "source": "https://chandra.harvard.edu/photo/2026/doubleagn/more.html",
+      "license": "Chandra Public Permissions & Usage",
+      "license_url": "https://www.chandra.harvard.edu/photo/image_use.html",
+      "rights_url": "https://www.chandra.harvard.edu/photo/image_use.html",
+      "width": 864,
+      "height": 576,
+      "manual_only": true,
+      "preframed": true,
+      "revision": 1,
+      "thumbnail_revision": 1,
+      "thumbnail_fit": "contain",
+      "modifications": "zmenšení bez výřezu",
+      "thumbnail_modifications": "zmenšení bez výřezu",
+      "rights_metadata_source": "https://chandra.harvard.edu/photo/2026/doubleagn/more.html",
+      "creator": {
+        "@type": "Organization",
+        "name": "NASA/CXC/SAO"
+      },
+      "source_id": "kn-chandra-mgb2016112-2026",
+      "source_master": "assets/article-images/sources/kn-chandra-mgb2016112-2026.jpg",
+      "thumbnail": "assets/article-images/thumbs/kn-chandra-mgb2016112-2026.webp"
     }
   ],
   "news": {
@@ -1721,6 +1781,13 @@
     "https://www.sciencedaily.com/releases/2026/12/261212012815.htm": "roman-fornax-a-nasa-2026",
     "2612.16611v1": "kn-ilustrace-cockovani-gv-2026",
     "2612.16390v1": "kn-ilustrace-polarizace-gv-2026",
-    "2609.20500v1": "kn-ilustrace-kvantova-pena-2026"
+    "2609.20500v1": "kn-ilustrace-kvantova-pena-2026",
+    "https://www.sciencedaily.com/releases/2026/12/261212012810.htm": "kn-roman-lmc-2026",
+    "https://www.sciencedaily.com/releases/2026/12/261209235644.htm": "kn-chandra-mgb2016112-2026",
+    "https://www.sciencedaily.com/releases/2026/12/261212222916.htm": "schema-kvantova-gravitace-foam",
+    "2612.17930": "nasa-roman-rubin-svs14604",
+    "2612.18530": "weic2204a",
+    "2612.18884": "eso2402a",
+    "2612.18036": "schema-temna-hmota-nebo-mond"
   }
 }
