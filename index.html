@@ -78,6 +78,8 @@
       margin: 0 0.7rem;
       font-size: 0.95rem;
     }
+    .latest-news-jump { margin: 0 0 0.75rem; }
+    #feed { scroll-margin-block-start: 0.75rem; }
     .signup-box {
       max-width: 720px;
       margin: 0 auto;
@@ -314,6 +316,8 @@
      <a href="/feed.xml" style="color:#f0b429">RSS</a>
     </nav>
 
+    <p class="latest-news-jump"><a href="#feed">Přejít na nejnovější zprávy</a></p>
+
     <div class="signup-box">
       <p>Každý týden 5 nejzajímavějších objevů a poznatků o vesmíru do e-mailu.</p>
       <p style="font-size:.82rem;margin:-.25rem 0 .65rem">Česky, srozumitelně a s odkazy do Kosmopedie.</p>
@@ -350,7 +354,7 @@
     <!-- EDITORIAL:START -->
     <!-- EDITORIAL:END -->
 
-    <div id="feed">
+    <div id="feed" tabindex="-1">
       <!-- NEWS:START -->
       <p class="empty"><a href="/clanky/">Přehled všech článků →</a></p>
       <!-- NEWS:END -->
