@@ -5,6 +5,21 @@ header nav[aria-label="Hlavní navigace"] a:focus-visible {
   text-underline-offset: .2em;
   text-decoration-thickness: 1px;
 }
+header .latest-news-jump {
+  margin: 0 0 .75rem;
+  font-size: .82rem;
+}
+header .latest-news-jump a {
+  color: var(--accent, #6ea8fe);
+}
+header .latest-news-jump a:hover,
+header .latest-news-jump a:focus-visible {
+  text-decoration: underline;
+}
+header .latest-news-jump a:focus-visible {
+  outline: 2px solid var(--accent, #6ea8fe);
+  outline-offset: 4px;
+}
 header nav[aria-label="Hlavní navigace"] a[aria-current] {
   color: var(--text, #e8eef7);
   font-weight: 700;

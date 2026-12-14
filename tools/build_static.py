@@ -991,7 +991,7 @@ def page_head(title, description, canonical, og_image=None, jsonld=None, *, extr
   <meta property="og:site_name" content="Kosmologické novinky">
   {og}<style>{CSS}{extra_css}</style>
   <link rel="stylesheet" href="/assets/article-previews.css?v=20261115-3">
-  <link rel="stylesheet" href="/assets/navigation.css">
+  <link rel="stylesheet" href="/assets/navigation.css?v=20261214">
   <script defer src="/assets/analytics.js"></script>
   <script>{COUNTER_JS}</script>
   <script>{NEWSLETTER_FOCUS_JS}</script>
@@ -1004,6 +1004,7 @@ def page_head(title, description, canonical, og_image=None, jsonld=None, *, extr
     </div>
     <p class="subtitle">Česky o kosmologii: temná hmota, černé díry, galaxie, reliktní záření, gravitační vlny, neutronové hvězdy a další.</p>
 {navigation_html(canonical)}
+    <p class="latest-news-jump"><a href="/#feed">Přejít na nejnovější zprávy</a></p>
 {SIGNUP_FORM}  </header>
   <main>
 """
