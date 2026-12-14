@@ -32,6 +32,9 @@ jobs:
       - name: Install dependencies
         run: python -m pip install --only-binary=lxml -r requirements.txt
 
+      - name: Check committed article images before Gemini
+        run: python tools/check_article_image_assets.py --site-dir .
+
       - name: Wait before arXiv (reduce 429)
         run: sleep 30
 
