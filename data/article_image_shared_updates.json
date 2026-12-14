@@ -6,7 +6,8 @@
       "preframed": true,
       "revision": 4,
       "thumbnail_revision": 4,
-      "modifications": "výtvarné přepracování a české popisky"
+      "modifications": "výtvarné přepracování a české popisky",
+      "caption": "Při některých fázových přechodech prvního řádu mohou v původním prostředí vznikat oblasti nové fáze. V tomto hypotetickém scénáři oblasti rostou a mohou se spojovat. Fázové přechody raného vesmíru: vlastní kvalitativní schéma. Nejde o naměřená data, fotografii ani výsledek numerické simulace."
     },
     "schema-relictni-zareni-b-mode": {
       "width": 1440,
@@ -14,7 +15,8 @@
       "preframed": true,
       "revision": 4,
       "thumbnail_revision": 4,
-      "modifications": "výtvarné přepracování a české popisky"
+      "modifications": "výtvarné přepracování a české popisky",
+      "caption": "Úsečky ukazují místní orientaci polarizace. V tomto příkladu mají směry natočené o 45° vůči radiálnímu vzoru E-módu. B-módy polarizace: vlastní kvalitativní schéma. Nejde o naměřená data, fotografii ani výsledek numerické simulace."
     },
     "schema-relictni-zareni-reionization": {
       "width": 1440,
@@ -22,7 +24,8 @@
       "preframed": true,
       "revision": 4,
       "thumbnail_revision": 4,
-      "modifications": "výtvarné přepracování a české popisky"
+      "modifications": "výtvarné přepracování a české popisky",
+      "caption": "Záření prvních galaxií ionizovalo okolní plyn. Ionizované oblasti rostly a postupně se propojovaly. Modrofialová značí ionizovaný plyn, okrová převážně neutrální plyn. Reionizace a první zdroje světla: vlastní kvalitativní schéma. Nejde o naměřená data, fotografii ani výsledek numerické simulace."
     },
     "schema-velky-tresk-reionization": {
       "width": 1440,
@@ -30,7 +33,8 @@
       "preframed": true,
       "revision": 4,
       "thumbnail_revision": 4,
-      "modifications": "výtvarné přepracování a české popisky"
+      "modifications": "výtvarné přepracování a české popisky",
+      "caption": "Záření prvních galaxií ionizovalo okolní plyn. Ionizované oblasti rostly a postupně se propojovaly. Modrofialová značí ionizovaný plyn, okrová převážně neutrální plyn. První ionizované oblasti: vlastní kvalitativní schéma. Nejde o naměřená data, fotografii ani výsledek numerické simulace."
     },
     "schema-relictni-zareni-foreground": {
       "width": 1440,
@@ -38,7 +42,8 @@
       "preframed": true,
       "revision": 4,
       "thumbnail_revision": 4,
-      "modifications": "výtvarné přepracování a české popisky"
+      "modifications": "výtvarné přepracování a české popisky",
+      "caption": "Mikrovlnnou oblohu tvoří více složek, mimo jiné reliktní záření, záření prachu a synchrotronové záření Mléčné dráhy. Pozorování na více frekvencích je pomáhají oddělit. Oddělování mikrovlnných složek: vlastní kvalitativní schéma. Nejde o naměřená data, fotografii ani výsledek numerické simulace."
     },
     "schema-temna-hmota-annihilation": {
       "width": 1440,
@@ -46,7 +51,8 @@
       "preframed": true,
       "revision": 4,
       "thumbnail_revision": 4,
-      "modifications": "výtvarné přepracování a české popisky"
+      "modifications": "výtvarné přepracování a české popisky",
+      "caption": "Při jedné z hypotetických forem zániku částic temné hmoty může při setkání částice s antičásticí vzniknout dvojice fotonů gama. Nepřímé hledání temné hmoty: vlastní kvalitativní schéma. Nejde o naměřená data, fotografii ani výsledek numerické simulace."
     },
     "schema-kvantova-gravitace-feynman": {
       "width": 1440,
@@ -54,7 +60,8 @@
       "preframed": true,
       "revision": 4,
       "thumbnail_revision": 4,
-      "modifications": "výtvarné přepracování a české popisky"
+      "modifications": "výtvarné přepracování a české popisky",
+      "caption": "Schéma výpočtu znázorňuje rozptyl elektronu a mionu prostřednictvím virtuálního fotonu. Čáry označují členy výpočtu. Interakce kvantových polí: vlastní kvalitativní schéma. Nejde o naměřená data, fotografii ani výsledek numerické simulace."
     },
     "schema-gravimetrie-testy-web": {
       "width": 1440,
@@ -62,7 +69,8 @@
       "preframed": true,
       "revision": 4,
       "thumbnail_revision": 4,
-      "modifications": "výtvarné přepracování a české popisky"
+      "modifications": "výtvarné přepracování a české popisky",
+      "caption": "Gravitace postupně zesiluje počáteční rozdíly v hustotě hmoty. Hmota se soustřeďuje do vláken a jejich uzlů, zatímco mezi nimi zůstávají řidší oblasti. Gravitace a růst kosmické struktury: vlastní kvalitativní schéma. Nejde o naměřená data, fotografii ani výsledek numerické simulace."
     },
     "schema-relictni-zareni-e-mode": {
       "width": 1440,
@@ -70,7 +78,8 @@
       "preframed": true,
       "revision": 4,
       "thumbnail_revision": 4,
-      "modifications": "výtvarné přepracování a české popisky"
+      "modifications": "výtvarné přepracování a české popisky",
+      "caption": "Úsečky ukazují místní orientaci polarizace. V tomto příkladu míří radiálně k pomyslnému středu. Jiný příklad E-módu může mít úsečky orientované tečně. E-módy polarizace: vlastní kvalitativní schéma. Nejde o naměřená data, fotografii ani výsledek numerické simulace."
     },
     "schema-temna-energie-bao": {
       "width": 1440,
@@ -78,7 +87,8 @@
       "preframed": true,
       "revision": 4,
       "thumbnail_revision": 4,
-      "modifications": "výtvarné přepracování a české popisky"
+      "modifications": "výtvarné přepracování a české popisky",
+      "caption": "Mezi velkým počtem dvojic galaxií se o něco častěji vyskytuje určitý vzájemný rozestup. Tato stopa zvukových vln z raného vesmíru slouží jako kosmické měřítko vzdálenosti. Baryonové akustické oscilace: vlastní kvalitativní schéma. Nejde o naměřená data, fotografii ani výsledek numerické simulace."
     },
     "schema-temna-energie-candle": {
       "width": 1440,
@@ -86,7 +96,8 @@
       "preframed": true,
       "revision": 4,
       "thumbnail_revision": 4,
-      "modifications": "výtvarné přepracování a české popisky"
+      "modifications": "výtvarné přepracování a české popisky",
+      "caption": "Po zohlednění rozdílů ve svítivosti lze supernovy typu Ia použít k odhadu vzdáleností. Dvě takto srovnatelné supernovy se jeví různě jasné podle toho, jak daleko jsou. Supernovy jako měřítko vzdáleností: vlastní kvalitativní schéma. Nejde o naměřená data, fotografii ani výsledek numerické simulace."
     },
     "schema-kvazary-jet": {
       "width": 1440,
@@ -94,7 +105,8 @@
       "preframed": true,
       "revision": 4,
       "thumbnail_revision": 4,
-      "modifications": "výtvarné přepracování a české popisky"
+      "modifications": "výtvarné přepracování a české popisky",
+      "caption": "Z okolí aktivního galaktického jádra mohou směřovat dva protilehlé výtrysky. Ve větší vzdálenosti od jádra mohou vytvářet rozsáhlé oblasti rádiového záření. Aktivní jádro s výtrysky: vlastní kvalitativní schéma. Nejde o naměřená data, fotografii ani výsledek numerické simulace."
     },
     "schema-gravimetrie-testy-shapiro": {
       "width": 1440,
@@ -102,7 +114,8 @@
       "preframed": true,
       "revision": 4,
       "thumbnail_revision": 4,
-      "modifications": "výtvarné přepracování a české popisky"
+      "modifications": "výtvarné přepracování a české popisky",
+      "caption": "Rádiové pulzy pulsaru míjejí jeho hvězdného průvodce. Gravitace průvodce prodlužuje dobu jejich letu k Zemi. Shapirovo zpoždění: vlastní kvalitativní schéma. Nejde o naměřená data, fotografii ani výsledek numerické simulace."
     },
     "schema-gravitacni-vlny-pulsar-timing": {
       "width": 1440,
@@ -110,7 +123,8 @@
       "preframed": true,
       "revision": 4,
       "thumbnail_revision": 4,
-      "modifications": "výtvarné přepracování a české popisky"
+      "modifications": "výtvarné přepracování a české popisky",
+      "caption": "Radioastronomové sledují okamžiky příchodu pulzů z více pulsarů. Gravitační vlny mohou v nepatrných odchylkách časů příchodu zanechat společný vzor závislý na směru k pulsarům. Pulzarová časovací síť: vlastní kvalitativní schéma. Nejde o naměřená data, fotografii ani výsledek numerické simulace."
     },
     "schema-temna-hmota-1": {
       "width": 1440,
@@ -118,7 +132,8 @@
       "preframed": true,
       "revision": 4,
       "thumbnail_revision": 4,
-      "modifications": "výtvarné přepracování a české popisky"
+      "modifications": "výtvarné přepracování a české popisky",
+      "caption": "Dopadající částice se rozptýlí a předá jádru část energie a hybnosti. Jádro se v důsledku toho pohne. Jaderný zpětný ráz při rozptylu: vlastní schéma, nikoli naměřená událost."
     },
     "schema-gravitacni-vlny-interferometer": {
       "title": "Laserový interferometr se dvěma kolmými rameny",
@@ -157,7 +172,7 @@
       "revision": 7,
       "thumbnail_revision": 7,
       "modifications": "výtvarné přepracování a české popisky",
-      "caption": "Názorné schéma optické dráhy světla v astronomickém dalekohledu.",
+      "caption": "Objektiv zachytí světlo a vytvoří obraz. Okulár umožní tento obraz pozorovat pod větším úhlem. Názorné schéma optické dráhy světla v astronomickém dalekohledu.",
       "credit": "Kosmologické novinky / ImageGen",
       "source_master_sha256": "efa1dfdce0d7fec9f0b84c9b44c26a98e8190812a48f99738dba4ac02aa66619",
       "source_pixel_sha256": "3a15251776e9ce1a87a0cb16471b7e19fd5fe3c44fea245b80142ea34b12e25d"
@@ -181,7 +196,7 @@
       "revision": 7,
       "thumbnail_revision": 7,
       "modifications": "výtvarné přepracování a české popisky",
-      "caption": "Názorné schéma kosmické sítě, v níž se hmota soustřeďuje do vláken a jejich uzlů.",
+      "caption": "Gravitace zesiluje malé počáteční rozdíly v hustotě. Postupně tak vzniká síť vláken a kup galaxií. Názorné schéma kosmické sítě, v níž se hmota soustřeďuje do vláken a jejich uzlů.",
       "credit": "Kosmologické novinky / ImageGen",
       "source_master_sha256": "16ccb9312e6f24726e426ea103b043ea8a1707e15ef6ca34dbd8d6eadeb68b27",
       "source_pixel_sha256": "28bcf92b193ea02d0dc563323ae8cb9b2d25d525c1c737b7cc4f8298e6642971"
@@ -222,7 +237,8 @@
       "revision": 4,
       "thumbnail_revision": 4,
       "source_pixel_sha256": "eaf013f3e3beb685b15fea5630bd73b0921ab37688f9573706fa2bdb14fcb323",
-      "source_master_sha256": "5c8135f09321ac67073ab48e183b811bfbe73d8a4fafe4c0ec786b05f73ea275"
+      "source_master_sha256": "5c8135f09321ac67073ab48e183b811bfbe73d8a4fafe4c0ec786b05f73ea275",
+      "caption": "Veličina w vyjadřuje poměr tlaku k hustotě energie. Pro kosmologickou konstantu je stále rovna −1. Druhá křivka ukazuje příklad modelu, v němž se w mění s vývojem vesmíru. Stavová rovnice temné energie: vlastní kvalitativní schéma. Nejde o naměřená data, fotografii ani výsledek numerické simulace."
     },
     "kn-ob-201": {
       "revision": 4,
@@ -1227,6 +1243,108 @@
       "height": 1200,
       "revision": 2,
       "modifications": "zobrazení bez výřezu"
+    },
+    "schema-temna-hmota-nebo-mond": {
+      "caption": "Jedno vysvětlení přidává kolem galaxie halo temné hmoty, druhé mění vztah pro výpočet zrychlení. Oba přístupy se snaží vystihnout pozorovaný pohyb hvězd. Dva přístupy k vysvětlení pohybu hvězd v galaxii. Modrá vrstva znázorňuje neviditelné halo. Ilustrace galaxie byla vytvořena pomocí ImageGenu."
+    },
+    "schema-kosmicka-prazdnota-2612136481": {
+      "caption": "Uvnitř kosmické prázdnoty je v průměru méně galaxií než v okolí, včetně jejích okrajů. Schéma rozložení galaxií, nikoli pozorování konkrétní prázdnoty. Studie zkoumá, zda by poloha budoucí detekce splynutí v takové oblasti pomohla rozlišit původ černých děr."
+    },
+    "schema-hubble-dve-cesty": {
+      "caption": "Vybrané odhady dnešní Hubbleovy konstanty se liší. Z reliktního záření v modelu ΛCDM vychází přibližně 67–68 km/s/Mpc, ze žebříku vzdáleností a rudých posuvů přibližně 73–74 km/s/Mpc. Uvedená rozmezí shrnují vybrané výsledky. Každý z nich má vlastní nejistotu."
+    },
+    "schema-temna-hmota-2": {
+      "caption": "Schéma srovnává modely se stejným rozložením běžné hmoty. S přidaným halem temné hmoty zůstává oběžná rychlost ve vnější části galaxie téměř stálá, zatímco v zobrazeném modelu s běžnou hmotou klesá. Rotační křivky galaxií: vlastní kvalitativní schéma. Nejde o naměřená data, fotografii ani výsledek numerické simulace."
+    },
+    "schema-doznivani-spin": {
+      "caption": "Rozestupy mezi kmity ukazují jejich frekvenci a ubývání amplitudy ukazuje rychlost tlumení. Obě vlastnosti pomáhají odhadnout parametry černé díry vzniklé splynutím. Jak frekvence a tlumení signálu pomáhají určit vlastnosti černé díry po splynutí. Vlastní schéma, nikoli naměřená data."
+    },
+    "schema-meze-hmotnosti-neutrin": {
+      "caption": "Schéma porovnává 95% horní meze součtu hmotností neutrin. Pro zobrazené kombinace dat vycházejí v modelu ΛCDM meze 0,0683–0,0706 eV a v modelu wCDM 0,0631–0,0661 eV. Nejde o přímé měření hmotnosti neutrin."
+    },
+    "schema-velky-tresk-1": {
+      "caption": "Po rané horké fázi vznikly neutrální atomy. Později se rozsvítily první hvězdy a začaly se formovat první galaxie. Rozestupy na časové ose jsou schematické. Milníky vývoje vesmíru: vlastní kvalitativní schéma. Nejde o naměřená data, fotografii ani výsledek numerické simulace."
+    },
+    "kn-ar-01-ar01-skutecna-mistni-vrstva": {
+      "caption": "Pohled shora a z boku zobrazuje stejnou skupinu blízkých galaxií ve stejném měřítku. Pohled z boku ukazuje, které galaxie leží v tenké vrstvě a které jsou od ní dále. Pozorovaný příklad Místní vrstvy v nejbližším okolí. Studie v článku prověřuje i její návaznost na větší strukturu."
+    },
+    "schema-temna-energie-potential": {
+      "caption": "V modelu kvintesence se skalární pole může pomalu vyvíjet. Graf ukazuje příklad závislosti jeho potenciální energie na hodnotě pole. Kvintesence a skalární pole: vlastní kvalitativní schéma. Nejde o naměřená data, fotografii ani výsledek numerické simulace."
+    },
+    "schema-gravimetrie-testy-1": {
+      "caption": "Prohnutá síť kolem tělesa je prostorová analogie toho, jak hmota mění geometrii časoprostoru. Zakřivení časoprostoru: vlastní kvalitativní schéma. Nejde o naměřená data, fotografii ani výsledek numerické simulace."
+    },
+    "schema-ostatni-1": {
+      "caption": "Z modelu vědci odvodí předpověď, kterou pak porovnají s pozorováním. Od modelu k ověření: vlastní kvalitativní schéma. Nejde o naměřená data, fotografii ani výsledek numerické simulace."
+    },
+    "schema-relictni-zareni-2": {
+      "caption": "Křivka ukazuje, jak se intenzita tepelného spektra reliktního záření mění s frekvencí. Stoupá k vrcholu a při vyšších frekvencích klesá. Tepelné spektrum CMB: vlastní kvalitativní schéma. Nejde o naměřená data, fotografii ani výsledek numerické simulace."
+    },
+    "schema-gravimetrie-testy-2": {
+      "caption": "Směr k nejbližšímu bodu oběžné dráhy se při relativistické precesi postupně stáčí. Relativistická precese dráhy: vlastní kvalitativní schéma. Nejde o naměřená data, fotografii ani výsledek numerické simulace."
+    },
+    "schema-kvantova-gravitace-holography": {
+      "caption": "Schéma znázorňuje teoretickou myšlenku, podle níž lze fyziku uvnitř určitého prostoru popsat pomocí teorie na jeho hranici. Holografický princip: vlastní kvalitativní schéma. Nejde o naměřená data, fotografii ani výsledek numerické simulace."
+    },
+    "schema-lhc-collider": {
+      "caption": "Dva svazky částic obíhají opačnými směry. Magnety je vedou, elektrická pole jim dodávají energii a uvnitř detektoru se svazky setkávají. Vlastní kvalitativní schéma principu srážeče částic. Nejde o plán LHC ani záznam skutečné srážky. Rozměry, dráhy a počet míst srážek nejsou v měřítku."
+    },
+    "schema-temna-energie-ladder": {
+      "caption": "Geometrické vzdálenosti z paralaxy pomáhají kalibrovat cefeidy. Cefeidy pak umožňují určit svítivost supernov typu Ia, které jsou viditelné na ještě větší vzdálenosti. Žebřík kosmických vzdáleností: vlastní kvalitativní schéma. Nejde o naměřená data, fotografii ani výsledek numerické simulace."
+    },
+    "schema-gravimetrie-testy-equivalence": {
+      "caption": "Ve stejném gravitačním poli a bez odporu vzduchu padají testovací tělesa se stejným zrychlením bez ohledu na své složení. Princip ekvivalence: vlastní kvalitativní schéma. Nejde o naměřená data, fotografii ani výsledek numerické simulace."
+    },
+    "schema-relictni-zareni-1": {
+      "caption": "Barevné plochy znázorňují místa s o něco vyšší či nižší teplotou reliktního záření, než je průměr. Teplotní odchylky reliktního záření: vlastní kvalitativní schéma. Nejde o naměřená data, fotografii ani výsledek numerické simulace."
+    },
+    "schema-gravimetrie-testy-redshift": {
+      "caption": "Když světlo putuje z místa se silnějším gravitačním působením do místa se slabším, může pozorovatel naměřit delší vlnovou délku. Gravitační rudý posuv: vlastní kvalitativní schéma. Nejde o naměřená data, fotografii ani výsledek numerické simulace."
+    },
+    "schema-gravimetrie-testy-screening": {
+      "caption": "Některé modely předpokládají dodatečnou sílu, jejíž účinek slábne v hustém prostředí. Schéma ji porovnává se stejnou hypotetickou silou v řidším prostředí. Hypotéza stínění páté síly: vlastní kvalitativní schéma. Nejde o naměřená data, fotografii ani výsledek numerické simulace."
+    },
+    "schema-temna-hmota-electron-recoil": {
+      "caption": "Při hypotetické interakci může částice temné hmoty předat elektronu energii a vyrazit jej. Detektor by mohl zachytit účinky tohoto přenosu energie. Hledání elektronových zpětných rázů: vlastní schéma, nikoli naměřené signály."
+    },
+    "schema-kvantova-gravitace-spin-network": {
+      "caption": "Spinová síť vyjadřuje v některých modelech kvantové gravitace vlastnosti geometrie pomocí uzlů a spojnic. Kvantová geometrie a spinové sítě: vlastní kvalitativní schéma. Nejde o naměřená data, fotografii ani výsledek numerické simulace."
+    },
+    "schema-kvantova-gravitace-discrete-time": {
+      "caption": "Schéma znázorňuje hypotézu, podle níž lze vývoj popisovat jednotlivými časovými kroky. Jejich velikost je na obrázku pouze schematická. Hypotéza diskrétního času: vlastní kvalitativní schéma. Nejde o naměřená data, fotografii ani výsledek numerické simulace."
+    },
+    "schema-kvantova-gravitace-wormhole": {
+      "caption": "Červí díra je hypotetické propojení dvou oblastí časoprostoru. Kresba znázorňuje geometrii takového spojení. Geometrie červí díry: vlastní kvalitativní schéma. Nejde o naměřená data, fotografii ani výsledek numerické simulace."
+    },
+    "schema-kvantova-gravitace-bounce": {
+      "caption": "Podle hypotézy kosmického odrazu se smršťování vesmíru v určitém okamžiku vystřídá s rozpínáním. Křivka ukazuje tento přechod schematicky. Hypotetický kvantový odraz: vlastní kvalitativní schéma. Nejde o naměřená data, fotografii ani výsledek numerické simulace."
+    },
+    "schema-temna-hmota-axion": {
+      "caption": "Ve vhodném magnetickém poli by se hypotetický axion mohl s velmi malou pravděpodobností přeměnit na foton. Přeměna axionu na foton: vlastní kvalitativní schéma. Nejde o naměřená data, fotografii ani výsledek numerické simulace."
+    },
+    "schema-vesmirne-teleskopy-spectrum": {
+      "caption": "Hranol láme světlo různě podle vlnové délky. Vstupní svazek se proto za hranolem rozloží na spektrum. Rozklad světla a spektrum: vlastní kvalitativní schéma. Nejde o naměřená data, fotografii ani výsledek numerické simulace."
+    },
+    "schema-temna-energie-2": {
+      "caption": "Při malých rudých posuvech je rychlost vzdalování způsobená rozpínáním přibližně úměrná vzdálenosti. Poměr obou veličin udává dnešní Hubbleovu konstantu. Hubbleův vztah: vlastní kvalitativní schéma. Nejde o naměřená data, fotografii ani výsledek numerické simulace."
+    },
+    "schema-temna-energie-fate": {
+      "caption": "Křivky znázorňují hypotetické scénáře, v nichž se vesmír dále rozpíná různým tempem nebo se po určité době začne smršťovat. Možné budoucnosti vesmíru: vlastní kvalitativní schéma. Nejde o naměřená data, fotografii ani výsledek numerické simulace."
+    },
+    "schema-velky-tresk-asymmetry": {
+      "caption": "Schéma ukazuje malý počáteční přebytek hmoty nad antihmotou. Po vzájemném zániku částic a antičástic by z tohoto přebytku zbyla hmota. Asymetrie hmoty a antihmoty: vlastní kvalitativní schéma. Nejde o naměřená data, fotografii ani výsledek numerické simulace."
+    },
+    "schema-temna-hmota-lensing": {
+      "caption": "Hmota mezi zdrojem a pozorovatelem ohýbá světlo. Pokud světlo dorazí z různých směrů, může pozorovatel vidět více obrazů téhož zdroje. Temná hmota a gravitační čočky: vlastní kvalitativní schéma. Nejde o naměřená data, fotografii ani výsledek numerické simulace."
+    },
+    "kn-ar-13-ar13-model-prostorovych-superpozic": {
+      "caption": "V teoretickém modelu má každé těleso dvě možné polohy. Vzájemná gravitace mezi tělesy závisí na jejich vzdálenosti a mohla by ovlivnit kvantový stav dvojice. Dvě větve každého tělesa v teoretickém modelu gravitačně zprostředkovaného provázání. Rozestupy a šířky jsou ilustrační."
+    },
+    "kn-ar-62-ar62-zrcadlova-symetrie-v-prostoru": {
+      "caption": "Původní a zrcadlová konfigurace mají stejné vzájemné vzdálenosti a opačnou prostorovou orientaci. Při zachované paritě by měly být obě orientace v tomto příkladu stejně časté. Schéma principu prostorové parity. Jedna studie navrhuje test založený na hustotě a hybnosti hmoty, druhá testuje čtyřbodové korelace v simulacích."
+    },
+    "schema-kvantova-gravitace-1": {
+      "caption": "Prohnutá síť znázorňuje zakřivenou geometrii, na níž se v tomto popisu uvažuje kvantové pole. Pole na zakřiveném časoprostoru: vlastní kvalitativní schéma. Nejde o naměřená data, fotografii ani výsledek numerické simulace."
     }
   },
   "catalog": [
