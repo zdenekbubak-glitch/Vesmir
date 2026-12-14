@@ -6,6 +6,7 @@
       "preframed": true,
       "revision": 4,
       "thumbnail_revision": 4,
+      "credit": "Kosmologické novinky / ImageGen",
       "modifications": "výtvarné přepracování a české popisky",
       "caption": "Při některých fázových přechodech prvního řádu mohou v původním prostředí vznikat oblasti nové fáze. V tomto hypotetickém scénáři oblasti rostou a mohou se spojovat. Fázové přechody raného vesmíru: vlastní kvalitativní schéma. Nejde o naměřená data, fotografii ani výsledek numerické simulace."
     },
@@ -2866,6 +2867,7 @@
     "2609.13140": "schema-prvotni-nukleosynteza",
     "2609.11747v1": "schema-velky-tresk-phase",
     "2610.18975": "schema-velky-tresk-phase",
+    "2611.25823v1": "schema-velky-tresk-reionization",
     "2609.30366": "schema-velky-tresk-phase",
     "2609.26767v1": "schema-velky-tresk-phase",
     "https://www.sciencedaily.com/releases/2026/09/260923035922.htm": "schema-velky-tresk-reionization",
