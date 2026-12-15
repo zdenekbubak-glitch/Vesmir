@@ -58,7 +58,8 @@
       const data = await fetchJson(path); if (!Array.isArray(data)) throw Error('Neplatný formát galerie.');
       const unique = new Map();
       data.forEach(item => { if (item && item.id) unique.set(key === 'temata' ? (item.catalog_image_id || item.id) : item.id, item); });
-      cache.set(key, [...unique.values()].sort((a, b) => String(b.published || '').localeCompare(String(a.published || ''))));
+      const sorted = [...unique.values()].sort((a, b) => String(b.published || '').localeCompare(String(a.published || '')));
+      cache.set(key, key === 'snimky' ? sorted.slice(0, 80) : sorted);
     }
     return cache.get(key);
   }

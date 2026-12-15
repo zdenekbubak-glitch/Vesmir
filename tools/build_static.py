@@ -1410,6 +1410,12 @@ def main():
     # ---- stránky obrázků ----
     topic_image_ids = {img['id'] for img in curated}
     image_adjacent = gallery_neighbours(images, topic_image_ids)
+    latest_photo_ids = {
+        img['id'] for img in sorted(
+            (img for img in images if img['id'] not in topic_image_ids),
+            key=lambda img: str(img.get('published') or ''), reverse=True,
+        )[:80]
+    }
     if images:
         (out / "obrazky").mkdir(exist_ok=True)
         gallery_items = ""
@@ -1422,8 +1428,10 @@ def main():
                       **gallery_image_schema(img, base, img_url),
                       'description': description}
             navigation = image_paging(*image_adjacent[img['_path']])
-            gallery_back = '/images.html?galerie=temata' if img['id'] in topic_image_ids else '/images.html'
-            gallery_back += '#img-' + quote(str(img['id']), safe='')
+            gallery_back = '/obrazky/'
+            if img['id'] in topic_image_ids or img['id'] in latest_photo_ids:
+                gallery_back = '/images.html?galerie=temata' if img['id'] in topic_image_ids else '/images.html'
+                gallery_back += '#img-' + quote(str(img['id']), safe='')
             catalog_image = image_library[1].get(img.get('catalog_image_id'))
             license_html = ''
             if catalog_image:

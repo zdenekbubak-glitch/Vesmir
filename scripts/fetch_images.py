@@ -362,42 +362,15 @@ def fetch_esa() -> list:
     return items
 
 
-def prune_gallery(keep_ids: set):
-    if not GALLERY_DIR.exists():
-        return
-    for path in GALLERY_DIR.glob("*"):
-        if not path.is_file():
-            continue
-        item_id = path.stem
-        if item_id not in keep_ids:
-            try:
-                path.unlink()
-                print(f"Smazán starý soubor {path}")
-            except OSError:
-                pass
-
-
 def main():
     print("Stahuji denní astronomické snímky…")
     history = load_history()
     existing = {item.get("id") for item in history}
 
     candidates = fetch_apod() + fetch_esa()
-    bad_ids = {
-        item.get("id") for item in history
-        if (item.get("original_title") or "").strip().lower() == "nasa science"
-        or "Věda NASA" in (item.get("title") or "")
-        or (item.get("title") or "").startswith("APOD")
-    }
-    history = [item for item in history if item.get("id") not in bad_ids]
     aliases = {source_id for item in history for source_id in duplicate_ids(item)}
     new_raw = [c for c in candidates
-               if c["id"] not in aliases and (c["id"] not in existing or c["id"] in bad_ids)]
-    for bid in bad_ids:
-        path = local_path_for(bid)
-        if path.exists():
-            path.unlink()
-            print(f"Mažu logo {path}")
+               if c["id"] not in aliases and c["id"] not in existing]
 
     api_key = os.environ.get("GEMINI_API_KEY")
     client = None
@@ -464,8 +437,6 @@ def main():
             continue
         seen.add(it["id"])
         unique.append(it)
-    unique = unique[:80]
-    prune_gallery({it["id"] for it in unique})
     save_history(unique)
     print(f"Přidáno {len(new_items)} snímků. Celkem v galerii: {len(unique)}")
 
