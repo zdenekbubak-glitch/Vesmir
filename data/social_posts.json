@@ -882,7 +882,7 @@
     "status": "stored_pending_visibility",
     "target": "https://kosmonovinky.cz/clanky/castice-z-tmaveho-sektoru-by-mohly-vysvetlit-zahadne-signaly-z-2611173281.html",
     "recorded_at": "2026-11-13T08:25:44.956120+00:00",
-    "last_check_attempt_at": "2026-12-14T09:01:30.301472+00:00",
+    "last_check_attempt_at": "2026-12-15T08:32:33.164234+00:00",
     "publication_check_result": "unavailable"
   },
   {
@@ -1784,7 +1784,7 @@
     "status": "stored_pending_visibility",
     "target": "https://kosmonovinky.cz/clanky/mereni-reliktniho-zareni-vylucuji-upravy-kosmologie-u-ranych-galaxii-2612111821.html",
     "recorded_at": "2026-12-08T08:33:36.890368+00:00",
-    "last_check_attempt_at": "2026-12-14T09:01:30.301472+00:00",
+    "last_check_attempt_at": "2026-12-15T08:32:33.164234+00:00",
     "publication_check_result": "unavailable"
   },
   {
@@ -2042,5 +2042,35 @@
     "status": "sent",
     "target": "https://kosmonovinky.cz/",
     "recorded_at": "2026-12-14T09:15:47.535409+00:00"
+  },
+  {
+    "source": "x",
+    "kind": "daily",
+    "key": "x_daily_ed1c35150a3a580af5b2",
+    "title": "Vývoj částicové fyziky: Od raných urychlovačů po továrny na Higgsův boson",
+    "platform_id": "6b20fb109500d710273fa069",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/clanky/vyvoj-casticove-fyziky-od-ranych-urychlovacu-po-tovarny-na-higgsuv-2612204541.html",
+    "recorded_at": "2026-12-15T08:32:19.439948+00:00"
+  },
+  {
+    "source": "facebook",
+    "kind": "daily",
+    "key": "facebook_daily_ed1c35150a3a580af5b2",
+    "title": "Vývoj částicové fyziky: Od raných urychlovačů po továrny na Higgsův boson",
+    "platform_id": "6b20fb169500d710273fa0be",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/clanky/vyvoj-casticove-fyziky-od-ranych-urychlovacu-po-tovarny-na-higgsuv-2612204541.html",
+    "recorded_at": "2026-12-15T08:32:29.146413+00:00"
+  },
+  {
+    "source": "bluesky",
+    "kind": "daily",
+    "key": "bluesky_daily_ed1c35150a3a580af5b2",
+    "title": "Vývoj částicové fyziky: Od raných urychlovačů po továrny na Higgsův boson",
+    "platform_id": "at://did:plc:u4vdq6dadnb6fa2hhajck26f/app.bsky.feed.post/3n4o5fihk22ep",
+    "status": "published",
+    "target": "https://kosmonovinky.cz/clanky/vyvoj-casticove-fyziky-od-ranych-urychlovacu-po-tovarny-na-higgsuv-2612204541.html",
+    "recorded_at": "2026-12-15T08:32:33.615175+00:00"
   }
 ]
