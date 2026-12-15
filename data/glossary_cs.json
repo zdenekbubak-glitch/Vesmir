@@ -508,5 +508,12 @@
     ],
     "note": "Přístroj nese jméno astronomky Nancy Grace Romanové. V češtině je správně i „teleskop Nancy Grace Romanové“, zkráceně „teleskop Romanové“, „dalekohled Romanové“ nebo „teleskop N. Romanové“. Zkratka RST nebo NGRST. U uvedených nesprávných tvarů respektuj pád v české větě. Odborný zdroj: https://www.asu.cas.cz/articles/2607/19/nancy-grace-roman-space-telescope",
     "status": "approved"
+  },
+  {
+    "term": "embedded microlensing",
+    "preferred": "vložené mikročočkování",
+    "variants": [],
+    "note": "Schváleno v GitHub Issues.",
+    "status": "approved"
   }
 ]
