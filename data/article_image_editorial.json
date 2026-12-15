@@ -1807,6 +1807,47 @@
       "thumbnail_fit": "contain",
       "modifications": "vlastní schéma",
       "thumbnail_modifications": "zmenšení bez výřezu"
+    },
+    {
+      "id": "kn-ilustrace-mikrocockovani-gv-2026",
+      "topic": "gravitacni-vlny",
+      "title": "Mikročočkování gravitačních vln",
+      "kind": "výtvarná ilustrace s AI",
+      "subtopics": [
+        "lensing"
+      ],
+      "alt": "Mikročočkování gravitačních vln – vlastní kvalitativní schéma: zdroj, galaxie s hvězdami a pozorovatel; nikoli pozorování",
+      "caption": "Mikročočkování gravitačních vln: vlastní kvalitativní schéma. Gravitační vlny od zdroje, splývající dvojice černých děr, procházejí kolem galaxie, jejíž hvězdy je dodatečně mikročočkují, a pokračují k pozorovateli. Nejde o naměřená data, fotografii ani výsledek numerické simulace.",
+      "credit": "Kosmologické novinky",
+      "credit_links": [],
+      "source": "https://kosmonovinky.cz/",
+      "source_id": "own-diagram:microlensing",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "rights_url": "https://creativecommons.org/licenses/by/4.0/",
+      "rights_note": "Vlastní ilustrace vytvořená pro Kosmologické novinky, zveřejněná pod CC BY 4.0.",
+      "verified_on": "2026-12-15",
+      "revision": 1,
+      "layout": "landscape",
+      "thumbnail_fit": "contain",
+      "modifications": "vlastní schéma",
+      "thumbnail_modifications": "zmenšení bez výřezu",
+      "thumbnail": "assets/article-images/thumbs/kn-ilustrace-mikrocockovani-gv-2026.webp",
+      "source_master": "assets/article-images/sources/kn-ilustrace-mikrocockovani-gv-2026.jpg",
+      "source_pixel_sha256": "4ecf289898ca7ce37077d66b044a0ce956686121fa6914d70e0166f41dffdc9f",
+      "source_master_sha256": "b4ebdbe8d8fdbc6400f25bf239775723d838abf7400c7f87c11fad6373f0c0b6",
+      "source_family": "own-diagram:microlensing",
+      "creator": {
+        "@type": "Organization",
+        "name": "Kosmologické novinky",
+        "url": "https://kosmonovinky.cz/"
+      },
+      "copyrightNotice": "Kosmologické novinky",
+      "acquireLicensePage": "https://creativecommons.org/licenses/by/4.0/",
+      "manual_only": true,
+      "preframed": true,
+      "width": 1920,
+      "height": 1280
     }
   ],
   "news": {
@@ -1923,7 +1964,7 @@
     "2612.18036": "schema-temna-hmota-nebo-mond",
     "2612.20454v1": "schema-lhc-collider",
     "https://www.sciencedaily.com/releases/2026/12/261212012817.htm": "roman-abell-3128-nasa-2026",
-    "2612.21853v1": "kn-ilustrace-cockovani-gv-2026",
+    "2612.21853v1": "kn-ilustrace-mikrocockovani-gv-2026",
     "2612.22709v1": "schema-temna-hmota-dual-signal",
     "2612.20294v1": "kn-fotonovy-prah-relativita-2026",
     "2612.20945v1": "kn-axionove-pozadi-magnetometr-2026",
