@@ -6,7 +6,7 @@ from unittest.mock import patch
 
 from PIL import Image
 
-from assign_article_images import DAILY_NEUTRAL_IMAGE, key_for
+from assign_article_images import DAILY_NEUTRAL_IMAGE, RETIRED_ARTICLE_IMAGE_IDS, key_for, load_catalog
 from check_article_image_assets import inspect
 
 
@@ -43,6 +43,20 @@ class ArticleImagePreflight(unittest.TestCase):
         im.save(self.assets / f"{identity}.jpg")
         im.save(self.assets / "sources" / f"{identity}.jpg")
         im.save(self.site / thumb)
+
+    def test_retired_images_are_unavailable_in_every_catalog_layer(self):
+        for identity in RETIRED_ARTICLE_IMAGE_IDS:
+            self.image(identity)
+        rejected = [entry for entry in self.catalog if entry["id"] in RETIRED_ARTICLE_IMAGE_IDS]
+        self.save("article_image_catalog", self.catalog)
+        self.save("article_image_editorial", {"catalog": rejected})
+        self.save("article_image_shared_updates", {
+            "catalog": rejected,
+            "shared": {entry["id"]: {"caption": "Historical image"} for entry in rejected},
+        })
+        ids = {entry["id"] for entry in load_catalog(self.site)}
+        self.assertTrue(RETIRED_ARTICLE_IMAGE_IDS.isdisjoint(ids))
+        self.assertIn("approved", ids)
 
     def test_existing_render_and_clean_rebuild(self):
         self.assertEqual(inspect(self.site, ["approved"]), (2, []))

@@ -1706,7 +1706,7 @@
     "id": "kosmopedie-schema-relictni-zareni-1",
     "catalog_image_id": "schema-relictni-zareni-1",
     "title": "Teplotní odchylky reliktního záření",
-    "caption": "Teplotní odchylky reliktního záření: vlastní kvalitativní schéma. Nejde o naměřená data, fotografii ani výsledek numerické simulace.",
+    "caption": "Barevné plochy znázorňují místa s o něco vyšší či nižší teplotou reliktního záření, než je průměr. Teplotní odchylky reliktního záření: vlastní kvalitativní schéma. Nejde o naměřená data, fotografii ani výsledek numerické simulace.",
     "image": "assets/article-images/schema-relictni-zareni-1.jpg",
     "thumb": "assets/article-images/thumbs/schema-relictni-zareni-1.webp",
     "source": "Kosmologické novinky",

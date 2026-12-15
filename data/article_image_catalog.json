@@ -3055,45 +3055,6 @@
     "acquireLicensePage": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
-    "id": "schema-gravitacni-vlny-lensing",
-    "topic": "gravitacni-vlny",
-    "title": "Čočkování gravitačních vln",
-    "diagram": "lensing",
-    "generated": true,
-    "kind": "vlastní schéma",
-    "subtopics": [
-      "lensing"
-    ],
-    "alt": "Čočkování gravitačních vln – vlastní kvalitativní schéma, nikoli pozorování",
-    "caption": "Čočkování gravitačních vln: vlastní kvalitativní schéma. Nejde o naměřená data, fotografii ani výsledek numerické simulace.",
-    "credit": "Kosmologické novinky",
-    "credit_links": [],
-    "source": "https://kosmonovinky.cz/",
-    "source_id": "own-diagram:lensing",
-    "license": "CC BY 4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "rights_url": "https://creativecommons.org/licenses/by/4.0/",
-    "rights_note": "Vlastní programově vykreslené schéma, zveřejněné pod CC BY 4.0. Podoba není převzatá z cizího obrázku; zdrojový kód tools/article_image_assets.py.",
-    "verified_on": "2026-10-20",
-    "revision": 3,
-    "layout": "landscape",
-    "thumbnail_fit": "contain",
-    "modifications": "vlastní schéma",
-    "thumbnail_modifications": "zmenšení bez výřezu",
-    "thumbnail": "assets/article-images/thumbs/schema-gravitacni-vlny-lensing.webp",
-    "source_master": "assets/article-images/sources/schema-gravitacni-vlny-lensing.jpg",
-    "source_pixel_sha256": "aa0baa44754ccf9897ad2c4e5024dc255de636667025adf6c3da6e42b6e411f6",
-    "source_master_sha256": "0c747ef2c18b223615f86bb745ca9a55c429be79560ed837a51c06a45a151d29",
-    "source_family": "own-diagram:lensing",
-    "creator": {
-      "@type": "Organization",
-      "name": "Kosmologické novinky",
-      "url": "https://kosmonovinky.cz/"
-    },
-    "copyrightNotice": "Kosmologické novinky",
-    "acquireLicensePage": "https://creativecommons.org/licenses/by/4.0/"
-  },
-  {
     "id": "schema-gravitacni-vlny-spectrum",
     "topic": "gravitacni-vlny",
     "title": "Jak vzniká pozadí gravitačních vln",
@@ -3134,45 +3095,6 @@
     "reference_urls": [
       "https://ligo.org/science-summaries/O4bc1_stoch_isotropic/"
     ]
-  },
-  {
-    "id": "schema-relictni-zareni-1",
-    "topic": "relictni-zareni",
-    "title": "Teplotní odchylky reliktního záření",
-    "diagram": "cmb-map",
-    "generated": true,
-    "kind": "vlastní schéma",
-    "subtopics": [
-      "general"
-    ],
-    "alt": "Teplotní odchylky reliktního záření – vlastní kvalitativní schéma, nikoli pozorování",
-    "caption": "Teplotní odchylky reliktního záření: vlastní kvalitativní schéma. Nejde o naměřená data, fotografii ani výsledek numerické simulace.",
-    "credit": "Kosmologické novinky",
-    "credit_links": [],
-    "source": "https://kosmonovinky.cz/",
-    "source_id": "own-diagram:cmb-map",
-    "license": "CC BY 4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "rights_url": "https://creativecommons.org/licenses/by/4.0/",
-    "rights_note": "Vlastní programově vykreslené schéma, zveřejněné pod CC BY 4.0. Podoba není převzatá z cizího obrázku; zdrojový kód tools/article_image_assets.py.",
-    "verified_on": "2026-10-20",
-    "revision": 3,
-    "layout": "landscape",
-    "thumbnail_fit": "contain",
-    "modifications": "vlastní schéma",
-    "thumbnail_modifications": "zmenšení bez výřezu",
-    "thumbnail": "assets/article-images/thumbs/schema-relictni-zareni-1.webp",
-    "source_master": "assets/article-images/sources/schema-relictni-zareni-1.jpg",
-    "source_pixel_sha256": "cdbc10c54e13380a9b141212c13db65da97d6698cd066f62c6371fd906e0b8fa",
-    "source_master_sha256": "336e74772a3cac809b5c89b43a8cbbea4f9d5c19618df7965cdcfcd5d7c84639",
-    "source_family": "own-diagram:cmb-map",
-    "creator": {
-      "@type": "Organization",
-      "name": "Kosmologické novinky",
-      "url": "https://kosmonovinky.cz/"
-    },
-    "copyrightNotice": "Kosmologické novinky",
-    "acquireLicensePage": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
     "id": "schema-relictni-zareni-2",

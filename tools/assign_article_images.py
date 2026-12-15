@@ -119,18 +119,30 @@ def candidates_for(item, available, *, allow_generic=True):
 SHARED_IMAGE_UPDATES = 'article_image_shared_updates.json'
 DAILY_NEUTRAL_IMAGE = 'kn-neutral-editorial-logo'
 
+# Editorially retired article covers. Keep historical asset URLs available, but
+# never return these from any catalogue layer to an automated article selector.
+RETIRED_ARTICLE_IMAGE_IDS = frozenset({
+    'schema-gravitacni-vlny-lensing',
+    'schema-relictni-zareni-1',
+})
+
 
 def load_catalog(site):
     data = Path(site) / 'data'
     base = read_json(data / 'article_image_catalog.json', [])
     extra = read_json(data / 'article_image_editorial.json', {}).get('catalog', [])
     shared = read_json(data / SHARED_IMAGE_UPDATES, {})
-    entries = {entry['id']: entry for entry in base}
+    entries = {entry['id']: entry for entry in base
+               if entry['id'] not in RETIRED_ARTICLE_IMAGE_IDS}
     for entry in extra + shared.get('catalog', []):
+        if entry['id'] in RETIRED_ARTICLE_IMAGE_IDS:
+            continue
         if entry['id'] in entries and entries[entry['id']] != entry:
             raise ValueError(f"Kolize identifikátoru obrazového katalogu: {entry['id']}")
         entries[entry['id']] = entry
     for identity, update in shared.get('shared', {}).items():
+        if identity in RETIRED_ARTICLE_IMAGE_IDS:
+            continue
         if identity not in entries:
             raise ValueError(f"Chybí výchozí sdílený obrázek: {identity}")
         entries[identity] = {**entries[identity], **update, 'id': identity}

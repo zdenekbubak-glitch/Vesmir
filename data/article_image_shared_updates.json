@@ -1297,9 +1297,6 @@
     "schema-gravimetrie-testy-equivalence": {
       "caption": "Ve stejném gravitačním poli a bez odporu vzduchu padají testovací tělesa se stejným zrychlením bez ohledu na své složení. Princip ekvivalence: vlastní kvalitativní schéma. Nejde o naměřená data, fotografii ani výsledek numerické simulace."
     },
-    "schema-relictni-zareni-1": {
-      "caption": "Barevné plochy znázorňují místa s o něco vyšší či nižší teplotou reliktního záření, než je průměr. Teplotní odchylky reliktního záření: vlastní kvalitativní schéma. Nejde o naměřená data, fotografii ani výsledek numerické simulace."
-    },
     "schema-gravimetrie-testy-redshift": {
       "caption": "Když světlo putuje z místa se silnějším gravitačním působením do místa se slabším, může pozorovatel naměřit delší vlnovou délku. Gravitační rudý posuv: vlastní kvalitativní schéma. Nejde o naměřená data, fotografii ani výsledek numerické simulace."
     },
