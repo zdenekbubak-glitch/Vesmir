@@ -1717,6 +1717,36 @@
       "preframed": true,
       "width": 1200,
       "height": 690
+    },
+    {
+      "id": "roman-abell-3128-nasa-2026",
+      "source_id": "nasa-roman-abell-3128-2026",
+      "topic": "galaxie",
+      "kind": "snímek",
+      "title": "Kupa galaxií Abell 3128 na snímku dalekohledu Romanové",
+      "alt": "Infračervený snímek kupy Abell 3128 s mnoha galaxiemi v různých vzdálenostech.",
+      "caption": "Dalekohled Nancy Grace Romanové zachytil kupu galaxií Abell 3128, vzdálenou přes 800 milionů světelných let. Ve stejném záběru jsou vidět i galaxie daleko za kupou.",
+      "credit": "NASA, Caltech/IPAC, STScI; Image Processing: Robert Hurt (Caltech/IPAC), Alyssa Pagan (STScI), Joseph DePasquale (STScI), Dario Fadda (STScI), Vihang Mehta (Caltech/IPAC), Maxime Rizzo (NASA-GSFC)",
+      "source": "https://science.nasa.gov/asset/roman/abell-3128/",
+      "license": "NASA Media Guidelines",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "rights_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "rights_metadata_source": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/",
+      "creator": {
+        "@type": "Organization",
+        "name": "NASA, Caltech/IPAC, STScI"
+      },
+      "width": 1200,
+      "height": 813,
+      "manual_only": true,
+      "preframed": true,
+      "revision": 1,
+      "thumbnail_revision": 1,
+      "source_master": "assets/gallery/roman-prvni-snimky-2026-abell.jpg",
+      "thumbnail": "assets/article-images/thumbs/roman-abell-3128-nasa-2026.webp",
+      "thumbnail_fit": "contain",
+      "modifications": "zmenšení bez výřezu",
+      "thumbnail_modifications": "zmenšení bez výřezu"
     }
   ],
   "news": {
@@ -1830,6 +1860,10 @@
     "2612.17930": "nasa-roman-rubin-svs14604",
     "2612.18530": "weic2204a",
     "2612.18884": "eso2402a",
-    "2612.18036": "schema-temna-hmota-nebo-mond"
+    "2612.18036": "schema-temna-hmota-nebo-mond",
+    "2612.20454v1": "schema-lhc-collider",
+    "https://www.sciencedaily.com/releases/2026/12/261212012817.htm": "roman-abell-3128-nasa-2026",
+    "2612.21853v1": "schema-gravitacni-vlny-lensing",
+    "2612.22709v1": "schema-temna-hmota-dual-signal"
   }
 }
