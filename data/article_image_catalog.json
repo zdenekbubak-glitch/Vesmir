@@ -10642,6 +10642,7 @@
   },
   {
     "id": "heic0506a",
+    "archive_date": "2026-10-01",
     "topic": "galaxie",
     "title": "Vírová galaxie M51 a její průvodce",
     "kind": "snímek",
@@ -10667,6 +10668,7 @@
   },
   {
     "id": "heic0615a",
+    "archive_date": "2026-10-01",
     "topic": "galaxie",
     "title": "Srážející se galaxie Antény",
     "kind": "snímek",
@@ -10804,6 +10806,7 @@
   },
   {
     "id": "schema-supernovy-zrychlovani-rozpinani",
+    "archive_date": "2026-10-01",
     "title": "Jak supernovy ukázaly zrychlování rozpínání",
     "topic": "kosmopedie-doplnky",
     "manual_only": true,
@@ -10837,6 +10840,7 @@
   },
   {
     "id": "chandra-vela-pulsar",
+    "archive_date": "2026-10-01",
     "topic": "neutronove-hvezdy",
     "title": "Pulsar Vela a jeho okolí",
     "kind": "snímek",
@@ -10858,6 +10862,7 @@
   },
   {
     "id": "nasa-pia16874-cobe-wmap-planck",
+    "archive_date": "2026-10-01",
     "topic": "relictni-zareni",
     "title": "Reliktní záření v rozlišení družic COBE, WMAP a Planck",
     "credit": "NASA/JPL-Caltech/ESA",

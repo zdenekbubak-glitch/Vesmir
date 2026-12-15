@@ -721,6 +721,7 @@ def complete_topic_gallery(curated, explainery, library, catalog):
                        'title': e['title'], 'caption': e.get('caption', ''),
                        'image': 'assets/article-images/' + image_id + '.jpg', 'thumb': e.get('thumbnail', ''),
                        'source': e.get('credit', ''), 'url': e.get('source', ''), 'credit': e.get('credit', ''),
+                       'archive_date': e.get('archive_date') or e.get('verified_on', ''),
                        'published': e.get('verified_on', ''), 'inserted_at': e.get('verified_on', ''),
                        'lang': 'cs', 'needs_translation': False, 'license': e.get('license', ''),
                        'license_url': e.get('license_url', ''), 'modifications': e.get('modifications', '')})
@@ -1198,6 +1199,13 @@ def main():
         item["_theme"] = classify(item)
 
     for img in images:
+        archive_date = next((img[key] for key in ('archive_date', 'published', 'inserted_at')
+                             if parse_dt(img.get(key))), None)
+        if archive_date is None:
+            raise ValueError(f'Obrázek {img["id"]} vyžaduje platné datum pro archiv (archive_date, published nebo inserted_at).')
+        img['_archive_date'] = fmt_iso_date(archive_date)
+        img['_date_label'] = (fmt_date(img['published']) if not img.get('archive_date') and parse_dt(img.get('published'))
+                              else 'Redakční datum: ' + fmt_date(archive_date))
         img["_slug"] = unique_slug(img.get("permalink_title") or img.get("title", "obrazek"), img.get("id"))
         img["_path"] = f"obrazky/{img['_slug']}.html"
 
@@ -1453,7 +1461,7 @@ def main():
             page += f'''    <p class="breadcrumbs"><a href="/">Hlavní stránka</a> › <a href="/images.html">Galerie</a> › {esc(img.get("title"))}</p>
     <article class="post">
       <h1>{esc(img.get("title"))}</h1>
-      <p class="meta">Zdroj: {esc(img.get("source"))} · {fmt_date(img.get("published"))}{" · Autor snímku: " + esc(img.get("credit")) if img.get("credit") else ""}</p>
+      <p class="meta">Zdroj: {esc(img.get("source"))} · {esc(img["_date_label"])}{" · Autor snímku: " + esc(img.get("credit")) if img.get("credit") else ""}</p>
       <figure>
         <img src="{esc(img_url)}" alt="{esc(image_alt(img))}" loading="lazy">
         <figcaption>{esc(caption)}</figcaption>
@@ -1467,8 +1475,7 @@ def main():
             page += FOOT
             (out / img["_path"]).write_text(page, encoding="utf-8")
             urls.append((url, fmt_iso_date(img.get("inserted_at") or img.get("published"))))
-            date = parse_dt(img.get('published')) or parse_dt(img.get('inserted_at'))
-            month = date.strftime('%Y-%m') if date else 'bez-data'
+            month = img['_archive_date'][:7]
             gallery_months.setdefault(month, []).append(img)
 
         archive_url = f'{base}/obrazky/'
@@ -1478,12 +1485,11 @@ def main():
                     '<a href="/images.html">Obrázky</a> › Archiv obrázků</p>'
                     f'<h1>Archiv obrázků</h1><p class="meta">Celkem {len(images)} obrázků</p>')
         archive_years = {}
-        for month in sorted(gallery_months, key=lambda key: (key != 'bez-data', key), reverse=True):
-            entries = sorted(gallery_months[month], key=lambda img: str(img.get('published') or img.get('inserted_at') or ''), reverse=True)
-            dated = month != 'bez-data'
-            year = month[:4] if dated else 'Bez data'
-            name = MESICE_NOM[int(month[5:]) - 1].capitalize() if dated else 'Obrázky bez data'
-            label = f'{name} {year}' if dated else name
+        for month in sorted(gallery_months, reverse=True):
+            entries = sorted(gallery_months[month], key=lambda img: img['_archive_date'], reverse=True)
+            year = month[:4]
+            name = MESICE_NOM[int(month[5:]) - 1].capitalize()
+            label = f'{name} {year}'
             href = f'/obrazky/{month}.html'
             archive_years.setdefault(year, []).append(f'<li><a href="{href}">{name}</a> ({len(entries)})</li>')
             page = page_head(f'{label} – Archiv obrázků – Kosmologické novinky',
@@ -1499,7 +1505,7 @@ def main():
                          'width="240" height="160" style="display:block;width:100%;height:auto;'
                          'aspect-ratio:3/2;object-fit:contain;background:var(--card)">'
                          f'{esc(img.get("title"))}</a>'
-                         f'<p class="meta">{fmt_date(img.get("published"))}</p></li>')
+                         f'<p class="meta">{esc(img["_date_label"])}</p></li>')
             page += '</ul><p class="back"><a href="/obrazky/">← Zpět do archivu obrázků</a></p>' + FOOT
             (out / href.lstrip('/')).write_text(page, encoding='utf-8')
             lastmod = max((fmt_iso_date(img.get('inserted_at') or img.get('published')) or '' for img in entries), default='')
