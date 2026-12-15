@@ -1747,6 +1747,66 @@
       "thumbnail_fit": "contain",
       "modifications": "zmenšení bez výřezu",
       "thumbnail_modifications": "zmenšení bez výřezu"
+    },
+    {
+      "id": "kn-fotonovy-prah-relativita-2026",
+      "topic": "castice-a-zakladni-sily",
+      "kind": "vlastní schéma",
+      "title": "Kdy mohou dva fotony vytvořit pár částic?",
+      "alt": "Dvě schémata srážky fotonů pod energetickým prahem a nad ním. Nad prahem může vzniknout elektron a pozitron.",
+      "caption": "Při srážce dvou fotonů může vzniknout elektron a pozitron, jen když mají pro daný úhel srážky dost energie. Některé modely odchylek od relativity by tuto hranici posunuly. Názorné schéma, nikoli naměřená data.",
+      "credit": "Kosmologické novinky",
+      "credit_links": [
+        {
+          "text": "Odborný podklad",
+          "url": "https://arxiv.org/html/2612.20294v1"
+        }
+      ],
+      "source": "https://kosmonovinky.cz/assets/article-images/sources/kn-fotonovy-prah-relativita-2026.svg",
+      "source_master": "assets/article-images/sources/kn-fotonovy-prah-relativita-2026.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "rights_url": "https://creativecommons.org/licenses/by/4.0/",
+      "manual_only": true,
+      "preframed": true,
+      "width": 1200,
+      "height": 720,
+      "revision": 1,
+      "thumbnail_revision": 1,
+      "thumbnail": "assets/article-images/thumbs/kn-fotonovy-prah-relativita-2026.webp",
+      "thumbnail_fit": "contain",
+      "modifications": "vlastní schéma",
+      "thumbnail_modifications": "zmenšení bez výřezu"
+    },
+    {
+      "id": "kn-axionove-pozadi-magnetometr-2026",
+      "topic": "temna-hmota",
+      "kind": "vlastní schéma",
+      "title": "Jak hledat kosmické axionové pozadí",
+      "alt": "Tři kroky navržené metody: možný axionový signál a laditelné elektrické pole, jejich směšování a měření výsledného pomalejšího signálu magnetometrem.",
+      "caption": "Podle návrhu by smíchání případného axionového signálu s proměnným elektrickým polem vytvořilo složku s nižší frekvencí. Tu by magnetometr hledal v pásmu, ve kterém je nejcitlivější. Názorné schéma návrhu, nikoli naměřená data.",
+      "credit": "Kosmologické novinky",
+      "credit_links": [
+        {
+          "text": "Odborný podklad",
+          "url": "https://arxiv.org/abs/2612.20945"
+        }
+      ],
+      "source": "https://kosmonovinky.cz/assets/article-images/sources/kn-axionove-pozadi-magnetometr-2026.svg",
+      "source_master": "assets/article-images/sources/kn-axionove-pozadi-magnetometr-2026.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "rights_url": "https://creativecommons.org/licenses/by/4.0/",
+      "manual_only": true,
+      "preframed": true,
+      "width": 1200,
+      "height": 720,
+      "revision": 1,
+      "thumbnail_revision": 1,
+      "thumbnail": "assets/article-images/thumbs/kn-axionove-pozadi-magnetometr-2026.webp",
+      "thumbnail_fit": "contain",
+      "modifications": "vlastní schéma",
+      "thumbnail_modifications": "zmenšení bez výřezu"
     }
   ],
   "news": {
@@ -1864,6 +1924,8 @@
     "2612.20454v1": "schema-lhc-collider",
     "https://www.sciencedaily.com/releases/2026/12/261212012817.htm": "roman-abell-3128-nasa-2026",
     "2612.21853v1": "schema-gravitacni-vlny-lensing",
-    "2612.22709v1": "schema-temna-hmota-dual-signal"
+    "2612.22709v1": "schema-temna-hmota-dual-signal",
+    "2612.20294v1": "kn-fotonovy-prah-relativita-2026",
+    "2612.20945v1": "kn-axionove-pozadi-magnetometr-2026"
   }
 }
