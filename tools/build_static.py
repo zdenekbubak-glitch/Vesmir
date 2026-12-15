@@ -1418,7 +1418,7 @@ def main():
     }
     if images:
         (out / "obrazky").mkdir(exist_ok=True)
-        gallery_items = ""
+        gallery_months = {}
         for img in images:
             url = f"{base}/{img['_path']}"
             caption = img.get("caption") or img.get("title")
@@ -1467,17 +1467,47 @@ def main():
             page += FOOT
             (out / img["_path"]).write_text(page, encoding="utf-8")
             urls.append((url, fmt_iso_date(img.get("inserted_at") or img.get("published"))))
-            gallery_items += (f'    <article class="item"><h2><a href="/{img["_path"]}">{esc(img.get("title"))}</a></h2>'
-                              f'<p class="meta">{fmt_date(img.get("published"))} · {esc(img.get("source"))}</p></article>\n')
-        oidx = page_head("Všechny obrázky – Kosmologické novinky",
-                         "Galerie astronomických snímků s českými popisky: NASA APOD a další zdroje.",
-                         f"{base}/obrazky/")
-        oidx += f'''    <p class="breadcrumbs"><a href="/">Hlavní stránka</a> › Obrázky</p>
-    <h1 class="section-title" style="font-size:1.4rem;color:var(--text)">Všechny obrázky ({len(images)})</h1>
-{gallery_items}'''
-        oidx += FOOT
-        (out / "obrazky" / "index.html").write_text(oidx, encoding="utf-8")
-        urls.append((f"{base}/obrazky/", fmt_iso_date(images[0].get("inserted_at") if images else None)))
+            date = parse_dt(img.get('published')) or parse_dt(img.get('inserted_at'))
+            month = date.strftime('%Y-%m') if date else 'bez-data'
+            gallery_months.setdefault(month, []).append(img)
+
+        archive_url = f'{base}/obrazky/'
+        archive = page_head('Archiv obrázků – Kosmologické novinky',
+                            'Zveřejněné snímky, ilustrace a schémata podle měsíců.', archive_url)
+        archive += ('<p class="breadcrumbs"><a href="/">Hlavní stránka</a> › '
+                    '<a href="/images.html">Obrázky</a> › Archiv obrázků</p>'
+                    f'<h1>Archiv obrázků</h1><p class="meta">Celkem {len(images)} obrázků</p>')
+        archive_years = {}
+        for month in sorted(gallery_months, key=lambda key: (key != 'bez-data', key), reverse=True):
+            entries = sorted(gallery_months[month], key=lambda img: str(img.get('published') or img.get('inserted_at') or ''), reverse=True)
+            dated = month != 'bez-data'
+            year = month[:4] if dated else 'Bez data'
+            name = MESICE_NOM[int(month[5:]) - 1].capitalize() if dated else 'Obrázky bez data'
+            label = f'{name} {year}' if dated else name
+            href = f'/obrazky/{month}.html'
+            archive_years.setdefault(year, []).append(f'<li><a href="{href}">{name}</a> ({len(entries)})</li>')
+            page = page_head(f'{label} – Archiv obrázků – Kosmologické novinky',
+                             f'Obrázky v archivu KN – {label}.', base + href)
+            page += ('<p class="breadcrumbs"><a href="/images.html">Obrázky</a> › '
+                     f'<a href="/obrazky/">Archiv obrázků</a> › {label}</p><h1>{label}</h1>'
+                     '<ul style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));'
+                     'gap:1rem;list-style:none;padding:0">')
+            for img in entries:
+                thumb = absolute_url(base, img.get('thumb') or img.get('image'))
+                page += (f'<li><a href="/{esc(img["_path"])}">'
+                         f'<img src="{esc(thumb)}" alt="" loading="lazy" decoding="async" '
+                         'width="240" height="160" style="display:block;width:100%;height:auto;'
+                         'aspect-ratio:3/2;object-fit:contain;background:var(--card)">'
+                         f'{esc(img.get("title"))}</a>'
+                         f'<p class="meta">{fmt_date(img.get("published"))}</p></li>')
+            page += '</ul><p class="back"><a href="/obrazky/">← Zpět do archivu obrázků</a></p>' + FOOT
+            (out / href.lstrip('/')).write_text(page, encoding='utf-8')
+            lastmod = max((fmt_iso_date(img.get('inserted_at') or img.get('published')) or '' for img in entries), default='')
+            urls.append((base + href, lastmod or None))
+        for year, months in archive_years.items():
+            archive += f'<section><h2>{year}</h2><ul>{"".join(months)}</ul></section>'
+        (out / 'obrazky/index.html').write_text(archive + FOOT, encoding='utf-8')
+        urls.append((archive_url, max((fmt_iso_date(img.get('inserted_at') or img.get('published')) or '' for img in images), default='') or None))
 
     # ---- pravidla použití vlastních obrázků ----
     usage_url = base + IMAGE_USAGE_PATH
