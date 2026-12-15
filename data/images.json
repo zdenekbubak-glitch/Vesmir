@@ -1,5 +1,41 @@
 [
   {
+    "id": "apod-2026-12-15",
+    "title": "Filamenty na rotujícím Slunci",
+    "caption": "Tento 12denní složený snímek ve světle vodíku s invertovaným jasem ukazuje, jak se chladnější plazmové filamenty v magneticky aktivní chromosféře protahují v důsledku rotace Slunce. Na rozdíl od pevné Země podléhá Slunce takzvané diferencované rotaci, kdy se jeho rovník otáčí rychleji (jednou za 25 dní) než póly (za 35 dní). Tato nerovnoměrná rotace stříhá plazmu a kroutí sluneční magnetická pole, což pohání erupce a utváří celkovou magnetickou strukturu Slunce.",
+    "thumb": "assets/gallery/apod-2026-12-15.jpg",
+    "image": "assets/gallery/apod-2026-12-15.jpg",
+    "source": "NASA APOD",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
+    "published": "2026-12-15",
+    "credit": "Alessandro Ravagnin ( Unione Astrofili Italiani )",
+    "creator": {
+      "@type": "Person",
+      "name": "Alessandro Ravagnin ( Unione Astrofili Italiani )"
+    },
+    "copyrightNotice": "Alessandro Ravagnin ( Unione Astrofili Italiani )",
+    "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
+    "original_title": "Filaments on the Rotating Sun",
+    "lang": "cs",
+    "needs_translation": false,
+    "inserted_at": "2026-12-15T08:30:24.881415+00:00"
+  },
+  {
+    "id": "apod-2026-12-14",
+    "title": "Křídla mlhoviny Racek",
+    "caption": "Tento hluboký snímek mlhoviny Racek odhaluje kromě známých žlutých křídel (Sh2-296) i mnohem rozsáhlejší červeně zářící vodíkové peruti, které přesahují desetinásobek průměru Měsíce v úplňku. Oba páry křídel vytvarovaly rázové vlny z výbuchů supernov v různých obdobích minulosti, jež při srážkách s okolním plynem spouštějí tvorbu hvězd. Vpravo dole je pak v modrých odstínech zachycena další známá, avšak podstatně menší mlhovina Thorova přilba.",
+    "thumb": "assets/gallery/apod-2026-12-14.jpg",
+    "image": "assets/gallery/apod-2026-12-14.jpg",
+    "source": "NASA APOD",
+    "url": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
+    "published": "2026-12-14",
+    "credit": "Yaguang Wan",
+    "original_title": "Wings of the Seagull Nebula",
+    "lang": "cs",
+    "needs_translation": false,
+    "inserted_at": "2026-12-15T08:30:24.881415+00:00"
+  },
+  {
     "id": "apod-2026-12-13",
     "title": "Meteory Geminid nad teleskopy MAGIC",
     "caption": "Tato složená širokoúhlá fotografie zachycuje meteory z roje Geminid pocházející z planetky 3200 Phaethon, které zdánlivě vyletují z radiantu v souhvězdí Blíženců na pozadí Mléčné dráhy a Orionu. Do zemské atmosféry však narážejí také kosmické gama paprsky z hlubokého vesmíru, jež vyvolávají spršky vysokoenergetických částic a ještě kratších světelných záblesků. Tyto extrémně rychlé záblesky sledují pozemní gama teleskopy LST-1 a MAGIC na španělském ostrově La Palma, zachycené v popředí snímku.",
@@ -1695,47 +1731,5 @@
     "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2026-september-9-witness-xz-andromedae-wink/",
     "rights_verified_on": "2026-11-04",
     "permalink_title": "Sledujte mrknutí hvězdy XZ Andromedae"
-  },
-  {
-    "id": "apod-2026-09-06",
-    "title": "Pluto ve zvýrazněných barvách",
-    "caption": "Pluto je barevnější, než jak ho dokážeme vidět. Barevná data a snímky ve vysokém rozlišení pořízené sondou New Horizons v červenci 2015 byla digitálně zkombinována do pohledu ve zvýrazněných barvách, který odhaluje nečekaně mladý povrch a vizuálně odlišuje oblasti s různým chemickým složením. Jasně patrná je například světlá srdcovitá oblast Tombaugh Regio vpravo dole, jejíž levá část Sputnik Planitia je neobvykle hladká.",
-    "thumb": "assets/gallery/apod-2026-09-06.jpg",
-    "image": "assets/gallery/apod-2026-09-06.jpg",
-    "source": "NASA APOD",
-    "url": "https://science.nasa.gov/image-article/apod-2026-september-6-pluto-in-enhanced-color/",
-    "published": "2026-09-06",
-    "credit": "NASA , Johns Hopkins Univ./APL , Southwest Research Inst.",
-    "original_title": "Pluto in Enhanced Color",
-    "lang": "cs",
-    "needs_translation": false,
-    "inserted_at": "2026-10-01T10:43:21.490118+00:00",
-    "creator": {
-      "@type": "Organization",
-      "name": "NASA , Johns Hopkins Univ./APL , Southwest Research Inst."
-    },
-    "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2026-september-6-pluto-in-enhanced-color/",
-    "rights_verified_on": "2026-11-04"
-  },
-  {
-    "id": "apod-2026-09-05",
-    "title": "Pronásledování měsíčního stínu",
-    "caption": "Výzkumný letoun NASA WB-57F se 12. srpna vznesl u pobřeží Islandu do výšky 15 kilometrů, aby podél přesné dráhy totality co nejdéle zůstal v měsíčním stínu a pozoroval úplné zatmění Slunce. Palubní kamery tak mohly pořizovat data z výšky nad mraky a vodní párou, které jinak pozemská pozorování ruší. Tento pohled z kokpitu zachycuje vynořující se sluneční koronu na začátku totality, přičemž vlevo září Venuše a vpravo jsou patrné Jupiter s Merkurem.",
-    "thumb": "assets/gallery/apod-2026-09-05.jpg",
-    "image": "assets/gallery/apod-2026-09-05.jpg",
-    "source": "NASA APOD",
-    "url": "https://science.nasa.gov/image-article/apod-2026-september-5-chasing-the-moons-shadow/",
-    "published": "2026-09-05",
-    "credit": "NASA",
-    "original_title": "Chasing the Moon's Shadow",
-    "lang": "cs",
-    "needs_translation": false,
-    "inserted_at": "2026-10-01T10:43:21.490118+00:00",
-    "creator": {
-      "@type": "Organization",
-      "name": "NASA"
-    },
-    "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2026-september-5-chasing-the-moons-shadow/",
-    "rights_verified_on": "2026-11-04"
   }
 ]

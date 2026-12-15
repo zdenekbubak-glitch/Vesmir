@@ -1,5 +1,122 @@
 [
   {
+    "id": "2612.20454v1",
+    "title": "Vývoj částicové fyziky: Od raných urychlovačů po továrny na Higgsův boson",
+    "summary": "Tato práce předkládá osobní bilanci vývoje částicové fyziky, technologií urychlovačů a velkých experimentálních zařízení za poslední desetiletí. Autor vychází ze své dlouholeté praxe v čínské i mezinárodní komunitě fyziky vysokých energií.\n\nČlánek mapuje cestu od raných čínských urychlovačových projektů přes výzkum laserů na volných elektronech (zařízení využívajících svazky elektronů k generování intenzivního záření) až po čínský Pekingský elektrono-pozitronový srážeč BEPC a jeho modernizaci BEPCII. Venuje se mezinárodní spolupráci na návrhu Mezinárodního lineárního srážeče ILC, úspěchům Velkého hadronového srážeče LHC a konceptům budoucích kruhových „továren na Higgsův boson“, jakými jsou čínský projekt CEPC a evropský FCCee.\n\nAutor dospívá k závěru, že dosažení přelomových výsledků ve vědě, jako byly objevy Higgsova bosonu a gravitačních vln, vyžaduje dlouhodobé plánování a vytrvalé úsilí. Klíčové je úzké provázání teoretické představivosti, technologických inovací s následnou průmyslovou výrobou, vývoje velkých experimentálních zařízení a mezinárodních experimentů.\n\nProč je to zajímavé: Práce ukazuje, že zásadní fyzikální objevy vyžadují skloubení teoretických představ, průmyslové výroby pokročilých technologií a mnohaleté mezinárodní spolupráce při stavbě obřích urychlovačů.",
+    "url": "http://arxiv.org/abs/2612.20454v1",
+    "source": "arXiv",
+    "original_title": "On Physics, Technologies, and Experimental Facilities: A Personal Account of Global High-Energy Physics",
+    "published": "2026-12-13T06:02:39+00:00",
+    "inserted_at": "2026-12-15T08:27:36.915634+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Objevy základních částic vesmíru i gravitačních vln vyžadují desítky let plánování a úzkou mezinárodní součinnost.",
+      "Nový přehledový článek mapuje vývoj částicové fyziky od raných čínských urychlovačů přes srážeč LHC až po plánované kruhové továrny na Higgsův boson.",
+      "Ukazuje, že pokrok moderní vědy stojí na propojení teoretických vizí s průmyslovými inovacemi a obřími experimenty."
+    ],
+    "daily_card_selected": true
+  },
+  {
+    "id": "https://www.sciencedaily.com/releases/2026/12/261212012817.htm",
+    "title": "Dalekohled Nancy Grace Romanové zachytil miliardy let vesmírné historie",
+    "summary": "Nová snímka z vesmírného dalekohledu Nancy Grace Romanové od agentury NASA zachycuje na jediném záběru tisíce galaxií v oblasti rozprostírající se do vzdálenosti miliard světelných let. Pozorování zobrazuje kosmické srážky, prastaré galaxie i výrazná zkreslení světla vyvolaná gravitací.\n\nTato zkreslení jsou důsledkem efektu gravitačního čočkování, při němž gravitace hmotných objektů v popředí zakřivuje světelný paprsek přicházející ze vzdálenějšího zdroje a deformuje jeho obraz. Jediný snímek tak demonstruje schopnost teleskopu odhalovat dosud skryté kosmické struktury a zkoumat největší záhady vesmíru.\n\nProč je to zajímavé:\nJediný snímek potvrdil schopnost dalekohledu Nancy Grace Romanové zachytit tisíce galaxií napříč miliardami světelných let a detekovat gravitační deformace světla, které umožní mapovat skryté struktury vesmíru.",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261212012817.htm",
+    "source": "RSS",
+    "original_title": "NASA’s Roman Telescope captures billions of years of cosmic history in a single snapshot",
+    "published": "2026-12-14T12:54:38+00:00",
+    "inserted_at": "2026-12-15T08:27:36.915634+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Vesmírný dalekohled Nancy Grace Romanové zachytil na jediném záběru tisíce galaxií vzdálených miliardy světelných let.",
+      "Snímek odhaluje prastaré galaktické srážky i gravitací zkreslené světlo vzdálených objektů. Přístroj tak v praxi předvedl svou schopnost mapovat dosud skryté kosmické struktury."
+    ]
+  },
+  {
+    "id": "2612.21853v1",
+    "title": "Jak Einsteinův teleskop odhalí mikročočkování gravitačních vln",
+    "summary": "Autoři studie zkoumali možnost zachycení vloženého mikročočkování (embedded microlensing) u gravitačních vln pocházejících ze srážek binárních černých děr. Vložené mikročočkování označuje situaci, kdy je signál zakřiven celou galaxií jako silnou gravitační čočkou a současně ho mírně deformují jednotlivé hvězdy či jejich pozůstatky uvnitř této galaxie. Vědci použili populační model galaxií kalibrovaný podle katalogů přehlídek a Kirchhoffův difrakční výpočet pro simulaci tvaru signálu. Detekovatelnost deformace vyhodnocovali pomocí logaritmu Bayesova faktoru, tedy statistického ukazatele shody srovnávajícího pravděpodobnosti soupeřících hypotéz.\n\nVýpočty ukázaly, že Einsteinův teleskop, což je plánovaný detektor gravitačních vln s řádově vyšší citlivostí než dosavadní zařízení, dokáže tyto efekty odhalit. Pro populaci tvořenou pouze hvězdami vyšla četnost detekce na 0,03 jednoobrazových a 0,97 dvouobrazových událostí za rok. Při započtení hvězdných pozůstatků vzroste četnost na 0,13 jednoobrazových a 2,61 dvouobrazových událostí ročně. Ze všech již silně čočkovaných událostí bude viditelné mikročočkování přítomno u 6,0 % až 16,4 % signálů.\n\nProč je to zajímavé: Výpočet doložil, že v éře Einsteinova teleskopu bude 6,0 % až 16,4 % silně čočkovaných gravitačních vln vykazovat měřitelné stopy mikročočkování, což vyžaduje včasnou přípravu vyhledávací infrastruktury, bez níž by nezapočítaná deformace vln mohla zkreslit poznatky o vnitřní stavbě galaktických čoček.",
+    "url": "http://arxiv.org/abs/2612.21853v1",
+    "source": "arXiv",
+    "original_title": "Embedded Microlensing Detection Rates in the Einstein Telescope from Binary Black Hole Mergers",
+    "published": "2026-12-14T09:47:43+00:00",
+    "inserted_at": "2026-12-15T08:27:36.915634+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Nové výpočty ukazují, že plánovaný Einsteinův teleskop dokáže zachytit gravitační vlny ze srážek binárních černých děr ovlivněné takzvaným vloženým mikročočkováním.",
+      "Tento jev nastává, když signál ohnutý galaxií dodatečně zkreslí jednotlivé hvězdy nebo jejich pozůstatky.",
+      "Vědci zjistili, že měřitelné zkreslení vykáže až 16,4 % silně čočkovaných událostí, což vyžádá včasný vývoj nových vyhledávacích metod."
+    ]
+  },
+  {
+    "id": "2612.22709v1",
+    "title": "Obří podzemní detektory mohou odhalit vysokofrekvenční gravitační vlny",
+    "summary": "Vědci navrhli novou metodu hledání vysokofrekvenčních gravitačních vln v obřích podzemních detektorech. Využívají při ní proces zvaný inverzní fotoprodukce gravitonů (popsaný reakcí g + X → γ + X), při kterém příchozí hypotetická částice gravitačního pole (graviton g) při interakci s atomovým terčem X přemění svou energii na foton γ, tedy částici světla. Jelikož je zpětný ráz atomového terče při tomto rozptylu velmi malý, odcházející foton si odnáší téměř veškerou energii původního gravitonu a zanechává v detektoru měřitelnou stopu.\n\nAutoři spočítali účinné průřezy této interakce a zjistili, že vyměněný foton při malém přenosu hybnosti výrazně zesiluje rozptyl ve směru dopadu. Na základě publikovaných dat z experimentů s tekutým xenonem (PandaX-4T, XENONnT, LZ) a neutrinových detektorů (Borexino, Super-Kamiokande IV) stanovitelná měření určují dosud nejpřísnější laboratorní omezení pro gravitační vlny v rozsahu energií od kiloelektronvoltů po megaelektronvolty. Pro frekvence pod 2 · 10²⁰ Hz omezily xenonové experimenty charakteristickou deformaci časoprostoru h_c až na hodnotu 2,00 · 10⁻²⁷, zatímco rozsáhlejší neutrinové detektory dosáhly limitu 2,81 · 10⁻³¹.\n\nTento přístup rozšiřuje dosah dosavadních laboratorních detektorů a doplňuje astronomická pozorování. V budoucnu může otevřít cestu k hledání na nižších energiích v detektorech s nízkým prahem detekce (jako CDEX) i na vyšších energiích v neutrinových teleskopech (jako IceCube).\n\nProč je to zajímavé:\nVýzkum ukázal, že stávající podzemní detektory určené pro hledání temné hmoty a neutrin lze přímo využít k zachycení vysokofrekvenčních gravitačních vln, a z naměřených dat odvodil dosud nejpřísnější laboratorní limity jejich charakteristické deformace časoprostoru h_c v rozsahu energií keV až MeV.",
+    "url": "http://arxiv.org/abs/2612.22709v1",
+    "source": "arXiv",
+    "original_title": "Probing High-Frequency Gravitational Waves in Large Underground Experiments",
+    "published": "2026-12-14T17:11:15+00:00",
+    "inserted_at": "2026-12-15T08:27:36.915634+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Vědci navrhli využít obří podzemní detektory temné hmoty a neutrin k zachycení vysokofrekvenčních gravitačních vln.",
+      "Měření spoléhá na inverzní fotoprodukci gravitonů, při níž gravitační vlna v detektoru předá většinu své energie vznikajícímu fotonu.",
+      "Z dat experimentů jako XENONnT nebo Super-Kamiokande IV tak fyzici odvodili dosud nejpřísnější laboratorní limity pro tyto vlny."
+    ]
+  },
+  {
+    "id": "2612.20294v1",
+    "title": "Jak vesmírné částice s vysokou energií testují limity relativity",
+    "summary": "Nová teoretická práce předkládá metodiku pro testování Lorentcovy symetrie – základního předpokladu relativity o vlastnostech časoprostoru, podle něhož platí fyzikální zákony stejně pro všechny pozorovatele bez ohledu na jejich rychlost. Autor analyzuje, jak šíření a srážky vysokoenergetických fotonů záření gama, neutrin a kosmického záření na obrovských vzdálenostech reagují na případné odchylky od standardní fyziky.\n\nStudie se zaměřuje na takzvané prahové efekty interakcí, což jsou minimální energie potřebné k tomu, aby při srážce částic nastala určitá reakce. Práce srovnává modely s narušením Lorentcovy symetrie (LIV), které předpokládají existenci přednostní vztažné soustavy, a modely deformované speciální relativity (DSR), jež zachovávají rovnoprávnost pozorovatelů, ale mění pravidla pro kombinování energií a hybností. Obě koncepce upravují takzvanou dispersní relaci – vzorec určující vztah mezi energií, hybností a hmotností částice. Tyto úpravy mohou posouvat energetické prahy srážek, otevírat dříve zakázané rozpady částic nebo potlačovat jinak běžné procesy.\n\nProč je to zajímavé: Práce přináší přesný výpočetní rámec, který umožňuje z pozorování vesmírného záření odvodit limity pro modely kvantové gravitace, a vymezuje, které projevy narušení relativity lze z astrofyzikálních dat odhalit a které zůstávají mimo dosah měření.",
+    "url": "http://arxiv.org/abs/2612.20294v1",
+    "source": "arXiv",
+    "original_title": "Astroparticle propagation in Lorentz-violating theories: interaction threshold effects",
+    "published": "2026-12-12T22:46:55+00:00",
+    "inserted_at": "2026-12-15T08:27:36.915634+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Mohou nejenergetičtější částice ve vesmíru odhalit trhliny v Einsteinově teorii relativity?",
+      "Nová teoretická studie popisuje, jak odchylky od známých fyzikálních zákonů mění energetické prahy srážek astročástic putujících vesmírem.",
+      "Autor přináší ucelený návod, jak z astronomických dat správně odvodit limity pro teorie kvantové gravitace."
+    ]
+  },
+  {
+    "id": "2612.22846v1",
+    "title": "Můžeme uvidět konec vesmíru? Jen pokud leží těsně za hranicí pozorování",
+    "summary": "Vědci zjišťovali, zda a za jakých podmínek by bylo možné odhalit teoretický konec časoprostoru. Ve své studii modelovali takzvané brány konce světa — teoretické hranice, na nichž samotný prostor ukončuje svou existenci — a analyzovali, jak by jejich přítomnost ovlivnila poruchy zakřivení v pozorovatelné části vesmíru. Zjistili, že taková hranice je statisticky detekovatelná pouze v případě, že leží v těsné blízkosti námi pozorovatelného objemu.\n\nVýzkumníci pracovali s modelem, v němž poruchy skalárního zakřivení tvoří gaussovské náhodné pole s výkonovým spektrem invariantním vůči měřítku. To znamená, že statistické vlastnosti odchylek zakřivení nezávisí na zvolené velikosti pozorovaného měřítka. Analyzovali promítání vlastních kmitových módů prostoru s hranicí do pozorovatelné oblasti pro plochý, válcový i sférický tvar brány. Z analytických výpočtů vyplynulo, že geometrické zakřivení samotné hranice nemá na její detekovatelnost zásadní vliv. Fyzikální konec vesmíru by byl pozorovatelný jen tehdy, pokud se nachází maximálně o 2 až 4 % průměru pozorovaného objemu za jeho okrajem.\n\nProč je to zajímavé: Výpočet stanovil přesný limit pro detekci teoretického konce časoprostoru. Ukázal, že případnou bránu konce světa dokážeme z otisků v poruchách zakřivení odhalit výhradně tehdy, leží-li nejdále 2 až 4 % průměru pozorovatelného objemu za jeho hranicí, tedy uvnitř nebo těsně za povrchem posledního rozptylu, odkud k nám přichází reliktní záření (CMB).",
+    "url": "http://arxiv.org/abs/2612.22846v1",
+    "source": "arXiv",
+    "original_title": "Can we see the end-of-the-world?",
+    "published": "2026-12-14T18:22:46+00:00",
+    "inserted_at": "2026-12-15T08:27:36.915634+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Teoretické brány konce světa, na kterých by mohl končit samotný časoprostor, jsou podle nových výpočtů detekovatelné jen za velmi přísných podmínek.",
+      "Vědci zjistili, že otisk takové hranice v poruchách zakřivení zaznamenáme pouze tehdy, leží-li nejdále o 2 až 4 % průměru pozorovaného objemu za okrajem viditelného vesmíru."
+    ]
+  },
+  {
+    "id": "2612.20945v1",
+    "title": "Pátrání po axionovém pozadí vesmíru: Vědci navrhují novou detekční metodu",
+    "summary": "Vědci v nové studii navrhli novou metodu detekce reliktního kosmického axionového pozadí (CaB, z anglického Cosmic axion Background). Jde o širokopásmový proud relativistických axionů, tedy hypotetických částic, které mohou vznikat rozpadem temné hmoty nebo vyzařováním kosmických strun.\n\nStávající detektory, jako je globální síť optických magnetometrů GNOME (Global Network of Optical Magnetometers for Exotic physics searches), jsou určeny k hledání ohraničených nízkofrekvenčních událostí. Reliktní axionové pozadí však má vlivem kosmologického rudého posuvu širokopásmový stochastický charakter a v přístrojích se projevuje jako šum, který dosavadními metodami nelze zachytit. Autoři proto navrhují využít opticky čerpaný magnetometr (OPM), což je senzor měřící slabá magnetická pole pomocí atomů ovlivněných laserovým světlem. Metoda směšuje oscilující elektrický dipólový moment elektronu (EDM), vyvolaný axionovým polem, s vnějším proměnným elektrickým polem. Tím se frekvence signálu sníží do spektra, ve kterém dosahuje detektor OPM v nulovém magnetickém poli nejvyšší citlivosti. Změnou frekvence elektrického pole nebo zapojením více senzorů lze prohledávat široký rozsah hmotností axionů.\n\nProč je to zajímavé: Práce přináší teoretický návrh detekční metody, která pomocí směšování frekvencí s vnějším elektrickým polem umožňuje přeměnit vysokofrekvenční stochastické axionové pozadí na signál v pásmu, kde mají opticky čerpané magnetometry nejvyšší citlivost.",
+    "url": "http://arxiv.org/abs/2612.20945v1",
+    "source": "arXiv",
+    "original_title": "Cosmic axion Background Search with a Tunable Spin-Based Sensor",
+    "published": "2026-12-13T16:37:01+00:00",
+    "inserted_at": "2026-12-15T08:27:36.915634+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Vědci navrhli novou metodu pro zachycení reliktního axionového pozadí, které by mohlo pocházet z rozpadu temné hmoty či kosmických strun.",
+      "Propojením opticky čerpaného magnetometru s vnějším elektrickým polem lze neuchopitelný vysokofrekvenční signál axionů snížit do pásma, ve kterém mají dnešní detektory nejvyšší citlivost."
+    ]
+  },
+  {
     "id": "https://www.sciencedaily.com/releases/2026/12/261212012810.htm",
     "title": "Teleskop Romanové zachytil přes 12 milionů hvězd ve Velkém Magellanově oblaku",
     "summary": "NASA zveřejnila jeden z prvních snímků teleskopu Nancy Grace Romanové: mozaiku střední části Velkého Magellanova oblaku, satelitní galaxie Mléčné dráhy. Ve hvězdné příčce a jejím okolí rozlišil přes 12 milionů hvězd. Pozorování vzniklo při kalibraci přístroje a zabralo přibližně 28 hodin v osmi filtrech.\n\nNa mozaice jsou vedle samostatných hvězd vidět i husté hvězdokupy, například NGC 1916, a vzdálenější galaxie v pozadí. Mezi zachycenými hvězdami jsou i proměnné hvězdy, jejichž jas se mění. Různé typy proměnných hvězd slouží například ke studiu vývoje hvězd nebo k měření kosmických vzdáleností.\n\nProč je to zajímavé: Široké zorné pole v kombinaci s jemným rozlišením umožnilo zachytit rozsáhlou oblast a v ní rozlišit jednotlivé hvězdy. Na první snímek mohou navázat opakovaná pozorování, která ukážou, jak se jas těchto hvězd mění.",
