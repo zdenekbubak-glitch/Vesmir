@@ -1,5 +1,124 @@
 [
   {
+    "id": "2612.23218v1",
+    "title": "Gravitační vlny zpřesňují rychlost rozpínání vesmíru v katalogu GWTC-6",
+    "summary": "Vědci v rámci analýzy šestého katalogu gravitačně-vlnných přechodných signálů (GWTC-6.0) zkoumali 303 splynutí kompaktních dvojhvězd. Tyto události využili jako takzvané standardní sirény, tedy zdroje gravitačních vln fungující jako kosmická měřítka vzdálenosti, a odvodili z nich hodnotu Hubbleovy konstanty 71,9 (+8,8 / −6,3) km/s/Mpc v plochém kosmologickém modelu ΛCDM.\n\nK propojení svítivostní vzdálenosti a rudého posuvu autoři zkombinovali pozorování jasných i temných sirén s galaktickým katalogem DES v pásmu r a hmotnostními modely. Použití flexibilnějších hmotnostních modelů vedlo k širším, ale konzistentním odhadům. Zapojení pokročilého modelu popisujícího spin, tedy vlastní moment hybnosti těles, výrazně zpřesnilo stanovení rychlosti rozpínání vesmíru a snížilo nejistotu měření o 8,5 % oproti předchozímu katalogu GWTC-5.0. Analýza zároveň nepotvrdila žádné odchylky od obecné relativity při šíření gravitačních vln.\n\nProč je to zajímavé: Studie díky dosud nejrozsáhlejšímu vzorku gravitačních vln zpřesnila měření rychlosti rozpínání vesmíru o 8,5 % a ověřila, že chování šířících se gravitačních vln stále plně odpovídá předpovědím obecné relativity.",
+    "url": "http://arxiv.org/abs/2612.23218v1",
+    "source": "arXiv",
+    "original_title": "GWTC-6: Constraints on the Cosmic Expansion Rate and Modified Gravitational-Wave Propagation",
+    "published": "2026-12-14T19:22:20+00:00",
+    "inserted_at": "2026-12-16T08:28:00.141949+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Vědci analyzovali 303 splynutí kompaktních dvojhvězd z nejnovějšího katalogu gravitačních vln GWTC-6.0.",
+      "Zjištěná hodnota Hubbleovy konstanty dosahuje 71,9 (+8,8 / −6,3) km/s/Mpc, což zpřesňuje dosavadní měření o 8,5 procenta.",
+      "Analýza navíc nepotvrdila žádné odchylky od Einsteinovy obecné relativity při šíření gravitačních vln vesmírem."
+    ],
+    "daily_card_selected": true
+  },
+  {
+    "id": "2612.24092v1",
+    "title": "Budoucnost Místní skupiny galaxií: Kosmologické simulace předpovídají více srážek",
+    "summary": "Astrofyzici zkoumali budoucí vývoj Místní skupiny galaxií, tedy soustavy obsahující Mléčnou dráhu a galaxii v Andromedě, a možnost jejich vzájemného splynutí během následujících 10 miliard let. Sledováním přibližně 1000 analogů Místní skupiny ve velké kosmologické simulaci N těles autoři zjistili, že plně kosmologické simulace předpovídají v průměru více galaktických srážek než dřívější zjednodušené simulace a semianalytické orbitální modely.\n\nSimulace N těles výpočetně sledují gravitační pohyb velkého množství částic v čase. Semianalytické orbitální modely zase zjednodušují výpočet dráhy pomocí předpokladů o dynamickém tření a vývoji hmotnosti galaxií. Ukázalo se, že tyto orbitální modely jsou extrémně citlivé na koncentraci hala temné hmoty – tedy na míru soustředění temné hmoty směrem ke středu – zejména u méně hmotné galaxie. Zjednodušené výpočty navíc pomíjejí slapová pole velkého měřítka i drobné struktury temné hmoty v halu. Studie také potvrdila, že pro všechny metody představuje největší zdroj nejistoty příčná rychlost galaxie v Andromedě, což je složka jejího pohybu kolmá ke směru na Mléčnou dráhu.\n\nProč je to zajímavé: Výzkum ukázal, že samotné zpřesnění pozorovaných vlastností galaxií ke spolehlivé předpovědi osudu Místní skupiny galaxií nestačí. Přesný výpočet splynutí Mléčné dráhy a Andromedy vyžaduje komplexní kosmologické simulace, které zohledňují rozsáhlá slapová pole i podrobnou strukturu temné hmoty v okolním vesmíru.",
+    "url": "http://arxiv.org/abs/2612.24092v1",
+    "source": "arXiv",
+    "original_title": "The future of the Local Group in a cosmological context",
+    "published": "2026-12-15T09:35:24+00:00",
+    "inserted_at": "2026-12-16T08:28:00.141949+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Komplexní kosmologické simulace ukazují, že k budoucímu splynutí Mléčné dráhy s galaxií v Andromedě může docházet častěji, než naznačovaly zjednodušené modely.",
+      "Vědci simulovali vývoj jednoho tisíce analogů Místní skupiny galaxií v průběhu deseti miliard let a porovnali je s méně podrobnými výpočty.",
+      "Ukázalo se, že spolehlivá předpověď srážky vyžaduje jak přesnější měření příčné rychlosti Andromedy, tak započtení vlivu okolního prostředí a struktury temné hmoty."
+    ]
+  },
+  {
+    "id": "2612.23154v1",
+    "title": "Proč neutrinová intenzitní interferometrie v praxi nefunguje",
+    "summary": "Nová studie ukázala, že neutrinová intenzitní interferometrie — metoda určující velikost zdroje z dvojic vyzařovaných částic detekovaných blízko sebe — není s žádným známým zdrojem ani detektorem proveditelná. Fyzikové dříve navrhovali využít tento jev k měření proto-neutronových hvězd při výbuchu supernov, hledání anomálií v jaderných reaktorech nebo k ověření, zda jsou neutrina Majoranovými fermiony, tedy hypotetickými částicemi, které jsou zároveň svými vlastními antičásticemi.\n\nPodrobné výpočty však odhalily, že dochází k interferenci nepředstavitelně malého počtu dvojic neutrin. Důvody jsou dva: neutrina patří mezi fermiony, takže zdroj vyzáří do jednoho kvantového stavu nejvýše jednu částici, a zároveň reagují s hmotou jen velmi slabě, kvůli čemuž detektor zaznamená pouze nepatrný zlomek z nich. Každé zachycené neutrino tak interferuje v průměru s podstatně méně než jedním dalším neutrinem, a to bez ohledu na jejich hmotnost, rozplývání vlnových balíků nebo oscilace.\n\nNapříklad pro supernovu ve vzdálenosti 10 kiloparsek by detektor Hyper-Kamiokande zachytil pouhých 10⁻¹³ interferujících dvojic neutrin, což je 10¹⁷krát méně než předchozí odhady. Slunce, jaderné reaktory, atmosféra i urychlovače dávají ještě nižší četnosti.\n\nProč je to zajímavé: Výzkum teoretickým výpočtem vyloučil použitelnost neutrinové intenzitní interferometrie pro výzkum vesmíru i částicové fyziky. Autoři doložili, že k získání měřitelného signálu tímto způsobem by byl zapotřebí neutrinový detektor o hmotnosti planety Země.",
+    "url": "http://arxiv.org/abs/2612.23154v1",
+    "source": "arXiv",
+    "original_title": "Why neutrino intensity interferometry does not work",
+    "published": "2026-12-14T19:00:07+00:00",
+    "inserted_at": "2026-12-16T08:28:00.141949+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Neutrinová intenzitní interferometrie měla vědcům pomoci měřit vzdálené supernovy nebo ověřovat vlastnosti neutrin.",
+      "Nové teoretické výpočty však ukázaly, že tato metoda je v praxi zcela neproveditelná.",
+      "Pro zachycení dostatečného počtu interferujících dvojic neutrin by totiž byl potřeba detektor o hmotnosti planety Země."
+    ]
+  },
+  {
+    "id": "2612.23563v1",
+    "title": "Katalog gravitačních vln GWTC-6.0 se rozrostl o stovku nových signálů",
+    "summary": "Mezinárodní síť observatoří LIGO-Virgo-KAGRA zveřejnila novou verzi katalogu gravitačních vln GWTC-6.0. Závěrečná část čtvrtého pozorovacího období přinesla 100 nových kandidátů na splynutí kompaktních binárních soustav – tedy srážek dvojic extrémně hustých objektů. Všechny tyto nové signály odpovídají binárním černým dírám, ve kterých dvě černé díry obíhají kolem sebe a nakonec splynou.\n\nOdvozené hmotnosti jednotlivých černých děr se u nových kandidátů pohybují od 7,2 do 81 hmotností Slunce. Sedm signálů překročilo hodnotu 20 pro síťový poměr signálu k šumu, který udává, jak výrazně zachycený signál vyniká nad rušivým pozadím detektorů. Událost s označením GW250207_115645 dosáhla hodnoty poměru signálu k šumu 68,9, což z ní dělá druhý nejsilnější pozorovaný signál gravitačních vln v historii. U 67 kandidátů s frekvencí falešných poplachů nižší než jednou za rok (což je odhad rizika, že jde o náhodný výkyv šumu v přístroji) vědci určili detailní vlastnosti zdrojů. Celkový počet událostí v katalogu s vysokou pravděpodobností astrofyzikálního původu tím vzrostl na 490.\n\nProč je to zajímavé: Rozšíření katalogu na 490 zachycených událostí rozšiřuje náš pohled na vesmír gravitačních vln a poskytuje dosud nejrozsáhlejší vzorek pro zkoumání vlastností a hmotnostního rozdělení binárních černých děr.",
+    "url": "http://arxiv.org/abs/2612.23563v1",
+    "source": "arXiv",
+    "original_title": "GWTC-6.0: Observations Up to the End of the Fourth LIGO-Virgo-KAGRA Observing Run",
+    "published": "2026-12-15T01:54:18+00:00",
+    "inserted_at": "2026-12-16T08:28:00.141949+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Katalog gravitačních vln GWTC-6.0 se rozrostl o 100 nových kandidátů na splynutí binárních černých děr.",
+      "Mezi novými signály zachycenými sítí LIGO-Virgo-KAGRA figuruje i druhý nejsilnější signál gravitačních vln v historii měření.",
+      "Celkový počet spolehlivě doložených astrofyzikálních událostí v kumulativním katalogu tak dosáhl 490."
+    ]
+  },
+  {
+    "id": "2612.23189v1",
+    "title": "Katalog GWTC-6.0 odhaluje vlastnosti populací černých děr",
+    "summary": "Astrofyzici analyzovali 303 splynutí z nového katalogu gravitačně-vlnových přechodných signálů GWTC-6.0 – tedy souboru zachycených krátkodobých záblesků gravitačních vln – a odvodili z nich globální vlastnosti populací slučujících se kompaktních dvojhvězd. Výzkum zkoumal hmotnosti, rotace a četnost srážek binárních černých děr a neutronových hvězd v závislosti na vzdálenosti.\n\nRozložení hmotnosti primárních (těžších) složek m₁ vykazuje shlukování kolem 1,5, 10 a 33 hmotností Slunce (M⊙). U sekundárních hmotností m₂ vědci odhalili vrchol a následný prudký pokles nad hranicí 33 M⊙. Celková místní četnost splynutí v současném vesmíru dosahuje 36,8–146,9 událostí na gigakubický parsek za rok (Gpc⁻³ yr⁻¹). Četnost splynutí roste směrem do minulosti s vyšším rudým posuvem a tvarem přesně odpovídá historickému vývoji rychlosti tvorby hvězd.\n\nAnalýza úhlů sklonu rotace (spinů) jednotlivých těles vůči ose jejich vzájemného oběhu poprvé s jistotou 98,3–99,9 % vyloučila zcela náhodné (izotropní) rozložení směru rotací. Černé díry a neutronové hvězdy dávají přednost částečnému zarovnání své rotace s oběžným úhlovým momentem soustavy a dvojhvězdy s opačně orientovanou rotací se téměř nevyskytují.\n\nProč je to zajímavé: Výzkum na základě dosud největšího vzorku detekcí vyloučil zcela náhodnou orientaci rotací v populaci kompaktních dvojhvězd a potvrdil, že vývoj tempa jejich splývání přímo sledoval historickou intenzitu tvorby hvězd ve vesmíru.",
+    "url": "http://arxiv.org/abs/2612.23189v1",
+    "source": "arXiv",
+    "original_title": "GWTC-6.0: Population Properties of Merging Compact Binaries",
+    "published": "2026-12-14T19:07:25+00:00",
+    "inserted_at": "2026-12-16T08:28:00.141949+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Rozsáhlá analýza 303 splynutí gravitačních vln v novém katalogu GWTC-6.0 ukázala, že rotace černých děr v binárních soustavách nejsou orientovány náhodně.",
+      "Vědci poprvé spolehlivě vyloučili zcela izotropní rozložení spinů a zjistili, že tempo těchto srážek v historii vesmíru přesně kopíruje intenzitu vznikání nových hvězd."
+    ]
+  },
+  {
+    "id": "2612.25044v1",
+    "title": "Pár chybných supernov k vysvětlení Hubbleova napětí nestačí",
+    "summary": "Výzkum prověřoval, zda lze nesoulad v měření rychlosti rozpínání vesmíru – známý jako Hubbleovo napětí – vysvětlit chybou či odlehlými hodnotami v několika kalibračních supernovách typu Ia. Autor studie znovu proložil modelem data kosmického žebříčku vzdáleností projektu SH0ES po odstranění všech 111 930 možných čtveřic z 42 kalibračních supernov a porovnal je s měřeními využívajícími hrot větve červených obrů (TRGB, tedy určování vzdáleností galaxií podle maximální svítivosti červených obřích hvězd).\n\nNejnižší získaná hodnota Hubbleovy konstanty ze souboru SH0ES dosáhla 72,05 km/s/Mpc oproti původním 73,32 km/s/Mpc a hodnotě 67,4 km/s/Mpc odvozené z reliktního záření sondou Planck. Vyřazení až čtyř supernov snížilo rozdíl mezi měřeními maximálně o 21 % a zbývající odchylka zůstala významná na úrovni 3,9σ. Všechny kombinace, které hodnotu konstanty snížily alespoň o 1 km/s/Mpc, obsahovaly supernovu SN 2007af. Ukázalo se také, že žebříčky vzdáleností jsou citlivější na výběr použitých kalibračních supernov než na to, zda se jako indikátor vzdálenosti použijí cefeidy nebo metoda TRGB.\n\nProč je to zajímavé: Výzkum výpočetně vyloučil hypotézu, že by Hubbleovo napětí způsobila jen malá skupina chybujících supernov typu Ia v kalibračním vzorku. Nesoulad v rychlosti rozpínání vesmíru nelze vysvětlit náhodnou odlehlou hodnotou v hrstce objektů, což posiluje možnost neodhalené systematické chyby společné všem kalibrátorům nebo potřebu úpravy modelu ΛCDM.",
+    "url": "http://arxiv.org/abs/2612.25044v1",
+    "source": "arXiv",
+    "original_title": "A Handful of Supernovae Cannot Close the Hubble Tension",
+    "published": "2026-12-15T18:24:55+00:00",
+    "inserted_at": "2026-12-16T08:28:00.141949+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Mohou za nesoulad v měření rychlosti rozpínání vesmíru jen nepřesná data z několika málo supernov?",
+      "Nová analýza ukázala, že ani vyřazení libovolných čtveřic kalibračních supernov nedokáže smazat takzvané Hubbleovo napětí.",
+      "Rozdíl mezi lokálním měřením a pozorováními reliktního záření tak zůstává výrazný a ukazuje na hlubší problém v kosmologii."
+    ]
+  },
+  {
+    "id": "2612.24699v1",
+    "title": "Osud vesmíru v kvintomové kosmologii ve světle nových dat z DESI",
+    "summary": "Autoři nového výzkumu zkoumali budoucí osud vesmíru v scenářích s takzvanou kvintomovou temnou energií. Navrhli a analyzovali teoretický dvoupolový oscilující kvintomový model a provázali jeho parametry s pozorovacími omezeními z druhé datové sady spektroskopického přístroje DESI (Dark Energy Spectroscopic Instrument).\n\nZ dat přístroje DESI vyhodnocených pomocí CPL parametrizace (matematického modelu Chevallier–Polarski–Linder, který popisuje vývoj stavové rovnice temné energie v čase) vyplývá vývoj typu Quintom-B. Ten podle extrapolace naznačuje budoucí přechod ze zrychleného rozpínání vesmíru na rozpínání zpomalené. Autoři dále ukázali, že v oscilujícím kvintomovém modelu, kde stavová rovnice temné energie opakovaně přechází přes fantomovou hranici — teoretický předěl odpovídající stálé kosmologické konstantě —, prochází vesmír střídavými fázemi rozpínání a smršťování. Kvintomový scénář tak umožňuje pestřejší vývojové chování kosmického prostoru.\n\nProč je to zajímavé: Extrapolace pozorování z přístroje DESI naznačuje, že zrychlené rozpínání vesmíru nemusí trvat věčně, a provázání dat s teoretickým oscilujícím kvintomovým modelem ukazuje možnost střídání fází rozpínání a smršťování vesmíru.",
+    "url": "http://arxiv.org/abs/2612.24699v1",
+    "source": "arXiv",
+    "original_title": "The Fate of the Universe in Quintom Cosmology in Light of DESI DR2",
+    "published": "2026-12-15T15:38:50+00:00",
+    "inserted_at": "2026-12-16T08:28:00.141949+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Nová analýza dat z přístroje DESI naznačuje, že zrychlené rozpínání vesmíru by se v budoucnu mohlo přeměnit ve zpomalování.",
+      "Propojením pozorovacích dat s teoretickým oscilujícím kvintomovým modelem vědci ukázali, že vesmír může projít střídavými fázemi rozpínání a smršťování.",
+      "Stavová rovnice temné energie podle tohoto modelu opakovaně přechází přes fantomovou hranici odpovídající stálé kosmologické konstantě."
+    ]
+  },
+  {
     "id": "2612.20454v1",
     "title": "Vývoj částicové fyziky: Od raných urychlovačů po továrny na Higgsův boson",
     "summary": "Tato práce předkládá osobní bilanci vývoje částicové fyziky, technologií urychlovačů a velkých experimentálních zařízení za několik posledních desetiletí. Autor vychází ze své dlouholeté praxe v čínské i mezinárodní komunitě fyziky vysokých energií.\n\nČlánek mapuje cestu od raných čínských urychlovačových projektů přes výzkum laserů na volných elektronech (zařízení využívající svazky elektronů k vytváření intenzivního záření) až po čínský Pekingský elektrono-pozitronový srážeč BEPC a jeho modernizaci BEPCII. Věnuje se mezinárodní spolupráci na návrhu Mezinárodního lineárního srážeče ILC, úspěchům Velkého hadronového srážeče LHC a konceptům budoucích kruhových „továren na Higgsův boson“, jakými jsou čínský projekt CEPC a evropský FCC-ee. „Továrna na Higgsův boson“ je srážeč navržený tak, aby vytvářel velké množství Higgsových bosonů a fyzici mohli přesně měřit jejich vlastnosti.\n\nAutor dospívá k závěru, že dosažení přelomových výsledků ve vědě, jako byly objevy Higgsova bosonu a gravitačních vln, vyžaduje dlouhodobé plánování a vytrvalé úsilí. Klíčové je úzké provázání teoretické představivosti, technologických inovací s následnou průmyslovou výrobou, vývoje velkých experimentálních zařízení a mezinárodních experimentů.\n\nProč je to zajímavé: Objev Higgsova bosonu v LHC ukázal, že desítky let vývoje urychlovačů mohou přinést odpověď na zásadní otázku fyziky. Plánované srážeče mají na tento objev navázat: umožnit fyzikům prozkoumat vlastnosti této částice mnohem podrobněji.",

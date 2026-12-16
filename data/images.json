@@ -1,5 +1,26 @@
 [
   {
+    "id": "apod-2026-12-16",
+    "title": "LBN 777: Mlhovina Mládě orla",
+    "caption": "Dnešní snímek odhaluje mlhovinu LBN 777, známou také jako Mlhovina Mládě orla, jejíž žlutohnědá záře vzniká rozptylem hvězdného světla na drobných prachových zrnkách. Tato reflexní mlhovina se nachází v Molekulárním mračnu v Býku, v síti chladných mračen prachu a vodíku, kde shlukováním hmoty vznikají nové hvězdy.",
+    "thumb": "assets/gallery/apod-2026-12-16.jpg",
+    "image": "assets/gallery/apod-2026-12-16.jpg",
+    "source": "NASA APOD",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
+    "published": "2026-12-16",
+    "credit": "Nicola Bugin",
+    "creator": {
+      "@type": "Person",
+      "name": "Nicola Bugin"
+    },
+    "copyrightNotice": "Nicola Bugin",
+    "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
+    "original_title": "LBN 777: the Baby Eagle Nebula",
+    "lang": "cs",
+    "needs_translation": false,
+    "inserted_at": "2026-12-16T08:30:56.639991+00:00"
+  },
+  {
     "id": "apod-2026-12-15",
     "title": "Filamenty na rotujícím Slunci",
     "caption": "Tento 12denní složený snímek ve světle vodíku s invertovaným jasem ukazuje, jak se chladnější plazmové filamenty v magneticky aktivní chromosféře protahují v důsledku rotace Slunce. Na rozdíl od pevné Země podléhá Slunce takzvané diferencované rotaci, kdy se jeho rovník otáčí rychleji (jednou za 25 dní) než póly (za 35 dní). Tato nerovnoměrná rotace stříhá plazmu a kroutí sluneční magnetická pole, což pohání erupce a utváří celkovou magnetickou strukturu Slunce.",
