@@ -1877,6 +1877,47 @@
       "preframed": true,
       "width": 1920,
       "height": 1280
+    },
+    {
+      "id": "kn-ilustrace-neutrinova-interferometrie-2026",
+      "topic": "castice-a-zakladni-sily",
+      "title": "Neutrinová intenzitní interferometrie",
+      "kind": "výtvarná ilustrace s AI",
+      "subtopics": [
+        "neutrina"
+      ],
+      "alt": "Neutrinová intenzitní interferometrie – vlastní kvalitativní schéma: zdroj neutrin, dva podzemní detektory a dvojice, která téměř nikdy nevznikne; nikoli pozorování",
+      "caption": "Neutrinová intenzitní interferometrie: vlastní kvalitativní schéma. Neutrina od zdroje, supernovy s nově vznikající neutronovou hvězdou, zachycují dva podzemní detektory; metoda by potřebovala současný zásah v obou, ale taková dvojice téměř nikdy nevznikne. Nejde o naměřená data, fotografii ani výsledek numerické simulace.",
+      "credit": "Kosmologické novinky",
+      "credit_links": [],
+      "source": "https://kosmonovinky.cz/",
+      "source_id": "own-diagram:neutrino-intensity-interferometry",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "rights_url": "https://creativecommons.org/licenses/by/4.0/",
+      "rights_note": "Vlastní ilustrace vytvořená pro Kosmologické novinky, zveřejněná pod CC BY 4.0.",
+      "verified_on": "2026-12-16",
+      "revision": 1,
+      "layout": "landscape",
+      "thumbnail_fit": "contain",
+      "modifications": "vlastní schéma",
+      "thumbnail_modifications": "zmenšení bez výřezu",
+      "thumbnail": "assets/article-images/thumbs/kn-ilustrace-neutrinova-interferometrie-2026.webp",
+      "source_master": "assets/article-images/sources/kn-ilustrace-neutrinova-interferometrie-2026.jpg",
+      "source_pixel_sha256": "fb119e8b6429dcb34cb389a9711f0ba0d9e8cefcdbafa9c8fa763712d000dee3",
+      "source_master_sha256": "6a86841d2149a503b967af787f54d157ca8e4898ba0d1d11741e9d0c8e5c6423",
+      "source_family": "own-diagram:neutrino-intensity-interferometry",
+      "creator": {
+        "@type": "Organization",
+        "name": "Kosmologické novinky",
+        "url": "https://kosmonovinky.cz/"
+      },
+      "copyrightNotice": "Kosmologické novinky",
+      "acquireLicensePage": "https://creativecommons.org/licenses/by/4.0/",
+      "manual_only": true,
+      "preframed": true,
+      "width": 2048,
+      "height": 1152
     }
   ],
   "news": {
@@ -2002,6 +2043,7 @@
     "2610.40610v1": "planck-cmb-2018",
     "2612.24092v1": "heic0615a",
     "2612.23563v1": "schema-gravitacni-vlny-2",
-    "2612.23189v1": "schema-gravitacni-vlny-1"
+    "2612.23189v1": "schema-gravitacni-vlny-1",
+    "2612.23154v1": "kn-ilustrace-neutrinova-interferometrie-2026"
   }
 }
