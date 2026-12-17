@@ -1,5 +1,26 @@
 [
   {
+    "id": "apod-2026-12-17",
+    "title": "Geminidy mezi zimními ořešáky",
+    "caption": "V noci na 13. prosince vyvrcholil meteorický roj Geminid, během něhož bylo možné spatřit až padesát meteorů za hodinu. Tato kompozice zachycuje roj nad holými ořešáky ve španělském Torrañu den před jeho maximem a vznikla ze snímků pořízených během téměř tří hodin. Na rozdíl od většiny ostatních meteorických rojů způsobují Geminidy prachová zrnka z asteroidu 3200 Phaethon, a nikoli z komety.",
+    "thumb": "assets/gallery/apod-2026-12-17.jpg",
+    "image": "assets/gallery/apod-2026-12-17.jpg",
+    "source": "NASA APOD",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
+    "published": "2026-12-17",
+    "credit": "Eder Galway",
+    "creator": {
+      "@type": "Person",
+      "name": "Eder Galway"
+    },
+    "copyrightNotice": "Eder Galway",
+    "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
+    "original_title": "Geminids Between Winter Walnut Trees",
+    "lang": "cs",
+    "needs_translation": false,
+    "inserted_at": "2026-12-17T08:30:44.775758+00:00"
+  },
+  {
     "id": "apod-2026-12-16",
     "title": "LBN 777: Mlhovina Mládě orla",
     "caption": "Dnešní snímek odhaluje mlhovinu LBN 777, známou také jako Mlhovina Mládě orla, jejíž žlutohnědá záře vzniká rozptylem hvězdného světla na drobných prachových zrnkách. Tato reflexní mlhovina se nachází v Molekulárním mračnu v Býku, v síti chladných mračen prachu a vodíku, kde shlukováním hmoty vznikají nové hvězdy.",
