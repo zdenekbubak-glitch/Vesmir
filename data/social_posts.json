@@ -2139,8 +2139,32 @@
     "key": "bluesky_daily_34486566e87efd931bda",
     "title": "Rámec HERON umožní včasné varování před srážkami masivních černých děr",
     "platform_id": "at://did:plc:u4vdq6dadnb6fa2hhajck26f/app.bsky.feed.post/3n4t6ddf222ep",
-    "status": "stored_pending_visibility",
+    "status": "published",
     "target": "https://kosmonovinky.cz/clanky/ramec-heron-umozni-vcasne-varovani-pred-srazkami-masivnich-cernych-der-2612256681.html",
-    "recorded_at": "2026-12-17T08:33:12.398227+00:00"
+    "recorded_at": "2026-12-17T08:33:12.398227+00:00",
+    "last_check_attempt_at": "2026-12-17T09:03:47.137606+00:00",
+    "publication_checked_at": "2026-12-17T09:03:47.137606+00:00",
+    "publication_check_source": "bluesky",
+    "publication_check_result": "verified"
+  },
+  {
+    "source": "x",
+    "kind": "quote",
+    "key": "x_quote_317437609cd5f666c973",
+    "title": "Kosmický projektil: Astronomové objevili jeden z nejrychleji letících pulzarů v Mléčné dráze https://t.co/Q3kFPJODml https://t.co/n1SWW1A9lX",
+    "platform_id": "6b23a571965f1ed12f220bdf",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/",
+    "recorded_at": "2026-12-17T09:03:47.247492+00:00"
+  },
+  {
+    "source": "x",
+    "kind": "quote",
+    "key": "x_quote_77d4a639e94c769edd3e",
+    "title": "\"Učesané\" vlastní pohyby hvězd naší Galaxie na základě údajů astrometrické družice Gaia: DR4 https://t.co/WWBhmuWywp",
+    "platform_id": "6b23a57455f1532d230a9a1b",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/",
+    "recorded_at": "2026-12-17T09:03:50.068608+00:00"
   }
 ]
