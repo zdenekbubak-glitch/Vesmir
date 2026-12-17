@@ -346,7 +346,47 @@ def search_body(item):
         parser = SearchTextParser()
         parser.feed(item['body'])
         return ' '.join(''.join(parser.parts).split())
-    return ' '.join(str(item.get('summary') or item.get('original_title') or item.get('title') or '').split())
+    text = str(item.get('summary') or item.get('original_title') or item.get('title') or '')
+    return ' '.join(KOSMOPEDIE_MARKDOWN.sub(r'\1', text).split())
+
+
+KOSMOPEDIE_MARKDOWN = re.compile(
+    r"\[([^\]\n]+)\]\((?:https://kosmonovinky\.cz)?(/kosmopedie/[a-z0-9-]+\.html)\)"
+)
+
+
+def article_perex_html(item):
+    """Apply the length limit to visible text, then restore editorial links."""
+    plain_item = dict(item)
+    links_by_field = {}
+    for field in ('perex', 'summary'):
+        raw = ' '.join(str(item.get(field) or '').split())
+        links = []
+        removed = 0
+
+        def project(match):
+            nonlocal removed
+            start = match.start() - removed
+            label, href = match.groups()
+            links.append((start, start + len(label), href))
+            removed += len(match[0]) - len(label)
+            return label
+
+        plain_item[field] = KOSMOPEDIE_MARKDOWN.sub(project, raw)
+        links_by_field[field] = links
+
+    teaser = article_perex(plain_item)
+    field = 'perex' if plain_item['perex'] else 'summary'
+    parts = []
+    end = 0
+    for start, stop, href in links_by_field[field]:
+        if stop > len(teaser) or (teaser.endswith('…') and stop == len(teaser)):
+            break
+        parts.append(esc(teaser[end:start]))
+        parts.append(f'<a href="{esc(href)}">{esc(teaser[start:stop])}</a>')
+        end = stop
+    parts.append(esc(teaser[end:]))
+    return ''.join(parts)
 
 
 def article_perex(item):
@@ -628,7 +668,7 @@ def article_summary_html(summary):
     main = text[:match.start()].strip() if takeaway else text
     linked = set()
 
-    def link_terms(part):
+    def link_plain_terms(part):
         pattern = r"(?<!\w)(?:" + "|".join(
             f"(?P<term{i}>{term})" for i, term in enumerate(ARTICLE_EXPLAINER_TERMS)
         ) + r")(?!\w)"
@@ -645,6 +685,18 @@ def article_summary_html(summary):
             pieces.append(phrase)
             end = occurrence.end()
         pieces.append(esc(part[end:]))
+        return ''.join(pieces)
+
+    def link_terms(part):
+        pieces = []
+        end = 0
+        for match in KOSMOPEDIE_MARKDOWN.finditer(part):
+            label, href = match.groups()
+            pieces.append(link_plain_terms(part[end:match.start()]))
+            pieces.append(f'<a href="{esc(href)}">{esc(label)}</a>')
+            linked.add(href.rsplit('/', 1)[-1].removesuffix('.html'))
+            end = match.end()
+        pieces.append(link_plain_terms(part[end:]))
         return ''.join(pieces)
 
     paragraphs = [
@@ -1356,7 +1408,7 @@ def main():
                           f'{article_listing_metadata(item, meta)}'
                           f'<div class="article-teaser">'
                           + thumbnail(lookup_image(item,"news",image_library),'/'+item['_path'], compact_credit=True)
-                          + f'<p class="summary">{esc(article_perex(item))}</p></div><a href="/{item["_path"]}">Číst celý článek →</a></article>\n')
+                          + f'<p class="summary">{article_perex_html(item)}</p></div><a href="/{item["_path"]}">Číst celý článek →</a></article>\n')
     idx = page_head("Přehled článků – Kosmologické novinky",
                     "Kompletní přehled českých souhrnů kosmologických studií a novinek: temná hmota, černé díry, gravitační vlny, galaxie a další.",
                     f"{base}/clanky/", extra_css=RESEARCH_LABELS_CSS)
@@ -1388,7 +1440,7 @@ def main():
                         + article_listing_metadata(it, f'{fmt_date(it.get("published"))} · {esc(it.get("source"))}')
                         + '<div class="article-teaser">'
                         + thumbnail(lookup_image(it,"news",image_library),'/'+it['_path'])
-                        + f'<p class="summary">{esc(article_perex(it))}</p></div><a href="/{it["_path"]}">Číst celý článek →</a></article>\n' for it in items)
+                        + f'<p class="summary">{article_perex_html(it)}</p></div><a href="/{it["_path"]}">Číst celý článek →</a></article>\n' for it in items)
         desc = f"Novinky a souhrny studií z oblasti: {label}. České vysvětlení nejnovějších poznatků kosmologie."
         page = page_head(f"{label} – rubrika – Kosmologické novinky", desc, url,
                          og_image=f"{base}/assets/logo-icon-square.png", extra_css=RESEARCH_LABELS_CSS)
