@@ -1959,6 +1959,37 @@
       "preframed": true,
       "width": 2048,
       "height": 1152
+    },
+    {
+      "topic": "galaxie",
+      "kind": "snímek",
+      "license": "NASA Media Guidelines",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "rights_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "manual_only": true,
+      "thumbnail_fit": "contain",
+      "modifications": "zmenšení bez výřezu",
+      "thumbnail_modifications": "zmenšení bez výřezu",
+      "id": "roman-milky-way-heart-nasa-2026",
+      "title": "Střed Mléčné dráhy na snímku teleskopu Romanové",
+      "alt": "Infračervená mozaika ukazuje husté hvězdné pole a oblaka prachu v centrální oblasti Mléčné dráhy",
+      "caption": "Infračervená mozaika ukazuje husté hvězdné pole a oblaka prachu v centrální oblasti Mléčné dráhy. Jde o pohled na okolí centra Galaxie, nikoli o přímý snímek její černé díry.",
+      "source": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+      "source_id": "roman-milky-way-heart-nasa-2026",
+      "creator": {
+        "@type": "Organization",
+        "name": "NASA, STScI, Caltech/IPAC"
+      },
+      "credit": "NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC)",
+      "rights_metadata_source": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+      "source_master": "assets/article-images/sources/roman-milky-way-heart-nasa-2026.jpg",
+      "source_master_sha256": "e2375e951941e3fe8bb16de1abf1971a384447c77d6ca19de00f3c58b30459ba",
+      "thumbnail": "assets/article-images/thumbs/roman-milky-way-heart-nasa-2026.webp",
+      "revision": 1,
+      "width": 1085,
+      "height": 1200,
+      "verified_on": "2026-12-18",
+      "rights_verified_on": "2026-12-18"
     }
   ],
   "news": {
@@ -2090,6 +2121,9 @@
     "2612.27221v1": "esawebb-mom-z14",
     "2612.25143v1": "roman-abell-3128-nasa-2026",
     "2612.27026v1": "kn-ilustrace-gravitacni-vlny-supernova-2026",
-    "2612.27030v1": "schema-gravitacni-vlny-1"
+    "2612.27030v1": "schema-gravitacni-vlny-1",
+    "https://www.sciencedaily.com/releases/2026/12/261212012820.htm": "roman-milky-way-heart-nasa-2026",
+    "2612.29326v1": "schema-temna-energie-candle",
+    "2612.28502v1": "kn-archiv-060"
   }
 }
