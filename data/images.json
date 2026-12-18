@@ -1,5 +1,25 @@
 [
   {
+    "id": "apod-2026-12-18",
+    "title": "Kandidát na gravitačně čočkovanou dvojici GRB",
+    "caption": "Dne 15. listopadu a 14. prosince 2025 zachytily družice na oběžné dráze Země záblesky gama záření (GRB 251115A a GRB 251214B), které vycházely z téměř stejného místa na obloze a vykazovaly velmi podobný průběh jasnosti. Občanský vědec Cameron Buccellato s využitím umělé inteligence odhalil, že by mohlo jít o dva obrazy jednoho a téhož záblesku rozštěpeného gravitační čočkou. Pokud se tento vůbec první jasný případ gravitačního čočkování u záblesků gama potvrdí, umožní to mimo jiné přesnější kalibraci tempa rozpínání a složení našeho vesmíru.",
+    "thumb": "assets/gallery/apod-2026-12-18.jpg",
+    "image": "assets/gallery/apod-2026-12-18.jpg",
+    "source": "NASA APOD",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
+    "published": "2026-12-18",
+    "credit": "NASA , Fermi Mission , Swift Mission ; h/t : D. Palmer",
+    "creator": {
+      "@type": "Organization",
+      "name": "NASA , Fermi Mission , Swift Mission ; h/t : D. Palmer"
+    },
+    "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
+    "original_title": "Candidate GRB Lens Pair",
+    "lang": "cs",
+    "needs_translation": false,
+    "inserted_at": "2026-12-18T08:32:54.145879+00:00"
+  },
+  {
     "id": "apod-2026-12-17",
     "title": "Geminidy mezi zimními ořešáky",
     "caption": "V noci na 13. prosince vyvrcholil meteorický roj Geminid, během něhož bylo možné spatřit až padesát meteorů za hodinu. Tato kompozice zachycuje roj nad holými ořešáky ve španělském Torrañu den před jeho maximem a vznikla ze snímků pořízených během téměř tří hodin. Na rozdíl od většiny ostatních meteorických rojů způsobují Geminidy prachová zrnka z asteroidu 3200 Phaethon, a nikoli z komety.",
