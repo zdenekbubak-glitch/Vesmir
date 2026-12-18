@@ -882,7 +882,7 @@
     "status": "stored_pending_visibility",
     "target": "https://kosmonovinky.cz/clanky/castice-z-tmaveho-sektoru-by-mohly-vysvetlit-zahadne-signaly-z-2611173281.html",
     "recorded_at": "2026-11-13T08:25:44.956120+00:00",
-    "last_check_attempt_at": "2026-12-17T08:33:11.829777+00:00",
+    "last_check_attempt_at": "2026-12-18T08:35:58.197782+00:00",
     "publication_check_result": "unavailable"
   },
   {
@@ -1784,7 +1784,7 @@
     "status": "stored_pending_visibility",
     "target": "https://kosmonovinky.cz/clanky/mereni-reliktniho-zareni-vylucuji-upravy-kosmologie-u-ranych-galaxii-2612111821.html",
     "recorded_at": "2026-12-08T08:33:36.890368+00:00",
-    "last_check_attempt_at": "2026-12-17T08:33:11.829777+00:00",
+    "last_check_attempt_at": "2026-12-18T08:35:58.197782+00:00",
     "publication_check_result": "unavailable"
   },
   {
@@ -2166,5 +2166,35 @@
     "status": "sent",
     "target": "https://kosmonovinky.cz/",
     "recorded_at": "2026-12-17T09:03:50.068608+00:00"
+  },
+  {
+    "source": "x",
+    "kind": "daily",
+    "key": "x_daily_952a36392a498b426923",
+    "title": "Teleskop Nancy Grace Romanové zachytil 300 milionů hvězd v jediném snímku",
+    "platform_id": "6b24f04253ff05cb29120c19",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/clanky/teleskop-nancy-grace-romanove-zachytil-300-milionu-hvezd-v-jedinem-202612261212.html",
+    "recorded_at": "2026-12-18T08:35:16.428911+00:00"
+  },
+  {
+    "source": "facebook",
+    "kind": "daily",
+    "key": "facebook_daily_952a36392a498b426923",
+    "title": "Teleskop Nancy Grace Romanové zachytil 300 milionů hvězd v jediném snímku",
+    "platform_id": "6b24f0474242b7afb63b2805",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/clanky/teleskop-nancy-grace-romanove-zachytil-300-milionu-hvezd-v-jedinem-202612261212.html",
+    "recorded_at": "2026-12-18T08:35:25.672120+00:00"
+  },
+  {
+    "source": "bluesky",
+    "kind": "daily",
+    "key": "bluesky_daily_952a36392a498b426923",
+    "title": "Teleskop Nancy Grace Romanové zachytil 300 milionů hvězd v jediném snímku",
+    "platform_id": "at://did:plc:u4vdq6dadnb6fa2hhajck26f/app.bsky.feed.post/3n4vosats22ep",
+    "status": "stored_pending_visibility",
+    "target": "https://kosmonovinky.cz/clanky/teleskop-nancy-grace-romanove-zachytil-300-milionu-hvezd-v-jedinem-202612261212.html",
+    "recorded_at": "2026-12-18T08:35:58.389967+00:00"
   }
 ]
