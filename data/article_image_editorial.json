@@ -1990,6 +1990,44 @@
       "height": 1200,
       "verified_on": "2026-12-18",
       "rights_verified_on": "2026-12-18"
+    },
+    {
+      "id": "kn-schema-obeh-kolem-cerne-diry-2026",
+      "topic": "gravitacni-vlny",
+      "kind": "vlastní schéma",
+      "title": "Oběh kolem černé díry",
+      "alt": "Schéma lehkého tělesa na kruhové dráze kolem rotující černé díry, v šikmém pohledu.",
+      "caption": "Lehké těleso obíhá po kruhové dráze kolem rotující černé díry. Studie počítá gravitační vlny, které při tom vznikají. Schéma není v měřítku.",
+      "credit": "Kosmologické novinky",
+      "credit_links": [
+        {
+          "text": "Odborný podklad",
+          "url": "https://arxiv.org/abs/2612.28968v1"
+        }
+      ],
+      "source": "https://kosmonovinky.cz/assets/article-images/sources/kn-schema-obeh-kolem-cerne-diry-2026.svg?v=1",
+      "reference_urls": [
+        "https://arxiv.org/abs/2612.28968v1"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "rights_url": "https://kosmonovinky.cz/pouziti-obrazku.html",
+      "rights_note": "Vlastní programově vykreslené schéma. Nejde o reprodukci grafu ani obrazová data z preprintu.",
+      "verified_on": "2026-12-19",
+      "rights_verified_on": "2026-12-19",
+      "width": 1440,
+      "height": 810,
+      "manual_only": true,
+      "preframed": true,
+      "revision": 1,
+      "thumbnail_revision": 1,
+      "source_master": "assets/article-images/sources/kn-schema-obeh-kolem-cerne-diry-2026.jpg",
+      "source_master_sha256": "5271ce290582d5d84229c516ced8fbef5a54fcc40300b21d84d2dfbcaeb728b0",
+      "thumbnail": "assets/article-images/thumbs/kn-schema-obeh-kolem-cerne-diry-2026.webp",
+      "thumbnail_fit": "contain",
+      "layout": "landscape",
+      "modifications": "zmenšení bez výřezu",
+      "thumbnail_modifications": "zmenšení bez výřezu"
     }
   ],
   "news": {
@@ -2127,6 +2165,7 @@
     "2612.28502v1": "kn-archiv-060",
     "2612.28732v1": "schema-velky-tresk-21cm",
     "2612.28281v1": "schema-kosmicka-inflace",
-    "2612.28119v1": "schema-neutrinove-oscilace"
+    "2612.28119v1": "schema-neutrinove-oscilace",
+    "2612.28968v1": "kn-schema-obeh-kolem-cerne-diry-2026"
   }
 }
