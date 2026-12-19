@@ -882,7 +882,7 @@
     "status": "stored_pending_visibility",
     "target": "https://kosmonovinky.cz/clanky/castice-z-tmaveho-sektoru-by-mohly-vysvetlit-zahadne-signaly-z-2611173281.html",
     "recorded_at": "2026-11-13T08:25:44.956120+00:00",
-    "last_check_attempt_at": "2026-12-18T08:35:58.197782+00:00",
+    "last_check_attempt_at": "2026-12-19T08:34:05.689338+00:00",
     "publication_check_result": "unavailable"
   },
   {
@@ -1784,7 +1784,7 @@
     "status": "stored_pending_visibility",
     "target": "https://kosmonovinky.cz/clanky/mereni-reliktniho-zareni-vylucuji-upravy-kosmologie-u-ranych-galaxii-2612111821.html",
     "recorded_at": "2026-12-08T08:33:36.890368+00:00",
-    "last_check_attempt_at": "2026-12-18T08:35:58.197782+00:00",
+    "last_check_attempt_at": "2026-12-19T08:34:05.689338+00:00",
     "publication_check_result": "unavailable"
   },
   {
@@ -2193,8 +2193,32 @@
     "key": "bluesky_daily_952a36392a498b426923",
     "title": "Teleskop Nancy Grace Romanové zachytil 300 milionů hvězd v jediném snímku",
     "platform_id": "at://did:plc:u4vdq6dadnb6fa2hhajck26f/app.bsky.feed.post/3n4vosats22ep",
-    "status": "stored_pending_visibility",
+    "status": "published",
     "target": "https://kosmonovinky.cz/clanky/teleskop-nancy-grace-romanove-zachytil-300-milionu-hvezd-v-jedinem-202612261212.html",
-    "recorded_at": "2026-12-18T08:35:58.389967+00:00"
+    "recorded_at": "2026-12-18T08:35:58.389967+00:00",
+    "last_check_attempt_at": "2026-12-19T08:34:05.689338+00:00",
+    "publication_checked_at": "2026-12-19T08:34:05.689338+00:00",
+    "publication_check_source": "bluesky",
+    "publication_check_result": "verified"
+  },
+  {
+    "source": "facebook",
+    "kind": "daily",
+    "key": "facebook_daily_cef87b81784d1b9a9616",
+    "title": "Nová metoda přesně spočítala gravitační vlny u rotující černé díry",
+    "platform_id": "6b26416487352906be0e7d51",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/clanky/nova-metoda-presne-spocitala-gravitacni-vlny-u-rotujici-cerne-diry-2612289681.html",
+    "recorded_at": "2026-12-19T08:33:47.800329+00:00"
+  },
+  {
+    "source": "bluesky",
+    "kind": "daily",
+    "key": "bluesky_daily_cef87b81784d1b9a9616",
+    "title": "Nová metoda přesně spočítala gravitační vlny u rotující černé díry",
+    "platform_id": "at://did:plc:u4vdq6dadnb6fa2hhajck26f/app.bsky.feed.post/3n4y7b6ck22ep",
+    "status": "published",
+    "target": "https://kosmonovinky.cz/clanky/nova-metoda-presne-spocitala-gravitacni-vlny-u-rotujici-cerne-diry-2612289681.html",
+    "recorded_at": "2026-12-19T08:34:06.446789+00:00"
   }
 ]
