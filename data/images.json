@@ -1,5 +1,26 @@
 [
   {
+    "id": "apod-2026-12-19",
+    "title": "Panoramatický solargraf z dírkové komory",
+    "caption": "Tento pozoruhodný panoramatický solargraf zachycuje roční posun denní dráhy Slunce po obloze a stlačuje 354 dní jeho cesty nad obzorem v ruském Petrohradu do jediného snímku. K vytvoření nepřetržité expozice trvající od 2. února 2025 do 22. ledna 2026 byla použita plechovka rozdělená na čtyři části s dírkovými komorami promítajícími obraz na fotografický papír. Nejvyšší sluneční dráha uprostřed snímku odpovídá letnímu slunovratu na severní polokouli, zatímco nejnižší dráha u obzoru představuje slunovrat zimní.",
+    "thumb": "assets/gallery/apod-2026-12-19.jpg",
+    "image": "assets/gallery/apod-2026-12-19.jpg",
+    "source": "NASA APOD",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+    "published": "2026-12-19",
+    "credit": "Anna Milovanova",
+    "creator": {
+      "@type": "Person",
+      "name": "Anna Milovanova"
+    },
+    "copyrightNotice": "Anna Milovanova",
+    "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+    "original_title": "Pinhole Panorama Solargraph",
+    "lang": "cs",
+    "needs_translation": false,
+    "inserted_at": "2026-12-19T08:31:53.841843+00:00"
+  },
+  {
     "id": "apod-2026-12-18",
     "title": "Kandidát na gravitačně čočkovanou dvojici GRB",
     "caption": "Dne 15. listopadu a 14. prosince 2025 zachytily družice na oběžné dráze Země záblesky gama záření (GRB 251115A a GRB 251214B), které vycházely z téměř stejného místa na obloze a vykazovaly velmi podobný průběh jasnosti. Občanský vědec Cameron Buccellato s využitím umělé inteligence odhalil, že by mohlo jít o dva obrazy jednoho a téhož záblesku rozštěpeného gravitační čočkou. Pokud se tento vůbec první jasný případ gravitačního čočkování u záblesků gama potvrdí, umožní to mimo jiné přesnější kalibraci tempa rozpínání a složení našeho vesmíru.",
