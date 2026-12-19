@@ -557,5 +557,12 @@
     "variants": [],
     "note": "Schváleno v GitHub Issues.",
     "status": "approved"
+  },
+  {
+    "term": "innermost stable circular orbit",
+    "preferred": "nejvnitřnější stabilní kruhová dráha",
+    "variants": [],
+    "note": "Schváleno v GitHub Issues.",
+    "status": "approved"
   }
 ]
