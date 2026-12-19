@@ -2,7 +2,7 @@
   {
     "id": "2612.28968v1",
     "title": "Nová metoda přesně spočítala gravitační vlny u rotující černé díry",
-    "summary": "Vědci spočítali přesný model průběhu signálu gravitačních vln a tok energie vyzářené do nekonečna částicí, která obíhá po kruhových drahách kolem Kerrovy černé díry, tedy rotující černé díry. K výpočtu v předním řádu přiblížení zkušební částice použili novou sumovanou formu postminkowského rozvoje (PM rozvoje), což je výpočetní metoda v obecné relativitě popisující zakřivení časoprostoru pomocí matematického řadového rozvoje.\n\nZískané výsledky ukázaly mimořádnou shodu s numerickými simulacemi. Relativní odchylka činí pouhých 10⁻¹³ a výpočet si tuto přesnost udržuje i pro frekvence v blízkosti poslední stabilní kruhové dráhy. V této oblasti přitom dosud používané postnewtonovské rozvoje (PN rozvoje), které staví na přibližném zpřesňování newtonovské gravitace pro slabá pole a malé rychlosti, selhávají.\n\nProč je to zajímavé: Výpočet prokázal, že nově upravený PM rozvoj dokáže určit gravitační vlny a tok energie u rotující černé díry s extrémní relativní přesností 10⁻¹³ i v oblasti těsně u poslední stabilní kruhové dráhy, kde dosavadní analytické aproximace ztrácejí platnost.",
+    "summary": "Autoři vyvinuli výpočetní postup pro gravitační vlny vysílané lehkým tělesem na kruhové dráze kolem rotující černé díry. Určili tvar signálu a množství energie, které vlny odnášejí za jednotku času daleko od černé díry. Použili upravený postminkowský rozvoj: jednotlivé členy přibližného výpočtu přeskupili tak, aby dobře fungoval i v silné gravitaci. Počítali v přiblížení, v němž je obíhající těleso mnohem lehčí než černá díra.\n\nVýsledky porovnali s nezávislými numerickými řešeními. Relativní rozdíl byl řádu 10⁻¹³ i při frekvencích blízko nejvnitřnější stabilní kruhové dráhy, tedy nejbližší kruhové dráhy, na níž ještě může těleso stabilně obíhat. Běžné postnewtonovské rozvoje, určené pro slabší gravitaci a nižší rychlosti, tam takovou shodu nedávají.\n\nProč je to zajímavé: Pro lehké těleso na kruhové dráze se nový výpočet shoduje s numerickým řešením na řádově jednu část z deseti bilionů, a to i blízko hranice stabilního oběhu. Dává tak přesný popis signálu i v oblasti, kde běžný přibližný postup přestává fungovat.",
     "url": "http://arxiv.org/abs/2612.28968v1",
     "source": "arXiv",
     "original_title": "Kerr waveforms and energy flux at strong coupling",
@@ -14,12 +14,13 @@
       "Vědci představili novou metodu pro výpočet gravitačních vln vyzářených částicí obíhající kolem rotující černé díry.",
       "Výsledný model dosahuje výjimečné shody s numerickými simulacemi s relativní odchylkou pouhých 10⁻¹³.",
       "Metoda zůstává přesná i v těsné blízkosti poslední stabilní dráhy, kde dosavadní teoretické postupy selhávají."
-    ]
+    ],
+    "research_method": "method_instrument"
   },
   {
     "id": "2612.28732v1",
-    "title": "Kosmologický urychlovač: Jak číst těžké částice z temného věku vesmíru",
-    "summary": "Vědci ve studii zkoumali signály takzvaného kosmologického urychlovače v pozorování fluktuací vodíkové čáry 21 cm z temného věku vesmíru. Kosmologický urychlovač popisuje koncepci, podle níž prudké roztahování časoprostoru během rané kosmické inflace vytvářelo těžké částice, jejichž vlastnosti se otiskly do rozložení hmoty. Autoři podrobně analyzovali plný tvar bispektra – trojbodové korelační funkce, která měří negaussovskost (odchylky od náhodného gaussovského rozložení fluktuací) v trojúhelníkových konfiguracích vlnových vektorů pro jednouché, dvojité i trojité topologie výměny skalárních částic.\n\nPorovnáním s konvenčním šablonovým modelem ve zmáčknutém limitu vědci zjistili, že plný tvar bispektra má s touto zjednodušenou šablonou jen malý překryv napříč celým oborem trojúhelníků, přestože se v extrémně zmáčknutých konfiguracích výrazně podobají. Výpočet pomocí Fisherovy matice ukázal, že účinnost spektroskopie hmotnosti částic závisí silně a nemonotonně jak na samotné hmotnosti vyměňovaných částic, tak na topologii jejich interakce. Započtení necharakteristického kvadratického směšování navíc podstatně mění informaci o hmotnosti obsaženou v bispektru.\n\nProč je to zajímavé: Studie výpočtem prokázala, že samotná detekovatelnost signálu a určování hmotnosti nových částic představují dvě odlišné úlohy, a pro budoucí rádiová pozorování 21cm čáry z temného věku vesmíru je proto nezbytné využívat plný tvar bispektra namísto dosavadních zjednodušených šablon.",
+    "title": "Mohla by rádiová čára vodíku prozradit hmotnosti částic z doby inflace?",
+    "summary": "Autoři vypočítali, zda by budoucí měření rádiové čáry neutrálního vodíku o vlnové délce 21 cm mohla odhalit nepřímou stopu těžkých částic z doby kosmické inflace, tedy prudkého rozpínání raného vesmíru. Odtud označení „kosmologický urychlovač“: stejně jako v urychlovači částic by šlo o poznání jejich vlastností z nepřímých stop. Vědci spočítali bispektrum, které popisuje, jak spolu souvisejí tři složky kolísání rádiového signálu. Ty odpovídají třem prostorovým měřítkům, jež lze znázornit stranami trojúhelníku. Porovnali případy výměny jedné, dvou a tří skalárních částic.\n\nZjednodušená šablona se výpočtu podobá hlavně u trojúhelníků, kde je jedna strana mnohem kratší než zbylé dvě. Přes všechny tvary trojúhelníků už může být shoda malá. V modelu ideální přehlídky, jejíž přesnost omezuje především konečný počet dostupných nezávislých měření, se možnost určit hmotnost výrazně měnila podle hmotnosti částic i podle toho, jak se výměny účastní. Výsledek výrazně ovlivnilo i silné mísení polí, která se na tomto signálu podílejí.\n\nProč je to zajímavé: Podle předpovědi může být stopa těžké částice rozpoznatelná, aniž z ní půjde stejně dobře vyčíst její hmotnost. Pro odhady, co zvládnou budoucí pozorování vodíku, proto dává smysl počítat se všemi tvary signálu, nejen s úzkou skupinou, kterou vystihuje obvyklá šablona.",
     "url": "http://arxiv.org/abs/2612.28732v1",
     "source": "arXiv",
     "original_title": "Probing full-shape cosmological collider signals with dark-ages 21 cm fluctuations",
@@ -30,12 +31,14 @@
     "facebook_cs": [
       "Výzkum zaměřený na temný věk vesmíru ukazoval, jak v nejstarším vodíkovém záření přesněji hledat otisky neznámých těžkých částic z dob kosmické inflace.",
       "Autoři zjišťovali účinnost detekce pomocí trojbodových korelačních funkcí a ukázali, že dosavadní zjednodušené šablony pro určení hmotnosti částic nestačí."
-    ]
+    ],
+    "research_method": "modeling",
+    "permalink_title": "Kosmologický urychlovač: Jak číst těžké částice z temného věku vesmíru"
   },
   {
     "id": "2612.28281v1",
-    "title": "Nekanonická inflace zesiluje chirální gravitační vlny z raného vesmíru",
-    "summary": "Nová teoretická studie zkoumá, zda nekanonický kinetický člen — nestandardní předpis pro pohybovou energii pole — dokáže v axionové inflaci zesílit vznikající chirální gravitační vlny a přitom udržet prostorové nehomogenity malé i při započtení zpětné reakce. Axionová inflace je hypotetický model prudkého rozpínání raného vesmíru, v němž pole inflatonu (axion) budí kalibrační pole. Tato pole generují stochastické pozadí gravitačních vlan a současně vyvolávají fluktuace samotného inflatonu. Chirální gravitační vlny představují vlnění časoprostoru s převažující jednou kruhovou polarizací, což ukazuje na narušení zrcadlové symetrie (parity) v raném vesmíru. Zpětná reakce označuje vliv vytvořených kalibračních polí na další vývoj inflatonu.\n\nAutoři testovali spolehlivost aproximace homogenního (ve všech místech stejného) inflatonu sledováním prostorových gradientů pole. Při započtení zpětné reakce dosáhl vrchol spektra gravitačních vlan v nekanonickém modelu přibližně 17krát vyšší amplitudy než v kanonickém modelu se srovnatelnou historií tvorby polí. Pro tři testované nekanonické modely s mocninným kinetickým členem vědci odvodili téměř maximálně chirální signály s dnešní špičkovou amplitudou ΩGW,0 h² okolo 10⁻⁸, přičemž korekce způsobená prostorovými gradienty zůstala v celém průběhu vývoje pod 5 %. Při stejné síle vazby kalibračního pole je největší takto přípustný vrchol v nekanonickém případě více než o řád vyšší než v kanonickém.\n\nProč je to zajímavé: Teoretický výpočet prokázal, že nekanonický kinetický člen v axionové inflaci umožňuje zesílit signál chirálních gravitačních vlan více než o řád bez narušení homogenní aproximace inflatonu, což posiluje význam hledání kruhové polarizace jako přímé sondy narušení parity v raném vesmíru.",
+    "title": "Model axionové inflace předpovídá silnější gravitační vlny s převahou jedné polarizace",
+    "summary": "Autoři zkoumali model axionové inflace, tedy hypotetického prudkého rozpínání raného vesmíru řízeného polem podobným axionu. Pole v tomto modelu budí další pole, která mohou vytvářet gravitační vlny s převahou jedné ze dvou kruhových polarizací a současně narušovat prostorovou stejnoměrnost samotného pole. Vědci změnili předpis pro jeho pohybovou energii a zkoumali, zda tím signál zesílí, i když zohlední zpětný vliv vytvořených polí na původní pole.\n\nPři srovnání dvou modelů s podobným průběhem tvorby polí před započtením zpětné reakce vyšel po jejím započtení vrchol spektra gravitačních vln asi 17krát vyšší u modelu s upraveným předpisem. Ve třech zkušebních variantách navíc příspěvek prostorových změn k pohybové energii pole zůstal pod 5 % po celý výpočet, přestože ve vlnách výrazně převládala jedna kruhová polarizace.\n\nProč je to zajímavé: Při stejné síle vazby dokázala upravená verze modelu předpovědět více než desetkrát vyšší vrchol spektra než běžná verze, a přitom udržet prostorové změny pole malé. Ukazuje tak, proč by hledání převahy jedné kruhové polarizace mohlo pomoci testovat, zda v době inflace platila zrcadlová symetrie.",
     "url": "http://arxiv.org/abs/2612.28281v1",
     "source": "arXiv",
     "original_title": "Enhanced chiral gravitational waves from non-canonical axion inflation with homogeneous backreaction",
@@ -47,12 +50,14 @@
       "Výpočty v rané kosmologii ukazují, že nekanonická axionová inflace dokáže vytvořit výrazně silnější chirální gravitační vlny než standardní modely.",
       "Teoretický model zvýšil špičku signálu gravitačních vlan až sedmnáctkrát, aniž by narušil předpoklad homogenního vesmíru.",
       "Výsledek dává nový impuls pro hledání kruhové polarizace gravitačních vlan jako důkazu narušení zrcadlové symetrie v počátcích vesmíru."
-    ]
+    ],
+    "research_method": "modeling",
+    "permalink_title": "Nekanonická inflace zesiluje chirální gravitační vlny z raného vesmíru"
   },
   {
     "id": "2612.28640v1",
-    "title": "Pravotočivá neutrina vysvětlují temnou hmotu i přebytek běžné hmoty",
-    "summary": "Teoretičtí fyzici navrhli nový supersymetrický model, který objasňuje současný vznik těžké temné hmoty a přebytku hmoty nad antihmotou po kosmické inflaci. Výzkum zkoumal scénář, v němž se inflaton, tedy částice pohánějící prvotní zrychlenou expanzi vesmíru, rozpadá na pravotočivá neutrina – hypotetické partnerky běžných neutrin, které hrají klíčovou roli v leptogenezi (procesu vzniku přebytku leptonů a hmoty).\n\nHiggsina, což jsou supersymetrizovaní partneři Higgsova bosonu o hmotnostech od 100 TeV výše, představují kandidáta na temnou hmotu. Jejich tepelná nadprodukce v raném vesmíru však vyžaduje netepelný mechanismus vzniku. Autoři výpočtem zjistili, že pokud se rozpad pravotočivých neutrin zpozdí vlivem relativistické dilatace času, kosmický rudý posuv postupně sníží jejich energii a potlačí nadbytečnou tvorbu higgsin během termalizační kaskády.\n\nNavržený model dokáže současně vysvětlit pozorované množství temné hmoty i baryonovou asymetrii, tedy přebytek běžné hmoty nad antihmotou. Vyžaduje k tomu pravotočivá neutrina na TeV škále s extremně malým relativním hmotnostním rozdílem ΔM/M_N v rozmezí 10⁻¹² až 10⁻⁸, který je však podle autorů technicky přirozený.\n\nProč je to zajímavé: Výpočet ukázal, že díky relativistickému zpoždění rozpadu pravotočivých neutrin lze v rámci jednoho teoretického scénáře současně vysvětlit hojnost těžké temné hmoty i vznik přebytku běžné hmoty ve vesmíru po vysokoenergetické inflaci.",
+    "title": "Model spojuje pravotočivá neutrina se vznikem temné hmoty a převahou hmoty nad antihmotou",
+    "summary": "Teoretičtí fyzici zkoumali hypotézu, že se po kosmické inflaci pole odpovědné za rychlé rozpínání vesmíru rozpadalo převážně na pravotočivá neutrina. To jsou hypotetické částice, které se od běžných neutrin liší mimo jiné tím, že se přímo neúčastní obvyklých slabých interakcí. Jejich rozpady by mohly rozběhnout proces vedoucí k mírné převaze hmoty nad antihmotou.\n\nZa temnou hmotu autoři v modelu dosadili těžká higgsina, hypotetické partnery Higgsova pole o hmotnosti kolem 100 TeV a výše. Při okamžitém rozpadu pravotočivých neutrin by teplota potřebná k získání správného množství temné hmoty byla pro vznik převahy hmoty příliš nízká. Vysoce energetická neutrina se ale z pohledu okolí kvůli relativistickému zpomalení času rozpadají později. Rozpínání mezitím sníží jejich energii, a tím brzdí nadměrnou tvorbu higgsin při předávání energie okolní látce.\n\nProč je to zajímavé: Zpožděný rozpad v tomto modelu umožňuje získat pozorované množství temné hmoty i převahu běžné hmoty nad antihmotou současně. Podmínkou jsou pravotočivá neutrina s hmotnostmi v řádu TeV a velmi malým relativním rozdílem hmotností, přibližně 10⁻¹² až 10⁻⁸. Výpočet tak upřesňuje, za jakých podmínek by oba jevy mohly mít společný původ.",
     "url": "http://arxiv.org/abs/2612.28640v1",
     "source": "arXiv",
     "original_title": "TeV-Scale Right-Handed Neutrinos and Leptogenesis from Heavy Higgsino Dark Matter and High-Scale Inflaton",
@@ -63,12 +68,14 @@
     "facebook_cs": [
       "Nový teoretický model navrhuje způsob, jak v raném vesmíru současně vysvětlit původ temné hmoty i přebytek běžné hmoty nad antihmotou.",
       "Klíčem k řešení je zpoždění rozpadu těžkých pravotočivých neutrin vlivem relativistické dilatace času, které zabránilo nadbytečné tvorbě supersymetrických částic zvaných higgsin."
-    ]
+    ],
+    "research_method": "modeling",
+    "permalink_title": "Pravotočivá neutrina vysvětlují temnou hmotu i přebytek běžné hmoty"
   },
   {
     "id": "2612.28183v1",
-    "title": "Co pohání odchylky od konstantní temné energie v datech DESI DR2?",
-    "summary": "Vědci zkoumali, jak jednotlivé indikátory baryonových akustických oscilací (BAO) – tedy struktury zanechané zvukovými vlnami z raného vesmíru, jež slouží jako standardní pravítko pro měření rozpínání časoprostoru – z druhého datového souboru přehlídkového přístroje DESI (DESI DR2) ovlivňují stavovou rovnici temné energie. Autoři kombinovali tyto indikátory se dvěma soubory supernov typu Ia (DESY5 a Union3), měřením akustického měřítka reliktního záření (CMB) a daty prvotní nukleosyntézy.\n\nAnalýza ukázala, že v modelu wCDM, který připouští konstantní hodnotu stavové rovnice temné energie w odlišnou od −1, jsou odchylky od konstanty w = −1 způsobeny hlavně červenými galaxiemi LRG2 a Lymanovým lesem (Lyα). Naopak u parametrizace Chevallier–Polarski–Linder (CPL), jež popisuje vývoj temné energie měnící se v čase, preferenci pro dynamickou temnou energii s parametrem časové změny wₐ < 0 vyvolávají především indikátory LRG3+ELG1, ELG2 a kvazary (QSO). Výsledky rovněž výrazně ovlivňuje volba vzorku supernov: soubor DESY5 vede u jakékoliv kombinace k větší odchylce od modelu ΛCDM než Union3.\n\nProč je to zajímavé: Výzkum ukázal, že náznaky proměnlivé temné energie a odchylek od modelu ΛCDM závisí na konkrétním zvoleném kosmologickém modelu i výběru pozorovacích indikátorů a supernov, což přináší klíčové vodítko pro budoucí kosmologické analýzy.",
+    "title": "Která data DESI nejvíc ovlivňují náznaky proměnlivé temné energie?",
+    "summary": "Autoři zkoumali, které skupiny objektů z druhé sady měření přístroje DESI nejvíc ovlivňují odhady vlastností temné energie. Použili baryonové akustické oscilace: charakteristický odstup ve velkoškálovém rozložení hmoty, který po sobě zanechaly zvukové vlny z raného vesmíru. Odstup slouží jako měřítko kosmických vzdáleností. Data DESI kombinovali se dvěma soubory supernov typu Ia (DESY5 a Union3) a s údaji o reliktním záření a vzniku lehkých prvků.\n\nV modelu, kde se parametr w temné energie nemění v čase, ale může se lišit od standardní hodnoty −1, ovlivnily odchylku nejvíc určité červené galaxie a absorpční stopy vodíku v záznamech světla vzdálených objektů. V modelu, který dovoluje změnu w v čase, vycházel náznak proměnlivosti především z jiných skupin galaxií a z kvazarů. Ve všech testovaných kombinacích vyšla odchylka od standardního modelu větší s daty supernov DESY5 než s daty Union3.\n\nProč je to zajímavé: Jednotlivé skupiny objektů přispívají k odchylkám od standardního modelu různě podle toho, jak fyzici dovolí temné energii měnit se v čase. Výsledky tak ukazují, které části měření DESI a které údaje o supernovách stojí za to důkladněji porovnat, než náznak proměnlivosti označíme za skutečný jev.",
     "url": "http://arxiv.org/abs/2612.28183v1",
     "source": "arXiv",
     "original_title": "Effects of Different DESI DR2 BAO Tracers on the Equation-of-State of Dark Energy",
@@ -79,12 +86,14 @@
     "facebook_cs": [
       "Náznaky, že temná energie není konstantní, nemusejí platit pro všechny typy astronomických pozorování stejně.",
       "Nová analýza dat z přehlídky DESI odhalila, že odchylky od standardního modelu vyvolávají jen některé konkrétní indikátory galaxií a výběr vzorku supernov."
-    ]
+    ],
+    "research_method": "data_analysis",
+    "permalink_title": "Co pohání odchylky od konstantní temné energie v datech DESI DR2?"
   },
   {
     "id": "2612.28316v1",
-    "title": "Gravitační nestabilita ukazuje novou cestu ke kvantové gravitaci",
-    "summary": "Nová teoretická studie zkoumá, jak mohou sférické oscilace skalárního pole v anti-de Sitterově časoprostoru – teoretickém modelu vesmíru se zápornou zakřiveností – exponenciálně zesilovat gravitační vlny. Autoři matematicky odvodili a numerickými simulacemi potvrdili pásmo parametrické nestability závislé na hmotnosti pro nejnižší kvadrupól gravitačních vln, což představuje nejzákladnější tvarovou složku gravitačního vlnění.\n\nVědci ve výpočtech zjistili, že stejná interakce generuje páry gravitonů, tedy hypotetických kvantovaných částic gravitačního pole, a kvantově provazuje gravitační pole s jeho hmotným zdrojem. V přizpůsobené a regulované Einsteinově-skalární teorii vzniká v centru rezonance silné provázání hmoty a gravitace již po logaritmicky malém počtu časových kroků růstu. V limitě slabého zakřivení časoprostoru přitom podíl budicí energie gravitačního pole mizí. Výzkum představuje teoretický model a numerickou simulaci, nikoli přímé fyzikální pozorování.\n\nProč je to zajímavé: Teoretický výpočet odhalil dynamický mechanismus, jakým klasická nestabilita v časoprostoru vytváří páry gravitonů a generuje silné kvantové provázání mezi hmotou a gravitačním polem, což nabízí novou teoretickou cestu k popisu kvantové gravitace.",
+    "title": "Model ukazuje, jak by zesilování gravitačních vln mohlo kvantově propojit hmotu s gravitací",
+    "summary": "Autoři zkoumali model časoprostoru se záporným zakřivením, známý jako anti-de Sitterův časoprostor. V něm nechali pravidelně kmitat kulově souměrné skalární pole, které má v každém bodě jedinou hodnotu. Odvodili, v jakém rozmezí parametrů může toto buzení zesilovat jednu ze základních prostorových složek gravitačních vln, kvadrupól. Numerický výpočet v tomto rozmezí potvrdil exponenciální růst.\n\nV kvantové verzi modelu tatáž interakce vytváří dvojice gravitonů, hypotetických kvant gravitačního pole. V centru rezonance také podle výpočtu vzniká silné kvantové provázání: stav gravitačního pole a jeho zdroje pak nelze plně popsat odděleně. Když se zakřivení v použitém modelu blíží nule, podíl energie převedený do gravitačního pole mizí.\n\nProč je to zajímavé: V tomto modelovém časoprostoru může pravidelné buzení nejen zesílit klasickou gravitační vlnu, ale také vytvořit kvantovou vazbu mezi gravitací a jejím zdrojem. Autoři tím získali konkrétní teoretický příklad, na němž lze vztah klasické a kvantové gravitace zkoumat.",
     "url": "http://arxiv.org/abs/2612.28316v1",
     "source": "arXiv",
     "original_title": "Gravitational Parametric Instability: A Dynamical Route towards Quantum Gravity",
@@ -96,12 +105,14 @@
       "Teoretická studie ukázala, jak mohou oscilace skalárního pole v zakřiveném časoprostoru exponenciálně zesilovat gravitační vlny.",
       "Pomocí matematického odvození a numerických simulací vědci zjistili, že tento proces generuje páry gravitonů a vytváří silné kvantové provázání mezi hmotou a gravitací.",
       "Tento zjištěný mechanismus nabízí novou dynamickou cestu k propojení kvantové teorie s gravitací."
-    ]
+    ],
+    "research_method": "modeling",
+    "permalink_title": "Gravitační nestabilita ukazuje novou cestu ke kvantové gravitaci"
   },
   {
     "id": "2612.28119v1",
     "title": "Hmotnost neutrin v modelu ΛCDM naráží na data z částicových experimentů",
-    "summary": "Autorský tým testoval, jak dobře kosmologická data odpovídají hodnotám rozdílu čtverců hmotností atmosférických neutrin, které byly odvozeny z experimentů s neutrinovými oscilacemi (změnami jednoho typu neutrina na druhý). Vědci analyzovali datovou sadu P-ACT-LB a zkoumali hmotnostní stavy m₁ a m₃, aby určili celkový rozdíl čtverců hmotností Δm₃₁² = m₃² − m₁².\n\nVe všech uvažovaných kosmologických modelech vycházela pravděpodobnost rozdílu čtverců hmotností Δm₃₁² s maximem blízko nuly. Ke zhodnocení shody autoři použili ukazatel Q_DMAP, což je statistický ukazatel shody vyjadřující míru rozporu neboli tenze mezi kosmologickými daty a částicovými měřeními. V základním standardním kosmologickém modelu ΛCDM ukazatel odhalil tenzi 1,97 σ pro normální uspořádání hmotností neutrin a 3,16 σ pro invertované uspořádání. Pokud však model w₀wₐCDM umožnil, aby se temná energie vyvíjela v čase, rozpor u obou uspořádání klesl pod 1 σ. Rozšíření o ranou temnou energii s dodatečným předpokladem pro Hubbleovu konstantu H₀ vykázala střední míru rozporu.\n\nProč je to zajímavé: Výzkum ukázal, že určování hmotnosti neutrin v rámci standardního kosmologického modelu ΛCDM naráží na tenzi s částicovými experimenty, avšak započtení v čase se měnící temné energie dokáže tento rozpor snížit pod hranici 1 σ.",
+    "summary": "Tým testoval, zda pozorování vesmíru souhlasí s výsledky experimentů, v nichž se neutrina během letu mění z jednoho druhu na druhý. Tyto experimenty určují rozdíly čtverců hmotností neutrin, nikoli jejich jednotlivé hmotnosti. Autoři se zaměřili na rozdíl mezi třetím a prvním hmotnostním stavem. Zpracovali údaje o reliktním záření, jeho gravitačním čočkování a o velkoškálovém rozložení galaxií.\n\nVe všech zkoumaných kosmologických modelech vycházela z těchto dat nejpravděpodobnější hodnota zkoumaného rozdílu blízko nuly. Ve standardním modelu ΛCDM měla neshoda s částicovými měřeními statistickou významnost 1,97 σ pro normální pořadí hmotností a 3,16 σ pro obrácené. U modelu s temnou energií měnící se v čase klesla při použití stejných dat pod 1 σ pro obě pořadí. Varianty s ranou temnou energií a dodatečnou informací o dnešní rychlosti rozpínání daly mezilehlé hodnoty.\n\nProč je to zajímavé: Stejná kosmologická data se s měřením neutrinových oscilací shodují lépe v modelu, který připouští vývoj temné energie v čase. Srovnání ukazuje, že míra rozporu závisí na zvoleném modelu, nikoli že tato data sama potvrzují proměnlivost temné energie.",
     "url": "http://arxiv.org/abs/2612.28119v1",
     "source": "arXiv",
     "original_title": "The Neutrino Mass Hierarchy Determined by Cosmological data in $Λ$CDM model in Tension with Neutrino Oscillation Experiments",
@@ -113,7 +124,8 @@
       "Určení hmotnosti neutrin z kosmologických dat se v rámci standardního modelu ΛCDM dostává do rozporu s výsledky částicových oscilačních experimentů.",
       "Statistická analýza ukázala, že tato nesrovnalost dosahuje u invertovaného uspořádání hmotností neutrin až 3,16 σ.",
       "Tento rozpor však klesá pod hranici 1 σ v kosmologických modelech, které počítají s temnou energií vyvíjející se v čase."
-    ]
+    ],
+    "research_method": "data_analysis"
   },
   {
     "id": "https://www.sciencedaily.com/releases/2026/12/261212012820.htm",
