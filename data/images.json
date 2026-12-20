@@ -1,5 +1,25 @@
 [
   {
+    "id": "apod-2026-12-20",
+    "title": "Slunovrat: Rok kalifornských západů Slunce",
+    "caption": "Tento snímek z kalifornské Santa Moniky zachycuje měsíční posun západu Slunce od prosince 2024 do prosince 2025. Při prosincovém slunovratu zapadá Slunce nejvíce na jihozápadě, zatímco při červnovém nejvíce na severozápadě. Prosincový slunovrat přináší na severní polokouli nejméně slunečního svitu v roce, odteď se však dny budou až do června opět prodlužovat.",
+    "thumb": "assets/gallery/apod-2026-12-20.jpg",
+    "image": "assets/gallery/apod-2026-12-20.jpg",
+    "source": "NASA APOD",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+    "published": "2026-12-20",
+    "credit": "Aaron Wilhelm",
+    "creator": {
+      "@type": "Person",
+      "name": "Aaron Wilhelm"
+    },
+    "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+    "original_title": "Solstice: A Year of California Sunsets",
+    "lang": "cs",
+    "needs_translation": false,
+    "inserted_at": "2026-12-20T08:21:42.543871+00:00"
+  },
+  {
     "id": "apod-2026-12-19",
     "title": "Panoramatický solargraf z dírkové komory",
     "caption": "Tento pozoruhodný panoramatický solargraf zachycuje roční posun denní dráhy Slunce po obloze a stlačuje 354 dní jeho cesty nad obzorem v ruském Petrohradu do jediného snímku. K vytvoření nepřetržité expozice trvající od 2. února 2025 do 22. ledna 2026 byla použita plechovka rozdělená na čtyři části s dírkovými komorami promítajícími obraz na fotografický papír. Nejvyšší sluneční dráha uprostřed snímku odpovídá letnímu slunovratu na severní polokouli, zatímco nejnižší dráha u obzoru představuje slunovrat zimní.",
