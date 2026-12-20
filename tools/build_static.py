@@ -648,6 +648,8 @@ def related_news_for_explainer(entry, news, limit=3):
 
 
 ARTICLE_EXPLAINER_TERMS = {
+    r"horizont(?:u|ě|em|y|ů|ům|ech)?\s+událostí": "co-je-horizont-udalosti",
+    r"neutronov(?:á\s+hvězd[ao]|é\s+hvězd[yě]|ou\s+hvězd[u]|ou\s+hvězdou|ých\s+(?:hvězd|hvězdách)|ým\s+hvězdám|ými\s+hvězdami)": "co-je-neutronova-hvezda",
     r"Hubbleov(?:o napětí|a napětí|u napětí|ě napětí|ým napětím)": "co-je-hubbleovo-napeti",
     r"Hubbleov(?:a\s+konstant[ao]|y\s+konstanty|ě\s+konstantě|u\s+konstantu|ou\s+konstantou)": "co-je-hubbleova-konstanta",
     r"gravitačn(?:í\s+vln(?:a|y|ě|u|o|ou)|ích\s+vln(?:ách)?|ím\s+vlnám|ími\s+vlnami)": "co-jsou-gravitacni-vlny",
@@ -666,7 +668,10 @@ def article_summary_html(summary):
     match = re.search(r'(?<!\w)Proč\s+je\s+to\s+zajímavé\s*:', text, flags=re.IGNORECASE)
     takeaway = text[match.end():].strip() if match else ''
     main = text[:match.start()].strip() if takeaway else text
-    linked = set()
+    linked = {
+        href.rsplit('/', 1)[-1].removesuffix('.html')
+        for _, href in KOSMOPEDIE_MARKDOWN.findall(text)
+    }
 
     def link_plain_terms(part):
         pattern = r"(?<!\w)(?:" + "|".join(
@@ -694,7 +699,6 @@ def article_summary_html(summary):
             label, href = match.groups()
             pieces.append(link_plain_terms(part[end:match.start()]))
             pieces.append(f'<a href="{esc(href)}">{esc(label)}</a>')
-            linked.add(href.rsplit('/', 1)[-1].removesuffix('.html'))
             end = match.end()
         pieces.append(link_plain_terms(part[end:]))
         return ''.join(pieces)
