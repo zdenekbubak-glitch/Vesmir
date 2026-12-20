@@ -2230,5 +2230,15 @@
     "status": "sent",
     "target": "https://kosmonovinky.cz/",
     "recorded_at": "2026-12-19T09:02:53.082235+00:00"
+  },
+  {
+    "source": "facebook",
+    "kind": "weekly-image",
+    "key": "facebook_weekly-image_f667b775de3150de21a3",
+    "title": "Rotační křivky galaxií",
+    "target": "https://kosmonovinky.cz/images.html?galerie=temata#img-kosmopedie-schema-temna-hmota-2",
+    "platform_id": "",
+    "status": "attempt_reserved",
+    "recorded_at": "2026-12-20T19:15:28.181595+01:00"
   }
 ]
