@@ -882,7 +882,7 @@
     "status": "stored_pending_visibility",
     "target": "https://kosmonovinky.cz/clanky/castice-z-tmaveho-sektoru-by-mohly-vysvetlit-zahadne-signaly-z-2611173281.html",
     "recorded_at": "2026-11-13T08:25:44.956120+00:00",
-    "last_check_attempt_at": "2026-12-19T08:34:05.689338+00:00",
+    "last_check_attempt_at": "2026-12-21T08:27:00.447758+00:00",
     "publication_check_result": "unavailable"
   },
   {
@@ -1784,7 +1784,7 @@
     "status": "stored_pending_visibility",
     "target": "https://kosmonovinky.cz/clanky/mereni-reliktniho-zareni-vylucuji-upravy-kosmologie-u-ranych-galaxii-2612111821.html",
     "recorded_at": "2026-12-08T08:33:36.890368+00:00",
-    "last_check_attempt_at": "2026-12-19T08:34:05.689338+00:00",
+    "last_check_attempt_at": "2026-12-21T08:27:00.447758+00:00",
     "publication_check_result": "unavailable"
   },
   {
@@ -2242,5 +2242,25 @@
     "recorded_at": "2026-12-20T19:15:28.181595+01:00",
     "buffer_status": "sent",
     "attachment_status": "confirmed"
+  },
+  {
+    "source": "facebook",
+    "kind": "daily",
+    "key": "facebook_daily_cee6bc9e5aa64c5bf259",
+    "title": "Jasnost supernov typu Ia ovlivňuje místní metalicita mateřské galaxie",
+    "platform_id": "6b28e2bc3f4646b74e22a3a9",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/clanky/jasnost-supernov-typu-ia-ovlivnuje-mistni-metalicita-materske-galaxie-261229809.html",
+    "recorded_at": "2026-12-21T08:26:42.817087+00:00"
+  },
+  {
+    "source": "bluesky",
+    "kind": "daily",
+    "key": "bluesky_daily_cee6bc9e5aa64c5bf259",
+    "title": "Jasnost supernov typu Ia ovlivňuje místní metalicita mateřské galaxie",
+    "platform_id": "at://did:plc:u4vdq6dadnb6fa2hhajck26f/app.bsky.feed.post/3n55a6za222ep",
+    "status": "published",
+    "target": "https://kosmonovinky.cz/clanky/jasnost-supernov-typu-ia-ovlivnuje-mistni-metalicita-materske-galaxie-261229809.html",
+    "recorded_at": "2026-12-21T08:27:00.464461+00:00"
   }
 ]
