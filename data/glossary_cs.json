@@ -571,5 +571,12 @@
     "variants": [],
     "note": "Schváleno v GitHub Issues.",
     "status": "approved"
+  },
+  {
+    "term": "quasinormal mode",
+    "preferred": "kvazinormální mód",
+    "variants": [],
+    "note": "Schváleno v GitHub Issues (#34). Typický tlumený kmit při doznívání po vychýlení objektu, například po splynutí černých děr.",
+    "status": "approved"
   }
 ]
