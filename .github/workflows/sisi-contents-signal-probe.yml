@@ -1,0 +1,19 @@
+name: Synthetic Contents signal probe
+
+on:
+  push:
+    branches:
+      - codex/sisi-contents-signal-probe
+    paths:
+      - .github/probes/sisi-contents-signal.json
+
+permissions: {}
+
+jobs:
+  probe:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/codex/sisi-contents-signal-probe'
+    runs-on: ubuntu-latest
+    timeout-minutes: 1
+    steps:
+      - name: Acknowledge synthetic event
+        run: 'true'
