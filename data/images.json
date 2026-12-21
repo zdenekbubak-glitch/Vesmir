@@ -1,5 +1,26 @@
 [
   {
+    "id": "apod-2026-12-21",
+    "title": "NGC 1365: Velká spirální galaxie s příčkou",
+    "caption": "Velká spirální galaxie s příčkou NGC 1365 se nachází zhruba 60 milionů světelných let daleko v kupě galaxií v Peci a připomíná osamocený vesmírný ostrov. Její nápadná centrální příčka vhání plyn k supermasivní černé díře, která podle rentgenových pozorování rotuje rychlostí blízkou rychlosti světla. Infračervená pozorování navíc odhalila intenzivní tvorbu hvězd, jež zde probíhá desetkrát rychleji než v naší Mléčné dráze.",
+    "thumb": "assets/gallery/apod-2026-12-21.jpg",
+    "image": "assets/gallery/apod-2026-12-21.jpg",
+    "source": "NASA APOD",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
+    "published": "2026-12-21",
+    "credit": "Michele Hernandez Bayliss",
+    "creator": {
+      "@type": "Person",
+      "name": "Michele Hernandez Bayliss"
+    },
+    "copyrightNotice": "Michele Hernandez Bayliss",
+    "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
+    "original_title": "NGC 1365: The Great Barred Spiral Galaxy",
+    "lang": "cs",
+    "needs_translation": false,
+    "inserted_at": "2026-12-21T08:24:43.560924+00:00"
+  },
+  {
     "id": "apod-2026-12-20",
     "title": "Slunovrat: Rok kalifornských západů Slunce",
     "caption": "Tento snímek z kalifornské Santa Moniky zachycuje měsíční posun západu Slunce od prosince 2024 do prosince 2025. Při prosincovém slunovratu zapadá Slunce nejvíce na jihozápadě, zatímco při červnovém nejvíce na severozápadě. Prosincový slunovrat přináší na severní polokouli nejméně slunečního svitu v roce, odteď se však dny budou až do června opět prodlužovat.",

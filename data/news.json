@@ -1,5 +1,121 @@
 [
   {
+    "id": "2612.29809",
+    "title": "Jasnost supernov typu Ia ovlivňuje místní metalicita mateřské galaxie",
+    "summary": "Výzkum v rámci přehlídky galaxií zaměřené na supernovy typu Ia zkoumal, jak vlastnosti okolního prostředí ovlivňují svítivost těchto hvězdných výbuchů po korekci jejich světelných křivek. Autoři analyzovali optická spektra 118 mateřských galaxií a zjistili, že jasnost supernov vykazuje silnou závislost na lokální metalicitě – tedy zastoupení prvků těžších než hélium – naměřené v plynné fázi v těsné blízkosti výbuchu.\n\nVědci změřili obsah kyslíku v okruhu do 5 kiloparseků od pozice supernovy a spočítali Hubbleova rezidua, což jsou odchylky naměřené vzdálenosti od teoretické hodnoty vypočtené z rudého posuvu. V prostředí bohatém na kyslík zaznamenali skok v reziduích o −0,137 ± 0,038 mag s významností 3,8σ, což ukazuje, že v kyslíkatém prostředí jsou supernovy po korekcích jasnější. Při použití integrovaného spektra celých galaxií činil skok pouze −0,0804 ± 0,043 mag s významností 1,9σ. Lokální složení prostředí má tedy na jasnost výrazně větší a významnější vliv než celkový průměr galaxie, a tento efekt přetrvává i po započtení hmotnosti galaxie.\n\nProč je to zajímavé: Studie prokázala, že korigovaná jasnost supernov typu Ia závisí přímo na lokální metalicitě plynného prostředí v místě výbuchu více než na průměrné metalicitě celé mateřské galaxie, což umožňuje zpřesnit používání těchto supernov jako standardních svíček pro měření vzdáleností ve vesmíru.",
+    "url": "https://arxiv.org/abs/2612.29809",
+    "source": "arXiv",
+    "original_title": "North+Lone Star Supernova Host Survey II: Local Host-Galaxy Metallicity and the Hubble Residuals of Type Ia Supernovae",
+    "published": "2026-12-21T05:00:00+00:00",
+    "inserted_at": "2026-12-21T08:22:06.526837+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Nová spektroskopická analýza 118 mateřských galaxií ukázala, že korigovaná jasnost supernov typu Ia závisí na složení plynu v těsném okolí výbuchu.",
+      "Měření potvrdila, že v prostředí bohatém na kyslík jsou tyto supernovy po korekcích jasnější, přičemž lokální metalicita má výrazně silnější vliv než celkový průměr galaxie.",
+      "Tento nalezený efekt přetrvává i po započtení hmotnosti mateřské galaxie a pomůže zpřesnit určování vzdáleností v kosmologii."
+    ]
+  },
+  {
+    "id": "2612.29499",
+    "title": "Zárodky kup galaxií kolem malých červených teček v raném vesmíru",
+    "summary": "Vědci v přehlídce COSMOS-Web prozkoumali okolí 38 spektroskopicky potvrzených malých červených teček (v anglickém originále Little Red Dots) – neobvykle kompaktních a červených objektů pozorovaných v raném vesmíru při rudém posuvu 2,9 až 10,4. Cílem studie bylo zjistit, zda tyto objekty sídlí v protokupách galaxií, což jsou rané zárodky dnešních velkých kup galaxií.\n\nAutoři zjistili, že 23 z 38 zkoumaných malých červených teček (61 (+7 / −8) %) je spojeno s fotometrickými přehoustnutími galaxií o poloměru 0,3 až 0,9 megaparseců ve vlastní vzdálenosti (pMpc). Spektroskopický rozbor odhalil 13 skupinových hal temné hmoty, ve kterých se nachází 16 těchto objektů. Čtyři malé červené tečky leží přímo v centrech známých velkorozměrových struktur vesmíru a 16 na jejich okrajích. Dva objekty při rudém posuvu přibližně 2,9 sídlí ve skupinách galaxií podél 13 pMpc dlouhého vesmírného vlákna. Odvozené hmotnosti hal temné hmoty u těchto systémů spadají do režimu, ve kterém chladné vláknité proudy plynu pronikají horkým plynem uvnitř hala.\n\nProč je to zajímavé: Výzkum ukázal, že většina malých červených teček se nachází v zárodcích kup galaxií a na okrajích rozsáhlých struktur, kde hmotnost jejich hal temné hmoty umožňuje přísun chladného plynu potřebný pro rychlý vývoj těchto objektů.",
+    "url": "https://arxiv.org/abs/2612.29499",
+    "source": "arXiv",
+    "original_title": "The Protocluster Environments of Little Red Dots",
+    "published": "2026-12-21T05:00:00+00:00",
+    "inserted_at": "2026-12-21T08:22:06.526837+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Kde vznikaly záhadné malé červené tečky pozorované v raném vesmíru?",
+      "Nová studie ukazuje, že více než 60 % těchto objektů sídlí v raných zárodcích kup galaxií a podél vesmírných vláken.",
+      "Hmotnost jejich hal temné hmoty navíc dovoluje chladným proudům plynu pronikat horkým prostředím a napájet jejich růst."
+    ]
+  },
+  {
+    "id": "2612.31329",
+    "title": "Hledání ultralehké temné hmoty pomocí časování pulsarů z projektu Parkes",
+    "summary": "Vědci se v nové studii zaměřili na hledání ultralehké temné hmoty tvořené částicemi podobnými axionům (ALDM). Využili k tomu třetí datovou sadu z projektu sítě pro časování pulsarů Parkes (Parkes Pulsar Timing Array), což je systém přesného sledování časů příjezdu radiových impulsů z rotujících neutronových hvězd.\n\nMakroskopické vlnové pole této temné hmoty by mělo vyvolávat časové a prostorové korelace signálů z pulsarů, tedy vzájemně propojené odchylky v časování jednotlivých hvězd i pulsaru vůči sobě samému. Tyto korelace zachycují koherenci vlnového pole a slouží jako klíčový diagnostický nástroj k odlišení reálného signálu od rušivého šumu. Autoři novou metodu vyhledávání nejprve úspěšně ověřili na simulovaných datech. V reálných pozorováních z radioteleskopu Parkes však žádné korelace nenalezli.\n\nNa základě naměřených dat vědci stanovili nové limity, které na hladině věrohodnosti 95 % začínají vylučovat, že by tato ultralehká temná hmota v režimu nízkých hmotností tvořila veškerou temnou hmotu v našem lokálním vesmíru.\n\nProč je to zajímavé: Analýza dat ze sítě pro časování pulsarů Parkes nenalezla v signálech žádné korelace vyvolané vlnovým polem temné hmoty, což vědcům umožnilo stanovit nové limity a začít vylučovat ultralehkou temnou hmotu typu axionů v nízkohmotnostní oblasti jako výhradní složku lokální temné hmoty.",
+    "url": "https://arxiv.org/abs/2612.31329",
+    "source": "arXiv",
+    "original_title": "Searching for Ultralight Dark Matter with Pulsar Timing Correlations as a Smoking Gun",
+    "published": "2026-12-21T05:00:00+00:00",
+    "inserted_at": "2026-12-21T08:22:06.526837+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Výzkum využívající síť pro časování pulsarů Parkes nenalezl žádné známky vlivu ultralehké temné hmoty na šíření signálů z rotujících neutronových hvězd.",
+      "Vědci díky tomu stanovili nové limity, které s 95% věrohodností začínají vylučovat částice typu axionů s nízkou hmotností jako hlavní složku lokální temné hmoty.",
+      "Použitou metodu vyhledávání časových a prostorových korelací vlnového pole předtím autoři ověřili na simulovaných datech."
+    ]
+  },
+  {
+    "id": "2612.29529",
+    "title": "Spektroskopie černých děr: Kolik kmitů dokážeme zachytit v gravitačních vlnách?",
+    "summary": "Astrofyzici zkoumali teoretické limity takzvané spektroskopie černých děr, což je metoda ověřování obecné relativity rozborem vlastností gravitačních vln. Zaměřili se na fázi zvanou doznívání (ringdown), která následuje bezprostředně po srážce, když se spojí binární černá díra. Během doznívání časoprostor vyzařuje vlnění na charakteristických rezonančních frekvencích, známých jako kvazinormální módy. Tyto módy popisují, jak se nově vzniklý objekt zklidňuje. Současné detektory dokážou z dat rozlišit pouze jeden nebo dva tyto módy.\n\nAutoři studie vymodelovali doznívání pomocí statistického lineárního Gausssova procesu a využili fyzikální předpoklady z numerické relativity. Analytickými výpočty zjišťovali, kolik nových informací dokážou budoucí citlivější detektory ze signálu získat. Zjistili, že počet detekovatelných kvazinormálních módů neroste neomezeně, ale zvyšuje se pouze logaritmicky s rostoucím poměrem signálu k šumu. Vědci zároveň určili pořadí, v jakém se jednotlivé módy stávají měřitelnými pro různé vlastnosti splynutých objektů, a vytvořili výpočetní kód mqnm.\n\nProč je to zajímavé: Studie ukázala, že počet zachytitelných rezonančních kmitů vznikající černé díry roste s rostoucí citlivostí detektorů pouze logaritmicky. Výzkum tak stanovil teoretické omezení pro množství informací získatelných z gravitačních vln a předpověděl přesné pořadí, v němž se jednotlivé módy v přesnějších měřeních objeví.",
+    "url": "https://arxiv.org/abs/2612.29529",
+    "source": "arXiv",
+    "original_title": "The limits of black hole spectroscopy",
+    "published": "2026-12-21T05:00:00+00:00",
+    "inserted_at": "2026-12-21T08:22:06.526837+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Ani s výrazně citlivějšími detektory gravitačních vln nebudeme schopni z doznívání černých děr získat neomezené množství detailů.",
+      "Nová studie ukázala, že počet detekovatelných rezonančních kmitů roste s kvalitou signálu pouze logaritmicky, a určila přesné pořadí, v jakém se tyto příznaky v datových záznamech projeví."
+    ]
+  },
+  {
+    "id": "2612.30600",
+    "title": "Primordiální černé díry mohly zrodit fázové přechody během inflace",
+    "summary": "Nová teoretická studie zkoumá způsob vzniku primordiálních (prvotních) černých děr v raném vesmíru. Autoři navrhli teoretický mechanismus a pomocí simulací ukázali, že tyto objekty mohly zaset fázové přechody prvního druhu během inflace, což je období extrémně rychlého rozpínání vesmíru těsně po velkém třesku. Fázový přechod prvního druhu představuje přeměnu stavu kvantového pole spojenou s tvorbou a rozpínáním bublin nové fáze.\n\nVědci zjistili, že fázové přechody mohou zrodit primordiální černé díry i v případě, kdy je jejich energie vůči okolí podružná. Odchylky v čase přeměny totiž mění dráhu inflatonu – skalárního pole zodpovědného za inflaci. Tyto odchylky vytvářejí zárodky zakřivení časoprostoru, které dále zesiluje rozpínání bublin i režim pomalého valení, v němž se inflatonové pole mění jen velmi zvolna. Na rozdíl od procesů v pozdější éře záření závisí hmotnost černých děr exponenciálně na čase nukleace, tedy přesném okamžiku vzniku bublin, a nikoli přímo na energetické škále přechodu.\n\nStochastické simulace Monte Carlo – výpočetní metoda využívající náhodné vzorkování pro modelování složitých dějů – odhalily, že izolované bubliny překračující práh kolapsu vytvářejí jak téměř kulovité poruchy, tak silně asférické objekty. Tyto primordiální černé díry by mohly tvořit významnou část temné hmoty.\n\nProč je to zajímavé:\nStudie pomocí teoretického modelu a simulací doložila, že i energeticky podružné fázové přechody během inflace dokážou prostřednictvím odchylek v dráze inflatonu generovat primordiální černé díry, přičemž jejich hmotnost exponenciálně závisí na čase vzniku bublin.",
+    "url": "https://arxiv.org/abs/2612.30600",
+    "source": "arXiv",
+    "original_title": "Primordial Black Holes from Subdominant Phase Transitions during Inflation",
+    "published": "2026-12-21T05:00:00+00:00",
+    "inserted_at": "2026-12-21T08:22:06.526837+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Primordiální černé díry mohly v raném vesmíru vznikat i při fázových přechodech, jejichž energie byla vůči okolnímu prostředí podružná.",
+      "Nová teoretická studie se simulacemi ukázala, že odchylky v čase přeměny měnily dráhu inflatonového pole a vytvářely silné zárodky časoprostorového zakřivení.",
+      "Takto zplozené černé díry by podle fyziků mohly tvořit významnou část tajemné temné hmoty."
+    ]
+  },
+  {
+    "id": "2612.30347",
+    "title": "Vyhlazení singularit časoprostoru: Jak je omezují černé díry a vesmír",
+    "summary": "Vědci v nové studii zkoumali teoretický rámec modifikované gravitace se sférickou symetrií, v němž stejné polní rovnice popisují černé díry i evoluci vesmíru bez fyzikálních singularit. Autoři stanovili pozorovací meze pro takzvanou regularizační škálu ℓ, což je charakteristický rozměr určující hranici, od níž se efekty vyhlazení časoprostorových singularit začínají výrazně projevovat.\n\nAutoři zkombinovali pozorování z oblasti černých děr – například kvazinormální módy (vlastní vibrace časoprostoru kolem černé díry), slapovou deformovatelnost či stín černé díry – s kosmologickými daty o prvotním zastoupení hélia a efektivním počtu druhů neutrin. V sektoru černých děr pochází nejpřísnější omezení z měření pro doznívání, tedy fáze vyzařování gravitačních vln těsně po splynutí, během níž se nová černá díra zklidňuje. Z doznívání vyplynul limit ℓ/M ≤ 0,4, což pro černou díru o hmotnosti 100 hmotností Slunce představuje ℓ ≤ 10⁵ m. V kosmologickém sektoru dává nejtvrdší limit zastoupení prvotního hélia, které stanovuje mez ℓ ≤ 10⁸ m. Zkoumaná třída teorií navíc obecně předpovídá posun frekvencí kvazinormálních módů k vyšším hodnotám.\n\nProč je to zajímavé: Práce propojila testování teoretického vyhlazení časoprostoru u černých děr i v kosmologii v jediném modelu a ukázala, že pozorování doznívání gravitačních vln u černých děr omezuje tuto regularizační škálu přibližně tisíckrát přísněji než kosmologická měření prvotního hélia.",
+    "url": "https://arxiv.org/abs/2612.30347",
+    "source": "arXiv",
+    "original_title": "Observational constraints on spacetime regularization: combining black holes and cosmology",
+    "published": "2026-12-21T05:00:00+00:00",
+    "inserted_at": "2026-12-21T08:22:06.526837+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Vědci propojili testování teoretických modelů gravitace bez časoprostorových singularit u černých děr i v raném vesmíru.",
+      "Pomocí měření doznívání gravitačních vln po srážkách černých děr dokázali regularizační škálu časoprostoru omezit tisíckrát přísněji než z pozorování prvotního hélia."
+    ]
+  },
+  {
+    "id": "2612.30002",
+    "title": "Vlastnosti hvězd v místě výbuchu supernov typu Ia zpřesňují měření vzdáleností",
+    "summary": "Supernovy typu Ia slouží v kosmologii jako standardní svíčky k určování vzdáleností, jejich jasnost je však ovlivněna prostředím hostitelské galaxie. Vědci zkoumali, zda vlastnosti hvězd v těsném okolí výbuchu popisují tyto vlivy lépe než celkové vlastnosti galaxie. Využili spektroskopii MaNGA a metodu prokládání spektra modelem (přizpůsobení teoretického modelu spektra naměřeným datům) pomocí algoritmu pPXF a šablon BC03. Pro 162 pozic supernov v 158 galaxiích porovnali měření v okruhu jednoho kiloparseku s celkovými vlastnostmi hostitelských galaxií.\n\nVýsledné modely ukázaly silnou korelaci mezi lokálními a celkovými vlastnostmi v barvě, průměrném věku hvězd i jejich metalicitě, což je zastoupení prvků těžších než hélium. U jednotlivých výbuchů však zůstávají významné rozdíly. Analýza 57 supernov s kvalitními světelnými křivkami potvrdila, že lokální věk hvězd vedl k většímu rozlišení věkových korekcí, menšímu rozptylu odchylek vzdáleností v Hubbleově diagramu a k výraznějšímu snížení závislosti na hmotnosti galaxie.\n\nProč je to zajímavé: Určení věku hvězdné populace v těsném okolí výbuchu supernovy typu Ia poskytuje přímější a přesnější korekci vlivu prostředí na její jasnost než celkové vlastnosti galaxie. Tato metoda umožňuje zpřesnit standardizaci supernov typu Ia pro měření rozpínání vesmíru.",
+    "url": "https://arxiv.org/abs/2612.30002",
+    "source": "arXiv",
+    "original_title": "Local and Global Host-galaxy Environments of Type Ia Supernovae from Full-spectrum Fitting",
+    "published": "2026-12-21T05:00:00+00:00",
+    "inserted_at": "2026-12-21T08:22:06.526837+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Vlastnosti hvězd v těsném okolí výbuchu supernovy typu Ia ovlivňují její jasnost příměji než celková charakteristika mateřské galaxie.",
+      "Vědci pomocí spektrální analýzy zjistili, že lokální věk hvězdné populace v okruhu jednoho kiloparseku poskytuje lepší korekce pro měření kosmických vzdáleností."
+    ]
+  },
+  {
     "id": "2612.28968v1",
     "title": "Nová metoda přesně spočítala gravitační vlny u rotující černé díry",
     "summary": "Autoři vyvinuli výpočetní postup pro gravitační vlny vysílané lehkým tělesem na kruhové dráze kolem rotující černé díry. Určili tvar signálu a množství energie, které vlny odnášejí za jednotku času daleko od černé díry. Použili upravený postminkowský rozvoj: jednotlivé členy přibližného výpočtu přeskupili tak, aby dobře fungoval i v silné gravitaci. Počítali v přiblížení, v němž je obíhající těleso mnohem lehčí než černá díra.\n\nVýsledky porovnali s nezávislými numerickými řešeními. Relativní rozdíl byl řádu 10⁻¹³ i pro frekvence gravitačních vln vysílaných z drah poblíž nejvnitřnější stabilní kruhové dráhy, tedy nejbližší kruhové dráhy, na níž ještě může těleso stabilně obíhat. Běžné postnewtonovské přiblížení vychází z Newtonovy gravitace a přidává k ní relativistické opravy. Dobře funguje při slabší gravitaci a nižších rychlostech, ale tak blízko černé díry už stejné přesnosti nedosahuje.\n\nProč je to zajímavé: Pro lehké těleso na kruhové dráze se nový výpočet shoduje s numerickým řešením na řádově jednu část z deseti bilionů, a to i blízko hranice stabilního oběhu. Nová metoda tak přesně popisuje signál i blízko hranice stabilního oběhu, kde běžné postnewtonovské přiblížení ztrácí přesnost.",
