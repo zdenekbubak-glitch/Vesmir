@@ -894,7 +894,9 @@
       "width": 1600,
       "height": 900,
       "revision": 4,
-      "modifications": "zobrazení bez výřezu"
+      "modifications": "zobrazení bez výřezu",
+      "title": "Vesmírný dalekohled Nancy Grace Romanové",
+      "caption": "Umělecká představa vesmírného dalekohledu Nancy Grace Romanové, který umožňuje sledovat také gravitační mikročočkování. Nejde o snímek konkrétní pozorované události."
     },
     "eso2402a": {
       "width": 1800,
@@ -1201,7 +1203,8 @@
       "width": 1280,
       "height": 981,
       "revision": 2,
-      "modifications": "zobrazení bez výřezu"
+      "modifications": "zobrazení bez výřezu",
+      "caption": "Mozaika šesti malých červených teček z pozorování Webbovým dalekohledem a kamerou NIRCam. Snímky ukazují příklady této třídy vzdálených kompaktních objektů; samy neurčují, co způsobuje jejich záření."
     },
     "chandra-vela-pulsar": {
       "width": 555,
@@ -2762,6 +2765,87 @@
       "reference_urls": [
         "https://arxiv.org/abs/2612.04193v1"
       ]
+    },
+    {
+      "id": "kn-study-magi-configuration-2026-12-22",
+      "title": "Jak má pracovat detektor MAGI",
+      "kind": "schéma ze studie",
+      "alt": "Schéma dvojice cívek v magnetu 14 T. Šipky ukazují jejich pohyb při průchodu gravitační vlny kolmo k ose magnetu.",
+      "caption": "Obr. 1 studie: gravitační vlna přichází kolmo k ose magnetu o indukci 14 T. Dvě cívky vzdálené přibližně 15 cm se na schématu pohybují opačnými směry. Jde o výkres navrženého prototypu, ne naměřený signál.",
+      "credit": "Sonali Parashar a kol. (2026), obr. 1",
+      "source": "https://arxiv.org/html/2612.32900v1#S2.F1",
+      "source_id": "kn-study-magi-configuration-2026-12-22",
+      "source_family": "kn-study-magi-configuration-2026-12-22",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "převod původního vektorového obrázku do JPEG bez výřezu",
+      "reference_urls": [
+        "https://arxiv.org/abs/2612.32900v1"
+      ],
+      "manual_only": true,
+      "topic": "gravitacni-vlny",
+      "thumbnail_fit": "contain",
+      "thumbnail_modifications": "zmenšení bez výřezu",
+      "width": 1055,
+      "height": 537,
+      "revision": 1,
+      "thumbnail_revision": 1,
+      "source_master": "assets/article-images/sources/kn-study-magi-configuration-2026-12-22.jpg",
+      "thumbnail": "assets/article-images/thumbs/kn-study-magi-configuration-2026-12-22.webp"
+    },
+    {
+      "id": "kn-study-frontier-e-lightcone-2026-12-22",
+      "title": "Vesmír ve světelném kuželu simulace Frontier-E",
+      "kind": "vizualizace simulace ze studie",
+      "alt": "Kruhová mapa tří barevně odlišených vrstev kosmické sítě, s výřezy na menších měřítkách.",
+      "caption": "Obr. 2 studie: tři výřezy simulovaného světelného kužele zobrazují hustotu hvězd (nahoře), teplotu plynu (vlevo) a chemické složení plynu (vpravo). Kružnice značí rudý posuv, tedy pozorování stále dřívějšího vesmíru. Jde o výsledek simulace Frontier-E, nikoli snímek skutečného nebe.",
+      "credit": "Nicholas Frontiere a kol. (2026), obr. 2",
+      "source": "https://arxiv.org/html/2612.34287v1",
+      "source_id": "kn-study-frontier-e-lightcone-2026-12-22",
+      "source_family": "kn-study-frontier-e-lightcone-2026-12-22",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "zmenšení a převod JPEG bez výřezu",
+      "reference_urls": [
+        "https://arxiv.org/abs/2612.34287v1"
+      ],
+      "manual_only": true,
+      "topic": "velky-tresk",
+      "thumbnail_fit": "contain",
+      "thumbnail_modifications": "zmenšení bez výřezu",
+      "width": 1279,
+      "height": 1300,
+      "revision": 1,
+      "thumbnail_revision": 1,
+      "source_master": "assets/article-images/sources/kn-study-frontier-e-lightcone-2026-12-22.jpg",
+      "thumbnail": "assets/article-images/thumbs/kn-study-frontier-e-lightcone-2026-12-22.webp"
+    },
+    {
+      "id": "kn-study-resonance-breaking-black-holes-2026-12-22",
+      "title": "Rozpad dráhové rezonance a zachycení dvojice černých děr",
+      "kind": "schéma ze studie",
+      "alt": "Čtyři panely znázorňují dráhy dvojice malých černých děr u supermasivní v aktivním jádru galaxie.",
+      "caption": "Obr. 1 studie: (a) dvě menší černé díry obíhají v rezonanci a společně se přibližují ke středu disku, (b) rezonance se rozpadne a jejich dráhy se kříží, (c) po přiblížení se gravitačně zachytí a (d) po velmi protáhlých drahách se přibližují ke splynutí. Výklad navrženého scénáře, nikoli pozorování.",
+      "credit": "Jordan W. N. Moncrieff a kol. (2026), obr. 1",
+      "source": "https://arxiv.org/html/2612.33272v1",
+      "source_id": "kn-study-resonance-breaking-black-holes-2026-12-22",
+      "source_family": "kn-study-resonance-breaking-black-holes-2026-12-22",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "převod do JPEG a zmenšení bez výřezu",
+      "reference_urls": [
+        "https://arxiv.org/abs/2612.33272v1"
+      ],
+      "manual_only": true,
+      "topic": "cerne-diry",
+      "thumbnail_fit": "contain",
+      "thumbnail_modifications": "zmenšení bez výřezu",
+      "width": 1600,
+      "height": 983,
+      "revision": 1,
+      "thumbnail_revision": 1,
+      "source_master": "assets/article-images/sources/kn-study-resonance-breaking-black-holes-2026-12-22.jpg",
+      "thumbnail": "assets/article-images/thumbs/kn-study-resonance-breaking-black-holes-2026-12-22.webp"
     }
   ],
   "news": {
@@ -2929,6 +3013,12 @@
     "2612.02588v1": "heic0615a",
     "2612.03771v1": "esa-solar-orbiter-232597",
     "2612.04193v1": "kn-imagegen-kvarkove-hvezdy-2026-12-03",
-    "2612.02659v1": "kn-ar-24-cocka"
+    "2612.02659v1": "kn-ar-24-cocka",
+    "2612.32900v1": "kn-study-magi-configuration-2026-12-22",
+    "https://www.sciencedaily.com/releases/2026/12/261219225145.htm": "webb-male-cervene-tecky-littlereddots",
+    "2612.34287v1": "kn-study-frontier-e-lightcone-2026-12-22",
+    "2612.34368v1": "eso0826a",
+    "2612.35148v1": "eso1122a",
+    "2612.33272v1": "kn-study-resonance-breaking-black-holes-2026-12-22"
   }
 }
