@@ -2299,8 +2299,22 @@
     "key": "bluesky_daily_1b15890691719d46e666",
     "title": "Detektor MAGI: Nový koncept hledání vysokofrekvenčních gravitačních vln",
     "platform_id": "at://did:plc:u4vdq6dadnb6fa2hhajck26f/app.bsky.feed.post/3n57qnwos22ep",
-    "status": "stored_pending_visibility",
+    "status": "published",
     "target": "https://kosmonovinky.cz/clanky/detektor-magi-novy-koncept-hledani-vysokofrekvencnich-gravitacnich-vln-2612329001.html",
-    "recorded_at": "2026-12-22T08:34:20.351299+00:00"
+    "recorded_at": "2026-12-22T08:34:20.351299+00:00",
+    "last_check_attempt_at": "2026-12-22T09:03:19.776388+00:00",
+    "publication_checked_at": "2026-12-22T09:03:19.776388+00:00",
+    "publication_check_source": "bluesky",
+    "publication_check_result": "verified"
+  },
+  {
+    "source": "x",
+    "kind": "quote",
+    "key": "x_quote_4fbb06578217fc9591c2",
+    "title": "Pozůstatek dávné srážky galaxií? Astronomové objevili možnou dvojici supermasivních černých děr těsně před jejich splynutím https://t.co/sai8nhfKy6 https://t.co/g08ipaChSY",
+    "platform_id": "6b2a3cd683d86b2a4aeecbeb",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/",
+    "recorded_at": "2026-12-22T09:03:19.985808+00:00"
   }
 ]
