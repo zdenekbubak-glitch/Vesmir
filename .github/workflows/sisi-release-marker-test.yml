@@ -1,0 +1,20 @@
+name: Sisi release marker test (NO PUBLICATION)
+on:
+  push:
+    branches:
+      - codex/sisi-release-marker-test
+    paths:
+      - '.github/probes/sisi-release-marker-v1.json'
+permissions:
+  contents: read
+concurrency: sisi-release-marker-test-only
+jobs:
+  no-op:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - run: python .github/probes/release_gate/test_gate.py
+      - run: python .github/probes/release_gate/probe_runner.py
