@@ -82,35 +82,6 @@
     </section>
   </div>
 
-  <section class="panel" aria-labelledby="map-video-title" style="margin-bottom:1rem">
-    <h2 id="map-video-title">Krátká prohlídka mapy černých děr</h2>
-    <p>Od okolí Slunce až ke středu Mléčné dráhy. Ve videu uvidíte, jak se liší vzdálenosti kandidáta Gaia BH21, černé díry Gaia BH1 a Sagittarius A*.</p>
-    <p class="small">33 sekund · bez zvuku. Přehrávač YouTube se načte až po kliknutí.</p>
-    <button id="map-video-play" type="button" aria-controls="map-video-player" hidden>▶ Přehrát video (0:33)</button>
-    <div id="map-video-player" style="max-width:320px;margin:.8rem auto 0" hidden></div>
-    <p class="small" style="margin:.5rem 0 0"><a href="https://www.youtube.com/shorts/IyxvPD0y9-g" target="_blank" rel="noopener noreferrer">Otevřít video na YouTube</a></p>
-  </section>
-  <script>
-    (() => {
-      const button = document.getElementById('map-video-play');
-      const container = document.getElementById('map-video-player');
-      button.hidden = false;
-      button.addEventListener('click', () => {
-        const player = document.createElement('iframe');
-        player.title = 'Krátká prohlídka mapy černých děr (33 sekund)';
-        player.style.cssText = 'display:block;border:0;width:100%;aspect-ratio:9/16;height:auto;border-radius:6px;background:#0a111f';
-        player.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
-        player.allowFullscreen = true;
-        player.referrerPolicy = 'strict-origin-when-cross-origin';
-        player.src = 'https://www.youtube-nocookie.com/embed/IyxvPD0y9-g?autoplay=1&playsinline=1';
-        container.hidden = false;
-        container.append(player);
-        button.hidden = true;
-        player.focus();
-      }, { once: true });
-    })();
-  </script>
-
   <section class="panel catalogue" aria-labelledby="catalogue-title">
     <h2 id="catalogue-title">Objekty podle vzdálenosti od Slunce</h2>
     <ol id="objects"></ol>

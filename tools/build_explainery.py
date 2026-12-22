@@ -292,6 +292,41 @@ def interactive_map_card(map_url, image, width, height, title, description, *, t
     )
 
 
+def black_hole_map_video():
+    """Optional video tour for the black-hole explainer, activated only on click."""
+    return '''      <section id="map-video" aria-labelledby="map-video-title" style="margin:1rem 0 1.4rem;padding:clamp(12px,2vw,18px);border:1px solid #587594;border-radius:12px;background:#14263c">
+    <h3 id="map-video-title" style="margin:0 0 .45rem;font-size:1.12rem">Krátká prohlídka mapy černých děr</h3>
+    <p>Od okolí Slunce až ke středu Mléčné dráhy. Ve videu uvidíte, jak se liší vzdálenosti kandidáta Gaia BH21, černé díry Gaia BH1 a Sagittarius A*.</p>
+    <p class="meta">33 sekund · bez zvuku. Přehrávač YouTube se načte až po kliknutí.</p>
+    <button id="map-video-play" type="button" aria-controls="map-video-player" style="font:inherit;font-weight:650;color:#edf4ff;background:#16283f;border:1px solid #91d6ff;border-radius:8px;min-height:44px;padding:.55rem .8rem;cursor:pointer" hidden>▶ Přehrát video (0:33)</button>
+    <div id="map-video-player" style="max-width:320px;margin:.8rem auto 0" hidden></div>
+    <p style="margin:.75rem 0 .3rem"><a href="/assets/kosmopedie/blizke-cerne-diry.html" style="display:inline-block;padding:.55rem .8rem;border:1px solid #91d6ff;border-radius:8px;color:#91d6ff;font-weight:650;text-decoration:underline">Otevřít interaktivní 3D mapu →</a></p>
+    <p class="meta" style="margin:.5rem 0 0"><a href="https://www.youtube.com/shorts/IyxvPD0y9-g" target="_blank" rel="noopener noreferrer">Otevřít video na YouTube</a></p>
+  </section>
+  <script>
+    (() => {
+      const button = document.getElementById('map-video-play');
+      const container = document.getElementById('map-video-player');
+      button.hidden = false;
+      button.addEventListener('click', () => {
+        const player = document.createElement('iframe');
+        player.title = 'Krátká prohlídka mapy černých děr (33 sekund)';
+        player.style.cssText = 'display:block;border:0;width:100%;aspect-ratio:9/16;height:auto;border-radius:6px;background:#0a111f';
+        player.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+        player.allowFullscreen = true;
+        player.referrerPolicy = 'strict-origin-when-cross-origin';
+        player.src = 'https://www.youtube-nocookie.com/embed/IyxvPD0y9-g?autoplay=1&playsinline=1';
+        container.hidden = false;
+        container.append(player);
+        button.hidden = true;
+        player.focus();
+      }, { once: true });
+    })();
+  </script>
+
+'''
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--site-dir', default='.')
@@ -404,6 +439,8 @@ def main():
                     raise ValueError(f"{ex['id']}: nedostupný obrázek oddílu {sec['image_id']}")
                 section += section_image_figure(section_image, image_link=map_image_links.get(section_image['id']))
                 section_images.append(section_image)
+            if ex['id'] == 'exp-005' and sec.get('heading') == 'Kolik jich kolem nás je?':
+                section += black_hole_map_video()
             if sources:
                 section = '<section class="article-sources">\n' + section + '</section>\n'
             sec_html += section
