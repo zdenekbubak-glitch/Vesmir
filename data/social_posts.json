@@ -2316,5 +2316,41 @@
     "status": "sent",
     "target": "https://kosmonovinky.cz/",
     "recorded_at": "2026-12-22T09:03:19.985808+00:00"
+  },
+  {
+    "source": "youtube",
+    "kind": "shorts",
+    "key": "youtube_shorts_mK7xNUcCito",
+    "title": "Kupa Abell 3128 | Dvě kupy galaxií v jednom záběru",
+    "platform_id": "mK7xNUcCito",
+    "status": "published",
+    "recorded_at": "2026-12-22T20:19:41Z",
+    "published_at": "2026-12-15",
+    "publication_checked_at": "2026-12-22T20:19:41Z",
+    "publication_check_source": "youtube"
+  },
+  {
+    "source": "youtube",
+    "kind": "shorts",
+    "key": "youtube_shorts_WjZX6pcw6Bc",
+    "title": "Galaxie Fornax A očima teleskopu Romanové | Stopy po srážkách galaxií",
+    "platform_id": "WjZX6pcw6Bc",
+    "status": "published",
+    "recorded_at": "2026-12-22T20:19:41Z",
+    "published_at": "2026-12-18",
+    "publication_checked_at": "2026-12-22T20:19:41Z",
+    "publication_check_source": "youtube"
+  },
+  {
+    "source": "youtube",
+    "kind": "shorts",
+    "key": "youtube_shorts_IyxvPD0y9-g",
+    "title": "Kde leží nejbližší černé díry? | Otočná 3D mapa",
+    "platform_id": "IyxvPD0y9-g",
+    "status": "published",
+    "recorded_at": "2026-12-22T20:19:41Z",
+    "published_at": "2026-12-22",
+    "publication_checked_at": "2026-12-22T20:19:41Z",
+    "publication_check_source": "youtube"
   }
 ]
