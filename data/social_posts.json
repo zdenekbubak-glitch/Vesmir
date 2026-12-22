@@ -882,7 +882,7 @@
     "status": "stored_pending_visibility",
     "target": "https://kosmonovinky.cz/clanky/castice-z-tmaveho-sektoru-by-mohly-vysvetlit-zahadne-signaly-z-2611173281.html",
     "recorded_at": "2026-11-13T08:25:44.956120+00:00",
-    "last_check_attempt_at": "2026-12-21T08:27:00.447758+00:00",
+    "last_check_attempt_at": "2026-12-22T08:34:20.180235+00:00",
     "publication_check_result": "unavailable"
   },
   {
@@ -1784,7 +1784,7 @@
     "status": "stored_pending_visibility",
     "target": "https://kosmonovinky.cz/clanky/mereni-reliktniho-zareni-vylucuji-upravy-kosmologie-u-ranych-galaxii-2612111821.html",
     "recorded_at": "2026-12-08T08:33:36.890368+00:00",
-    "last_check_attempt_at": "2026-12-21T08:27:00.447758+00:00",
+    "last_check_attempt_at": "2026-12-22T08:34:20.180235+00:00",
     "publication_check_result": "unavailable"
   },
   {
@@ -2272,5 +2272,35 @@
     "status": "sent",
     "target": "https://kosmonovinky.cz/",
     "recorded_at": "2026-12-21T09:15:57.709828+00:00"
+  },
+  {
+    "source": "x",
+    "kind": "daily",
+    "key": "x_daily_1b15890691719d46e666",
+    "title": "Detektor MAGI: Nový koncept hledání vysokofrekvenčních gravitačních vln",
+    "platform_id": "6b2a35e1c6965b7093bdbd9a",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/clanky/detektor-magi-novy-koncept-hledani-vysokofrekvencnich-gravitacnich-vln-2612329001.html",
+    "recorded_at": "2026-12-22T08:33:40.089861+00:00"
+  },
+  {
+    "source": "facebook",
+    "kind": "daily",
+    "key": "facebook_daily_1b15890691719d46e666",
+    "title": "Detektor MAGI: Nový koncept hledání vysokofrekvenčních gravitačních vln",
+    "platform_id": "6b2a35e7d4200784d2d24c7c",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/clanky/detektor-magi-novy-koncept-hledani-vysokofrekvencnich-gravitacnich-vln-2612329001.html",
+    "recorded_at": "2026-12-22T08:33:48.693752+00:00"
+  },
+  {
+    "source": "bluesky",
+    "kind": "daily",
+    "key": "bluesky_daily_1b15890691719d46e666",
+    "title": "Detektor MAGI: Nový koncept hledání vysokofrekvenčních gravitačních vln",
+    "platform_id": "at://did:plc:u4vdq6dadnb6fa2hhajck26f/app.bsky.feed.post/3n57qnwos22ep",
+    "status": "stored_pending_visibility",
+    "target": "https://kosmonovinky.cz/clanky/detektor-magi-novy-koncept-hledani-vysokofrekvencnich-gravitacnich-vln-2612329001.html",
+    "recorded_at": "2026-12-22T08:34:20.351299+00:00"
   }
 ]
