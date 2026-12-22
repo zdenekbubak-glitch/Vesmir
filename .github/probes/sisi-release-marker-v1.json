@@ -1,0 +1,36 @@
+{
+  "schema": "kn-social-release/v1",
+  "day": "2026-12-22",
+  "approved": true,
+  "source_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "source_news_sha256": "19fba0e995b9794fc2c26217bf3b725c2f0d9eeda16719fe75e3ba23ca73bfc4",
+  "original_sha": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+  "original_run": 123,
+  "x_lead": "2612.32900v1",
+  "channels": {
+    "facebook": {
+      "text": "Ověřený hlavní výsledek ve dvou celých větách. Jde o výpočet, ne měření.",
+      "article_url": "https://kosmonovinky.cz/clanky/test.html",
+      "tracked_url": "https://kosmonovinky.cz/clanky/test.html?utm_source=facebook",
+      "image_sha256": "3d59f7548e1af2151b64135003ce63c0a484c26b9b8b166a7b1c1805ec34b00a",
+      "image_url": "https://kosmonovinky.cz/assets/test.jpg"
+    },
+    "x": {
+      "text": "Ověřený hlavní výsledek ve dvou celých větách. Jde o výpočet, ne měření.",
+      "article_url": "https://kosmonovinky.cz/clanky/test.html",
+      "tracked_url": "https://kosmonovinky.cz/clanky/test.html?utm_source=x",
+      "image_sha256": "2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881",
+      "image_url": "https://kosmonovinky.cz/assets/test.jpg"
+    },
+    "bluesky": {
+      "text": "Ověřený hlavní výsledek ve dvou celých větách. Jde o výpočet, ne měření.",
+      "article_url": "https://kosmonovinky.cz/clanky/test.html",
+      "tracked_url": "https://kosmonovinky.cz/clanky/test.html?utm_source=bluesky",
+      "image_sha256": "41a37f5b02ea65328a169b566cb3b46a3e74f5a910b7bd4d7328ff2c4142b3ce",
+      "image_url": "https://kosmonovinky.cz/assets/test.jpg"
+    }
+  },
+  "pages": {
+    "https://kosmonovinky.cz/clanky/test.html": "3660315a9af3df255d8f19ab077e4797822b41488a0e2a04bc6af71213c23274"
+  }
+}
