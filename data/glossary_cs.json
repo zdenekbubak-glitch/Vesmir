@@ -578,5 +578,28 @@
     "variants": [],
     "note": "Schváleno v GitHub Issues (#34). Typický tlumený kmit při doznívání po vychýlení objektu, například po splynutí černých děr.",
     "status": "approved"
+  },
+  {
+    "term": "mean motion resonance",
+    "preferred": "dráhová rezonance",
+    "variants": [],
+    "note": "Schváleno v GitHub Issues (#35). Oběžné doby těles jsou v poměru malých celých čísel.",
+    "status": "approved"
+  },
+  {
+    "term": "extreme mass-ratio inspiral",
+    "preferred": "spirálovité přibližování těles s extrémním poměrem hmotností",
+    "variants": [
+      "EMRI"
+    ],
+    "note": "Schváleno v GitHub Issues (#36). Používat srozumitelné české vysvětlení, případně zkratku EMRI po jeho uvedení.",
+    "status": "approved"
+  },
+  {
+    "term": "light cone",
+    "preferred": "světelný kužel",
+    "variants": [],
+    "note": "Schváleno v GitHub Issues (#37). Vymezuje, odkud může světlo nebo jiný signál do daného místa a času dorazit, případně kam se odtud může šířit.",
+    "status": "approved"
   }
 ]
