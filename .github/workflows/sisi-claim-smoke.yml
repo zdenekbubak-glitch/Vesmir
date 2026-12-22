@@ -1,0 +1,32 @@
+name: Synthetic create-only claim smoke
+
+on:
+  push:
+    branches: [codex/sisi-claim-smoke]
+    paths: [.github/workflows/sisi-claim-smoke.yml]
+
+permissions:
+  contents: write
+
+jobs:
+  smoke:
+    if: github.ref == 'refs/heads/codex/sisi-claim-smoke'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Require 201 then conflict
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          endpoint="$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/contents/.github/probes/claims/$GITHUB_RUN_ID"
+          payload='{"message":"Synthetic claim smoke","content":"c3ludGhldGljCg==","branch":"codex/sisi-claim-smoke"}'
+          put() {
+            curl --silent --show-error --max-time 20 --output /dev/null --write-out '%{http_code}' \
+              -X PUT -H "Authorization: Bearer $GH_TOKEN" -H 'Content-Type: application/json' \
+              --data "$payload" "$endpoint"
+          }
+          first=$(put)
+          second=$(put)
+          printf 'First claim HTTP %s; second claim HTTP %s\n' "$first" "$second"
+          test "$first" = 201
+          case "$second" in 409|422) ;; *) exit 1 ;; esac
