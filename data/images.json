@@ -1,5 +1,26 @@
 [
   {
+    "id": "apod-2026-12-22",
+    "title": "Hvězdy tančí a zpívají s misí Gaia",
+    "caption": "Mise Gaia Evropské vesmírné agentury sledovala během jedenácti let polohy miliard nebeských objektů na obloze. Pohyb hvězd určuje jejich vlastní pohyb Mléčnou dráhou a paralaxa vznikající oběhem sondy i Země kolem Slunce. Skutečný pohyb je ve videu více než 100 000krát zvětšen a u nejjasnějších hvězd je doprovázen i zvukovým znázorněním.",
+    "thumb": "assets/gallery/apod-2026-12-22.jpg",
+    "image": "assets/gallery/apod-2026-12-22.jpg",
+    "source": "NASA APOD",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
+    "published": "2026-12-22",
+    "credit": "ESA/Gaia/DPAC ; Animation and sonification by Valentin Reichel, background visual created by A. Moitinho.",
+    "creator": {
+      "@type": "Organization",
+      "name": "ESA/Gaia/DPAC ; Animation and sonification by Valentin Reichel, background visual created by A. Moitinho."
+    },
+    "copyrightNotice": "ESA/Gaia/DPAC ; Animation and sonification by Valentin Reichel, background visual created by A. Moitinho.",
+    "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
+    "original_title": "Stars Dance and Sing with Gaia",
+    "lang": "cs",
+    "needs_translation": false,
+    "inserted_at": "2026-12-22T08:32:03.546307+00:00"
+  },
+  {
     "id": "apod-2026-12-21",
     "title": "NGC 1365: Velká spirální galaxie s příčkou",
     "caption": "Velká spirální galaxie s příčkou NGC 1365 se nachází zhruba 60 milionů světelných let daleko v kupě galaxií v Peci a připomíná osamocený vesmírný ostrov. Její nápadná centrální příčka vhání plyn k supermasivní černé díře, která podle rentgenových pozorování rotuje rychlostí blízkou rychlosti světla. Infračervená pozorování navíc odhalila intenzivní tvorbu hvězd, jež zde probíhá desetkrát rychleji než v naší Mléčné dráze.",
