@@ -66,7 +66,22 @@ def read_public(http, url):
     return response.content
 
 
-def publisher(http, contents, day, items_by_channel, read_live):
+def validate_x_copy(text):
+    if "\n" in text or "\r" in text or sum(1 if ord(char) <= 0x10FF else 2 for char in text) > 280:
+        raise ValueError("Approved X copy must be one paragraph of at most 280 weighted characters")
+
+
+def render_card(item, text):
+    validate_x_copy(text)
+    with tempfile.TemporaryDirectory() as tmp:
+        card = Path(tmp) / "card.jpg"
+        if generate(dict(item, summary=text), card, require_full_copy=True) is None:
+            raise ValueError("Approved X text does not fit the existing card layout")
+        return card.read_bytes()
+
+
+def publisher(http, contents, day, items_by_channel, read_live, cards=None,
+              before_send=lambda payload: None):
     def send(channel, payload):
         item = items_by_channel[channel]
         target = payload["article_url"]
@@ -75,17 +90,14 @@ def publisher(http, contents, day, items_by_channel, read_live):
             if sha256(image) != payload["image_sha256"]:
                 raise ValueError("Bluesky image changed before send")
             publish_bluesky(item, day, os.environ["BLUESKY_HANDLE"], os.environ["BLUESKY_APP_PASSWORD"],
-                            target, approved_text=payload["text"], approved_image=image)
+                            target, approved_text=payload["text"], approved_image=image,
+                            before_create=lambda: before_send(payload))
             return "checked"
         link = payload["tracked_url"]
         text = payload["text"]
         data = {"channelId": CHANNELS[channel], "mode": "shareNow", "schedulingType": "automatic"}
         if channel == "x":
-            with tempfile.TemporaryDirectory() as tmp:
-                card = Path(tmp) / "card.jpg"
-                if generate(dict(item, summary=text), card, require_full_copy=True) is None:
-                    raise ValueError("Approved X text does not fit the existing card layout")
-                card_bytes = card.read_bytes()
+            card_bytes = cards[channel] if cards is not None else render_card(item, text)
             path = f".github/social-cards/{day}.jpg"
             version = contents.create(path, card_bytes)
             if not version:
@@ -101,6 +113,7 @@ def publisher(http, contents, day, items_by_channel, read_live):
         else:
             data.update(text=text + "\n\n" + link, assets=[],
                         metadata={"facebook": {"type": "post", "linkAttachment": {"url": link}}})
+        before_send(payload)
         try:
             response = http.post("https://api.buffer.com", timeout=30, allow_redirects=False,
                                  headers={"Authorization": "Bearer " + os.environ["BUFFER_API_KEY"]},
@@ -116,7 +129,8 @@ def publisher(http, contents, day, items_by_channel, read_live):
             raise RuntimeError("Unconfirmed Buffer result")
         receipt(channel, "daily", post_key(channel, "daily", day), item["title"],
                 post["id"], post.get("status"), target=target)
-        return post.get("status") or "submitted"
+        status = (post.get("status") or "submitted").lower()
+        return "failed" if status in {"error", "failed"} else status
     return send
 
 
@@ -170,6 +184,18 @@ def main():
         print("Daily release already recorded.")
         return
     live = lambda url: read_public(requests, url)
+    cards = {}
+
+    def prepare(channel, payload):
+        if channel == "x":
+            cards[channel] = render_card(selected[channel], payload["text"])
+
+    def before_send(payload):
+        target = payload["article_url"]
+        if (live(SITE + "data/news.json") != source_news
+                or sha256(live(target)) != marker["pages"][target]
+                or sha256(live(payload["image_url"])) != payload["image_sha256"]):
+            raise ValueError("Live content changed before the publishing API call")
     for channel, payload in marker["channels"].items():
         target = targets[channel]
         parser = OpenGraphImage()
@@ -183,11 +209,12 @@ def main():
         morning_lead=manifest["x_id"], channel_targets=targets,
         tracked_url=lambda url, channel, date: tracked_url(url, channel, "daily", post_key(channel, "daily", date)),
         was_published=lambda date, channel: post_key(channel, "daily", date) in receipts,
-        claim=contents.claim, publish=publisher(requests, contents, day, selected, live),
+        claim=contents.claim, publish=publisher(requests, contents, day, selected, live, cards, before_send),
+        prepare=prepare,
     )
     print(json.dumps(result))
-    if "ambiguous" in result.values():
-        raise RuntimeError("An attempted publication requires manual verification")
+    if {"ambiguous", "failed", "claim-conflict", "claim-unconfirmed", "live-drift"} & set(result.values()):
+        raise RuntimeError("One or more channels require manual verification")
 
 
 if __name__ == "__main__":

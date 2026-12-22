@@ -44,7 +44,7 @@ class DispatchTest(unittest.TestCase):
 
     def test_timeout_and_repeat(self):
         self.assertEqual(dispatch(self.marker, **self.args)["x"], "ambiguous")
-        self.assertEqual(set(dispatch(self.marker, **self.args).values()), {"skipped"})
+        self.assertEqual(set(dispatch(self.marker, **self.args).values()), {"claim-conflict"})
         self.assertEqual(len(self.calls), 3)
 
     def test_missing_approval_and_wrong_owner(self):
@@ -66,5 +66,5 @@ class DispatchTest(unittest.TestCase):
         self.args["channel_targets"].pop("x")
         result = dispatch(self.marker, **dict(self.args, morning_lead=None,
                           was_published=lambda day, channel: channel == "facebook"))
-        self.assertEqual(result, {"bluesky": "accepted", "facebook": "skipped"})
+        self.assertEqual(result, {"bluesky": "accepted", "facebook": "recorded"})
         self.assertEqual(self.calls[0][1], self.marker["channels"]["bluesky"]["text"])

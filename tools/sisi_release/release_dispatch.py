@@ -4,7 +4,8 @@ from gate import OWNER, check_url, sha256, validate, validate_event, validate_pa
 
 def dispatch(marker, *, event, changed, marker_path, release_ref, owner_id,
              today, source_sha, source_news, read_live, morning_sha, morning_run,
-             morning_lead, channel_targets, tracked_url, was_published, claim, publish):
+             morning_lead, channel_targets, tracked_url, was_published, claim, publish,
+             prepare=lambda channel, payload: None):
     """claim(day, channel) must atomically persist before returning True."""
     validate_event(event, changed, marker_path, expected_ref=release_ref)
     if not owner_id or event["sender"].get("id") != owner_id:
@@ -36,13 +37,31 @@ def dispatch(marker, *, event, changed, marker_path, release_ref, owner_id,
         attempted=False, published=False,
     )
     results = {}
+    pending = []
     for channel in channels:
+        prepare(channel, marker["channels"][channel])
+        if was_published(today, channel):
+            results[channel] = "recorded"
+            continue
+        pending.append(channel)
+    for channel in pending:
         payload = marker["channels"][channel]
-        if was_published(today, channel) or not claim(today, channel):
-            results[channel] = "skipped"
+        try:
+            if not claim(today, channel):
+                results[channel] = "claim-conflict"
+                continue
+        except Exception:
+            results[channel] = "claim-unconfirmed"
             continue
         try:
+            if (read_live("https://kosmonovinky.cz/data/news.json") != source_news
+                    or sha256(read_live(payload["article_url"])) != marker["pages"][payload["article_url"]]
+                    or sha256(read_live(payload["image_url"])) != payload["image_sha256"]):
+                results[channel] = "live-drift"
+                continue
             results[channel] = publish(channel, payload)
         except TimeoutError:
             results[channel] = "ambiguous"
+        except Exception:
+            results[channel] = "failed"
     return results

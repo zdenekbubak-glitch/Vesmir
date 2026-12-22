@@ -220,7 +220,7 @@ def confirm_publication(item, day, did, key, target):
     return
 
 
-def publish(item, day, handle, password, target, *, approved_text=None, approved_image=None):
+def publish(item, day, handle, password, target, *, approved_text=None, approved_image=None, before_create=None):
     session = api('https://bsky.social', 'com.atproto.server.createSession',
                   payload={'identifier': handle, 'password': password})
     did, token = session['did'], session['accessJwt']
@@ -281,6 +281,8 @@ def publish(item, day, handle, password, target, *, approved_text=None, approved
         'createdAt': datetime.now(timezone.utc).isoformat().replace('+00:00', 'Z'),
         'embed': embed,
     }
+    if before_create:
+        before_create()
     try:
         result = api(pds, 'com.atproto.repo.createRecord', token=token, payload={
             'repo': did, 'collection': COLLECTION, 'rkey': key, 'record': record,

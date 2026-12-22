@@ -8,7 +8,8 @@ from unittest.mock import patch
 import requests
 
 from gate import sha256
-from publish_release import Contents, publisher
+from build_release_marker import build
+from publish_release import Contents, publisher, validate_x_copy
 from release_dispatch import dispatch
 from social_tracking import post_key
 import test_release_dispatch
@@ -30,6 +31,71 @@ class FakeGitHub:
 
 
 class IntegrationTests(unittest.TestCase):
+    def test_marker_builder_binds_live_bytes_and_whole_copy(self):
+        source, morning = "a" * 40, "b" * 40
+        day = "2026-12-22"
+        news = json.dumps([{"id": "test", "title": "Článek"}]).encode()
+        manifest = json.dumps({"day": day, "link_id": "test", "x_id": None, "run": 11}).encode()
+        target = "https://kosmonovinky.cz/clanky/clanek-0.html"
+        image = "https://kosmonovinky.cz/assets/test.jpg"
+        live = {"https://kosmonovinky.cz/data/news.json": news, image: b"image",
+                target: f'<meta property="og:image" content="{image}">'.encode()}
+        text = {"facebook": "Celá věta.", "bluesky": "Druhá věta."}
+        with patch("build_release_marker.git", side_effect=[b"", b"", manifest, news]):
+            marker = build(day, morning, source, text, live.__getitem__)
+        self.assertEqual(marker["source_news_sha256"], sha256(news))
+        self.assertEqual(marker["pages"], {target: sha256(live[target])})
+        self.assertEqual(marker["channels"]["facebook"]["text"], text["facebook"])
+
+    def test_x_format_and_length(self):
+        validate_x_copy("a" * 279 + ".")
+        for text in ("a" * 280 + ".", "Věta.\n\nDruhá věta."):
+            with self.assertRaises(ValueError):
+                validate_x_copy(text)
+
+    def test_preflight_is_complete_before_first_claim(self):
+        fixture = test_release_dispatch.DispatchTest()
+        fixture.setUp()
+        self.addCleanup(fixture.doCleanups)
+        claims = []
+
+        def prepare(channel, payload):
+            if channel == "x":
+                raise ValueError("X card cannot be rendered")
+
+        with self.assertRaisesRegex(ValueError, "X card"):
+            dispatch(fixture.marker, **dict(fixture.args, prepare=prepare,
+                     claim=lambda *args: claims.append(args)))
+        self.assertEqual(claims, [])
+
+    def test_drift_after_first_claim_and_independent_failure_results(self):
+        fixture = test_release_dispatch.DispatchTest()
+        fixture.setUp()
+        self.addCleanup(fixture.doCleanups)
+        original = fixture.args["claim"]
+        url = next(iter(fixture.marker["pages"]))
+
+        def claim(day, channel):
+            if channel == "x":
+                fixture.live[url] = b"later update"
+            return original(day, channel)
+
+        results = dispatch(fixture.marker, **dict(fixture.args, claim=claim,
+                           publish=lambda c, p: "failed" if c == "facebook" else "sent"))
+        self.assertEqual(results, {"bluesky": "sent", "facebook": "failed", "x": "live-drift"})
+
+    def test_buffer_failed_status_preserves_receipt(self):
+        def fake_post(*args, **kwargs):
+            return SimpleNamespace(status_code=200,
+                                   json=lambda: {"data": {"createPost": {"post": {"id": "fake", "status": "error"}}}})
+        send = publisher(SimpleNamespace(post=fake_post), None, "2026-12-22",
+                         {"facebook": {"title": "Článek"}}, None)
+        payload = {"text": "Celá věta.", "article_url": "https://kosmonovinky.cz/clanky/test.html",
+                   "tracked_url": "https://kosmonovinky.cz/clanky/test.html?utm_source=facebook"}
+        with patch.dict(os.environ, {"BUFFER_API_KEY": "fake"}), patch("publish_release.receipt") as receipt:
+            self.assertEqual(send("facebook", payload), "failed")
+            self.assertEqual(receipt.call_args.args[5], "error")
+
     def test_two_instances_and_abandoned_claim(self):
         server = FakeGitHub()
         one = Contents(server, "owner/repo", "fake")
@@ -82,7 +148,7 @@ class IntegrationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "current daily data drift"):
             dispatch(fixture.marker, **args)
         fixture.live[url] = approved
-        self.assertEqual(set(dispatch(fixture.marker, **args).values()), {"skipped"})
+        self.assertEqual(set(dispatch(fixture.marker, **args).values()), {"recorded"})
         self.assertEqual(fixture.calls, [])
 
     def test_bluesky_gets_exact_approved_copy_and_verified_image(self):
@@ -92,7 +158,9 @@ class IntegrationTests(unittest.TestCase):
         with patch.dict(os.environ, {"BLUESKY_HANDLE": "fake", "BLUESKY_APP_PASSWORD": "fake"}):
             with patch("publish_release.publish_bluesky") as send:
                 self.assertEqual(bsky("bluesky", payload), "checked")
-                self.assertEqual(send.call_args.kwargs, {"approved_text": "Celá věta.", "approved_image": b"image"})
+                self.assertEqual(send.call_args.kwargs["approved_text"], "Celá věta.")
+                self.assertEqual(send.call_args.kwargs["approved_image"], b"image")
+                self.assertTrue(callable(send.call_args.kwargs["before_create"]))
     def test_x_renders_fresh_card_and_checks_buffer_attachment(self):
         created = {}
         posted = []
