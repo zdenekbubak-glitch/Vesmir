@@ -87,7 +87,6 @@ class OpenGraphImage(HTMLParser):
 
 
 def prepare_image(target):
-    from PIL import Image, ImageOps
     with urlopen(target, timeout=20) as response:
         parser = OpenGraphImage()
         parser.feed(response.read().decode('utf-8'))
@@ -100,6 +99,11 @@ def prepare_image(target):
         raise RuntimeError('Obrázek článku nemá očekávanou adresu.')
     with urlopen(url, timeout=20) as response:
         data = response.read(10_000_001)
+    return prepare_image_bytes(data)
+
+
+def prepare_image_bytes(data):
+    from PIL import Image, ImageOps
     if len(data) > 10_000_000:
         raise RuntimeError('Obrázek článku je příliš velký.')
     with Image.open(BytesIO(data)) as original:
@@ -216,7 +220,7 @@ def confirm_publication(item, day, did, key, target):
     return
 
 
-def publish(item, day, handle, password, target):
+def publish(item, day, handle, password, target, *, approved_text=None, approved_image=None):
     session = api('https://bsky.social', 'com.atproto.server.createSession',
                   payload={'identifier': handle, 'password': password})
     did, token = session['did'], session['accessJwt']
@@ -249,8 +253,10 @@ def publish(item, day, handle, password, target):
         return
     embed = article_embed(item, target, day)
     try:
-        data = prepare_image(target)
+        data = prepare_image_bytes(approved_image) if approved_image is not None else prepare_image(target)
     except (OSError, ValueError, RuntimeError) as exc:
+        if approved_image is not None:
+            raise
         print(f'::warning::Bluesky: náhled obrázku není dostupný ({exc}).')
         data = None
     if data:
@@ -262,6 +268,14 @@ def publish(item, day, handle, password, target):
     else:
         print('Bluesky: zveřejním klikací kartu bez náhledu obrázku.')
     text, facets = compose(item, target, day)
+    if approved_text is not None:
+        text = approved_text + '\n\n' + SITE_URL
+        if len(text) > 300:
+            raise ValueError('Approved Bluesky copy does not fit')
+        facets[0]['index'] = {
+            'byteStart': len(text[:-len(SITE_URL)].encode('utf-8')),
+            'byteEnd': len(text.encode('utf-8')),
+        }
     record = {
         '$type': COLLECTION, 'text': text, 'facets': facets, 'langs': ['cs'],
         'createdAt': datetime.now(timezone.utc).isoformat().replace('+00:00', 'Z'),

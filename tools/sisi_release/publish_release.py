@@ -1,0 +1,194 @@
+"""Entry point for the explicit daily social release workflow."""
+import base64
+import json
+import os
+import subprocess
+import sys
+import tempfile
+from datetime import datetime, timezone
+from pathlib import Path
+from urllib.parse import urljoin, urlsplit
+
+import requests
+
+from gate import HEX40, sha256, validate_event
+from release_dispatch import dispatch
+
+sys.path.insert(0, str(Path("scripts").resolve()))
+from generate_x_card import generate
+from post_bluesky import OpenGraphImage, publish as publish_bluesky
+from social_tracking import article_url, post_key, receipt, tracked_url
+
+BRANCH = "kn-social-release"
+SITE = "https://kosmonovinky.cz/"
+CHANNELS = {"x": "6acb6eaa778b240e2fd5fb5d", "facebook": "6ad13365778b240e2f1e1c2b"}
+MUTATION = """mutation Release($input: CreatePostInput!) {
+  createPost(input: $input) { ... on PostActionSuccess { post { id status } } }
+}"""
+
+
+def git(*args):
+    return subprocess.check_output(["git", *args])
+
+
+class Contents:
+    def __init__(self, http, repository, token):
+        self.http = http
+        self.repository = repository
+        self.headers = {"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"}
+
+    def create(self, path, data):
+        # No SHA, so GitHub refuses to replace an existing object. Never retry
+        # uncertain writes or allow a non-201 response to grant a claim.
+        response = self.http.put(
+            f"https://api.github.com/repos/{self.repository}/contents/{path}",
+            headers=self.headers, timeout=20, allow_redirects=False,
+            json={"message": "Reserve daily social operation", "branch": BRANCH,
+                  "content": base64.b64encode(data).decode("ascii")},
+        )
+        if response.status_code in (409, 422):
+            return None
+        if response.status_code != 201:
+            raise RuntimeError(f"GitHub create-only write returned HTTP {response.status_code}")
+        return response.json()["commit"]["sha"]
+
+    def claim(self, day, channel):
+        return bool(self.create(f".github/social-attempts/{day}/{channel}", b"attempted\n"))
+
+
+def read_public(http, url):
+    parsed = urlsplit(url)
+    if parsed.scheme != "https" or parsed.netloc != "kosmonovinky.cz":
+        raise ValueError("Unexpected live origin")
+    response = http.get(url, headers={"Cache-Control": "no-cache"}, timeout=20, allow_redirects=False)
+    if response.status_code != 200:
+        raise RuntimeError("Live content is unavailable")
+    return response.content
+
+
+def publisher(http, contents, day, items_by_channel, read_live):
+    def send(channel, payload):
+        item = items_by_channel[channel]
+        target = payload["article_url"]
+        if channel == "bluesky":
+            image = read_live(payload["image_url"])
+            if sha256(image) != payload["image_sha256"]:
+                raise ValueError("Bluesky image changed before send")
+            publish_bluesky(item, day, os.environ["BLUESKY_HANDLE"], os.environ["BLUESKY_APP_PASSWORD"],
+                            target, approved_text=payload["text"], approved_image=image)
+            return "checked"
+        link = payload["tracked_url"]
+        text = payload["text"]
+        data = {"channelId": CHANNELS[channel], "mode": "shareNow", "schedulingType": "automatic"}
+        if channel == "x":
+            with tempfile.TemporaryDirectory() as tmp:
+                card = Path(tmp) / "card.jpg"
+                if generate(dict(item, summary=text), card, require_full_copy=True) is None:
+                    raise ValueError("Approved X text does not fit the existing card layout")
+                card_bytes = card.read_bytes()
+            path = f".github/social-cards/{day}.jpg"
+            version = contents.create(path, card_bytes)
+            if not version:
+                raise RuntimeError("Unable to create the daily X card")
+            url = f"https://raw.githubusercontent.com/{contents.repository}/{version}/{path}"
+            media = http.get(url, timeout=20, allow_redirects=False)
+            if media.status_code != 200 or media.content != card_bytes:
+                raise RuntimeError("The exact rendered X card is unavailable")
+            assets = [{"image": {"url": url}}]
+            data.update(text=text, assets=assets, metadata={"twitter": {"thread": [
+                {"text": text, "assets": assets}, {"text": link},
+            ]}})
+        else:
+            data.update(text=text + "\n\n" + link, assets=[],
+                        metadata={"facebook": {"type": "post", "linkAttachment": {"url": link}}})
+        try:
+            response = http.post("https://api.buffer.com", timeout=30, allow_redirects=False,
+                                 headers={"Authorization": "Bearer " + os.environ["BUFFER_API_KEY"]},
+                                 json={"query": MUTATION, "variables": {"input": data}})
+        except requests.RequestException:
+            raise TimeoutError("Unconfirmed Buffer result") from None
+        if response.status_code != 200:
+            raise RuntimeError("Unconfirmed Buffer result")
+        body = response.json()
+        post = (body.get("data") or {}).get("createPost") or {}
+        post = post.get("post") or {}
+        if body.get("errors") or not post.get("id"):
+            raise RuntimeError("Unconfirmed Buffer result")
+        receipt(channel, "daily", post_key(channel, "daily", day), item["title"],
+                post["id"], post.get("status"), target=target)
+        return post.get("status") or "submitted"
+    return send
+
+
+def main():
+    day = datetime.now(timezone.utc).date().isoformat()
+    event = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_bytes())
+    marker_path = f".github/social-releases/{day}.json"
+    revision = event["after"]
+    if not HEX40.fullmatch(revision) or git("rev-parse", "HEAD").decode().strip() != revision:
+        raise ValueError("Wrong trigger revision")
+    change = git("diff-tree", "--no-commit-id", "--name-status", "-r", revision).decode().splitlines()
+    changed = [(p, status) for status, p in (line.split("\t") for line in change)]
+    validate_event(event, changed, marker_path, expected_ref=f"refs/heads/{BRANCH}")
+    if git("rev-list", "--parents", "-n", "1", revision).decode().split() != [revision, event["before"]]:
+        raise ValueError("Marker push must contain a single commit")
+    # The release branch can be prepared early, but only the cutover on main
+    # activates its publisher. Require the exact reviewed code from main.
+    for path in (".github/workflows/daily-social-release.yml", "tools/sisi_release/gate.py",
+                 "tools/sisi_release/release_dispatch.py", "tools/sisi_release/publish_release.py",
+                 "scripts/post_bluesky.py", "scripts/generate_x_card.py", "scripts/social_tracking.py"):
+        if git("show", f"origin/main:{path}") != git("show", f"HEAD:{path}"):
+            raise ValueError("Release code does not match the deployed cutover")
+    marker = json.loads(Path(marker_path).read_bytes())
+    source, morning = marker["source_sha"], marker["original_sha"]
+    for sha in (source, morning):
+        if not HEX40.fullmatch(sha):
+            raise ValueError("Invalid source revision")
+    git("merge-base", "--is-ancestor", morning, source)
+    git("merge-base", "--is-ancestor", source, "origin/main")
+    manifest_path = f"data/daily-social-morning/{day}.json"
+    manifest = json.loads(git("show", f"{morning}:{manifest_path}"))
+    if manifest["day"] != day or not manifest["link_id"]:
+        raise ValueError("No eligible morning article")
+    if git("log", "-1", "--format=%H", source, "--", manifest_path).decode().strip() != morning:
+        raise ValueError("Wrong original morning manifest commit")
+    source_news = git("show", f"{source}:data/news.json")
+    items = json.loads(source_news)
+    by_id = {item["id"]: item for item in items}
+    selected = {c: by_id[manifest["link_id"]] for c in ("facebook", "bluesky")}
+    if manifest["x_id"]:
+        selected["x"] = by_id[manifest["x_id"]]
+    for item in selected.values():
+        if (item.get("inserted_at", "")[:10] != day or item.get("lang") != "cs"
+                or item.get("needs_translation")):
+            raise ValueError("Morning identity is no longer eligible")
+    targets = {c: article_url(item, items) for c, item in selected.items()}
+    repo = os.environ["GITHUB_REPOSITORY"]
+    contents = Contents(requests, repo, os.environ["GH_TOKEN"])
+    receipts = {row["key"] for row in json.loads(git("show", "origin/main:data/social_posts.json"))}
+    if all(post_key(channel, "daily", day) in receipts for channel in selected):
+        print("Daily release already recorded.")
+        return
+    live = lambda url: read_public(requests, url)
+    for channel, payload in marker["channels"].items():
+        target = targets[channel]
+        parser = OpenGraphImage()
+        parser.feed(live(target).decode("utf-8"))
+        if not parser.image or urljoin(target, parser.image) != payload["image_url"]:
+            raise ValueError("Approved image is not the selected article's live image")
+    result = dispatch(
+        marker, event=event, changed=changed, marker_path=marker_path, release_ref=f"refs/heads/{BRANCH}",
+        owner_id=event["repository"]["owner"]["id"], today=day, source_sha=source,
+        source_news=source_news, read_live=live, morning_sha=morning, morning_run=manifest["run"],
+        morning_lead=manifest["x_id"], channel_targets=targets,
+        tracked_url=lambda url, channel, date: tracked_url(url, channel, "daily", post_key(channel, "daily", date)),
+        was_published=lambda date, channel: post_key(channel, "daily", date) in receipts,
+        claim=contents.claim, publish=publisher(requests, contents, day, selected, live),
+    )
+    print(json.dumps(result))
+    if "ambiguous" in result.values():
+        raise RuntimeError("An attempted publication requires manual verification")
+
+
+if __name__ == "__main__":
+    main()

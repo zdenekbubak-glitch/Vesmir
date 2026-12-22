@@ -1,0 +1,38 @@
+name: Denní sítě po redakční kontrole
+
+on:
+  push:
+    branches: [kn-social-release]
+    paths: ['.github/social-releases/*.json']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kn-daily-social-release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    if: github.ref == 'refs/heads/kn-social-release' && github.actor == 'zdenekbubak-glitch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --only-binary=lxml -r requirements.txt
+      - run: git fetch origin refs/heads/main:refs/remotes/origin/main
+      - name: Validate and release
+        run: python tools/sisi_release/publish_release.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          BLUESKY_HANDLE: zdenekbubak.bsky.social
+          BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
+      - name: Save independent publication receipts
+        if: always()
+        run: python scripts/save_social_posts.py
