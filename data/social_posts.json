@@ -2359,9 +2359,13 @@
     "key": "bluesky_daily_26e2652b0ec902832400",
     "title": "Jak často splývají černé díry po prvních hvězdách?",
     "platform_id": "at://did:plc:u4vdq6dadnb6fa2hhajck26f/app.bsky.feed.post/3n5cb4u5k22ep",
-    "status": "stored_pending_visibility",
+    "status": "published",
     "target": "https://kosmonovinky.cz/clanky/prvni-hvezdy-a-jejich-cerne-diry-spolecne-limity-z-jwst-2612363751.html",
-    "recorded_at": "2026-12-23T08:47:06.999433+00:00"
+    "recorded_at": "2026-12-23T08:47:06.999433+00:00",
+    "last_check_attempt_at": "2026-12-23T09:04:01.305600+00:00",
+    "publication_checked_at": "2026-12-23T09:04:01.305600+00:00",
+    "publication_check_source": "bluesky",
+    "publication_check_result": "verified"
   },
   {
     "source": "facebook",
@@ -2372,5 +2376,15 @@
     "status": "sent",
     "target": "https://kosmonovinky.cz/clanky/prvni-hvezdy-a-jejich-cerne-diry-spolecne-limity-z-jwst-2612363751.html",
     "recorded_at": "2026-12-23T08:47:17.610692+00:00"
+  },
+  {
+    "source": "x",
+    "kind": "quote",
+    "key": "x_quote_bf84922998b17caaaac5",
+    "title": "Updated Post: Helium po velkém třesku: S rekordní přesností určili klíčovou veličinu raného vesmíru https://t.co/5n1o78BJR9",
+    "platform_id": "6b2b8e80f246ed45ed087c4f",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/",
+    "recorded_at": "2026-12-23T09:04:01.470395+00:00"
   }
 ]
