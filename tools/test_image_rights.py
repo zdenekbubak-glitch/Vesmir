@@ -4,7 +4,7 @@ import copy
 import json
 from pathlib import Path
 import unittest
-from image_rights import source_metadata, image_rights, apply_rights
+from image_rights import source_metadata, image_rights, apply_rights, editorial_usage_url
 from assign_article_images import image_schema, gallery_image_schema
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -56,11 +56,37 @@ class RightsTests(unittest.TestCase):
             data = image_schema(entry, 'https://kosmonovinky.cz')
             for field in ('creator','copyrightNotice'):
                 if entry.get(field): self.assertEqual(entry[field],data[field])
-            self.assertEqual(entry['license_url'], data['license'])
+            if entry.get('kind') == 'výtvarná ilustrace s AI' and editorial_usage_url(entry):
+                self.assertNotIn('license', data)
+            else:
+                self.assertEqual(entry['license_url'], data['license'])
         for entry in json.loads((ROOT/'data/images.json').read_text(encoding='utf8')):
             data=gallery_image_schema(entry,'https://kosmonovinky.cz',entry.get('image'))
             for field in ('creator','copyrightNotice'):
                 if entry.get(field): self.assertEqual(entry[field],data[field])
+
+    def test_editorial_ai_terms_are_not_a_license(self):
+        base = 'https://kosmonovinky.cz'
+        for provider, terms in (
+            ('ImageGen', 'https://openai.com/policies/terms-of-use/'),
+            ('Gemini', 'https://ai.google.dev/gemini-api/terms'),
+        ):
+            credit = 'Kosmologické novinky / ' + provider
+            entry = {'id': 'ai', 'kind': 'výtvarná ilustrace s AI', 'credit': credit,
+                     'caption': 'Test', 'source': terms, 'license_url': terms}
+            for data in (image_schema(entry, base), gallery_image_schema(entry, base, '/ai.jpg')):
+                with self.subTest(provider=provider, schema=data['contentUrl']):
+                    self.assertNotIn('license', data)
+                    self.assertEqual(base + '/pouziti-obrazku.html#pouziti', data['acquireLicensePage'])
+                    self.assertEqual(credit, data['creditText'])
+
+    def test_editorial_diagram_keeps_cc_by_license(self):
+        base = 'https://kosmonovinky.cz'
+        cc_by = 'https://creativecommons.org/licenses/by/4.0/'
+        entry = {'id': 'diagram', 'kind': 'vlastní schéma', 'credit': 'Kosmologické novinky',
+                 'caption': 'Test', 'source': base, 'license_url': cc_by}
+        self.assertEqual(cc_by, image_schema(entry, base)['license'])
+        self.assertEqual(cc_by, gallery_image_schema(entry, base, '/diagram.jpg')['license'])
 
     def test_source_credit_does_not_get_truncated(self):
         name = 'A named contributor; ' * 25
