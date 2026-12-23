@@ -292,36 +292,36 @@ def interactive_map_card(map_url, image, width, height, title, description, *, t
     )
 
 
-def black_hole_map_video():
-    """Optional video tour for the black-hole explainer, activated only on click."""
-    return '''      <section id="map-video" aria-labelledby="map-video-title" style="margin:1rem 0 1.4rem;padding:clamp(12px,2vw,18px);border:1px solid #587594;border-radius:12px;background:#14263c">
-    <h3 id="map-video-title" style="margin:0 0 .45rem;font-size:1.12rem">Krátká prohlídka mapy černých děr</h3>
-    <p>Od okolí Slunce až ke středu Mléčné dráhy. Ve videu uvidíte, jak se liší vzdálenosti kandidáta Gaia BH21, černé díry Gaia BH1 a Sagittarius A*.</p>
-    <p class="meta">33 sekund · bez zvuku. Přehrávač YouTube se načte až po kliknutí.</p>
-    <button id="map-video-play" type="button" aria-controls="map-video-player" style="font:inherit;font-weight:650;color:#edf4ff;background:#16283f;border:1px solid #91d6ff;border-radius:8px;min-height:44px;padding:.55rem .8rem;cursor:pointer" hidden>▶ Přehrát video (0:33)</button>
+def map_video(*, video_id, map_url, title, description, note='', time_label='', duration=''):
+    """Static editorial content. Load the player only on click."""
+    return f'''      <section id="map-video" aria-labelledby="map-video-title" style="margin:1rem 0 1.4rem;padding:clamp(12px,2vw,18px);border:1px solid #587594;border-radius:12px;background:#14263c">
+    <h3 id="map-video-title" style="margin:0 0 .45rem;font-size:1.12rem">{esc(title)}</h3>
+    <p>{esc(description)}</p>
+    <p class="meta">{note}Přehrávač YouTube se načte až po kliknutí.</p>
+    <button id="map-video-play" type="button" aria-controls="map-video-player" style="font:inherit;font-weight:650;color:#edf4ff;background:#16283f;border:1px solid #91d6ff;border-radius:8px;min-height:44px;padding:.55rem .8rem;cursor:pointer" hidden>▶ Přehrát video{time_label}</button>
     <div id="map-video-player" style="max-width:320px;margin:.8rem auto 0" hidden></div>
-    <p style="margin:.75rem 0 .3rem"><a href="/assets/kosmopedie/blizke-cerne-diry.html" style="display:inline-block;padding:.55rem .8rem;border:1px solid #91d6ff;border-radius:8px;color:#91d6ff;font-weight:650;text-decoration:underline">Otevřít interaktivní 3D mapu →</a></p>
-    <p class="meta" style="margin:.5rem 0 0"><a href="https://www.youtube.com/shorts/IyxvPD0y9-g" target="_blank" rel="noopener noreferrer">Otevřít video na YouTube</a></p>
+    <p style="margin:.75rem 0 .3rem"><a href="{map_url}" style="display:inline-block;padding:.55rem .8rem;border:1px solid #91d6ff;border-radius:8px;color:#91d6ff;font-weight:650;text-decoration:underline">Otevřít interaktivní 3D mapu →</a></p>
+    <p class="meta" style="margin:.5rem 0 0"><a href="https://www.youtube.com/shorts/{video_id}" target="_blank" rel="noopener noreferrer">Otevřít video na YouTube</a></p>
   </section>
   <script>
-    (() => {
+    (() => {{
       const button = document.getElementById('map-video-play');
       const container = document.getElementById('map-video-player');
       button.hidden = false;
-      button.addEventListener('click', () => {
+      button.addEventListener('click', () => {{
         const player = document.createElement('iframe');
-        player.title = 'Krátká prohlídka mapy černých děr (33 sekund)';
+        player.title = '{title}{duration}';
         player.style.cssText = 'display:block;border:0;width:100%;aspect-ratio:9/16;height:auto;border-radius:6px;background:#0a111f';
         player.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
         player.allowFullscreen = true;
         player.referrerPolicy = 'strict-origin-when-cross-origin';
-        player.src = 'https://www.youtube-nocookie.com/embed/IyxvPD0y9-g?autoplay=1&playsinline=1';
+        player.src = 'https://www.youtube-nocookie.com/embed/{video_id}?autoplay=1&playsinline=1';
         container.hidden = false;
         container.append(player);
         button.hidden = true;
         player.focus();
-      }, { once: true });
-    })();
+      }}, {{ once: true }});
+    }})();
   </script>
 
 '''
@@ -440,7 +440,19 @@ def main():
                 section += section_image_figure(section_image, image_link=map_image_links.get(section_image['id']))
                 section_images.append(section_image)
             if ex['id'] == 'exp-005' and sec.get('heading') == 'Kolik jich kolem nás je?':
-                section += black_hole_map_video()
+                section += map_video(
+                    video_id='IyxvPD0y9-g', map_url='/assets/kosmopedie/blizke-cerne-diry.html',
+                    title='Krátká prohlídka mapy černých děr',
+                    description='Od okolí Slunce až ke středu Mléčné dráhy. Ve videu uvidíte, jak se liší vzdálenosti kandidáta Gaia BH21, černé díry Gaia BH1 a Sagittarius A*.',
+                    note='33 sekund · bez zvuku. ', time_label=' (0:33)', duration=' (33 sekund)',
+                )
+            elif ex['id'] == 'exp-099' and sec.get('heading') == 'Prostorová mapa: kterým směrem sousedé leží?':
+                section += map_video(
+                    video_id='rNKtQ8e93K4', map_url='/assets/kosmopedie/nejblizsi-hvezdy.html',
+                    title='Kde jsou nejbližší hvězdy ke Slunci? | 3D mapa',
+                    description='Všimněte si, jak se při otáčení mapy mění zdánlivé rozestupy hvězd. '
+                                'Jejich vzdálenosti od Slunce přitom zůstávají stejné.',
+                )
             if sources:
                 section = '<section class="article-sources">\n' + section + '</section>\n'
             sec_html += section
