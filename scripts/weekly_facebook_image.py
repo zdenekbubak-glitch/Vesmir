@@ -15,12 +15,19 @@ from social_tracking import SPOOL, WEEKLY_IMAGE_KIND, post_key, tracked_url, wee
 KIND = WEEKLY_IMAGE_KIND
 BASE = 'https://kosmonovinky.cz/'
 CHANNEL = '6ad13365778b240e2f1e1c2b'  # Existing KN Facebook Page in Buffer.
-POSTS = (
+PILOT = (
     ('schema-tranzit-planety', 'Když planeta přejde před hvězdou, zakryje malou část jejího světla. Na křivce jasnosti se objeví pokles. Právě z takových poklesů astronomové hledají planety, které na snímku přímo nerozliší.'),
     ('schema-neutronove-hvezdy-pulsar', 'Pulsar funguje jako kosmický maják. Když rotace neutronové hvězdy natočí svazek záření k Zemi, zachytíme pulz. Opakování pulzů nám prozradí rychlost její rotace.'),
     ('schema-temna-hmota-2', 'Na okrajích mnoha galaxií obíhají hvězdy rychleji, než by odpovídalo rozložení viditelné hmoty. Na schématu je rozdíl vidět v průběhu křivek. Je to jeden z důvodů, proč astronomové počítají s halem temné hmoty.'),
     ('schema-dvojsterbina-zasahy', 'Jednotlivý elektron po sobě zanechá jediný bod. Až po mnoha zásazích vzniknou světlé a tmavé pásy. Právě rozdíl mezi jednotlivou stopou a výsledným obrazcem ukazuje vlnové chování elektronů.'),
 )
+JANUARY = {
+    date(2027, 1, 3): ('schema-slozeni-vesmiru', 'Hvězdy, planety i my se skládáme z běžné hmoty. Ta podle standardního kosmologického modelu tvoří asi 5 % celkové hustoty energie dnešního vesmíru. Jak se dělí zbytek?'),
+    date(2027, 1, 10): ('schema-interferometr-mereni', 'Laserový paprsek se rozdělí do dvou kolmých ramen. Když se světlo po odrazu znovu spojí, prozradí interference i nepatrnou změnu rozdílu délek obou drah.'),
+    date(2027, 1, 17): ('schema-rudy-posuv-cary', 'Při rudém posuvu z = 0,1 se čára na 400 nm posune na 440 nm a čára na 600 nm na 660 nm. Obě vlnové délky se prodlouží o 10 %, každá ale o jiný počet nanometrů.'),
+    date(2027, 1, 24): ('schema-relictni-zareni-recombination', 'Když se volné elektrony navázaly na protony a vznikly atomy vodíku, světlo se začalo mnohem méně rozptylovat. Dnes ho pozorujeme jako reliktní záření.'),
+}
+POSTS = PILOT + tuple(JANUARY.values())
 MUTATION = '''mutation WeeklyImage($input: CreatePostInput!) {
   createPost(input: $input) {
     ... on PostActionSuccess { post { id status assets { id mimeType } } }
@@ -36,7 +43,15 @@ def pilot_index(start, now):
     if days < 0 or days % 7 or not time(19, 15) <= now.time() < time(21, 15):
         return None
     index = days // 7
-    return index if index < len(POSTS) else None
+    return index if index < len(PILOT) else None
+
+
+def scheduled_index(start, now, january_enabled):
+    if now.date() < date(2027, 1, 1):
+        return pilot_index(start, now)
+    if january_enabled and now.date() in JANUARY and time(19, 15) <= now.time() < time(21, 15):
+        return len(PILOT) + tuple(JANUARY).index(now.date())
+    return None
 
 
 def plan(index):
@@ -90,9 +105,13 @@ def record(row):
     save_receipts()
 
 
+def read_ledger():
+    return json.loads(Path('data/social_posts.json').read_text(encoding='utf-8'))
+
+
 def publish(index, now):
     item, key, target, digest, payload = plan(index)
-    ledger = json.loads(Path('data/social_posts.json').read_text(encoding='utf-8'))
+    ledger = read_ledger()
     if any(row['key'] == key for row in ledger):
         print(f'{key}: pokus už je v evidenci')
         return
@@ -112,14 +131,17 @@ def main():
     args = parser.parse_args()
     if not args.publish:
         for index in range(len(POSTS)):
+            if index >= len(PILOT):
+                print(tuple(JANUARY)[index - len(PILOT)], '19:15 Europe/Prague')
             print(plan(index)[-1]['text'] + '\n')
         return
     if os.environ.get('FB_WEEKLY_IMAGE_ENABLED') != 'true':
-        raise SystemExit('Pilot čeká na aktivaci prostřednictvím FB_WEEKLY_IMAGE_ENABLED.')
+        raise SystemExit('Publikace čeká na aktivaci prostřednictvím FB_WEEKLY_IMAGE_ENABLED.')
     now = datetime.now(ZoneInfo('Europe/Prague'))
-    index = pilot_index(date.fromisoformat(os.environ['FB_WEEKLY_IMAGE_START']), now)
+    index = scheduled_index(date.fromisoformat(os.environ['FB_WEEKLY_IMAGE_START']), now,
+                            os.environ.get('FB_WEEKLY_IMAGE_JAN_2027') == 'true')
     if index is None:
-        print('Mimo publikační okno pilotu.')
+        print('Mimo publikační okno nebo leden není aktivní.')
         return
     publish(index, now)
 

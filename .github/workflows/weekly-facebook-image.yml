@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       publish:
-        description: Odeslat do Bufferu v platném okně pilotu
+        description: Odeslat do Bufferu v platném okně série
         type: boolean
         default: false
 
@@ -27,7 +27,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Zobrazit náhledy pilotu
+      - name: Zobrazit náhledy série
         if: ${{ !inputs.publish }}
         run: python scripts/weekly_facebook_image.py
       - name: Odeslat obrázek na Facebook přes Buffer
@@ -35,5 +35,6 @@ jobs:
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           FB_WEEKLY_IMAGE_ENABLED: ${{ vars.FB_WEEKLY_IMAGE_ENABLED }}
+          FB_WEEKLY_IMAGE_JAN_2027: ${{ vars.FB_WEEKLY_IMAGE_JAN_2027 }}
           FB_WEEKLY_IMAGE_START: ${{ vars.FB_WEEKLY_IMAGE_START }}
         run: python scripts/weekly_facebook_image.py --publish

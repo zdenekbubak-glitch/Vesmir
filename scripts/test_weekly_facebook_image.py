@@ -24,9 +24,21 @@ class WeeklyImageTests(unittest.TestCase):
             self.assertEqual(expected, weekly.pilot_index(start, datetime(2026, 10, day, hour, minute, tzinfo=zone)))
         self.assertIsNone(weekly.pilot_index(start, datetime(2026, 11, 15, 19, 15, tzinfo=zone)))
 
-    def test_four_distinct_gallery_targets_and_native_image_payloads(self):
+    def test_january_window_and_pilot_boundary(self):
+        start = date(2026, 12, 6)
+        zone = ZoneInfo('Europe/Prague')
+        for enabled in (True, False):
+            self.assertEqual(3, weekly.scheduled_index(start, datetime(2026, 12, 27, 19, 15, tzinfo=zone), enabled))
+        for day in range(1, 32):
+            for hour, minute in ((19, 14), (19, 15), (21, 14), (21, 15)):
+                now = datetime(2027, 1, day, hour, minute, tzinfo=zone)
+                expected = {3: 4, 10: 5, 17: 6, 24: 7}.get(day) if (hour, minute) in ((19, 15), (21, 14)) else None
+                self.assertEqual(expected, weekly.scheduled_index(start, now, True))
+                self.assertIsNone(weekly.scheduled_index(start, now, False))
+
+    def test_eight_distinct_gallery_targets_and_native_image_payloads(self):
         keys = set()
-        for index in range(4):
+        for index in range(8):
             item, key, target, _, payload = weekly.plan(index)
             self.assertTrue(target.endswith('#img-' + item['id']))
             self.assertIn('utm_content=' + key, payload['text'])
@@ -34,7 +46,7 @@ class WeeklyImageTests(unittest.TestCase):
             self.assertEqual(1, len(payload['assets']))
             self.assertIn('image', payload['assets'][0])
             keys.add(key)
-        self.assertEqual(4, len(keys))
+        self.assertEqual(8, len(keys))
 
     def test_timeout_keeps_reservation_and_second_run_cannot_send(self):
         ledger = Path('data/social_posts.json')
@@ -53,24 +65,24 @@ class WeeklyImageTests(unittest.TestCase):
                  patch.dict(os.environ, {'BUFFER_API_KEY': 'offline'}), patch.object(weekly, 'verify_public_asset'), \
                  patch.object(weekly, 'buffer_post', side_effect=TimeoutError) as send:
                 with self.assertRaises(TimeoutError):
-                    weekly.publish(0, datetime.now(ZoneInfo('Europe/Prague')))
-                weekly.publish(0, datetime.now(ZoneInfo('Europe/Prague')))
+                    weekly.publish(4, datetime.now(ZoneInfo('Europe/Prague')))
+                weekly.publish(4, datetime.now(ZoneInfo('Europe/Prague')))
                 send.assert_called_once()
             self.assertEqual('attempt_reserved', json.loads(path.read_text())[0]['status'])
 
     def test_buffer_acceptance_retains_pending_status(self):
-        with patch.object(weekly, 'record') as record, patch.object(weekly, 'verify_public_asset'), \
+        with patch.object(weekly, 'read_ledger', return_value=[]), patch.object(weekly, 'record') as record, patch.object(weekly, 'verify_public_asset'), \
              patch.dict(os.environ, {'BUFFER_API_KEY': 'offline'}), \
              patch.object(weekly, 'buffer_post', return_value={'id': 'test', 'status': 'scheduled',
                                                                'assets': [{'mimeType': 'image/jpeg'}]}):
-            weekly.publish(0, datetime.now(ZoneInfo('Europe/Prague')))
+            weekly.publish(4, datetime.now(ZoneInfo('Europe/Prague')))
         self.assertEqual(['attempt_reserved', 'scheduled'], [call.args[0]['status'] for call in record.call_args_list])
 
     def test_known_post_id_is_saved_and_rechecked_until_image_and_publication_are_confirmed(self):
         now = datetime.now(ZoneInfo('Europe/Prague'))
         created = {'id': 'known-id', 'status': 'scheduled', 'assets': []}
         response = BytesIO(json.dumps({'data': {'createPost': {'post': created}}}).encode())
-        with patch.object(weekly, 'record') as record, patch.object(weekly, 'verify_public_asset'), \
+        with patch.object(weekly, 'read_ledger', return_value=[]), patch.object(weekly, 'record') as record, patch.object(weekly, 'verify_public_asset'), \
              patch.dict(os.environ, {'BUFFER_API_KEY': 'offline'}), \
              patch.object(weekly, 'urlopen', return_value=response):
             weekly.publish(0, now)
