@@ -4635,7 +4635,13 @@
     "published": "2026-10-30T10:50:22+00:00",
     "inserted_at": "2026-10-31T08:21:55.359802+00:00",
     "lang": "cs",
-    "needs_translation": false
+    "needs_translation": false,
+    "additional_sources": [
+      {
+        "title": "Původní studie",
+        "url": "https://doi.org/10.1038/s41550-026-02999-z"
+      }
+    ]
   },
   {
     "id": "https://www.sciencedaily.com/releases/2026/10/261028234703.htm",
