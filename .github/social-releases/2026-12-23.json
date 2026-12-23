@@ -1,0 +1,36 @@
+{
+  "schema": "kn-social-release/v1",
+  "day": "2026-12-23",
+  "approved": true,
+  "source_sha": "2fc6eeae39827c1b1e5ed4d630fced8161a19923",
+  "source_news_sha256": "c2111aafebb575c3577e7a738c74d87e16e9bf67604bf5f7b1e36ed1eb114cec",
+  "original_sha": "040ee8be7cd6c426a00c4dc58dbc21a09c63bd61",
+  "original_run": 51285318644,
+  "x_lead": "2612.36375v1",
+  "channels": {
+    "facebook": {
+      "text": "První hvězdy zatím přímo nevidíme. S pomocí Webbova dalekohledu a dat detektorů gravitačních vln vědci poprvé stanovili horní hranici četnosti splynutí černých děr vzniklých z těchto hvězd.",
+      "article_url": "https://kosmonovinky.cz/clanky/prvni-hvezdy-a-jejich-cerne-diry-spolecne-limity-z-jwst-2612363751.html",
+      "tracked_url": "https://kosmonovinky.cz/clanky/prvni-hvezdy-a-jejich-cerne-diry-spolecne-limity-z-jwst-2612363751.html?utm_source=facebook&utm_medium=social&utm_campaign=kosmonovinky&utm_content=facebook_daily_26e2652b0ec902832400&utm_term=daily",
+      "image_url": "https://kosmonovinky.cz/assets/article-images/schema-gravitacni-vlny-spectrum.jpg?v=4",
+      "image_sha256": "8fda8eb798604572e861018596e65f74392aaf6d09d9b6b61d0849f75e417829"
+    },
+    "bluesky": {
+      "text": "První hvězdy zatím přímo nevidíme. S pomocí Webbova dalekohledu a dat detektorů gravitačních vln vědci poprvé stanovili horní hranici četnosti splynutí černých děr vzniklých z těchto hvězd.",
+      "article_url": "https://kosmonovinky.cz/clanky/prvni-hvezdy-a-jejich-cerne-diry-spolecne-limity-z-jwst-2612363751.html",
+      "tracked_url": "https://kosmonovinky.cz/clanky/prvni-hvezdy-a-jejich-cerne-diry-spolecne-limity-z-jwst-2612363751.html?utm_source=bluesky&utm_medium=social&utm_campaign=kosmonovinky&utm_content=bluesky_daily_26e2652b0ec902832400&utm_term=daily",
+      "image_url": "https://kosmonovinky.cz/assets/article-images/schema-gravitacni-vlny-spectrum.jpg?v=4",
+      "image_sha256": "8fda8eb798604572e861018596e65f74392aaf6d09d9b6b61d0849f75e417829"
+    },
+    "x": {
+      "text": "První hvězdy zatím přímo nevidíme. S pomocí Webbova dalekohledu a dat detektorů gravitačních vln vědci poprvé stanovili horní hranici četnosti splynutí černých děr vzniklých z těchto hvězd.",
+      "article_url": "https://kosmonovinky.cz/clanky/prvni-hvezdy-a-jejich-cerne-diry-spolecne-limity-z-jwst-2612363751.html",
+      "tracked_url": "https://kosmonovinky.cz/clanky/prvni-hvezdy-a-jejich-cerne-diry-spolecne-limity-z-jwst-2612363751.html?utm_source=x&utm_medium=social&utm_campaign=kosmonovinky&utm_content=x_daily_26e2652b0ec902832400&utm_term=daily",
+      "image_url": "https://kosmonovinky.cz/assets/article-images/schema-gravitacni-vlny-spectrum.jpg?v=4",
+      "image_sha256": "8fda8eb798604572e861018596e65f74392aaf6d09d9b6b61d0849f75e417829"
+    }
+  },
+  "pages": {
+    "https://kosmonovinky.cz/clanky/prvni-hvezdy-a-jejich-cerne-diry-spolecne-limity-z-jwst-2612363751.html": "0597760686edb5967da1b94cb6520d26cf37da610193bd1e828db1afd6bab09a"
+  }
+}
