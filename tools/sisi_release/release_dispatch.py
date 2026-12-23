@@ -46,22 +46,29 @@ def dispatch(marker, *, event, changed, marker_path, release_ref, owner_id,
         pending.append(channel)
     for channel in pending:
         payload = marker["channels"][channel]
+        print(f"Social release {channel}: acquiring durable claim", flush=True)
         try:
             if not claim(today, channel):
+                print(f"Social release {channel}: claim conflict; no send", flush=True)
                 results[channel] = "claim-conflict"
                 continue
         except Exception:
+            print(f"Social release {channel}: claim unconfirmed; no send", flush=True)
             results[channel] = "claim-unconfirmed"
             continue
+        print(f"Social release {channel}: durable claim acquired", flush=True)
         try:
             if (read_live("https://kosmonovinky.cz/data/news.json") != source_news
                     or sha256(read_live(payload["article_url"])) != marker["pages"][payload["article_url"]]
                     or sha256(read_live(payload["image_url"])) != payload["image_sha256"]):
+                print(f"Social release {channel}: live drift; no send", flush=True)
                 results[channel] = "live-drift"
                 continue
             results[channel] = publish(channel, payload)
         except TimeoutError:
+            print(f"Social release {channel}: publication ambiguous; manual verification", flush=True)
             results[channel] = "ambiguous"
         except Exception:
+            print(f"Social release {channel}: publisher failed; manual verification", flush=True)
             results[channel] = "failed"
     return results

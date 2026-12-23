@@ -5,6 +5,7 @@ import os
 import subprocess
 import sys
 import tempfile
+import time
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit
@@ -80,6 +81,40 @@ def render_card(item, text):
         return card.read_bytes()
 
 
+RAW_RETRY_DELAYS = (1, 2, 4, 8)
+RAW_TRANSIENT_HTTP = frozenset({404, 408, 429, 500, 502, 503, 504})
+
+
+def read_raw_x_card(http, url, expected, *, sleep=None):
+    sleep = time.sleep if sleep is None else sleep
+    # The newly created immutable GitHub commit may not be visible on raw yet.
+    # Retry only this read-only GET. Never retry a card write, claim or Buffer mutation.
+    for attempt in range(len(RAW_RETRY_DELAYS) + 1):
+        try:
+            media = http.get(url, timeout=10, allow_redirects=False)
+        except requests.exceptions.SSLError:
+            print("Social release x: raw card TLS failure", flush=True)
+            raise RuntimeError("Raw card TLS failure") from None
+        except (requests.Timeout, requests.ConnectionError):
+            print(f"Social release x: raw card transport unavailable (attempt {attempt+1})", flush=True)
+        except requests.RequestException:
+            print("Social release x: raw card request failed", flush=True)
+            raise RuntimeError("Raw card request failed") from None
+        else:
+            if media.status_code == 200:
+                if media.content != expected:
+                    print("Social release x: raw card byte mismatch", flush=True)
+                    raise RuntimeError("The exact rendered X card differs")
+                print(f"Social release x: exact raw card available (attempt {attempt+1})", flush=True)
+                return
+            print(f"Social release x: raw card HTTP {media.status_code} (attempt {attempt+1})", flush=True)
+            if media.status_code not in RAW_TRANSIENT_HTTP:
+                raise RuntimeError("Raw card request rejected")
+        if attempt == len(RAW_RETRY_DELAYS):
+            raise RuntimeError("The exact rendered X card remains unavailable")
+        sleep(RAW_RETRY_DELAYS[attempt])
+
+
 def publisher(http, contents, day, items_by_channel, read_live, cards=None,
               before_send=lambda payload: None):
     def send(channel, payload):
@@ -99,13 +134,18 @@ def publisher(http, contents, day, items_by_channel, read_live, cards=None,
         if channel == "x":
             card_bytes = cards[channel] if cards is not None else render_card(item, text)
             path = f".github/social-cards/{day}.jpg"
-            version = contents.create(path, card_bytes)
+            print("Social release x: create immutable X card", flush=True)
+            try:
+                version = contents.create(path, card_bytes)
+            except Exception:
+                print("Social release x: immutable card create unconfirmed; no retry", flush=True)
+                raise
             if not version:
+                print("Social release x: immutable card create conflict; no retry", flush=True)
                 raise RuntimeError("Unable to create the daily X card")
+            print("Social release x: immutable X card created", flush=True)
             url = f"https://raw.githubusercontent.com/{contents.repository}/{version}/{path}"
-            media = http.get(url, timeout=20, allow_redirects=False)
-            if media.status_code != 200 or media.content != card_bytes:
-                raise RuntimeError("The exact rendered X card is unavailable")
+            read_raw_x_card(http, url, card_bytes)
             assets = [{"image": {"url": url}}]
             data.update(text=text, assets=assets, metadata={"twitter": {"thread": [
                 {"text": text, "assets": assets}, {"text": link},
@@ -113,22 +153,40 @@ def publisher(http, contents, day, items_by_channel, read_live, cards=None,
         else:
             data.update(text=text + "\n\n" + link, assets=[],
                         metadata={"facebook": {"type": "post", "linkAttachment": {"url": link}}})
-        before_send(payload)
+        try:
+            before_send(payload)
+        except Exception:
+            print(f"Social release {channel}: final live check failed; no mutation", flush=True)
+            raise
+        print(f"Social release {channel}: starting single Buffer mutation", flush=True)
         try:
             response = http.post("https://api.buffer.com", timeout=30, allow_redirects=False,
                                  headers={"Authorization": "Bearer " + os.environ["BUFFER_API_KEY"]},
                                  json={"query": MUTATION, "variables": {"input": data}})
         except requests.RequestException:
+            print(f"Social release {channel}: Buffer transport unconfirmed; no retry", flush=True)
             raise TimeoutError("Unconfirmed Buffer result") from None
+        print(f"Social release {channel}: Buffer HTTP {response.status_code}", flush=True)
         if response.status_code != 200:
             raise RuntimeError("Unconfirmed Buffer result")
-        body = response.json()
-        post = (body.get("data") or {}).get("createPost") or {}
-        post = post.get("post") or {}
-        if body.get("errors") or not post.get("id"):
+        try:
+            body = response.json()
+            post = (body.get("data") or {}).get("createPost") or {}
+            post = post.get("post") or {}
+            confirmed = not body.get("errors") and bool(post.get("id"))
+        except (ValueError, AttributeError, TypeError):
+            print(f"Social release {channel}: Buffer response unreadable; no retry", flush=True)
+            raise RuntimeError("Unconfirmed Buffer result") from None
+        if not confirmed:
+            print(f"Social release {channel}: Buffer returned errors or no post ID; no retry", flush=True)
             raise RuntimeError("Unconfirmed Buffer result")
-        receipt(channel, "daily", post_key(channel, "daily", day), item["title"],
-                post["id"], post.get("status"), target=target)
+        print(f"Social release {channel}: Buffer returned post ID", flush=True)
+        try:
+            receipt(channel, "daily", post_key(channel, "daily", day), item["title"],
+                    post["id"], post.get("status"), target=target)
+        except Exception:
+            print(f"Social release {channel}: receipt record failed; no retry", flush=True)
+            raise
         status = (post.get("status") or "submitted").lower()
         return "failed" if status in {"error", "failed"} else status
     return send
