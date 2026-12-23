@@ -2386,5 +2386,18 @@
     "status": "sent",
     "target": "https://kosmonovinky.cz/",
     "recorded_at": "2026-12-23T09:04:01.470395+00:00"
+  },
+  {
+    "source": "x",
+    "kind": "daily",
+    "key": "x_daily_26e2652b0ec902832400",
+    "title": "Jak často splývají černé díry po prvních hvězdách?",
+    "platform_id": "2135670217825046981",
+    "status": "published",
+    "target": "https://kosmonovinky.cz/clanky/prvni-hvezdy-a-jejich-cerne-diry-spolecne-limity-z-jwst-2612363751.html",
+    "recorded_at": "2026-12-23T09:34:45.177Z",
+    "publication_checked_at": "2026-12-23T09:34:45.177Z",
+    "publication_check_source": "x",
+    "publication_check_result": "verified"
   }
 ]
