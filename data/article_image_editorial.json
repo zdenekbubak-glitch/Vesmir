@@ -1,6 +1,29 @@
 {
   "catalog": [
     {
+      "id": "kn-schema-rozpinani-galaxie",
+      "kind": "vlastní schéma",
+      "title": "Rozpínání vesmíru a oběh hvězdy v Galaxii",
+      "alt": "Vzdálené dvojice galaxií zvětší své rozestupy ze 100 na 101 a z 200 na 202. Hvězda změní polohu na oběžné dráze se stejným poloměrem.",
+      "caption": "Vlevo rostou rozestupy mezi vzdálenými galaxiemi. Vpravo hvězda mezitím oběhne část své dráhy kolem středu Mléčné dráhy. Schéma znázorňuje dva různé děje. Uvedené rozestupy slouží jako příklad.",
+      "credit": "Kosmologické novinky",
+      "source": "https://kosmonovinky.cz/assets/article-images/sources/kn-schema-rozpinani-galaxie.jpg",
+      "rights_url": "https://kosmonovinky.cz/pouziti-obrazku.html",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "manual_only": true,
+      "modifications": "vlastní schéma",
+      "width": 1400,
+      "height": 680,
+      "topic": "rozpinani-vesmiru",
+      "source_master": "assets/article-images/sources/kn-schema-rozpinani-galaxie.jpg",
+      "source_master_sha256": "210527640f70bb25565d88f83a9be0a6105d7094e029d3350a3b20703b85a7d7",
+      "thumbnail": "assets/article-images/thumbs/kn-schema-rozpinani-galaxie.webp",
+      "thumbnail_fit": "contain",
+      "thumbnail_modifications": "zmenšení bez výřezu",
+      "revision": 1
+    },
+    {
       "id": "esawebb-mom-z14",
       "topic": "galaxie",
       "kind": "snímek",

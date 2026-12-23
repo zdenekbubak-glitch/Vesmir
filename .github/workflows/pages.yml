@@ -8,6 +8,9 @@ on:
     # Every Wednesday at 00:05 Czech local time, including DST changes.
     - cron: "5 0 * * 3"
       timezone: "Europe/Prague"
+    # December 31 editorial, with an explicit one-off date check below.
+    - cron: "5 0 31 12 *"
+      timezone: "Europe/Prague"
 
 permissions:
   actions: read
@@ -20,7 +23,22 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  december-editorial-date:
+    if: github.event_name == 'schedule' && github.event.schedule == '5 0 31 12 *'
+    runs-on: ubuntu-latest
+    outputs:
+      publish: ${{ steps.date.outputs.publish }}
+    steps:
+      - id: date
+        env:
+          TZ: Europe/Prague
+        run: |
+          if [ "$(date +%F)" = "2026-12-31" ]; then
+            echo "publish=true" >> "$GITHUB_OUTPUT"
+          fi
   deploy:
+    needs: december-editorial-date
+    if: always() && !cancelled() && (needs.december-editorial-date.result == 'skipped' || needs.december-editorial-date.outputs.publish == 'true')
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
