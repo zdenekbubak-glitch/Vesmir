@@ -1,0 +1,171 @@
+"""Entry-point adapter tests; mock all GETs, writes, mutation and receipt."""
+import contextlib
+import io
+import unittest
+from unittest.mock import Mock, patch
+import requests
+
+from publish_release import publisher, RAW_RETRY_DELAYS
+
+CARD = b"\xff\xd8mock-exact-card\xff\xd9"
+DAY = "2026-12-24"
+VERSION = "a"*40
+RAW = f"https://raw.githubusercontent.com/zdenekbubak-glitch/Vesmir/{VERSION}/.github/social-cards/{DAY}.jpg"
+TARGET = "https://kosmonovinky.cz/clanky/mock.html"
+PAYLOAD = {"text": "Test.", "article_url": TARGET, "tracked_url": TARGET+"?utm_source=x"}
+SECRET = "NEVER-LOG-THIS"
+
+
+def response(status=200, bytes_=CARD, body=None):
+    r = Mock(status_code=status, content=bytes_)
+    r.json.return_value = body if body is not None else {
+        "data":{"createPost":{"post":{"id":SECRET,"status":"sent"}}}
+    }
+    return r
+
+
+class RawReleaseTests(unittest.TestCase):
+    def setUp(self):
+        self.http = Mock()
+        self.http.post.return_value = response()
+        self.contents = Mock(repository="zdenekbubak-glitch/Vesmir")
+        self.contents.create.return_value = VERSION
+        self.before = Mock()
+        self.read_live=Mock()
+        self.logs = io.StringIO()
+        self.receipt_mock=Mock()
+        self.sleep_mock=Mock()
+        self.addCleanup(patch.stopall)
+        patch("publish_release.receipt", self.receipt_mock).start()
+        patch("publish_release.time.sleep", self.sleep_mock).start()
+        patch.dict("os.environ",{"BUFFER_API_KEY":SECRET}).start()
+        self.send=publisher(self.http,self.contents,DAY,{"x":{"title":"Mock"}},self.read_live,
+                            cards={"x":CARD},before_send=self.before)
+        self.stack=contextlib.ExitStack()
+        self.stack.enter_context(contextlib.redirect_stdout(self.logs))
+        self.addCleanup(self.stack.close)
+
+    def verify_single_create(self):
+        self.contents.create.assert_called_once_with(f".github/social-cards/{DAY}.jpg",CARD)
+
+    def verify_gets(self, number):
+        self.assertEqual(self.http.get.call_count,number)
+        for args in self.http.get.call_args_list:
+            self.assertEqual(args.args,(RAW,))
+            self.assertEqual(args.kwargs,dict(timeout=10,allow_redirects=False))
+
+    def verify_no_send(self):
+        self.verify_single_create()
+        self.before.assert_not_called()
+        self.http.post.assert_not_called()
+        self.receipt_mock.assert_not_called()
+
+    def test_404_then_exact(self):
+        self.http.get.side_effect=[response(404),response()]
+        self.assertEqual(self.send("x",PAYLOAD),"sent")
+        self.verify_single_create()
+        self.verify_gets(2)
+        self.sleep_mock.assert_called_once_with(1)
+        self.before.assert_called_once_with(PAYLOAD)
+        self.http.post.assert_called_once()
+        data=self.http.post.call_args.kwargs["json"]["variables"]["input"]
+        self.assertEqual(data["assets"],[{"image":{"url":RAW}}])
+        self.assertEqual(data["metadata"]["twitter"]["thread"][1]["text"],PAYLOAD["tracked_url"])
+        self.receipt_mock.assert_called_once()
+        self.assertIn("raw card HTTP 404",self.logs.getvalue())
+        self.assertIn("starting single Buffer mutation",self.logs.getvalue())
+        self.assertNotIn(SECRET,self.logs.getvalue())
+
+    def test_transient_then_exact(self):
+        self.http.get.side_effect=[requests.Timeout(SECRET),response(503),requests.ConnectionError(SECRET),response()]
+        self.assertEqual(self.send("x",PAYLOAD),"sent")
+        self.verify_gets(4)
+        self.assertEqual([x.args[0] for x in self.sleep_mock.call_args_list],[1,2,4])
+        self.http.post.assert_called_once()
+        self.assertNotIn(SECRET,self.logs.getvalue())
+
+    def test_transient_exhausted(self):
+        self.http.get.return_value=response(404)
+        with self.assertRaises(RuntimeError): self.send("x",PAYLOAD)
+        self.verify_no_send()
+        self.verify_gets(5)
+        self.assertEqual([x.args[0] for x in self.sleep_mock.call_args_list],list(RAW_RETRY_DELAYS))
+
+    def test_wrong_bytes_fail_immediately(self):
+        self.http.get.side_effect=[response(200,b"not the approved bytes"),response()]
+        with self.assertRaises(RuntimeError): self.send("x",PAYLOAD)
+        self.verify_no_send()
+        self.verify_gets(1)
+        self.sleep_mock.assert_not_called()
+
+    def test_forbidden_or_redirect_not_retried(self):
+        for status in (301,403):
+            with self.subTest(status=status):
+                self.http.reset_mock()
+                self.contents.reset_mock()
+                self.http.get.return_value=response(status)
+                with self.assertRaises(RuntimeError): self.send("x",PAYLOAD)
+                self.verify_no_send()
+                self.verify_gets(1)
+        self.sleep_mock.assert_not_called()
+
+    def test_tls_failure_not_retried(self):
+        self.http.get.side_effect=requests.exceptions.SSLError(SECRET)
+        with self.assertRaises(RuntimeError): self.send("x",PAYLOAD)
+        self.verify_no_send()
+        self.verify_gets(1)
+        self.sleep_mock.assert_not_called()
+        self.assertNotIn(SECRET,self.logs.getvalue())
+
+    def test_buffer_ambiguous_never_retried(self):
+        self.http.get.return_value=response()
+        self.http.post.side_effect=requests.Timeout(SECRET)
+        with self.assertRaises(TimeoutError): self.send("x",PAYLOAD)
+        self.verify_single_create()
+        self.verify_gets(1)
+        self.http.post.assert_called_once()
+        self.receipt_mock.assert_not_called()
+        self.assertNotIn(SECRET,self.logs.getvalue())
+        self.assertIn("Buffer transport unconfirmed; no retry",self.logs.getvalue())
+
+    def test_buffer_http_failure_never_retried(self):
+        self.http.get.return_value=response()
+        self.http.post.return_value=response(503)
+        with self.assertRaises(RuntimeError): self.send("x",PAYLOAD)
+        self.http.post.assert_called_once()
+        self.receipt_mock.assert_not_called()
+        self.assertIn("Buffer HTTP 503",self.logs.getvalue())
+
+    def test_buffer_graphql_failure_never_retried(self):
+        self.http.get.return_value=response()
+        self.http.post.return_value=response(body={"errors":[{"message":SECRET}]})
+        with self.assertRaises(RuntimeError): self.send("x",PAYLOAD)
+        self.http.post.assert_called_once()
+        self.receipt_mock.assert_not_called()
+        self.assertNotIn(SECRET,self.logs.getvalue())
+        self.assertIn("Buffer returned errors or no post ID",self.logs.getvalue())
+
+    def test_final_live_failure_no_mutation(self):
+        self.http.get.return_value=response()
+        self.before.side_effect=ValueError(SECRET)
+        with self.assertRaises(ValueError): self.send("x",PAYLOAD)
+        self.http.post.assert_not_called()
+        self.receipt_mock.assert_not_called()
+        self.assertNotIn(SECRET,self.logs.getvalue())
+
+    def test_write_conflict_no_retry(self):
+        self.contents.create.return_value=None
+        with self.assertRaises(RuntimeError): self.send("x",PAYLOAD)
+        self.verify_no_send()
+        self.http.get.assert_not_called()
+
+    def test_receipt_failure_never_retries(self):
+        self.http.get.return_value=response()
+        self.receipt_mock.side_effect=RuntimeError(SECRET)
+        with self.assertRaises(RuntimeError): self.send("x",PAYLOAD)
+        self.http.post.assert_called_once()
+        self.receipt_mock.assert_called_once()
+        self.assertNotIn(SECRET,self.logs.getvalue())
+
+
+if __name__=="__main__": unittest.main(verbosity=2)
