@@ -1,0 +1,36 @@
+{
+  "schema": "kn-social-release/v1",
+  "day": "2026-12-24",
+  "approved": true,
+  "source_sha": "36c1768aa664580130f1d95b70ba273ae8faf8ea",
+  "source_news_sha256": "2a822f3cf1919d82e85ffc44deeac12138e648062d9e9440b51dab0271ce1ed9",
+  "original_sha": "00aafd7a341967f733ef394cd37cb51558afc4c8",
+  "original_run": 51544400333,
+  "x_lead": "2612.37808v1",
+  "channels": {
+    "facebook": {
+      "text": "Model naznačuje, že temné fotony by v hustých oblastech temné hmoty mohly měnit výkyvy svítivosti pulzujících hvězd.",
+      "article_url": "https://kosmonovinky.cz/clanky/pulzujici-hvezdy-jako-detektory-temne-hmoty-z-temnych-fotonu-2612378081.html",
+      "tracked_url": "https://kosmonovinky.cz/clanky/pulzujici-hvezdy-jako-detektory-temne-hmoty-z-temnych-fotonu-2612378081.html?utm_source=facebook&utm_medium=social&utm_campaign=kosmonovinky&utm_content=facebook_daily_f02c3d16039faf434242&utm_term=daily",
+      "image_url": "https://kosmonovinky.cz/assets/article-images/kn-study-cepheid-dark-photon-261237808-2026.jpg?v=1",
+      "image_sha256": "98ad4ae901856f7ed12ecbbbccb1a60011f5df627189cc5790b57830cd2eccbd"
+    },
+    "bluesky": {
+      "text": "Model naznačuje, že temné fotony by v hustých oblastech temné hmoty mohly měnit výkyvy svítivosti pulzujících hvězd.",
+      "article_url": "https://kosmonovinky.cz/clanky/pulzujici-hvezdy-jako-detektory-temne-hmoty-z-temnych-fotonu-2612378081.html",
+      "tracked_url": "https://kosmonovinky.cz/clanky/pulzujici-hvezdy-jako-detektory-temne-hmoty-z-temnych-fotonu-2612378081.html?utm_source=bluesky&utm_medium=social&utm_campaign=kosmonovinky&utm_content=bluesky_daily_f02c3d16039faf434242&utm_term=daily",
+      "image_url": "https://kosmonovinky.cz/assets/article-images/kn-study-cepheid-dark-photon-261237808-2026.jpg?v=1",
+      "image_sha256": "98ad4ae901856f7ed12ecbbbccb1a60011f5df627189cc5790b57830cd2eccbd"
+    },
+    "x": {
+      "text": "Model naznačuje, že temné fotony by v hustých oblastech temné hmoty mohly měnit výkyvy svítivosti pulzujících hvězd.",
+      "article_url": "https://kosmonovinky.cz/clanky/pulzujici-hvezdy-jako-detektory-temne-hmoty-z-temnych-fotonu-2612378081.html",
+      "tracked_url": "https://kosmonovinky.cz/clanky/pulzujici-hvezdy-jako-detektory-temne-hmoty-z-temnych-fotonu-2612378081.html?utm_source=x&utm_medium=social&utm_campaign=kosmonovinky&utm_content=x_daily_f02c3d16039faf434242&utm_term=daily",
+      "image_url": "https://kosmonovinky.cz/assets/article-images/kn-study-cepheid-dark-photon-261237808-2026.jpg?v=1",
+      "image_sha256": "98ad4ae901856f7ed12ecbbbccb1a60011f5df627189cc5790b57830cd2eccbd"
+    }
+  },
+  "pages": {
+    "https://kosmonovinky.cz/clanky/pulzujici-hvezdy-jako-detektory-temne-hmoty-z-temnych-fotonu-2612378081.html": "cec32b61bbb5bc3bde62900bff6cc4fd79a8294d62e6f178460cca6fd2a4f2b7"
+  }
+}
