@@ -24,8 +24,116 @@ BRANCH = "kn-social-release"
 SITE = "https://kosmonovinky.cz/"
 CHANNELS = {"x": "6acb6eaa778b240e2fd5fb5d", "facebook": "6ad13365778b240e2f1e1c2b"}
 MUTATION = """mutation Release($input: CreatePostInput!) {
-  createPost(input: $input) { ... on PostActionSuccess { post { id status } } }
+  createPost(input: $input) {
+    __typename
+    ... on PostActionSuccess { post { id status } }
+    ... on MutationError { message }
+  }
 }"""
+
+# Only log fixed, allowlisted diagnostics: arbitrary provider messages can echo
+# credentials, links, personal information, post content or control characters.
+# Known message categories preserve useful troubleshooting information without
+# exposing the original error text, even when it contains unexpected secrets.
+BUFFER_ERROR_CODES = frozenset({
+    "UNAUTHORIZED", "FORBIDDEN", "NOT_FOUND", "UNEXPECTED",
+    "RATE_LIMIT_EXCEEDED", "GRAPHQL_VALIDATION_FAILED",
+    "GRAPHQL_PARSE_FAILED", "BAD_USER_INPUT", "INTERNAL_SERVER_ERROR",
+})
+BUFFER_ERROR_TYPES = frozenset({
+    "LimitReachedError", "InvalidInputError", "UnauthorizedError",
+    "ForbiddenError", "NotFoundError", "ConflictError", "MutationError",
+})
+BUFFER_STATUSES = frozenset({
+    "draft", "error", "needs_approval", "scheduled", "sending", "sent",
+    "failed", "submitted",
+})
+
+
+def buffer_error_category(message):
+    # Inspect at most a bounded prefix. Do not copy any substring to output.
+    if not isinstance(message, str):
+        return "message unavailable"
+    msg = message[:4096].casefold()
+    if any(word in msg for word in ("rate limit", "too many requests", "quota")):
+        return "request limit; check Buffer plan and limits"
+    if any(word in msg for word in ("channel not found", "channel does not exist", "invalid channel")):
+        return "channel missing or invalid; check channel configuration"
+    if any(word in msg for word in ("reconnect", "disconnected", "not connected", "connection expired")):
+        return "channel connection; check connection in Buffer"
+    if any(word in msg for word in ("unauthorized", "not authorized", "authentication", "permission", "forbidden", "api key")):
+        return "authorization or permission; verify access in Buffer"
+    if any(word in msg for word in ("thread", "reply", "twitter")):
+        if any(word in msg for word in ("limit", "maximum", "too many", "plan")):
+            return "thread or X limit; check Buffer thread support and limits"
+        if any(word in msg for word in ("image", "media", "asset", "attachment")):
+            return "thread media; check image and attachment requirements"
+        return "thread or X input; check thread support and request fields"
+    if any(word in msg for word in ("image", "media", "asset", "attachment", "thumbnail", "jpeg")):
+        if any(word in msg for word in ("url", "download", "fetch", "access", "unreachable")):
+            return "media URL or download; check public image delivery"
+        if any(word in msg for word in ("size", "format", "mime", "dimension", "large")):
+            return "media size or format; check attachment limits"
+        return "media validation; check image and attachment requirements"
+    if any(word in msg for word in ("character", "too long", "text is required", "text limit")):
+        return "post text; check required text and character limits"
+    if any(word in msg for word in ("daily limit", "posting limit", "queue", "scheduled", "scheduling", "share mode")):
+        return "posting or scheduling constraint; check channel limits"
+    if any(word in msg for word in ("invalid input", "invalid value", "validation", "required field")):
+        return "input validation; inspect approved request schema"
+    return "unclassified message withheld for privacy"
+
+
+def buffer_post_result(response, channel):
+    def fail(reason):
+        print(f"Social release {channel}: Buffer {reason}; no retry", flush=True)
+        raise RuntimeError("Unconfirmed Buffer result") from None
+
+    try:
+        body = response.json()
+    except (ValueError, TypeError):
+        fail("response unreadable")
+    if not isinstance(body, dict):
+        fail("response malformed")
+    errors = body.get("errors")
+    if errors is not None and not isinstance(errors, list):
+        fail("GraphQL errors malformed")
+    if errors:
+        # Keep the original fail-closed behavior even if data is also returned.
+        # Log at most three entries; both code and category are fixed strings.
+        for error in errors[:3]:
+            if not isinstance(error, dict):
+                print(f"Social release {channel}: Buffer GraphQL error: malformed entry", flush=True)
+                continue
+            extensions = error.get("extensions")
+            code = extensions.get("code") if isinstance(extensions, dict) else None
+            code = code if isinstance(code, str) and code in BUFFER_ERROR_CODES else "OTHER"
+            category = buffer_error_category(error.get("message"))
+            print(f"Social release {channel}: Buffer GraphQL error [{code}]: {category}", flush=True)
+        fail("returned errors or no post ID (top-level GraphQL errors)")
+    data = body.get("data")
+    result = data.get("createPost") if isinstance(data, dict) else None
+    if not isinstance(result, dict):
+        fail("response lacks createPost result")
+    kind = result.get("__typename")
+    if kind != "PostActionSuccess":
+        if "message" in result or (isinstance(kind, str) and kind in BUFFER_ERROR_TYPES):
+            safe_kind = kind if isinstance(kind, str) and kind in BUFFER_ERROR_TYPES else "OtherMutationError"
+            category = buffer_error_category(result.get("message"))
+            fail(f"typed error [{safe_kind}]: {category}")
+        fail("unknown or missing createPost response type")
+    if "message" in result:
+        fail("contradictory success and error response")
+    post = result.get("post")
+    if not isinstance(post, dict):
+        fail("success response lacks post")
+    post_id = post.get("id")
+    if not isinstance(post_id, str) or not post_id.strip():
+        fail("success response lacks valid post ID")
+    status = post.get("status")
+    if status is not None and (not isinstance(status, str) or status.lower() not in BUFFER_STATUSES):
+        fail("success response has unknown post status")
+    return post
 
 
 def git(*args):
@@ -169,17 +277,7 @@ def publisher(http, contents, day, items_by_channel, read_live, cards=None,
         print(f"Social release {channel}: Buffer HTTP {response.status_code}", flush=True)
         if response.status_code != 200:
             raise RuntimeError("Unconfirmed Buffer result")
-        try:
-            body = response.json()
-            post = (body.get("data") or {}).get("createPost") or {}
-            post = post.get("post") or {}
-            confirmed = not body.get("errors") and bool(post.get("id"))
-        except (ValueError, AttributeError, TypeError):
-            print(f"Social release {channel}: Buffer response unreadable; no retry", flush=True)
-            raise RuntimeError("Unconfirmed Buffer result") from None
-        if not confirmed:
-            print(f"Social release {channel}: Buffer returned errors or no post ID; no retry", flush=True)
-            raise RuntimeError("Unconfirmed Buffer result")
+        post = buffer_post_result(response, channel)
         print(f"Social release {channel}: Buffer returned post ID", flush=True)
         try:
             receipt(channel, "daily", post_key(channel, "daily", day), item["title"],

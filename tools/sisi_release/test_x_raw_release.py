@@ -19,7 +19,7 @@ SECRET = "NEVER-LOG-THIS"
 def response(status=200, bytes_=CARD, body=None):
     r = Mock(status_code=status, content=bytes_)
     r.json.return_value = body if body is not None else {
-        "data":{"createPost":{"post":{"id":SECRET,"status":"sent"}}}
+        "data":{"createPost":{"__typename":"PostActionSuccess","post":{"id":SECRET,"status":"sent"}}}
     }
     return r
 
@@ -144,6 +144,92 @@ class RawReleaseTests(unittest.TestCase):
         self.receipt_mock.assert_not_called()
         self.assertNotIn(SECRET,self.logs.getvalue())
         self.assertIn("Buffer returned errors or no post ID",self.logs.getvalue())
+
+    def verify_buffer_result_failure(self, body, expected):
+        self.http.get.return_value = response()
+        self.http.post.return_value = response(body=body)
+        with self.assertRaises(RuntimeError):
+            self.send("x", PAYLOAD)
+        self.verify_single_create()
+        self.verify_gets(1)
+        self.before.assert_called_once_with(PAYLOAD)
+        self.http.post.assert_called_once()
+        self.receipt_mock.assert_not_called()
+        self.assertIn(expected, self.logs.getvalue())
+        self.assertNotIn(SECRET, self.logs.getvalue())
+        self.assertIn("no retry", self.logs.getvalue())
+
+    def test_query_requests_success_and_mutation_error(self):
+        self.http.get.return_value = response()
+        self.assertEqual(self.send("x", PAYLOAD), "sent")
+        self.http.post.assert_called_once()
+        query = self.http.post.call_args.kwargs["json"]["query"]
+        self.assertIn("__typename", query)
+        self.assertIn("... on PostActionSuccess { post { id status } }", query)
+        self.assertIn("... on MutationError { message }", query)
+        self.receipt_mock.assert_called_once()
+        self.assertNotIn(SECRET, self.logs.getvalue())
+
+    def test_buffer_typed_error_reports_safe_actionable_category(self):
+        private_url = "https://private.example/path?token=" + SECRET
+        private_email = "private@example.test"
+        self.verify_buffer_result_failure({"data": {"createPost": {
+            "__typename": "InvalidInputError",
+            "message": f"Failed to download image URL {private_url} for {private_email} Alice Example",
+        }}}, "typed error [InvalidInputError]: media URL or download")
+        for value in (private_url, private_email, "Alice Example"):
+            self.assertNotIn(value, self.logs.getvalue())
+
+    def test_buffer_top_level_error_even_with_success_data(self):
+        self.verify_buffer_result_failure({
+            "data": {"createPost": {"__typename": "PostActionSuccess",
+                                    "post": {"id": SECRET, "status": "sent"}}},
+            "errors": [{"message": "Unauthorized " + SECRET,
+                        "extensions": {"code": "UNAUTHORIZED"}}],
+        }, "Buffer GraphQL error [UNAUTHORIZED]: authorization or permission")
+
+    def test_buffer_unknown_type_and_message_do_not_leak(self):
+        self.verify_buffer_result_failure({"data": {"createPost": {
+            "__typename": SECRET,
+            "message": "Unknown secret " + SECRET + " Alice Example",
+        }}}, "typed error [OtherMutationError]: unclassified message withheld")
+        self.assertNotIn("Alice Example", self.logs.getvalue())
+
+    def test_buffer_unknown_type_with_id_not_confirmed(self):
+        self.verify_buffer_result_failure({"data": {"createPost": {
+            "__typename": SECRET, "post": {"id": SECRET, "status": "sent"},
+        }}}, "unknown or missing createPost response type")
+
+    def test_buffer_success_without_id_not_confirmed(self):
+        self.verify_buffer_result_failure({"data": {"createPost": {
+            "__typename": "PostActionSuccess", "post": {"status": "sent"},
+        }}}, "success response lacks valid post ID")
+
+    def test_buffer_non_object_body_not_confirmed(self):
+        self.verify_buffer_result_failure(["not response", SECRET], "response malformed")
+
+    def test_buffer_malformed_top_level_errors_not_confirmed(self):
+        self.verify_buffer_result_failure({"errors": SECRET}, "GraphQL errors malformed")
+
+    def test_buffer_unknown_code_not_leaked(self):
+        self.verify_buffer_result_failure({"errors": [{"message": SECRET,
+                "extensions": {"code": SECRET}}]}, "Buffer GraphQL error [OTHER]:")
+
+    def test_buffer_unknown_status_not_leaked(self):
+        self.verify_buffer_result_failure({"data": {"createPost": {
+            "__typename": "PostActionSuccess", "post": {"id": SECRET, "status": SECRET},
+        }}}, "success response has unknown post status")
+
+    def test_buffer_malformed_json_not_confirmed(self):
+        self.http.get.return_value = response()
+        self.http.post.return_value = response()
+        self.http.post.return_value.json.side_effect = ValueError(SECRET)
+        with self.assertRaises(RuntimeError):
+            self.send("x", PAYLOAD)
+        self.http.post.assert_called_once()
+        self.receipt_mock.assert_not_called()
+        self.assertIn("response unreadable", self.logs.getvalue())
+        self.assertNotIn(SECRET, self.logs.getvalue())
 
     def test_final_live_failure_no_mutation(self):
         self.http.get.return_value=response()
