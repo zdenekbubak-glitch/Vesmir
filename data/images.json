@@ -1,5 +1,25 @@
 [
   {
+    "id": "apod-2026-12-24",
+    "title": "Hvězdokupa Vánoční stromeček v rentgenovém záření",
+    "caption": "Tento snímek ve falešných barvách zachycuje oblast tvorby hvězd NGC 2264 v souhvězdí Jednorožce, známou jako hvězdokupa Vánoční stromeček. Barevnými ozdobami na tomto stromečku jsou mladé hvězdy staré jeden až pět milionů let, zachycené v rentgenovém spektru observatoří Chandra agentury NASA. Některé z těchto hvězd periodicky mění svou jasnost, avšak tyto změny jsou příliš jemné a pomalé na to, aby fungovaly jako skutečná blikající vánoční světýlka.",
+    "thumb": "assets/gallery/apod-2026-12-24.jpg",
+    "image": "assets/gallery/apod-2026-12-24.jpg",
+    "source": "NASA APOD",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+    "published": "2026-12-24",
+    "credit": "X-ray: NASA / CXC / SAO ; Optical: B. Meincke ; Image Processing: NASA / CXC / SAO / L. Frattare",
+    "creator": {
+      "@type": "Organization",
+      "name": "X-ray: NASA / CXC / SAO ; Optical: B. Meincke ; Image Processing: NASA / CXC / SAO / L. Frattare"
+    },
+    "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+    "original_title": "A Christmas Tree Star Cluster in X-Rays",
+    "lang": "cs",
+    "needs_translation": false,
+    "inserted_at": "2026-12-24T08:30:13.701886+00:00"
+  },
+  {
     "id": "apod-2026-12-23",
     "title": "Chybějící hvězdný pozůstatek v SNR G156.2+5.7",
     "caption": "Tento snímek pozůstatku po supernově SNR G156.2+5.7 ve viditelném světle zachycuje červeně zářící vodík a modré proužky ionizovaného kyslíku. Ačkoliv by masivní hvězda měla po výbuchu zanechat neutronovou hvězdu nebo černou díru, v centru nebyl žádný takový objekt nalezen. Astronomové se proto ptají, zda byl centrální objekt vymrštěn, zda šlo o jiný typ supernovy, nebo zda v jejím středu stále číhá neobjavený slabý pozůstatek.",
