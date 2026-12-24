@@ -601,5 +601,26 @@
     "variants": [],
     "note": "Schváleno v GitHub Issues (#37). Vymezuje, odkud může světlo nebo jiný signál do daného místa a času dorazit, případně kam se odtud může šířit.",
     "status": "approved"
+  },
+  {
+    "term": "dark photon",
+    "preferred": "temný foton",
+    "variants": [],
+    "note": "Schváleno v GitHub Issues (#38). Hypotetická částice z temného sektoru, která může prostřednictvím kinetického směšování slabě interagovat s běžnou hmotou.",
+    "status": "approved"
+  },
+  {
+    "term": "fuzzy dark matter",
+    "preferred": "ultralehká temná hmota",
+    "variants": [],
+    "note": "Schváleno v GitHub Issues (#39). V kontextu tohoto modelu vysvětli, že ultralehké částice mají na astronomických škálách vlnové vlastnosti; neztotožňuj automaticky všechny modely ultralehké temné hmoty s tímto modelem.",
+    "status": "approved"
+  },
+  {
+    "term": "weak lensing",
+    "preferred": "slabé gravitační čočkování",
+    "variants": [],
+    "note": "Schváleno v GitHub Issues (#40). Gravitace hmoty v popředí mírně zkresluje obrazy vzdálenějších objektů; statistickou analýzou těchto změn lze odhadovat rozložení hmoty.",
+    "status": "approved"
   }
 ]
