@@ -882,7 +882,7 @@
     "status": "stored_pending_visibility",
     "target": "https://kosmonovinky.cz/clanky/castice-z-tmaveho-sektoru-by-mohly-vysvetlit-zahadne-signaly-z-2611173281.html",
     "recorded_at": "2026-11-13T08:25:44.956120+00:00",
-    "last_check_attempt_at": "2026-12-23T08:47:06.531871+00:00",
+    "last_check_attempt_at": "2026-12-24T08:52:13.119861+00:00",
     "publication_check_result": "unavailable"
   },
   {
@@ -1784,7 +1784,7 @@
     "status": "stored_pending_visibility",
     "target": "https://kosmonovinky.cz/clanky/mereni-reliktniho-zareni-vylucuji-upravy-kosmologie-u-ranych-galaxii-2612111821.html",
     "recorded_at": "2026-12-08T08:33:36.890368+00:00",
-    "last_check_attempt_at": "2026-12-23T08:47:06.531871+00:00",
+    "last_check_attempt_at": "2026-12-24T08:52:13.119861+00:00",
     "publication_check_result": "unavailable"
   },
   {
@@ -2399,5 +2399,25 @@
     "publication_checked_at": "2026-12-23T09:34:45.177Z",
     "publication_check_source": "x",
     "publication_check_result": "verified"
+  },
+  {
+    "source": "bluesky",
+    "kind": "daily",
+    "key": "bluesky_daily_f02c3d16039faf434242",
+    "title": "Pulzující hvězdy jako detektory temné hmoty z temných fotonů",
+    "platform_id": "at://did:plc:u4vdq6dadnb6fa2hhajck26f/app.bsky.feed.post/3n5erlrmc22ep",
+    "status": "published",
+    "target": "https://kosmonovinky.cz/clanky/pulzujici-hvezdy-jako-detektory-temne-hmoty-z-temnych-fotonu-2612378081.html",
+    "recorded_at": "2026-12-24T08:52:13.293699+00:00"
+  },
+  {
+    "source": "facebook",
+    "kind": "daily",
+    "key": "facebook_daily_f02c3d16039faf434242",
+    "title": "Pulzující hvězdy jako detektory temné hmoty z temných fotonů",
+    "platform_id": "6b2cdd402880381f1945db08",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/clanky/pulzujici-hvezdy-jako-detektory-temne-hmoty-z-temnych-fotonu-2612378081.html",
+    "recorded_at": "2026-12-24T08:52:22.537159+00:00"
   }
 ]
