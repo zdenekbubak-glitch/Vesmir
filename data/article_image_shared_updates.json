@@ -1239,9 +1239,13 @@
     "kn-ai-d38ca394f403645de26d51c8": {
       "width": 1376,
       "height": 768,
-      "revision": 2,
-      "modifications": "zobrazení bez výřezu",
-      "caption": "Tematický obrázek: výtvarná ilustrace vytvořená s AI. Schéma dráhy exoplanety HD 80606 b, efektů způsobujících stáčení její hlavní osy a principu měření posunu sekundárního zákrytu."
+      "revision": 3,
+      "modifications": "zobrazení bez výřezu, úprava barev pozadí, popisků a čar při zachování osvětlení těles",
+      "caption": "Tematický obrázek: výtvarná ilustrace vytvořená s AI. Schéma dráhy exoplanety HD 80606 b, efektů způsobujících stáčení její hlavní osy a principu měření posunu sekundárního zákrytu.",
+      "thumbnail_revision": 3,
+      "source": "/assets/article-images/sources/kn-ai-d38ca394f403645de26d51c8-original.jpg",
+      "source_master_sha256": "b1c73f46b1f15e8f577d7f52d3feba18c4b303a26f2b43e8f47a6a2164a9d50b",
+      "thumbnail_modifications": "zmenšení bez výřezu, úprava barev pro tmavé pozadí"
     },
     "rubin-m41-noirlab2521i": {
       "width": 1800,
@@ -2778,20 +2782,21 @@
       "source_family": "kn-study-magi-configuration-2026-12-22",
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
-      "modifications": "převod původního vektorového obrázku do JPEG bez výřezu",
+      "modifications": "převod původního vektorového obrázku do JPEG bez výřezu, úprava barev pro tmavé pozadí",
       "reference_urls": [
         "https://arxiv.org/abs/2612.32900v1"
       ],
       "manual_only": true,
       "topic": "gravitacni-vlny",
       "thumbnail_fit": "contain",
-      "thumbnail_modifications": "zmenšení bez výřezu",
+      "thumbnail_modifications": "zmenšení bez výřezu, úprava barev pro tmavé pozadí",
       "width": 1055,
       "height": 537,
-      "revision": 1,
-      "thumbnail_revision": 1,
+      "revision": 2,
+      "thumbnail_revision": 2,
       "source_master": "assets/article-images/sources/kn-study-magi-configuration-2026-12-22.jpg",
-      "thumbnail": "assets/article-images/thumbs/kn-study-magi-configuration-2026-12-22.webp"
+      "thumbnail": "assets/article-images/thumbs/kn-study-magi-configuration-2026-12-22.webp",
+      "source_master_sha256": "a5798db61f42ef86f39766d5cfae5e75cc1b321526101224dd3f76484bed7b9f"
     },
     {
       "id": "kn-study-frontier-e-lightcone-2026-12-22",

@@ -1500,20 +1500,21 @@
       "thumbnail_fit": "contain",
       "verified_on": "2026-12-10",
       "rights_verified_on": "2026-12-10",
-      "revision": 1,
+      "revision": 2,
       "width": 840,
       "height": 503,
-      "modifications": "převod do JPG bez výřezu",
-      "thumbnail_modifications": "zmenšení bez výřezu",
+      "modifications": "převod do JPG bez výřezu, úprava barev grafu pro tmavé pozadí",
+      "thumbnail_modifications": "zmenšení bez výřezu, úprava barev pro tmavé pozadí",
       "thumbnail": "assets/article-images/thumbs/graf-hubbleovo-napeti-2026-12-16.webp",
       "source_master": "assets/article-images/sources/graf-hubbleovo-napeti-2026-12-16.jpg",
-      "source_master_sha256": "4618e919288ef796fcbad288d131e1c2e1c01c23b267cc914f69012dc778e50d",
+      "source_master_sha256": "c1a52978bcad7aee99603e61ad88140be68666a4643395ddc3147ada5e82d9c8",
       "credit_links": [
         {
           "text": "Podkladové studie",
           "url": "https://kosmonovinky.cz/pohledem-editora/pohledem-editora-2026-12-16.html#poznamka-1"
         }
-      ]
+      ],
+      "thumbnail_revision": 2
     },
     {
       "id": "roman-fornax-a-nasa-2026",
