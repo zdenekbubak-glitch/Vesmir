@@ -87,7 +87,7 @@ class IntegrationTests(unittest.TestCase):
     def test_buffer_failed_status_preserves_receipt(self):
         def fake_post(*args, **kwargs):
             return SimpleNamespace(status_code=200,
-                                   json=lambda: {"data": {"createPost": {"post": {"id": "fake", "status": "error"}}}})
+                                   json=lambda: {"data": {"createPost": {"__typename": "PostActionSuccess", "post": {"id": "fake", "status": "error"}}}})
         send = publisher(SimpleNamespace(post=fake_post), None, "2026-12-22",
                          {"facebook": {"title": "Článek"}}, None)
         payload = {"text": "Celá věta.", "article_url": "https://kosmonovinky.cz/clanky/test.html",
@@ -113,7 +113,7 @@ class IntegrationTests(unittest.TestCase):
         def fake_post(url, **kwargs):
             posted.append(kwargs["json"]["variables"]["input"])
             return SimpleNamespace(status_code=200,
-                                   json=lambda: {"data": {"createPost": {"post": {"id": "fake", "status": "sent"}}}})
+                                   json=lambda: {"data": {"createPost": {"__typename": "PostActionSuccess", "post": {"id": "fake", "status": "sent"}}}})
 
         publish = publisher(SimpleNamespace(post=fake_post), None, "2026-12-22",
                             {"facebook": {"title": "Článek", "facebook_cs": ["Staré."]}}, None)
@@ -176,7 +176,7 @@ class IntegrationTests(unittest.TestCase):
         def post(url, **kwargs):
             posted.append(kwargs["json"]["variables"]["input"])
             return SimpleNamespace(status_code=200,
-                                   json=lambda: {"data": {"createPost": {"post": {"id": "fake", "status": "sent"}}}})
+                                   json=lambda: {"data": {"createPost": {"__typename": "PostActionSuccess", "post": {"id": "fake", "status": "sent"}}}})
 
         contents = SimpleNamespace(create=create, repository="owner/repo")
         x = publisher(SimpleNamespace(get=get, post=post), contents, "2026-12-22",
