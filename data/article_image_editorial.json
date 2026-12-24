@@ -2068,7 +2068,7 @@
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "rights_url": "https://arxiv.org/html/2612.37808v1",
-      "rights_note": "Preprint uvádí CC BY 4.0; graf 4 je výpočet vlastních autorů. Výřez z původní PDF strany 17, bez změny křivek, os a legendy.",
+      "rights_note": "Preprint uvádí CC BY 4.0; graf 4 je výpočet vlastních autorů. Výřez z původní PDF strany 17, bez změny křivek, os a legendy. Barvy upraveny pro tmavé pozadí; geometrie grafu, osy, legenda a data zachovány.",
       "verified_on": "2026-12-24",
       "rights_verified_on": "2026-12-24",
       "width": 1160,
@@ -2076,13 +2076,13 @@
       "manual_only": true,
       "layout": "landscape",
       "thumbnail_fit": "contain",
-      "revision": 1,
-      "thumbnail_revision": 1,
-      "modifications": "výřez grafu z PDF, převod do JPG",
-      "thumbnail_modifications": "zmenšení bez dalšího výřezu",
+      "revision": 2,
+      "thumbnail_revision": 2,
+      "modifications": "výřez grafu z PDF, převod do JPG, úprava barev pro tmavé pozadí",
+      "thumbnail_modifications": "zmenšení bez dalšího výřezu, úprava barev pro tmavé pozadí",
       "thumbnail": "assets/article-images/thumbs/kn-study-cepheid-dark-photon-261237808-2026.webp",
       "source_master": "assets/article-images/sources/kn-study-cepheid-dark-photon-261237808-2026.jpg",
-      "source_master_sha256": "98ad4ae901856f7ed12ecbbbccb1a60011f5df627189cc5790b57830cd2eccbd"
+      "source_master_sha256": "cfd857aefe619ddf1d805ee32195f72a5dcf228a2466a7f02efd7f2b1adcbef4"
     },
     {
       "id": "kn-schema-soliton-cerna-dira-2026",
