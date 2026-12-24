@@ -2051,6 +2051,74 @@
       "layout": "landscape",
       "modifications": "zmenšení bez výřezu",
       "thumbnail_modifications": "zmenšení bez výřezu"
+    },
+    {
+      "id": "kn-study-cepheid-dark-photon-261237808-2026",
+      "topic": "temna-hmota",
+      "kind": "graf z modelového výpočtu",
+      "title": "Jak by temné fotony měnily pulzace cefeidy",
+      "alt": "Graf modelované procentní změny amplitudy svítivosti cefeidy podle hmotnosti temného fotonu pro tři hodnoty kinetického směšování.",
+      "caption": "Obrázek 4 z práce Chang a kol. ukazuje vypočtenou změnu rozdílu mezi nejvyšší a nejnižší svítivostí cefeidy při třech hodnotách kinetického směšování. Na vodorovné ose je hmotnost temného fotonu v eV, na svislé procentní změna oproti modelu bez temných fotonů. Při předpokládané hustotě temné hmoty 10⁵ GeV/cm³ se výkyv svítivosti v některých případech zmenší. Jde o výpočet, nikoli o naměřená data.",
+      "credit": "Jae Hyeok Chang, Kylar Greene, Taegyu Kang, Hyung Do Kim, Jaeyoung Park",
+      "source": "https://arxiv.org/html/2612.37808v1#S5.F4",
+      "source_id": "arxiv:2612.37808v1:figure4",
+      "reference_urls": [
+        "https://arxiv.org/abs/2612.37808v1"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "rights_url": "https://arxiv.org/html/2612.37808v1",
+      "rights_note": "Preprint uvádí CC BY 4.0; graf 4 je výpočet vlastních autorů. Výřez z původní PDF strany 17, bez změny křivek, os a legendy.",
+      "verified_on": "2026-12-24",
+      "rights_verified_on": "2026-12-24",
+      "width": 1160,
+      "height": 790,
+      "manual_only": true,
+      "layout": "landscape",
+      "thumbnail_fit": "contain",
+      "revision": 1,
+      "thumbnail_revision": 1,
+      "modifications": "výřez grafu z PDF, převod do JPG",
+      "thumbnail_modifications": "zmenšení bez dalšího výřezu",
+      "thumbnail": "assets/article-images/thumbs/kn-study-cepheid-dark-photon-261237808-2026.webp",
+      "source_master": "assets/article-images/sources/kn-study-cepheid-dark-photon-261237808-2026.jpg",
+      "source_master_sha256": "98ad4ae901856f7ed12ecbbbccb1a60011f5df627189cc5790b57830cd2eccbd"
+    },
+    {
+      "id": "kn-schema-soliton-cerna-dira-2026",
+      "topic": "temna-hmota",
+      "kind": "vlastní schéma",
+      "title": "Černá díra a soliton temné hmoty",
+      "alt": "Dvě schematické situace: černá díra prochází kolem vnější části solitonu nebo proniká blíže jeho středu.",
+      "caption": "Soliton v modelu představuje rozlehlou koncentraci ultralehké temné hmoty. Při těsném průletu se může udržet, při hlubokém proniknutí černé díry se může postupně rozrušit. Schéma znázorňuje rozdíl mezi situacemi, ne konkrétní simulované dráhy ani měření.",
+      "credit": "Kosmologické novinky",
+      "credit_links": [
+        {
+          "text": "Odborný podklad",
+          "url": "https://arxiv.org/abs/2612.39677v1"
+        }
+      ],
+      "source": "https://kosmonovinky.cz/assets/article-images/sources/kn-schema-soliton-cerna-dira-2026.jpg",
+      "source_id": "own-diagram:soliton-bh-2026",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "rights_url": "https://kosmonovinky.cz/pouziti-obrazku.html",
+      "rights_note": "Vlastní konceptuální schéma, nikoli reprodukce obrázku preprintu.",
+      "verified_on": "2026-12-24",
+      "rights_verified_on": "2026-12-24",
+      "width": 1400,
+      "height": 780,
+      "manual_only": true,
+      "preframed": true,
+      "layout": "landscape",
+      "thumbnail_fit": "contain",
+      "revision": 1,
+      "thumbnail_revision": 1,
+      "modifications": "vlastní názorné schéma",
+      "thumbnail_modifications": "zmenšení bez výřezu",
+      "thumbnail": "assets/article-images/thumbs/kn-schema-soliton-cerna-dira-2026.webp",
+      "source_master": "assets/article-images/sources/kn-schema-soliton-cerna-dira-2026.jpg",
+      "source_master_sha256": "3386d62dbab41d27a278435360b9a52738378cf6aa3dba739101bf02cfcf25af"
     }
   ],
   "news": {
@@ -2193,6 +2261,13 @@
     "2612.29809": "schema-temna-energie-candle",
     "2612.31329": "schema-gravitacni-vlny-pulsar-timing",
     "2612.29529": "schema-doznivani-spin",
-    "2612.29499": "webb-male-cervene-tecky-littlereddots"
+    "2612.29499": "webb-male-cervene-tecky-littlereddots",
+    "https://www.sciencedaily.com/releases/2026/12/261216074042.htm": "eso2006a",
+    "https://www.sciencedaily.com/releases/2026/12/261214013820.htm": "webb-male-cervene-tecky-littlereddots",
+    "2612.39760v1": "eso1642b",
+    "2612.39596v1": "webb-qso1-weic2609a",
+    "2612.39005v1": "kn-fotonovy-prah-relativita-2026",
+    "2612.37808v1": "kn-study-cepheid-dark-photon-261237808-2026",
+    "2612.39677v1": "kn-schema-soliton-cerna-dira-2026"
   }
 }

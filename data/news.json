@@ -2,7 +2,7 @@
   {
     "id": "2612.37808v1",
     "title": "Pulzující hvězdy jako detektory temné hmoty z temných fotonů",
-    "summary": "Vědci v teoretické studii zkoumali, zda mohou pulzující hvězdy sloužit jako detektory temné hmoty tvořené hypotetickými temnými fotony o hmotnosti v řádu mili elektronvoltů (meV). S využitím počítačového modelu MESA pro simulaci vnitřní stavby a pulzací hvězd spočítali odezvu klasických cefeid, hvězd typu RR Lyrae a cefeid typu II na rezonanční pohlcování i vyzařování těchto částic.\n\nTemný foton představuje hypotetickou částici z takzvaného temného sektoru, tedy souboru teoretických částic a polí, které slabě interagují s běžnou hmotou. Parametr kinetického směšování udává míru, s jakou se temný foton přemění na běžný foton a předá energii okolnímu prostředí. V případě hmotnosti v řádu meV nastává pohlcování v částečně ionizovaných vrstvách hvězdné obálky, které přímo řídí pulzace hvězdy.\n\nPři modelové hustotě temné hmoty 10⁵ GeV/cm³ a kinetickém směšování 10⁻⁹ se amplituda jasnosti klasické cefeidy změnila o jednotky procent, zatímco její perioda a průměrný poloměr reagovaly slaběji. Pohlcený výkon závisí na okolní hustotě temné hmoty, což motivuje k hledání cefeid blízko galaktického středu. Slibným cílem je také hvězdokupa ω Centauri, která si mohla zachovat vyšší koncentraci hala temné hmoty. Orientační výpočet pro chladnější proměnné hvězdy typu Mira s rozsáhlou obálkou naznačuje ještě vyšší citlivost.\n\nProč je to zajímavé:\nVýpočty ukazují, že pulzující hvězdy v oblastech s vysokou hustotou temné hmoty by měřením amplitud své jasnosti mohly umožnit testování kinetického směšování temných fotonů pod dosavadními limity odvozenými ze pozorování Slunce.",
+    "summary": "Vědci zkoumali pomocí počítačového modelu MESA, zda by hvězdy, které se pravidelně rozpínají a smršťují a přitom mění svou jasnost, mohly pomoci odhalit temnou hmotu. Zkoumali klasické cefeidy, hvězdy typu RR Lyrae a cefeidy typu II a předpokládali, že temnou hmotu tvoří hypotetické temné fotony o hmotnosti v řádu milielektronvoltů (meV, tedy tisícin elektronvoltu, v částicové fyzice používaného i k vyjádření hmotnosti).\n\nTemný foton je částice, která by mohla velmi slabě působit na běžnou hmotu. Míru jeho propojení s běžnými fotony vyjadřuje parametr zvaný kinetické směšování. V některých vrstvách hvězdné obálky by temné fotony mohly účinně předávat energii látce hvězdy a měnit tak podmínky, které určují její pulzace. Model započítal pohlcování i vyzařování temných fotonů.\n\nPři předpokládané vysoké hustotě temné hmoty 10⁵ GeV/cm³ (vyjádřené energií odpovídající její hmotnosti v jednotce objemu) a parametru směšování 10⁻⁹ se v modelu klasické cefeidy změnil rozdíl mezi nejvyšší a nejnižší svítivostí během jednoho cyklu řádově o jedno procento. Doba jednoho cyklu a průměrný poloměr se měnily méně. Čím hustší je okolní temná hmota, tím více energie může hvězda pohltit. Autoři proto navrhují zkoumat cefeidy poblíž středu Mléčné dráhy a hvězdy v hvězdokupě Omega Centauri, pokud se v ní vyšší hustota temné hmoty zachovala. Orientační výpočet pro chladnější proměnné hvězdy typu Mira naznačuje ještě vyšší citlivost.\n\nProč je to zajímavé: Pokud temné fotony existují a hvězdy se nacházejí v dostatečně hustém prostředí temné hmoty, jejich vliv by se mohl projevit změnami velikosti výkyvů svítivosti. Přesná měření a porovnání takových hvězd s modely by mohla prověřit i slabší propojení temných a běžných fotonů, než jaké omezují některá dosavadní pozorování Slunce.",
     "url": "http://arxiv.org/abs/2612.37808v1",
     "source": "arXiv",
     "original_title": "Pulsating stars as detectors of meV dark photon dark matter",
@@ -15,12 +15,15 @@
       "Nová teoretická studie ukazuje, že pohlcování hypotetických temných fotonů v obálkách cefeid dokáže měnit amplitudu jejich jasnosti.",
       "V oblastech s vysokou hustotou temné hmoty by tak hvězdy mohly odhalit vlastnosti temného sektoru lépe než dosavadní pozorování Slunce."
     ],
-    "daily_card_selected": true
+    "daily_card_selected": true,
+    "research_method": "modeling",
+    "publication_status": "preprint",
+    "publication_status_source": "https://arxiv.org/abs/2612.37808v1"
   },
   {
     "id": "https://www.sciencedaily.com/releases/2026/12/261216074042.htm",
-    "title": "Hvězda u supermasivní černé díry může odhalit trhliny v Einsteinově teorii",
-    "summary": "Nově objevená hvězda obíhající po extrémní dráze kolem supermasivní černé díry v centru Mléčné dráhy vystavuje Einsteinovu teorii gravitace její dosavadním limitům. Výzkum zkoumá pohyb této hvězdy v silném gravitačním poli a navrhuje využít její neobvyklou trajektorii k přesnému testování předpovědí obecné relativity.\n\nSledování a analýza parametrů této oběžné dráhy mohou vědcům pomoci odhalit i velmi jemné odchylky v dosavadním chápání gravitačního působení. Pozorování hvězdy v takto extrémním prostředí představuje jedinečnou příležitost, která odborníky přibližuje k vyřešení jedné z největších záhad současné fyziky.\n\nProč je to zajímavé: Výzkum umožňuje využitím extrémní oběžné dráhy nově objevené hvězdy testovat limity Einsteinovy teorie gravitace v těsné blízkosti supermasivní černé díry a odhalovat dosud nepoznané odchylky v jejím fungování.",
+    "title": "Hvězda S301 nabízí novou zkoušku Einsteinovy teorie gravitace",
+    "summary": "Astronomové objevili hvězdu S301 při sledování okolí supermasivní černé díry Sagittarius A* v centru Mléčné dráhy. Hvězda ji oběhne jednou za 8,7 roku, což je nejkratší známá oběžná doba mezi tamními hvězdami. Při největším přiblížení může dosáhnout rychlosti přibližně 25 000 kilometrů za sekundu, tedy více než osmi procent rychlosti světla.\n\nPodle obecné relativity se dráha hvězdy v silném gravitačním poli postupně stáčí. Rotace samotné černé díry navíc ovlivňuje prostor a čas v jejím okolí, a tím i oběžnou dráhu. S301 se k černé díře dostává dostatečně blízko, aby se tento dosud obtížně měřitelný vliv mohl projevit. Autoři studie v časopise Nature vyhodnotili pozorování pohybu hvězdy a vypočítali její mimořádně protáhlou dráhu.\n\nProč je to zajímavé: Dlouhodobá přesná měření S301 by mohla rozlišit, jak se liší předpovězená dráha u rotující a nerotující černé díry. Astronomové by tak mohli nezávisle zkoumat rotaci Sagittarius A* a prověřit předpovědi obecné relativity v silném gravitačním poli.",
     "url": "https://www.sciencedaily.com/releases/2026/12/261216074042.htm",
     "source": "RSS",
     "original_title": "A star hurtling around a black hole could reveal where Einstein’s theory breaks down",
@@ -32,12 +35,16 @@
       "Nově objevená hvězda s extrémní oběžnou dráhou kolem supermasivní černé díry Mléčné dráhy vystavuje Einsteinovu teorii gravitace nové zkoušce.",
       "Měření její trajektorie může vědcům pomoci odhalit i nepatrné odchylky v dosavadním chápání gravitačního působení.",
       "Výzkum tak představuje důležitý krok k vyřešení jedné z největších záhad současné fyziky."
-    ]
+    ],
+    "permalink_title": "Hvězda u supermasivní černé díry může odhalit trhliny v Einsteinově teorii",
+    "research_method": "observation",
+    "publication_status": "peer_reviewed",
+    "publication_status_source": "https://www.nature.com/articles/s41586-026-10894-w"
   },
   {
     "id": "https://www.sciencedaily.com/releases/2026/12/261214013820.htm",
-    "title": "James Webb našel malou červenou tečku. Může objasnit záhadu černých děr",
-    "summary": "Vesmírný dalekohled Jamese Webba objevil dosud nejvzdálenější objekt ze třídy takzvaných malých červených teček. Pozorovaný úkaz pochází z doby pouhých 400 až 500 milionů let po velkém třesku. Autoři výzkumu navrhují, že tyto záhadné struktury představují rané stadium vzniku supermasivních černých děr a mohou pomoci objasnit jejich nečekaně rychlý růst v mládí vesmíru.\n\nMalé červené tečky představují vysoce kompaktní vesmírné objekty v raném vesmíru, které vědci identifikují podle jejich charakteristického červeného zbarvení na snímcích z infračervených přístrojů teleskopu. Výzkum se zaměřuje na objasnění jejich podstaty, protože by mohly být přímým svědectvím o tom, jak zárodky obřích černých děr pohlcovaly hmotu ve vesmírném věku dětství. Pozorovaný objekt je vůbec nejvzdálenějším zástupcem této kategorie, jaký byl kdy zaznamenán.\n\nProč je to zajímavé: Detekce nejvzdálenější malé červené tečky v období 400 až 500 milionů let po velkém třesku poskytuje konkrétní pozorovatelný doklad o existenci těchto objektů v extrémně raném vesmíru a omezuje časové rámce pro počáteční překvapivě rychlý růst supermasivních černých děr.",
+    "title": "Webb prověřil nejvzdálenějšího kandidáta na malou červenou tečku",
+    "summary": "Astronomové pomocí vesmírného dalekohledu Jamese Webba zkoumali CW-LRD-z10, dosud nejvzdálenějšího známého kandidáta na takzvanou malou červenou tečku. Takové objekty jsou v infračervených snímcích velmi kompaktní a mají charakteristický průběh jasu v různých vlnových délkách. Podle jedné z hypotéz mohou obsahovat rostoucí supermasivní černé díry.\n\nKandidát byl dříve vybrán kombinací snímků Webbových kamer NIRCam a MIRI. V nové studii vědci použili [spektroskopii](/kosmopedie/co-je-spektroskopie-a-co-nam-rika-svetlo.html), tedy rozklad světla podle vlnových délek. Změřili rudý posuv z = 10,36, který odpovídá době, kdy byl vesmír starý pouhých 400 až 500 milionů let. Spektrum zároveň vykazuje podobnosti s dosud známými malými červenými tečkami. Chceme-li ověřit, zda světlo objektu skutečně pochází z okolí rostoucí černé díry, jsou zapotřebí další podrobná pozorování.\n\nProč je to zajímavé: Potvrzená vzdálenost CW-LRD-z10 ukazuje, že objekty s takovými vlastnostmi existovaly již v mimořádně raném vesmíru. Pokud další pozorování doloží, že ukrývají rostoucí černé díry, rozšíří se možnosti zkoumat počátky jejich vzniku a rychlého růstu.",
     "url": "https://www.sciencedaily.com/releases/2026/12/261214013820.htm",
     "source": "RSS",
     "original_title": "James Webb spots a tiny red dot that could solve a giant black hole mystery",
@@ -49,12 +56,16 @@
       "Vesmírný dalekohled Jamese Webba objevil nejvzdálenější známou malou červenou tečku pocházející z doby pouhých 400 až 500 milionů let po velkém třesku.",
       "Tyto záhadné objekty podle astronomů mohou představovat rané stadium vzniku supermasivních černých děr.",
       "Nové pozorování tak přináší vzácné vodítko k objasnění toho, jak dokázaly obří černé díry vyrůst v mládí vesmíru tak neuvěřitelně rychle."
-    ]
+    ],
+    "permalink_title": "James Webb našel malou červenou tečku. Může objasnit záhadu černých děr",
+    "research_method": "observation",
+    "publication_status": "peer_reviewed",
+    "publication_status_source": "https://iopscience.iop.org/article/10.3847/2041-8213/aebc8d/meta"
   },
   {
     "id": "2612.39677v1",
-    "title": "Superobří černá díra může trhat solitón z ultralehké temné hmoty",
-    "summary": "Vědci ve své studii simulovali vývoj binárního systému tvořeného superobří černou dírou a solitónem z ultralehké temné hmoty. Solitón je rozsáhlý a rozptýlený objekt, který představuje stabilní řešení Schrödingerových–Poissonových rovnic. Tyto rovnice v modelu popisují gravitační chování temné hmoty s kvantovými vlastnostmi. Pomocí upraveného simulátoru PyUltraLight autoři sledovali vzájemný pohyb obou těles o stejné hmotnosti a vypočítali vznikající gravitační vlny.\n\nSimulace ukázala, že pokud černá díra okolo solitónu pouze těsně projde, obě složky věrně následují keplerovskou oběžnou dráhu. Jakmile však černá díra pronikne dostatečně hluboko do nitra solitónu, začne z něj postupně jako cibuli odlupovat vnější vrstvy, až ho nakonec zcela rozruší. Vypočítaný průběh gravitačních vln poslouží pro srovnání s budoucími astronomickými pozorováními.\n\nProč je to zajímavé: Výpočet ukázal přesný průběh destrukce solitónu temné hmoty černou dírou a určuje vlastnosti gravitačních vln, podle kterých půjde existenci ultralehké temné hmoty při budoucích pozorováních ověřit.",
+    "title": "Supermasivní černá díra může rozrušit soliton ultralehké temné hmoty",
+    "summary": "Autor studie simuloval dvojici složenou ze supermasivní černé díry a stejně hmotného solitonu z ultralehké temné hmoty. Tato hypotetická forma temné hmoty sestává z mimořádně lehkých částic, jejichž kvantové vlnové vlastnosti se mohou projevit i na velkých vzdálenostech. Soliton je v tomto modelu rozlehlá koncentrace takové hmoty, jejíž vlnové vlastnosti vyrovnávají působení vlastní gravitace. \n\nPomocí upraveného simulátoru PyUltraLight autor sledoval pohyb obou těles. Jestliže černá díra jen míjela vnější část solitonu, obě tělesa se v simulaci pohybovala přibližně jako dvojice běžných těles vázaných gravitací. Při dostatečně hlubokém průniku černé díry do solitonu však její gravitační působení postupně narušovalo jeho vnější oblasti, až se koncentrace temné hmoty rozpadla. Autor také vypočítal gravitační vlny vznikající při vývoji takové dvojice.\n\nProč je to zajímavé: Simulace ukazuje, že osud solitonu závisí na tom, jak hluboko do něj černá díra proniká. Vypočítané gravitační vlny poskytují předpověď, podle níž lze zkoumat, zda by se podobné dvojice daly v budoucnu rozpoznat v astronomických měřeních.",
     "url": "http://arxiv.org/abs/2612.39677v1",
     "source": "arXiv",
     "original_title": "Supermassive Black Hole--Fuzzy Dark Matter Soliton Binary System",
@@ -65,12 +76,16 @@
     "facebook_cs": [
       "Nová simulace ukázala, co se stane, když superobří černá díra obíhá v těsné blízkosti solitónu z ultralehké temné hmoty.",
       "Při dostatečně hlubokém průniku černá díra tento rozsáhlý objekt postupně rozebere a zcela zničí. Vypočítaný signál gravitačních vln pomůže astronomům existenci této formy temné hmoty v budoucnu ověřit."
-    ]
+    ],
+    "permalink_title": "Superobří černá díra může trhat solitón z ultralehké temné hmoty",
+    "research_method": "modeling",
+    "publication_status": "preprint",
+    "publication_status_source": "https://arxiv.org/abs/2612.39677v1"
   },
   {
     "id": "2612.39760v1",
     "title": "Nová metoda JEWELS mapuje hmotu v kupách galaxií pomocí Webbova teleskopu",
-    "summary": "Vědci navrhli a veřejně zpřístupnili nový výpočetní kód nazvaný JEWELS (JWST weak-lensing analysis pipeline), který slouží k mapování rozložení hmoty v kupách galaxií. Tento nástroj využívá takzvané slabé gravitační čočkování – jev, při němž gravitace popřední kupy galaxií jemně zkresluje tvary vzdálenějších galaxií v pozadí. Metoda JEWELS převádí tato zkreslení zachycená Vesmírným dalekohledem Jamese Webba (JWST) na celkovou mapu hmoty bez závislosti na konkrétním teoretickém modelu, a to pomocí matematického postupu Kaiser & Squires.\n\nDíky vysokému úhlovému rozlišení a hloubce snímače NIRCam na palubě teleskopu JWST kód měří tvary galaxií s vyšší přesností a využívá početnější populaci slabých pozadňových zdrojů, což výrazně zesiluje měřený signál. Autoři metodu úspěšně otestovali na známé kupě galaxií Abell 2744 z přehlídky UNCOVER a následně ji aplikovali na šest dalších kup z projektu PEARLS: MACS J0416.1−2403, MACS J1149.5+2223, El Gordo, RM J121218.5+273255.1, PLCK G165.7+67.0 a CLIO. Výsledné mapy hmoty celkově odpovídají rozložení světla i dřívějším analýzám čočkování, což potvrdily i provedené simulace.\n\nProč je to zajímavé: Výzkum přináší ověřený a volně dostupný nástroj, který dokáže ze snímků teleskopu JWST spolehlivě rekonstruovat rozložení celkové hmoty v kupách galaxií. Metodu bude možné snadno využít i při budoucích rozsáhlých přehlídkách oblohy, které uskutční například vesmírný dalekohled Nancy Grace Romanové.",
+    "summary": "Vědci představili volně dostupný výpočetní nástroj JEWELS (JWST weak-lensing analysis pipeline), který z obrazů vzdálených galaxií sestavuje mapy rozložení celkové hmoty v kupách galaxií. Využívá slabé gravitační čočkování: gravitace bližší kupy jemně mění tvary obrazů galaxií ležících za ní. Z těchto změn lze statisticky odvodit, kde je v kupě soustředěna hmota, včetně temné hmoty. Matematický postup Kaiser–Squires umožňuje z těchto údajů sestavit mapu hmoty promítnuté do roviny oblohy bez předem zvoleného modelu jejího rozložení.\n\nWebbův dalekohled má vysoké rozlišení a zachytí i velmi slabé galaxie, takže lze přesněji měřit jejich tvary a využít větší počet galaxií v pozadí. Autoři otestovali nástroj na kupě Abell 2744 z přehlídky UNCOVER a použili jej na dalších šest kup pozorovaných kamerou NIRCam v projektu PEARLS: MACS J0416.1−2403, MACS J1149.5+2223, El Gordo, RM J121218.5+273255.1, PLCK G165.7+67.0 a CLIO. Získané mapy se v hlavních rysech shodovaly s rozložením světla v kupách a s dostupnými dřívějšími analýzami čočkování. Zkouška s počítačově vytvořenými daty rovněž ověřila, že postup zachycuje očekávaný signál.\n\nProč je to zajímavé: Autoři ověřili na sedmi kupách a simulovaných datech, že nástroj dokáže z Webbových snímků odvodit rozložení hmoty. Volně dostupná metoda může usnadnit další mapování kup, například při budoucích rozsáhlých přehlídkách teleskopu Nancy Romanové.",
     "url": "http://arxiv.org/abs/2612.39760v1",
     "source": "arXiv",
     "original_title": "JWST weak-lensing analysis pipeline (JEWELS) and its application to seven galaxy clusters imaged for the PEARLS and UNCOVER surveys",
@@ -82,12 +97,15 @@
       "Vědci představili nový výpočetní nástroj JEWELS, který využívá data z Vesmírného dalekohledu Jamese Webba k přesnému mapování hmoty v kupách galaxií.",
       "Metoda staví na slabém gravitačním čočkování a její spolehlivost autoři úspěšně ověřili na sedmi masivních kupách galaxií i v počítačových simulacích.",
       "Volně dostupný kód najde využití jak u dalších pozorování z Webbova teleskopu, tak při chystaných přehlídkách oblohy, které provede vesmírný dalekohled Nancy Grace Romanové."
-    ]
+    ],
+    "research_method": "method_instrument",
+    "publication_status": "preprint",
+    "publication_status_source": "https://arxiv.org/abs/2612.39760v1"
   },
   {
     "id": "2612.39596v1",
-    "title": "Teleskop Euclid s AI objevil v kupách galaxií přes 1000 gravitačních čoček",
-    "summary": "Vědci sestavili z prvních dat vesmírného dalekohledu Euclid (Data Release 1) katalog 1 051 kandidátů na silné gravitační čočkování v polích 33 101 kup galaxií. Silné gravitační čočkování je jev, při kterém hmotný objekt v popředí svou gravitací zakřivuje světlo vzdálenějšího zdroje a vytváří jeho zvětšené či deformované obrazy. Ze zachyceného vzorku tvoří 586 kandidátů (55,8 %) potenciálně nové objevy.\n\nK prohledání dat autoři použili dvoustupňový postup s multimodálními velkými jazykovými modely – systémy umělé inteligence schopnými vyhodnocovat text i obrazové snímky. Model GPT-6.2-Sol nejprve obodoval výřezy polí kup a autonomní agenti GPT-6.2-Astra následně v původním rozlišení vyloučili útvary, které gravitační čočky pouze napodobovaly. Šest lidských odborníků poté 719 zachovaných systémů vyhodnotilo známkou A a 332 známkou B. Metoda potvrdila svou spolehlivost tím, že zachytila 83,9 % dříve známých pravděpodobných čoček v těchto polích a všechny nejspolehlivější systémy zařadila do známky A. Vzorek obsahuje 451 čoček galaktické velikosti v prostředí kup a 600 čoček na měřítku celých kup galaxií.\n\nProč je to zajímavé: Výzkum vytvořil vysoce kvalitní vzorek gravitačních čoček pro přesné modelování rozložení hmotnosti v kupách galaxií i pro studium zjasněných galaxií s vysokým rudým posuvem a zároveň prokázal, že jazykové modely umělé inteligence dokážou spolehlivě vyhledávat vzácné jevy v obřích astronomických přehlídkách.",
+    "title": "Euclid a AI našly přes tisíc kandidátů na gravitační čočky v kupách galaxií",
+    "summary": "Vědci prohledali snímky 33 101 polí kup galaxií z první zveřejněné sady dat vesmírného dalekohledu Euclid (DR1). Sestavili katalog 1 051 kandidátů na silné gravitační čočkování. Při něm hmotný objekt v popředí svou gravitací ohýbá světlo vzdálenější galaxie natolik, že její obraz může být zvětšený, výrazně deformovaný nebo vícenásobný. Z katalogu představuje 586 kandidátů (55,8 %) možné nové objevy.\n\nK vyhledávání autoři použili modely umělé inteligence, které dokážou posuzovat snímky i text. GPT-6.2-Sol nejprve obodoval výřezy polí kup; skupina agentů GPT-6.2-Astra poté detailněji prověřila nejvýše hodnocené snímky a vyřazovala útvary napodobující gravitační čočky. Šest odborníků nezávisle posoudilo ponechané kandidáty a 719 z nich udělilo známku A (vyšší kvalita), zbývajícím 332 známku B. V kontrolním vzorku metoda znovu našla 26 z 31 dříve známých velmi pravděpodobných čoček (83,9 %) a všech 14 s nejvyšší původní mírou jistoty zařadila do známky A. U 451 kandidátů je hlavním čočkujícím objektem galaxie uvnitř kupy a u dalších 600 jde o čočkování na měřítku celé kupy.\n\nProč je to zajímavé: Katalog nabízí početný vzorek kandidátů, které mohou astronomové dále zkoumat při mapování hmoty kup a pozorování vzdálených, čočkováním zesílených galaxií. Výsledky kontroly známých čoček ukazují, že kombinace umělé inteligence a lidského posouzení je slibnou cestou k prohledávání velkých astronomických přehlídek.",
     "url": "http://arxiv.org/abs/2612.39596v1",
     "source": "arXiv",
     "original_title": "Strongly Lensed Images in Galaxy Clusters from Euclid DR1: A Gold Sample for High-Precision Lens Modelling",
@@ -99,12 +117,16 @@
       "Astronomové využili vesmírný dalekohled Euclid a pokročilé modely umělé inteligence k vytvoření katalogu 1 051 kandidátů na silné gravitační čočky.",
       "Více než polovina z nalezených objektů představuje zcela nové objevy, které dříve unikaly pozornosti.",
       "Výsledný vzorek poslouží k přesnému mapování temné hmoty v kupách galaxií i ke studiu velmi vzdálených objektů v raném vesmíru."
-    ]
+    ],
+    "permalink_title": "Teleskop Euclid s AI objevil v kupách galaxií přes 1000 gravitačních čoček",
+    "research_method": "data_analysis",
+    "publication_status": "preprint",
+    "publication_status_source": "https://arxiv.org/abs/2612.39596v1"
   },
   {
     "id": "2612.39005v1",
-    "title": "Vesmírní poslové vysokých energií prověřují symetrii časoprostoru",
-    "summary": "Přezkum zkoumá možnosti testování základní fyziky a struktury časoprostoru pomocí vysokoenergetických vesmírných poslů, kterými jsou gama záření, neutrina a kosmické záření. Tyto částice s extrémními energiemi překonávají obrovské vzdálenosti, což umožňuje zesílit nepatrné efekty na Planckově škále, kde se mohou projevovat vlastnosti kvantové gravitace.\n\nAutor ve studii předkládá kritickou syntézu dosavadních omezení pro odchylky od Lorentzovy invariance – základní symetrie časoprostoru, podle níž mají fyzikální zákony stejný tvar pro všechny pozorovatele bez ohledu na jejich pohyb. Práce se zaměřuje na pozorovatelné projevy při šíření částic, zejména na efekty doby letu, tedy rozdíly v čase doručení částic s různými energiemi, a na prahové efekty interakcí, které upravují minimální energii potřebnou k vzájemným reakcím částic během letu. Studie zároveň vyhodnocuje astrofyzikální nejistoty ovlivňující interpretaci pozorování a posuzuje schopnost detekovat úpravy časoprostorových symetrií vyvolané kvantovou gravitací.\n\nProč je to zajímavé: Práce uceleně vyhodnocuje dosavadní pozorovací limity pro porušení Lorentzovy invariance odvozené z vesmírných poslů a určuje, do jaké míry astrofyzikální nejistoty omezují naši schopnost odhalit kvantové vlastnosti časoprostoru.",
+    "title": "Jak částice z vesmíru pomáhají testovat symetrii časoprostoru",
+    "summary": "Přehledová studie shrnuje, jak záření gama, neutrina a částice [kosmického záření](/kosmopedie/co-je-kosmicke-zareni-a-jak-vznikaji-casticove-sprsky.html) s vysokými energiemi pomáhají vědcům testovat základní vlastnosti prostoru a času. Částice k nám mohou putovat velmi dlouho ze vzdálených zdrojů. Pokud by se jejich šíření nepatrně lišilo od předpovědí současné fyziky, na tak dlouhých drahách by některé rozdíly mohly být lépe měřitelné.\n\nAutor se věnuje zejména Lorentzově invarianci, tedy zásadě, že fyzikální zákony mají stejnou podobu pro pozorovatele, kteří se vůči sobě pohybují rovnoměrně přímočaře. Například pokud by se rychlost světla ve vakuu nepatrně měnila podle energie fotonu, fotony různých energií z jednoho vzdáleného zdroje by mohly na Zemi dorazit v různých časech. Musíme ovšem odlišit případný rozdíl způsobený samotným šířením od možnosti, že částice nebyly ve zdroji vyzářeny současně. Jiné testy hledají odchylku v minimální energii potřebné k tomu, aby při srážce částic mohla nastat určitá reakce.\n\nProč je to zajímavé: Přehled shrnuje, co již pozorování omezují a jaké nejistoty při odvozování mezí přetrvávají. Ukazuje, proč je při hledání případných kvantových vlastností časoprostoru, které zkoumají teorie [kvantové gravitace](/kosmopedie/co-je-kvantova-gravitace-a-proc-ji-hledame.html) nutné dobře rozumět i procesům ve vzdálených zdrojích záření.",
     "url": "http://arxiv.org/abs/2612.39005v1",
     "source": "arXiv",
     "original_title": "High-Energy Astrophysical Tests of Lorentz Symmetry",
@@ -115,7 +137,10 @@
     "facebook_cs": [
       "Vysokoenergetické fotony gama záření, neutrina a kosmické záření slouží vědcům jako unikátní laboratoř pro testování základních vlastností časoprostoru.",
       "Nová přehledová studie shrnuje dosavadní limity porušení Lorentzovy invariance a rozebírá astrofyzikální nejistoty, které ovlivňují pátrání po projevech kvantové gravitace."
-    ]
+    ],
+    "permalink_title": "Vesmírní poslové vysokých energií prověřují symetrii časoprostoru",
+    "publication_status": "peer_reviewed",
+    "publication_status_source": "https://www.sciltp.com/journals/pac/articles/2601002785"
   },
   {
     "id": "2612.36375v1",
