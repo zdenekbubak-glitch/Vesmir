@@ -1,5 +1,21 @@
 [
   {
+    "id": "2612.41153v1",
+    "title": "Mili-nabité částice: Přehled pátrání po fyzice mimo Standardní model",
+    "summary": "Vědci v přehledové studii podrobně rozebírají mili-nabité částice, což jsou hypotetické částice nesoucí elektrický náboj mnohonásobně menší než náboj elektronu. Autoři uceleně shrnují teoretický původ těchto částic, mechanismy jejich vzniku a rozptylu i způsoby, jakými mohou detektory převést tyto interakce na měřitelné signály. Zkoumají také spojitost mezi kvantováním náboje, fyzikou urychlovačů, vývojem hvězd a procesy v raném vesmíru.\n\nStudie výslovně odlišuje částice se skutečným dlouhodosahovým elektrickým nábojem od interakcí, které zprostředkovává masivní temný foton. Temný foton je hypotetická částice patřící do temného sektoru, která může prostřednictvím kinetického směšování slabě interagovat s běžnou hmotou. Přehled dále mapuje laboratorní experimenty, astrofyzikální omezení ze supernov, kosmologické limity i pátrání v rámci detekce temné hmoty. Autoři v něm vysvětlují předpoklady stojící za vylučovacími křivkami, efekty stínění při šíření částic a rozdíly mezi stávajícími naměřenými limity a plánovanou citlivostí budoucích experimentů.\n\nProč je to zajímavé: Práce přináší ucelený teoretický a metodický rámec, který umožňuje přesně odlišit různé typy slabě interagujících částic a správně vyhodnocovat limity z laboratorních i kosmologických pozorování při hledání fyziky za Standardním modelem.",
+    "url": "http://arxiv.org/abs/2612.41153v1",
+    "source": "arXiv",
+    "original_title": "Millicharged particles: a pedagogical review",
+    "published": "2026-12-23T16:26:51+00:00",
+    "inserted_at": "2026-12-25T08:27:43.198841+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Mili-nabité částice s nepatrným elektrickým nábojem představují hypotetické okno do fyziky za hranicemi Standardního modelu.",
+      "Nová přehledová studie uceleně shrnuje mechanizmy jejich vzniku, odlišnosti od interakcí temných fotonů i současné limity z pozemních detektorů a pozorování vesmíru."
+    ]
+  },
+  {
     "id": "2612.37808v1",
     "title": "Pulzující hvězdy jako detektory temné hmoty z temných fotonů",
     "summary": "Vědci zkoumali pomocí počítačového modelu MESA, zda by hvězdy, které se pravidelně rozpínají a smršťují a přitom mění svou jasnost, mohly pomoci odhalit temnou hmotu. Zkoumali klasické cefeidy, hvězdy typu RR Lyrae a cefeidy typu II a předpokládali, že temnou hmotu tvoří hypotetické temné fotony o hmotnosti v řádu milielektronvoltů (meV, tedy tisícin elektronvoltu, v částicové fyzice používaného i k vyjádření hmotnosti).\n\nTemný foton je částice, která by mohla velmi slabě působit na běžnou hmotu. Míru jeho propojení s běžnými fotony vyjadřuje parametr zvaný kinetické směšování. V některých vrstvách hvězdné obálky by temné fotony mohly účinně předávat energii látce hvězdy a měnit tak podmínky, které určují její pulzace. Model započítal pohlcování i vyzařování temných fotonů.\n\nAutoři v modelu předpokládali hustotu temné hmoty přibližně 250 000krát vyšší, než jaká se odhaduje v okolí Slunce (10⁵ GeV/cm³), a velmi slabé propojení temných a běžných fotonů (parametr směšování 10⁻⁹). V modelu klasické cefeidy se za těchto podmínek u temných fotonů o hmotnosti kolem 1 meV změnil rozdíl mezi nejvyšší a nejnižší svítivostí během jednoho cyklu řádově o jedno procento. Doba jednoho cyklu a průměrný poloměr se měnily méně. Čím hustší je okolní temná hmota, tím více energie může hvězda pohltit. Autoři proto navrhují zkoumat cefeidy poblíž středu Mléčné dráhy a hvězdy v hvězdokupě Omega Centauri, pokud se v ní vyšší hustota temné hmoty zachovala. Orientační výpočet pro chladnější proměnné hvězdy typu Mira naznačuje ještě vyšší citlivost.\n\nProč je to zajímavé: Pokud temné fotony existují a hvězdy se nacházejí v dostatečně hustém prostředí temné hmoty, jejich vliv by se mohl projevit změnami velikosti výkyvů svítivosti. Přesná měření a porovnání takových hvězd s modely by za příznivých podmínek mohla prověřit i slabší propojení temných a běžných fotonů, než na jaké jsou citlivé dosavadní odhady ztrát energie Slunce.",

@@ -1,5 +1,25 @@
 [
   {
+    "id": "apod-2026-12-25",
+    "title": "Hvězdotvorná oblast S106: Nebeský sněžný anděl",
+    "caption": "Tento snímek zachycuje hvězdotvornou oblast Sharpless 2-106 (S106) s masivní horkou hvězdou IRS4 ve svém středu, zobrazenou pomocí dat z dalekohledů Hubble, Subaru a Chandra. Hvězda IRS4 má přibližně 20krát vyšší hmotnost než Slunce, nachází se 2000 světelných let od Země a její stáří je pouhých 100 000 let. Její ultrafialové světlo ionizuje okolní plyn, který září jako emisní mlhovina a vytváří tak křídla nebeského sněžného anděla.",
+    "thumb": "assets/gallery/apod-2026-12-25.jpg",
+    "image": "assets/gallery/apod-2026-12-25.jpg",
+    "source": "NASA APOD",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+    "published": "2026-12-25",
+    "credit": "X-ray: NASA / CXC / SAO ; Optical/Infrared: NASA / ESA / STScI / HST , NAOJ / Mauna Kea / Subaru ; Image Processing: NASA / CXC / SAO / L. Frattare",
+    "creator": {
+      "@type": "Organization",
+      "name": "X-ray: NASA / CXC / SAO ; Optical/Infrared: NASA / ESA / STScI / HST , NAOJ / Mauna Kea / Subaru ; Image Processing: NASA / CXC / SAO / L. Frattare"
+    },
+    "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+    "original_title": "Star Forming Region S106: The Celestial Snow Angel",
+    "lang": "cs",
+    "needs_translation": false,
+    "inserted_at": "2026-12-25T08:28:04.436735+00:00"
+  },
+  {
     "id": "apod-2026-12-24",
     "title": "Hvězdokupa Vánoční stromeček v rentgenovém záření",
     "caption": "Tento snímek ve falešných barvách zachycuje oblast tvorby hvězd NGC 2264 v souhvězdí Jednorožce, známou jako hvězdokupa Vánoční stromeček. Barevnými ozdobami na tomto stromečku jsou mladé hvězdy staré jeden až pět milionů let, zachycené v rentgenovém spektru observatoří Chandra agentury NASA. Některé z těchto hvězd periodicky mění svou jasnost, avšak tyto změny jsou příliš jemné a pomalé na to, aby fungovaly jako skutečná blikající vánoční světýlka.",
