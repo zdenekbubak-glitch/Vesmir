@@ -2120,6 +2120,54 @@
       "thumbnail": "assets/article-images/thumbs/kn-schema-soliton-cerna-dira-2026.webp",
       "source_master": "assets/article-images/sources/kn-schema-soliton-cerna-dira-2026.jpg",
       "source_master_sha256": "3386d62dbab41d27a278435360b9a52738378cf6aa3dba739101bf02cfcf25af"
+    },
+    {
+      "id": "kn-schema-castice-nepatrny-naboj-2026-12-25",
+      "topic": "temna-hmota",
+      "kind": "vlastní schéma",
+      "title": "Částice s nepatrným elektrickým nábojem",
+      "alt": "Porovnání náboje elektronu s hypotetickou částicí s nepatrným nábojem a dvou modelů působení na běžnou hmotu: přímý elektrický náboj a interakce prostřednictvím temného fotonu s hmotností.",
+      "caption": "Dva hypotetické modely slabého působení částic na běžnou hmotu. Žlutá částice má vlastní nepatrný elektrický náboj; zelená částice vlastní elektrický náboj nemá, ale může působit prostřednictvím temného fotonu s nenulovou hmotností. Barvy a čáry odlišují modely, nepředstavují naměřená data.",
+      "credit": "Kosmologické novinky",
+      "credit_links": [
+        {
+          "text": "Odborný podklad",
+          "url": "https://arxiv.org/abs/2612.41153v1"
+        }
+      ],
+      "source": "https://kosmonovinky.cz/assets/article-images/sources/kn-schema-castice-nepatrny-naboj-2026-12-25.jpg",
+      "source_id": "own-diagram:kn-schema-castice-nepatrny-naboj-2026-12-25",
+      "source_family": "own-diagram:kn-schema-castice-nepatrny-naboj-2026-12-25",
+      "reference_urls": [
+        "https://arxiv.org/abs/2612.41153v1"
+      ],
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "rights_url": "https://kosmonovinky.cz/pouziti-obrazku.html",
+      "rights_note": "Vlastní konceptuální schéma Kosmologických novinek vytvořené s pomocí AI; nejde o reprodukci obrázku preprintu ani měřená data. Redakčně ověřeno a schváleno.",
+      "verified_on": "2026-12-25",
+      "rights_verified_on": "2026-12-25",
+      "width": 1200,
+      "height": 630,
+      "manual_only": true,
+      "preframed": true,
+      "layout": "landscape",
+      "thumbnail_fit": "contain",
+      "revision": 1,
+      "thumbnail_revision": 1,
+      "modifications": "vlastní názorné schéma",
+      "thumbnail_modifications": "zmenšení bez výřezu",
+      "thumbnail": "assets/article-images/thumbs/kn-schema-castice-nepatrny-naboj-2026-12-25.webp",
+      "source_master": "assets/article-images/sources/kn-schema-castice-nepatrny-naboj-2026-12-25.jpg",
+      "source_master_sha256": "b1ded9f5aa072026082f269dd598a79817f774b41dc008bf8bca02f427daa6e4",
+      "source_pixel_sha256": "7499747866be196f2f189fed9adb46247f97cc5a5453d99370ab003b83d5f0ac",
+      "creator": {
+        "@type": "Organization",
+        "name": "Kosmologické novinky",
+        "url": "https://kosmonovinky.cz/"
+      },
+      "copyrightNotice": "Kosmologické novinky",
+      "acquireLicensePage": "https://kosmonovinky.cz/pouziti-obrazku.html"
     }
   ],
   "news": {
@@ -2269,6 +2317,7 @@
     "2612.39596v1": "webb-qso1-weic2609a",
     "2612.39005v1": "kn-fotonovy-prah-relativita-2026",
     "2612.37808v1": "kn-study-cepheid-dark-photon-261237808-2026",
-    "2612.39677v1": "kn-schema-soliton-cerna-dira-2026"
+    "2612.39677v1": "kn-schema-soliton-cerna-dira-2026",
+    "2612.41153v1": "kn-schema-castice-nepatrny-naboj-2026-12-25"
   }
 }
