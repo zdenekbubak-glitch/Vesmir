@@ -882,7 +882,7 @@
     "status": "stored_pending_visibility",
     "target": "https://kosmonovinky.cz/clanky/castice-z-tmaveho-sektoru-by-mohly-vysvetlit-zahadne-signaly-z-2611173281.html",
     "recorded_at": "2026-11-13T08:25:44.956120+00:00",
-    "last_check_attempt_at": "2026-12-24T08:52:13.119861+00:00",
+    "last_check_attempt_at": "2026-12-25T08:51:04.881064+00:00",
     "publication_check_result": "unavailable"
   },
   {
@@ -1784,7 +1784,7 @@
     "status": "stored_pending_visibility",
     "target": "https://kosmonovinky.cz/clanky/mereni-reliktniho-zareni-vylucuji-upravy-kosmologie-u-ranych-galaxii-2612111821.html",
     "recorded_at": "2026-12-08T08:33:36.890368+00:00",
-    "last_check_attempt_at": "2026-12-24T08:52:13.119861+00:00",
+    "last_check_attempt_at": "2026-12-25T08:51:04.881064+00:00",
     "publication_check_result": "unavailable"
   },
   {
@@ -2442,5 +2442,25 @@
     "publication_checked_at": "2026-12-24T09:46:45.999Z",
     "publication_check_source": "x",
     "publication_check_result": "verified"
+  },
+  {
+    "source": "bluesky",
+    "kind": "daily",
+    "key": "bluesky_daily_cdb5fa473e748ce90610",
+    "title": "Částice s nepatrným elektrickým nábojem: co o nich víme?",
+    "platform_id": "at://did:plc:u4vdq6dadnb6fa2hhajck26f/app.bsky.feed.post/3n5hc2p3222ep",
+    "status": "stored_pending_visibility",
+    "target": "https://kosmonovinky.cz/clanky/mili-nabite-castice-prehled-patrani-po-fyzice-mimo-standardni-model-2612411531.html",
+    "recorded_at": "2026-12-25T08:51:05.081313+00:00"
+  },
+  {
+    "source": "facebook",
+    "kind": "daily",
+    "key": "facebook_daily_cdb5fa473e748ce90610",
+    "title": "Částice s nepatrným elektrickým nábojem: co o nich víme?",
+    "platform_id": "6b2e2e7c9150bd720a2c0fdf",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/clanky/mili-nabite-castice-prehled-patrani-po-fyzice-mimo-standardni-model-2612411531.html",
+    "recorded_at": "2026-12-25T08:51:14.141894+00:00"
   }
 ]
