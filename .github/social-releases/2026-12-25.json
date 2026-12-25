@@ -1,0 +1,29 @@
+{
+  "schema": "kn-social-release/v1",
+  "day": "2026-12-25",
+  "approved": true,
+  "source_sha": "b250c4bff8a94d6463b941b917e82e0cfdaad704",
+  "source_news_sha256": "f3aa86e4ea30df8615d727ea962f4fbff6625237b479c89d2735e59be65e3e01",
+  "original_sha": "9fc92ab06894e02d9645d3e28034ca0a8c3d3491",
+  "original_run": 51754313678,
+  "x_lead": null,
+  "channels": {
+    "facebook": {
+      "text": "Fyzikové pátrají po částicích s nepatrným elektrickým nábojem. Přehledová práce vysvětluje, proč meze z různých experimentů závisejí na tom, jak částice interagují s běžnou hmotou.",
+      "article_url": "https://kosmonovinky.cz/clanky/mili-nabite-castice-prehled-patrani-po-fyzice-mimo-standardni-model-2612411531.html",
+      "tracked_url": "https://kosmonovinky.cz/clanky/mili-nabite-castice-prehled-patrani-po-fyzice-mimo-standardni-model-2612411531.html?utm_source=facebook&utm_medium=social&utm_campaign=kosmonovinky&utm_content=facebook_daily_cdb5fa473e748ce90610&utm_term=daily",
+      "image_url": "https://kosmonovinky.cz/assets/article-images/schema-temna-hmota-detector.jpg?v=3",
+      "image_sha256": "452272a60922f9145c5175fe2ef43511044686b6fe3fa54e65b1d01b0ef36272"
+    },
+    "bluesky": {
+      "text": "Fyzikové pátrají po částicích s nepatrným elektrickým nábojem. Přehled vysvětluje, proč meze experimentů závisejí na jejich interakci s běžnou hmotou.",
+      "article_url": "https://kosmonovinky.cz/clanky/mili-nabite-castice-prehled-patrani-po-fyzice-mimo-standardni-model-2612411531.html",
+      "tracked_url": "https://kosmonovinky.cz/clanky/mili-nabite-castice-prehled-patrani-po-fyzice-mimo-standardni-model-2612411531.html?utm_source=bluesky&utm_medium=social&utm_campaign=kosmonovinky&utm_content=bluesky_daily_cdb5fa473e748ce90610&utm_term=daily",
+      "image_url": "https://kosmonovinky.cz/assets/article-images/schema-temna-hmota-detector.jpg?v=3",
+      "image_sha256": "452272a60922f9145c5175fe2ef43511044686b6fe3fa54e65b1d01b0ef36272"
+    }
+  },
+  "pages": {
+    "https://kosmonovinky.cz/clanky/mili-nabite-castice-prehled-patrani-po-fyzice-mimo-standardni-model-2612411531.html": "e592fc118d7214a3347d0947215abc0eaf0fdf4ce96d35d60e588f1a1d8f219f"
+  }
+}
