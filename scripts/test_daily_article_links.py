@@ -15,15 +15,25 @@ class DailyArticleTests(unittest.TestCase):
   ns={'unicodedata':unicodedata,'re':re,'used_slugs':set()};exec(compile(ast.Module(body=funcs+[unique],type_ignores=[]),'generator','exec'),ns)
   news=json.loads(Path('data/news.json').read_text(encoding='utf8'))
   for item in sorted(news,key=lambda x:x.get('inserted_at') or '',reverse=True):
-   expected='https://kosmonovinky.cz/clanky/'+ns['unique_slug'](item.get('title','clanek'),item.get('id'))+'.html'
+   expected='https://kosmonovinky.cz/clanky/'+ns['unique_slug'](item.get('permalink_title') or item.get('title','clanek'),item.get('id'))+'.html'
    self.assertEqual(st.article_url(item,news),expected)
  def test_duplicate_slugs(self):
   a={'id':'123456789012-a','title':'Černá díra','inserted_at':'2026-11-09'};b=dict(a,id='123456789012-b',inserted_at='2026-11-08')
   self.assertTrue(st.article_url(b,[b,a]).endswith('cerna-dira-123456789012-2.html'))
  def test_same_item_as_card(self):
-  day=card.datetime.now().date().isoformat()
-  a={'id':'1','inserted_at':day,'lang':'en'};b={'id':'2','inserted_at':day,'lang':'cs','needs_translation':True};c={'id':'3','inserted_at':day,'lang':'cs'}
-  self.assertIs(card.pick_item([a,b,c]),c)
+  day='2026-11-09'
+  selected={'id':'5','inserted_at':day,'lang':'cs','daily_card_selected':True}
+  items=[
+   dict(selected,id='1',lang='en'),
+   dict(selected,id='2',needs_translation=True),
+   {'id':'3','inserted_at':day,'lang':'cs'},
+   dict(selected,id='4',inserted_at='2026-11-08'),
+  ]
+  self.assertIsNone(card.pick_item(items,day))
+  self.assertIs(card.pick_item([*items,selected],day),selected)
+ def test_permalink_survives_title_edit(self):
+  item={'id':'123456789012-a','title':'Nový název','permalink_title':'Původní název'}
+  self.assertEqual(st.article_url(item,[item]),'https://kosmonovinky.cz/clanky/puvodni-nazev-123456789012.html')
  def test_tracking_unchanged(self):
   target='https://kosmonovinky.cz/clanky/cerna-dira-123.html'
   for source in ['x','facebook','bluesky']:
@@ -41,8 +51,10 @@ class DailyArticleTests(unittest.TestCase):
    self.assertEqual(json.loads(st.SPOOL.read_text(encoding='utf8'))['target'],'https://kosmonovinky.cz/clanky/a.html')
  def test_existing_bluesky_no_duplicate(self):
   old={'value':{'facets':[{'features':[{'uri':'https://kosmonovinky.cz/?utm_source=bluesky'}]}]}}
-  with patch.object(bs,'api',return_value={'did':'did:test','accessJwt':'token','didDoc':{'service':[{'id':'#atproto_pds','serviceEndpoint':'https://pds.example'}]}}),patch.object(bs,'get_existing',return_value=old),patch.object(bs,'confirm_publication') as confirm,patch.object(bs,'prepare_image') as upload:
-   bs.publish({'title':'t'},Path('none'),'2026-11-09','handle','password','https://kosmonovinky.cz/clanky/new.html')
+  with patch.object(bs,'api',return_value={'did':'did:test','accessJwt':'token','didDoc':{'service':[{'id':'#atproto_pds','serviceEndpoint':'https://pds.example'}]}}) as api,patch.object(bs,'get_existing',return_value=old),patch.object(bs,'confirm_publication') as confirm,patch.object(bs,'prepare_image') as upload:
+   bs.publish({'title':'t'},'2026-11-09','handle','password','https://kosmonovinky.cz/clanky/new.html')
+   api.assert_called_once()
+   self.assertEqual(api.call_args.args[1],'com.atproto.server.createSession')
    upload.assert_not_called();self.assertEqual(confirm.call_args.args[-1],'https://kosmonovinky.cz/')
 
 if __name__=='__main__':unittest.main()
