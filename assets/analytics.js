@@ -12,7 +12,7 @@
   else skipQa=sessionStorage.getItem('kn_analytics_test')==='1';
  } catch {}
  if(skipQa)return;
- /* Classify only a source category. Never send a referrer URL or search terms. */
+ /* Classify source category; only other_web may include a bare domain. Never send a referrer URL or search terms. */
  function classifyTraffic(pageUrl, referrer, internalNavigation = false) {
    const page = new URL(pageUrl);
    let ref = '';
@@ -44,6 +44,12 @@
  }
  const token=(value,max)=>new RegExp('^[a-zA-Z0-9_-]{1,'+max+'}$').test(value||'')?value:'';
  const data={site:'vesmir',id:crypto.randomUUID(),path:location.pathname,trafficSource:classifyTraffic(location.href,document.referrer)};
+ if(data.trafficSource==='other_web'){
+  try {
+   const url=new URL(document.referrer), domain=url.hostname.toLowerCase().replace(/^www\./,'').replace(/\.$/,'');
+   if(['http:','https:'].includes(url.protocol)&&domain.length<=253&&/^(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+(?:[a-z]{2,63}|xn--[a-z0-9-]{2,59})$/.test(domain)&&!['localhost','local','internal','lan','home','test','invalid','example','onion'].includes(domain.split('.').at(-1)))data.referralDomain=domain;
+  }catch{}
+ }
  if(source && external)data.social={source,method,post:method==='utm'?token(q.get('utm_content'),100):'',kind:method==='utm'?token(q.get('utm_term'),24)||'unknown':'unknown'};
  const body=JSON.stringify(data);
  async function send(){try{return (await fetch('https://sber-navstevnosti.zdenek-bubak.chatgpt.site/api/analytics/collect',{method:'POST',mode:'cors',credentials:'omit',headers:{'Content-Type':'application/json'},body,keepalive:true})).ok;}catch{return false;}}
