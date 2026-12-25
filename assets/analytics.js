@@ -1,7 +1,17 @@
-/* One page-load event; no cookies, browser storage or visitor identifiers. */
+/* One page-load event; no cookies, visitor identifiers or browser storage of analytics data. */
 (() => {
  if (window.__kosmoAnalytics || navigator.webdriver || !['kosmonovinky.cz','www.kosmonovinky.cz','zdenekbubak-glitch.github.io'].includes(location.hostname) || (location.hostname==='zdenekbubak-glitch.github.io'&&!location.pathname.startsWith('/Vesmir/'))) return;
  window.__kosmoAnalytics=true;
+ // Explicit test-only opt-out. The only stored value is a tab-local test flag,
+ // never a visitor ID or analytics history. New ordinary tabs remain measured.
+ const qaMode=new URL(location.href).searchParams.get('kn_test');
+ let skipQa=qaMode==='1';
+ try {
+  if(qaMode==='1')sessionStorage.setItem('kn_analytics_test','1');
+  else if(qaMode==='0')sessionStorage.removeItem('kn_analytics_test');
+  else skipQa=sessionStorage.getItem('kn_analytics_test')==='1';
+ } catch {}
+ if(skipQa)return;
  /* Classify only a source category. Never send a referrer URL or search terms. */
  function classifyTraffic(pageUrl, referrer, internalNavigation = false) {
    const page = new URL(pageUrl);

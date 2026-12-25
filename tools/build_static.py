@@ -1062,7 +1062,7 @@ def page_head(title, description, canonical, og_image=None, jsonld=None, *, extr
   {og}<style>{CSS}{extra_css}</style>
   <link rel="stylesheet" href="/assets/article-previews.css?v=20261115-3">
   <link rel="stylesheet" href="/assets/navigation.css?v=20261214">
-  <script defer src="/assets/analytics.js?v=2f3cf8583c18"></script>
+  <script defer src="/assets/analytics.js?v=b127a0d7451a"></script>
   <script>{COUNTER_JS}</script>
   <script>{NEWSLETTER_FOCUS_JS}</script>
   {ld}</head>
