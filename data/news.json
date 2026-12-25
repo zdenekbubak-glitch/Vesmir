@@ -1,8 +1,8 @@
 [
   {
     "id": "2612.41153v1",
-    "title": "Mili-nabité částice: Přehled pátrání po fyzice mimo Standardní model",
-    "summary": "Vědci v přehledové studii podrobně rozebírají mili-nabité částice, což jsou hypotetické částice nesoucí elektrický náboj mnohonásobně menší než náboj elektronu. Autoři uceleně shrnují teoretický původ těchto částic, mechanismy jejich vzniku a rozptylu i způsoby, jakými mohou detektory převést tyto interakce na měřitelné signály. Zkoumají také spojitost mezi kvantováním náboje, fyzikou urychlovačů, vývojem hvězd a procesy v raném vesmíru.\n\nStudie výslovně odlišuje částice se skutečným dlouhodosahovým elektrickým nábojem od interakcí, které zprostředkovává masivní temný foton. Temný foton je hypotetická částice patřící do temného sektoru, která může prostřednictvím kinetického směšování slabě interagovat s běžnou hmotou. Přehled dále mapuje laboratorní experimenty, astrofyzikální omezení ze supernov, kosmologické limity i pátrání v rámci detekce temné hmoty. Autoři v něm vysvětlují předpoklady stojící za vylučovacími křivkami, efekty stínění při šíření částic a rozdíly mezi stávajícími naměřenými limity a plánovanou citlivostí budoucích experimentů.\n\nProč je to zajímavé: Práce přináší ucelený teoretický a metodický rámec, který umožňuje přesně odlišit různé typy slabě interagujících částic a správně vyhodnocovat limity z laboratorních i kosmologických pozorování při hledání fyziky za Standardním modelem.",
+    "title": "Částice s nepatrným elektrickým nábojem: co o nich víme?",
+    "summary": "Přehledová práce shrnuje pátrání po hypotetických částicích, jejichž elektrický náboj je mnohonásobně menší než velikost náboje elektronu. Existence takových částic by znamenala rozšíření [standardního modelu částicové fyziky](https://kosmonovinky.cz/kosmopedie/co-je-standardni-model-casticove-fyziky.html), dnešní teorie známých elementárních částic a jejich interakcí s výjimkou gravitace. Autoři vysvětlují, jak by tyto částice mohly vznikat a jak by se jejich slabé působení na běžnou hmotu mohlo projevit v citlivých detektorech.\n\nPřehled rozlišuje dva fyzikálně odlišné případy. Částice může mít vlastní nepatrný elektrický náboj, který působí i na velké vzdálenosti. V jiném modelu částice vlastní elektrický náboj nemá, ale s běžnou hmotou slabě interaguje prostřednictvím temného fotonu s nenulovou hmotností. Temný foton je hypotetická částice, která zprostředkovává interakci v dosud nepoznané oblasti částicové fyziky označované jako temný sektor. V tomto druhém případě závisí síla působení na podmínkách měření.\n\nAutoři shrnují, co o možných hmotnostech a nábojích těchto částic vypovídají laboratorní experimenty, pozorování hvězd a supernov, vývoj raného vesmíru i pátrání po temné hmotě. Vysvětlují, jak výsledné meze závisejí na předpokládaném množství částic a způsobu jejich šíření. Odlišují také meze získané z dosavadních dat od očekávané citlivosti připravovaných detektorů.\n\nProč je to zajímavé: Dosavadní pátrání existenci těchto částic nepotvrdilo. Přehled ukazuje, proč meze z různých experimentů nelze vždy přímo srovnávat, například pokud je slabé působení způsobeno vlastním elektrickým nábojem v jednom modelu a temným fotonem ve druhém. Pomáhá určit, které kombinace hmotnosti, náboje a dalších vlastností jsou ještě možné a co mohou prověřit budoucí měření.",
     "url": "http://arxiv.org/abs/2612.41153v1",
     "source": "arXiv",
     "original_title": "Millicharged particles: a pedagogical review",
@@ -11,9 +11,12 @@
     "lang": "cs",
     "needs_translation": false,
     "facebook_cs": [
-      "Mili-nabité částice s nepatrným elektrickým nábojem představují hypotetické okno do fyziky za hranicemi Standardního modelu.",
-      "Nová přehledová studie uceleně shrnuje mechanizmy jejich vzniku, odlišnosti od interakcí temných fotonů i současné limity z pozemních detektorů a pozorování vesmíru."
-    ]
+      "Fyzikové pátrají po hypotetických částicích s elektrickým nábojem mnohonásobně menším než náboj elektronu.",
+      "Přehledová studie vysvětluje, proč výsledky experimentů závisí i na tom, zda mají vlastní elektrický náboj, nebo interagují prostřednictvím temného fotonu."
+    ],
+    "permalink_title": "Mili-nabité částice: Přehled pátrání po fyzice mimo Standardní model",
+    "publication_status": "preprint",
+    "publication_status_source": "https://arxiv.org/abs/2612.41153v1"
   },
   {
     "id": "2612.37808v1",
