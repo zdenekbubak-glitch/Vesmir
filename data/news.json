@@ -1,5 +1,40 @@
 [
   {
+    "id": "2612.40862v1",
+    "title": "Umělá inteligence pomáhá hledat výbuchy hvězd z dat jediného detektoru LIGO",
+    "summary": "Výzkumníci navrhli novou metodu pro vyhledávání gravitačních vln pocházejících z kolapsu jader supernov. Využili k tomu neuronovou síť typu vícevrstvý perceptron (Multi-Layer Perceptron, MLP), která vyhodnocuje přechodné signály — tedy krátkodobé záblesky gravitačních vln s proměnlivým průběhem — zachycené v samotném detektoru LIGO pomocí vyhledávacího algoritmu coherent WaveBurst (cWB).\n\nZachycení gravitačních vln z kolabujících supernov je mimořádně obtížné, protože na rozdíl od splynutí černých děr nelze jejich nepravidelné signály snadno porovnávat s předem připravenými šablonami. Problém nastává i v situacích, kdy měří pouze jediný laserový interferometr LIGO a chybí možnost potvrdit zachycený přechodný signál souhlasným měřením z druhé stanice. Autoři proto vložili simulované signály supernov do reálných dat z jednoho detektoru a vytrénovali model MLP, aby odlišil skutečný signál od přechodného rušení. Ve třech testovaných konfiguracích dosáhly klasifikátory F1-skóre mezi 0,95 a 0,98 a hodnot ukazatele ROC-AUC, který měří schopnost modelu rozlišit signál od šumu, v rozmezí 0,9972 až 0,9993. Metodu následně úspěšně aplikovali na data z detektoru LIGO Livingston spojená se supernovou SN 2023ixf.\n\nProč je to zajímavé: Výzkum ukázal, že vícevrstvý perceptron dokáže velmi přesně rozlišit signály supernov od rušivého šumu i v datech z jediného aktivního detektoru LIGO. Navržený postup tak poskytuje výpočetně nenáročný nástroj pro rychlé předběžné třídění dat v obdobích, kdy detektory neběží v plné sestavě současně.",
+    "url": "http://arxiv.org/abs/2612.40862v1",
+    "source": "arXiv",
+    "original_title": "MLP Classification of cWB Triggers for Core-Collapse Supernovae Searches with a Single LIGO Detector",
+    "published": "2026-12-24T12:04:24+00:00",
+    "inserted_at": "2026-12-26T08:25:06.481496+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Vědci vyvinuli novou metodu využívající neuronové sítě k vyhledávání gravitačních vln z vybuchujících supernov.",
+      "Algoritmus dokáže spolehlivě odhalit přechodný signál výbuchu hvězdy i v situaci, kdy je v provozu pouze jediný detektor LIGO.",
+      "Simulace i praktické testy na reálných datech potvrdily vysokou přesnost modelu při rozlišování skutečného signálu od rušivého šumu."
+    ],
+    "daily_card_selected": true
+  },
+  {
+    "id": "2612.41266v1",
+    "title": "Chladná jádra kup galaxií jako detektory primordiálních černých děr",
+    "summary": "Vědci zkoumali, zda vyzařování lehkých primordiálních černých děr – hypotetických černých děr vzniklých v raném vesmíru – může ohřívat horký plyn v chladných jádrech kup galaxií. To jsou centrální oblasti obřích shluků galaxií, kde plyn intenzivně vyzařuje rentgenové záření a chladne. Pomocí modelů BlackHawk a Hazma autoři simulovali uvolňování elektronů a pozitronů skrze Hawkingovo odpařování, tedy kvantový proces vyzařování částic z černé díry. Tyto částice pak srážkami předávají kinetickou energii mezigalaktickému plynu.\n\nPorovnáním vypočteného ohřevu s pozorovanou rentgenovou svítivostí u 22 kup galaxií vědci stanovili horní mez pro podíl těchto objektů na temné hmotě, která tvoří většinu gravitačně působící hmoty ve vesmíru. Pro primordiální černé díry o hmotnosti 10¹⁵ gramů a koeficient difuze 10²⁷ cm² s⁻¹ nesmí jejich podíl na temné hmotě přesáhnout hodnotu 1,1 × 10⁻⁵. Výpočet ukázal, že přesné spektrum vyzařování předává plynu 4- až 7krát více energie než dřívější analytická přiblížení, což způsobují zejména nízkoenergetické elektrony a pozitrony.\n\nProč je to zajímavé: Studie přináší nezávislé mimogalaktické omezení množství primordiálních černých děr v temné hmotě pro hmotnosti kolem 10¹⁵ gramů za předpokladu definované difuze částic a profilu hala temné hmoty NFW. Výzkum zároveň dokládá, že zjednodušené analytické modely Hawkingova spektra výrazně podceňují energii předávanou mezigalaktickému prostředí.",
+    "url": "http://arxiv.org/abs/2612.41266v1",
+    "source": "arXiv",
+    "original_title": "Galaxy-Cluster Cool Cores as Calorimeters of Evaporating Primordial Black Holes",
+    "published": "2026-12-24T17:07:13+00:00",
+    "inserted_at": "2026-12-26T08:25:06.481496+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Mohou malé primordiální černé díry tvořit významnou část temné hmoty ve vesmíru?",
+      "Podle nového výzkumu ohřevu plynu v 22 kupách galaxií nesmí černé díry o hmotnosti 10¹⁵ gramů tvořit více než stotisícinu temné hmoty.",
+      "Přesný model Hawkingova odpařování totiž ukázal, že uvolněné částice předávají mezigalaktickému plynu podstatně více energie, než se dosud předpokládalo."
+    ]
+  },
+  {
     "id": "2612.41153v1",
     "title": "Částice s nepatrným elektrickým nábojem: co o nich víme?",
     "summary": "Přehledová práce shrnuje pátrání po hypotetických částicích, jejichž elektrický náboj je mnohonásobně menší než velikost náboje elektronu. Existence takových částic by znamenala rozšíření [standardního modelu částicové fyziky](https://kosmonovinky.cz/kosmopedie/co-je-standardni-model-casticove-fyziky.html), dnešní teorie známých elementárních částic a jejich interakcí s výjimkou gravitace. Autoři vysvětlují, jak by tyto částice mohly vznikat a jak by se jejich slabé působení na běžnou hmotu mohlo projevit v citlivých detektorech.\n\nPřehled rozlišuje dva fyzikálně odlišné případy. Částice může mít vlastní nepatrný elektrický náboj, který působí i na velké vzdálenosti. V jiném modelu částice vlastní elektrický náboj nemá, ale s běžnou hmotou slabě interaguje prostřednictvím temného fotonu s nenulovou hmotností. Temný foton je hypotetická částice, která zprostředkovává interakci v dosud nepoznané oblasti částicové fyziky označované jako temný sektor. Protože temný foton má nenulovou hmotnost, jím zprostředkovaná síla má omezený dosah. Různé experimenty proto mohou být citlivé na odlišné vzdálenosti, na nichž částice působí na běžnou hmotu. Výsledek závisí také na vlastnostech materiálu detektoru.\n\nAutoři shrnují, co o možných hmotnostech a nábojích těchto částic vypovídají laboratorní experimenty, pozorování hvězd a supernov, vývoj raného vesmíru i pátrání po temné hmotě. Vysvětlují, které kombinace hmotnosti a náboje dosavadní data za určitých předpokladů vylučují. U některých typů pátrání závisejí tyto meze na předpokládaném množství částic a na tom, kolik jich dorazí k detektoru. Okolní látka je například může zpomalit či odchýlit z původního směru. Odlišují také meze získané z dosavadních dat od očekávané citlivosti připravovaných detektorů.\n\nProč je to zajímavé: Dosavadní pátrání existenci těchto částic nepotvrdilo. Přehled ukazuje, proč nelze vyloučené hodnoty z různých experimentů vždy přímo srovnávat. Zatímco vlastní elektrický náboj působí i na velké vzdálenosti, působení zprostředkované temným fotonem s nenulovou hmotností má omezený dosah. Stejná číselná hodnota uváděná jako náboj tedy v obou modelech nemusí znamenat stejně silné působení na detektor. Přehled pomáhá určit, které kombinace hmotnosti, náboje a případně množství těchto částic jsou ještě slučitelné s dosavadními výsledky a co mohou prověřit budoucí měření.",

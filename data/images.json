@@ -1,5 +1,25 @@
 [
   {
+    "id": "apod-2026-12-26",
+    "title": "Hvězdná noc Jean-Françoise Milleta",
+    "caption": "Tato olejomalba z doby kolem roku 1850 od francouzského malíře Jean-Françoise Milleta zachycuje působivou noční krajinu s temnou oblohou plnou meteorů, jasnou hvězdou Sirius vlevo a hvězdami Orionova pásu i meče vpravo. Obraz vznikl v Barbizonu daleko od tehdejšího světelného znečištění Paříže a sám Millet o kráse a velkoleposti noci napsal, že ho doslova přemáhá. Milletovo dílo později inspirovalo i Vincenta van Gogha k namalování jeho vlastních obrazů hvězdné noci.",
+    "thumb": "assets/gallery/apod-2026-12-26.jpg",
+    "image": "assets/gallery/apod-2026-12-26.jpg",
+    "source": "NASA APOD",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+    "published": "2026-12-26",
+    "credit": "Digital reproduction: Yale University Art Gallery - Text Acknowledgement: Letty Bonnell",
+    "creator": {
+      "@type": "Organization",
+      "name": "Digital reproduction: Yale University Art Gallery - Text Acknowledgement: Letty Bonnell"
+    },
+    "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+    "original_title": "Starry Night by Jean-François Millet",
+    "lang": "cs",
+    "needs_translation": false,
+    "inserted_at": "2026-12-26T08:25:50.213909+00:00"
+  },
+  {
     "id": "apod-2026-12-25",
     "title": "Hvězdotvorná oblast S106: Nebeský sněžný anděl",
     "caption": "Tento snímek zachycuje hvězdotvornou oblast Sharpless 2-106 (S106) s masivní horkou hvězdou IRS4 ve svém středu, zobrazenou pomocí dat z dalekohledů Hubble, Subaru a Chandra. Hvězda IRS4 má přibližně 20krát vyšší hmotnost než Slunce, nachází se 2000 světelných let od Země a její stáří je pouhých 100 000 let. Její ultrafialové světlo ionizuje okolní plyn, který září jako emisní mlhovina a vytváří tak křídla nebeského sněžného anděla.",
