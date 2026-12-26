@@ -1,0 +1,36 @@
+{
+  "schema": "kn-social-release/v1",
+  "day": "2026-12-26",
+  "approved": true,
+  "source_sha": "b798036cdf6ffd9db1a6bdbe20bc89cbb71cae11",
+  "source_news_sha256": "e12dff03f12cc8ab64bbff73c4355a32571ee7c05daa90dff8f5aa99ef644fcc",
+  "original_sha": "b33255b30d807b3b76bc1c0b7380d1ca24869d91",
+  "original_run": 51921009661,
+  "x_lead": "2612.40862v1",
+  "channels": {
+    "facebook": {
+      "text": "Neuronová síť v testech rozlišovala simulované gravitační vlny ze supernov od šumu v datech jednoho detektoru LIGO. V reálných datech zúžila počet výkyvů pro další kontrolu.",
+      "article_url": "https://kosmonovinky.cz/clanky/umela-inteligence-pomaha-hledat-vybuchy-hvezd-z-dat-jedineho-detektoru-2612408621.html",
+      "tracked_url": "https://kosmonovinky.cz/clanky/umela-inteligence-pomaha-hledat-vybuchy-hvezd-z-dat-jedineho-detektoru-2612408621.html?utm_source=facebook&utm_medium=social&utm_campaign=kosmonovinky&utm_content=facebook_daily_69c414670143d13c4a7c&utm_term=daily",
+      "image_url": "https://kosmonovinky.cz/assets/article-images/kn-ilustrace-gravitacni-vlny-supernova-2026.jpg?v=1",
+      "image_sha256": "fffd064637f7c71d6554b9d74dae44d5b087151acbaa273a644d4e05c4a7cd86"
+    },
+    "bluesky": {
+      "text": "Neuronová síť v testech rozlišovala simulované gravitační vlny ze supernov od šumu v datech jednoho detektoru LIGO. V reálných datech zúžila počet výkyvů pro další kontrolu.",
+      "article_url": "https://kosmonovinky.cz/clanky/umela-inteligence-pomaha-hledat-vybuchy-hvezd-z-dat-jedineho-detektoru-2612408621.html",
+      "tracked_url": "https://kosmonovinky.cz/clanky/umela-inteligence-pomaha-hledat-vybuchy-hvezd-z-dat-jedineho-detektoru-2612408621.html?utm_source=bluesky&utm_medium=social&utm_campaign=kosmonovinky&utm_content=bluesky_daily_69c414670143d13c4a7c&utm_term=daily",
+      "image_url": "https://kosmonovinky.cz/assets/article-images/kn-ilustrace-gravitacni-vlny-supernova-2026.jpg?v=1",
+      "image_sha256": "fffd064637f7c71d6554b9d74dae44d5b087151acbaa273a644d4e05c4a7cd86"
+    },
+    "x": {
+      "text": "Neuronová síť v testech rozlišovala simulované gravitační vlny ze supernov od šumu v datech jednoho detektoru LIGO. V reálných datech zúžila počet výkyvů pro další kontrolu.",
+      "article_url": "https://kosmonovinky.cz/clanky/umela-inteligence-pomaha-hledat-vybuchy-hvezd-z-dat-jedineho-detektoru-2612408621.html",
+      "tracked_url": "https://kosmonovinky.cz/clanky/umela-inteligence-pomaha-hledat-vybuchy-hvezd-z-dat-jedineho-detektoru-2612408621.html?utm_source=x&utm_medium=social&utm_campaign=kosmonovinky&utm_content=x_daily_69c414670143d13c4a7c&utm_term=daily",
+      "image_url": "https://kosmonovinky.cz/assets/article-images/kn-ilustrace-gravitacni-vlny-supernova-2026.jpg?v=1",
+      "image_sha256": "fffd064637f7c71d6554b9d74dae44d5b087151acbaa273a644d4e05c4a7cd86"
+    }
+  },
+  "pages": {
+    "https://kosmonovinky.cz/clanky/umela-inteligence-pomaha-hledat-vybuchy-hvezd-z-dat-jedineho-detektoru-2612408621.html": "e263b0276af6d163c3b5ddd90e9d30c45a4f2542e368c818c771c8b0ba58ff31"
+  }
+}
