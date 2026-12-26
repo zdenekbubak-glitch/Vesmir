@@ -2496,5 +2496,18 @@
     "status": "sent",
     "target": "https://kosmonovinky.cz/",
     "recorded_at": "2026-12-26T09:03:02.978939+00:00"
+  },
+  {
+    "source": "x",
+    "kind": "daily",
+    "key": "x_daily_69c414670143d13c4a7c",
+    "title": "Neuronová síť pomáhá hledat gravitační vlny ze supernov jediným detektorem LIGO",
+    "platform_id": "2136750438766809562",
+    "status": "published",
+    "target": "https://kosmonovinky.cz/clanky/umela-inteligence-pomaha-hledat-vybuchy-hvezd-z-dat-jedineho-detektoru-2612408621.html",
+    "recorded_at": "2026-12-26T09:06:32.004Z",
+    "publication_checked_at": "2026-12-26T09:06:32.004Z",
+    "publication_check_source": "x",
+    "publication_check_result": "verified"
   }
 ]

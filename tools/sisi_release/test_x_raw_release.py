@@ -1,23 +1,23 @@
 """Entry-point adapter tests; mock all GETs, writes, mutation and receipt."""
 import contextlib
 import io
+import hashlib
 import unittest
 from unittest.mock import Mock, patch
 import requests
 
-from publish_release import publisher, RAW_RETRY_DELAYS
+from publish_release import publisher, PAGES_RETRY_DELAYS
 
 CARD = b"\xff\xd8mock-exact-card\xff\xd9"
 DAY = "2026-12-24"
-VERSION = "a"*40
-RAW = f"https://raw.githubusercontent.com/zdenekbubak-glitch/Vesmir/{VERSION}/.github/social-cards/{DAY}.jpg"
+PAGES = f"https://kosmonovinky.cz/assets/cards/reviewed/{DAY}-{hashlib.sha256(CARD).hexdigest()}.jpg"
 TARGET = "https://kosmonovinky.cz/clanky/mock.html"
 PAYLOAD = {"text": "Test.", "article_url": TARGET, "tracked_url": TARGET+"?utm_source=x"}
 SECRET = "NEVER-LOG-THIS"
 
 
 def response(status=200, bytes_=CARD, body=None):
-    r = Mock(status_code=status, content=bytes_)
+    r = Mock(status_code=status, content=bytes_, headers={"Content-Type": "image/jpeg"})
     r.json.return_value = body if body is not None else {
         "data":{"createPost":{"__typename":"PostActionSuccess","post":{"id":SECRET,"status":"sent"}}}
     }
@@ -29,7 +29,6 @@ class RawReleaseTests(unittest.TestCase):
         self.http = Mock()
         self.http.post.return_value = response()
         self.contents = Mock(repository="zdenekbubak-glitch/Vesmir")
-        self.contents.create.return_value = VERSION
         self.before = Mock()
         self.read_live=Mock()
         self.logs = io.StringIO()
@@ -45,17 +44,17 @@ class RawReleaseTests(unittest.TestCase):
         self.stack.enter_context(contextlib.redirect_stdout(self.logs))
         self.addCleanup(self.stack.close)
 
-    def verify_single_create(self):
-        self.contents.create.assert_called_once_with(f".github/social-cards/{DAY}.jpg",CARD)
+    def verify_no_create(self):
+        self.contents.create.assert_not_called()
 
     def verify_gets(self, number):
         self.assertEqual(self.http.get.call_count,number)
         for args in self.http.get.call_args_list:
-            self.assertEqual(args.args,(RAW,))
+            self.assertEqual(args.args,(PAGES,))
             self.assertEqual(args.kwargs,dict(timeout=10,allow_redirects=False))
 
     def verify_no_send(self):
-        self.verify_single_create()
+        self.verify_no_create()
         self.before.assert_not_called()
         self.http.post.assert_not_called()
         self.receipt_mock.assert_not_called()
@@ -63,16 +62,16 @@ class RawReleaseTests(unittest.TestCase):
     def test_404_then_exact(self):
         self.http.get.side_effect=[response(404),response()]
         self.assertEqual(self.send("x",PAYLOAD),"sent")
-        self.verify_single_create()
+        self.verify_no_create()
         self.verify_gets(2)
         self.sleep_mock.assert_called_once_with(1)
         self.before.assert_called_once_with(PAYLOAD)
         self.http.post.assert_called_once()
         data=self.http.post.call_args.kwargs["json"]["variables"]["input"]
-        self.assertEqual(data["assets"],[{"image":{"url":RAW}}])
+        self.assertEqual(data["assets"],[{"image":{"url":PAGES}}])
         self.assertEqual(data["metadata"]["twitter"]["thread"][1]["text"],PAYLOAD["tracked_url"])
         self.receipt_mock.assert_called_once()
-        self.assertIn("raw card HTTP 404",self.logs.getvalue())
+        self.assertIn("Pages card HTTP 404",self.logs.getvalue())
         self.assertIn("starting single Buffer mutation",self.logs.getvalue())
         self.assertNotIn(SECRET,self.logs.getvalue())
 
@@ -89,7 +88,7 @@ class RawReleaseTests(unittest.TestCase):
         with self.assertRaises(RuntimeError): self.send("x",PAYLOAD)
         self.verify_no_send()
         self.verify_gets(5)
-        self.assertEqual([x.args[0] for x in self.sleep_mock.call_args_list],list(RAW_RETRY_DELAYS))
+        self.assertEqual([x.args[0] for x in self.sleep_mock.call_args_list],list(PAGES_RETRY_DELAYS))
 
     def test_wrong_bytes_fail_immediately(self):
         self.http.get.side_effect=[response(200,b"not the approved bytes"),response()]
@@ -121,7 +120,7 @@ class RawReleaseTests(unittest.TestCase):
         self.http.get.return_value=response()
         self.http.post.side_effect=requests.Timeout(SECRET)
         with self.assertRaises(TimeoutError): self.send("x",PAYLOAD)
-        self.verify_single_create()
+        self.verify_no_create()
         self.verify_gets(1)
         self.http.post.assert_called_once()
         self.receipt_mock.assert_not_called()
@@ -150,7 +149,7 @@ class RawReleaseTests(unittest.TestCase):
         self.http.post.return_value = response(body=body)
         with self.assertRaises(RuntimeError):
             self.send("x", PAYLOAD)
-        self.verify_single_create()
+        self.verify_no_create()
         self.verify_gets(1)
         self.before.assert_called_once_with(PAYLOAD)
         self.http.post.assert_called_once()
@@ -239,11 +238,13 @@ class RawReleaseTests(unittest.TestCase):
         self.receipt_mock.assert_not_called()
         self.assertNotIn(SECRET,self.logs.getvalue())
 
-    def test_write_conflict_no_retry(self):
-        self.contents.create.return_value=None
-        with self.assertRaises(RuntimeError): self.send("x",PAYLOAD)
+    def test_wrong_content_type_no_mutation(self):
+        self.http.get.return_value = response()
+        self.http.get.return_value.headers["Content-Type"] = "text/html"
+        with self.assertRaisesRegex(RuntimeError, "unexpected content type"):
+            self.send("x", PAYLOAD)
         self.verify_no_send()
-        self.http.get.assert_not_called()
+        self.verify_gets(1)
 
     def test_receipt_failure_never_retries(self):
         self.http.get.return_value=response()

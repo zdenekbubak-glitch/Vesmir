@@ -189,38 +189,39 @@ def render_card(item, text):
         return card.read_bytes()
 
 
-RAW_RETRY_DELAYS = (1, 2, 4, 8)
-RAW_TRANSIENT_HTTP = frozenset({404, 408, 429, 500, 502, 503, 504})
+PAGES_RETRY_DELAYS = (1, 2, 4, 8)
+PAGES_TRANSIENT_HTTP = frozenset({404, 408, 429, 500, 502, 503, 504})
 
 
-def read_raw_x_card(http, url, expected, *, sleep=None):
+def read_pages_x_card(http, url, expected, *, sleep=None):
     sleep = time.sleep if sleep is None else sleep
-    # The newly created immutable GitHub commit may not be visible on raw yet.
-    # Retry only this read-only GET. Never retry a card write, claim or Buffer mutation.
-    for attempt in range(len(RAW_RETRY_DELAYS) + 1):
+    # Allow brief propagation delays. Retry only the read-only Pages GET.
+    for attempt in range(len(PAGES_RETRY_DELAYS) + 1):
         try:
             media = http.get(url, timeout=10, allow_redirects=False)
         except requests.exceptions.SSLError:
-            print("Social release x: raw card TLS failure", flush=True)
-            raise RuntimeError("Raw card TLS failure") from None
+            print("Social release x: Pages card TLS failure", flush=True)
+            raise RuntimeError("Pages card TLS failure") from None
         except (requests.Timeout, requests.ConnectionError):
-            print(f"Social release x: raw card transport unavailable (attempt {attempt+1})", flush=True)
+            print(f"Social release x: Pages card transport unavailable (attempt {attempt+1})", flush=True)
         except requests.RequestException:
-            print("Social release x: raw card request failed", flush=True)
-            raise RuntimeError("Raw card request failed") from None
+            print("Social release x: Pages card request failed", flush=True)
+            raise RuntimeError("Pages card request failed") from None
         else:
             if media.status_code == 200:
                 if media.content != expected:
-                    print("Social release x: raw card byte mismatch", flush=True)
+                    print("Social release x: Pages card byte mismatch", flush=True)
                     raise RuntimeError("The exact rendered X card differs")
-                print(f"Social release x: exact raw card available (attempt {attempt+1})", flush=True)
+                if media.headers.get("Content-Type", "").split(";", 1)[0].strip().lower() != "image/jpeg":
+                    raise RuntimeError("The Pages X card has an unexpected content type")
+                print(f"Social release x: exact Pages card available (attempt {attempt+1})", flush=True)
                 return
-            print(f"Social release x: raw card HTTP {media.status_code} (attempt {attempt+1})", flush=True)
-            if media.status_code not in RAW_TRANSIENT_HTTP:
-                raise RuntimeError("Raw card request rejected")
-        if attempt == len(RAW_RETRY_DELAYS):
+            print(f"Social release x: Pages card HTTP {media.status_code} (attempt {attempt+1})", flush=True)
+            if media.status_code not in PAGES_TRANSIENT_HTTP:
+                raise RuntimeError("Pages card request rejected")
+        if attempt == len(PAGES_RETRY_DELAYS):
             raise RuntimeError("The exact rendered X card remains unavailable")
-        sleep(RAW_RETRY_DELAYS[attempt])
+        sleep(PAGES_RETRY_DELAYS[attempt])
 
 
 def publisher(http, contents, day, items_by_channel, read_live, cards=None,
@@ -241,19 +242,8 @@ def publisher(http, contents, day, items_by_channel, read_live, cards=None,
         data = {"channelId": CHANNELS[channel], "mode": "shareNow", "schedulingType": "automatic"}
         if channel == "x":
             card_bytes = cards[channel] if cards is not None else render_card(item, text)
-            path = f".github/social-cards/{day}.jpg"
-            print("Social release x: create immutable X card", flush=True)
-            try:
-                version = contents.create(path, card_bytes)
-            except Exception:
-                print("Social release x: immutable card create unconfirmed; no retry", flush=True)
-                raise
-            if not version:
-                print("Social release x: immutable card create conflict; no retry", flush=True)
-                raise RuntimeError("Unable to create the daily X card")
-            print("Social release x: immutable X card created", flush=True)
-            url = f"https://raw.githubusercontent.com/{contents.repository}/{version}/{path}"
-            read_raw_x_card(http, url, card_bytes)
+            url = f"{SITE}assets/cards/reviewed/{day}-{sha256(card_bytes)}.jpg"
+            read_pages_x_card(http, url, card_bytes)
             assets = [{"image": {"url": url}}]
             data.update(text=text, assets=assets, metadata={"twitter": {"thread": [
                 {"text": text, "assets": assets}, {"text": link},
