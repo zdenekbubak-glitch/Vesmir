@@ -882,7 +882,7 @@
     "status": "stored_pending_visibility",
     "target": "https://kosmonovinky.cz/clanky/castice-z-tmaveho-sektoru-by-mohly-vysvetlit-zahadne-signaly-z-2611173281.html",
     "recorded_at": "2026-11-13T08:25:44.956120+00:00",
-    "last_check_attempt_at": "2026-12-25T08:51:04.881064+00:00",
+    "last_check_attempt_at": "2026-12-26T08:48:40.118267+00:00",
     "publication_check_result": "unavailable"
   },
   {
@@ -1784,7 +1784,7 @@
     "status": "stored_pending_visibility",
     "target": "https://kosmonovinky.cz/clanky/mereni-reliktniho-zareni-vylucuji-upravy-kosmologie-u-ranych-galaxii-2612111821.html",
     "recorded_at": "2026-12-08T08:33:36.890368+00:00",
-    "last_check_attempt_at": "2026-12-25T08:51:04.881064+00:00",
+    "last_check_attempt_at": "2026-12-26T08:48:40.118267+00:00",
     "publication_check_result": "unavailable"
   },
   {
@@ -2462,5 +2462,25 @@
     "status": "sent",
     "target": "https://kosmonovinky.cz/clanky/mili-nabite-castice-prehled-patrani-po-fyzice-mimo-standardni-model-2612411531.html",
     "recorded_at": "2026-12-25T08:51:14.141894+00:00"
+  },
+  {
+    "source": "bluesky",
+    "kind": "daily",
+    "key": "bluesky_daily_69c414670143d13c4a7c",
+    "title": "Neuronová síť pomáhá hledat gravitační vlny ze supernov jediným detektorem LIGO",
+    "platform_id": "at://did:plc:u4vdq6dadnb6fa2hhajck26f/app.bsky.feed.post/3n5jsjmjs22ep",
+    "status": "published",
+    "target": "https://kosmonovinky.cz/clanky/umela-inteligence-pomaha-hledat-vybuchy-hvezd-z-dat-jedineho-detektoru-2612408621.html",
+    "recorded_at": "2026-12-26T08:48:40.462891+00:00"
+  },
+  {
+    "source": "facebook",
+    "kind": "daily",
+    "key": "facebook_daily_69c414670143d13c4a7c",
+    "title": "Neuronová síť pomáhá hledat gravitační vlny ze supernov jediným detektorem LIGO",
+    "platform_id": "6b2f7f6b1190b2fe84f2e932",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/clanky/umela-inteligence-pomaha-hledat-vybuchy-hvezd-z-dat-jedineho-detektoru-2612408621.html",
+    "recorded_at": "2026-12-26T08:48:51.976673+00:00"
   }
 ]
