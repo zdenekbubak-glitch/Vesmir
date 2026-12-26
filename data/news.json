@@ -1,8 +1,8 @@
 [
   {
     "id": "2612.40862v1",
-    "title": "Umělá inteligence pomáhá hledat výbuchy hvězd z dat jediného detektoru LIGO",
-    "summary": "Výzkumníci navrhli novou metodu pro vyhledávání gravitačních vln pocházejících z kolapsu jader supernov. Využili k tomu neuronovou síť typu vícevrstvý perceptron (Multi-Layer Perceptron, MLP), která vyhodnocuje přechodné signály — tedy krátkodobé záblesky gravitačních vln s proměnlivým průběhem — zachycené v samotném detektoru LIGO pomocí vyhledávacího algoritmu coherent WaveBurst (cWB).\n\nZachycení gravitačních vln z kolabujících supernov je mimořádně obtížné, protože na rozdíl od splynutí černých děr nelze jejich nepravidelné signály snadno porovnávat s předem připravenými šablonami. Problém nastává i v situacích, kdy měří pouze jediný laserový interferometr LIGO a chybí možnost potvrdit zachycený přechodný signál souhlasným měřením z druhé stanice. Autoři proto vložili simulované signály supernov do reálných dat z jednoho detektoru a vytrénovali model MLP, aby odlišil skutečný signál od přechodného rušení. Ve třech testovaných konfiguracích dosáhly klasifikátory F1-skóre mezi 0,95 a 0,98 a hodnot ukazatele ROC-AUC, který měří schopnost modelu rozlišit signál od šumu, v rozmezí 0,9972 až 0,9993. Metodu následně úspěšně aplikovali na data z detektoru LIGO Livingston spojená se supernovou SN 2023ixf.\n\nProč je to zajímavé: Výzkum ukázal, že vícevrstvý perceptron dokáže velmi přesně rozlišit signály supernov od rušivého šumu i v datech z jediného aktivního detektoru LIGO. Navržený postup tak poskytuje výpočetně nenáročný nástroj pro rychlé předběžné třídění dat v obdobích, kdy detektory neběží v plné sestavě současně.",
+    "title": "Neuronová síť pomáhá hledat gravitační vlny ze supernov jediným detektorem LIGO",
+    "summary": "Výzkumníci navrhli metodu pro hledání [gravitačních vln](https://kosmonovinky.cz/kosmopedie/co-jsou-gravitacni-vlny.html), které by mohly vznikat při kolapsu jader hmotných hvězd při výbuchu supernovy. Na rozdíl od signálů splynutí černých děr mají očekávané signály supernov rozmanitý průběh, takže je obtížné hledat je pomocí předem připravených šablon. Pokud navíc pracuje pouze jedna stanice LIGO, nelze případný signál porovnat s měřením z druhé stanice.\n\nAutoři použili vyhledávací algoritmus coherent WaveBurst (cWB), který v datech detektoru vyhledává krátkodobé výkyvy. Do reálných dat z jedné stanice LIGO vložili simulované signály supernov a naučili jednoduchou neuronovou síť (vícevrstvý perceptron, MLP) rozlišovat výkyvy připomínající tyto signály od rušení. Ve třech testech s různou dolní hranicí poměru síly signálu k šumu dosáhli F1-skóre 0,95 až 0,98 (kombinovaný ukazatel přesnosti a úplnosti rozpoznávání) a hodnot ROC-AUC 0,9972 až 0,9993 (schopnost odlišit obě skupiny výkyvů). Hodnota 1 v obou případech odpovídá ideálnímu výsledku. Lepších hodnot dosáhli při testování pouze silnějších simulovaných signálů.\n\nSíť pak vyzkoušeli na 13 006 výkyvech v reálných datech stanice LIGO Livingston z pěti dnů kolem supernovy SN 2023ixf. Podle zvolené verze modelu označila 85 až 245 výkyvů za podobné očekávaným signálům. U těchto výkyvů však není známo, které by mohly skutečně pocházet ze supernovy, takže výsledkem není potvrzená detekce gravitačních vln ani změřená přesnost sítě na skutečných signálech supernov.\n\nProč je to zajímavé: V testech se simulovanými signály síť dobře rozlišovala očekávané gravitační vlny od rušení. Na reálných datech pak ukázala, jak lze výrazně zmenšit počet výkyvů, které musí vědci podrobně prozkoumat. Před využitím při běžném hledání je ještě třeba ověřit účinnost u jiných druhů simulovaných signálů a v různých podmínkách detektoru. Metoda nabízí výpočetně nenáročné předběžné třídění dat i v době, kdy pracuje jen jedna stanice LIGO.",
     "url": "http://arxiv.org/abs/2612.40862v1",
     "source": "arXiv",
     "original_title": "MLP Classification of cWB Triggers for Core-Collapse Supernovae Searches with a Single LIGO Detector",
@@ -11,16 +11,19 @@
     "lang": "cs",
     "needs_translation": false,
     "facebook_cs": [
-      "Vědci vyvinuli novou metodu využívající neuronové sítě k vyhledávání gravitačních vln z vybuchujících supernov.",
-      "Algoritmus dokáže spolehlivě odhalit přechodný signál výbuchu hvězdy i v situaci, kdy je v provozu pouze jediný detektor LIGO.",
-      "Simulace i praktické testy na reálných datech potvrdily vysokou přesnost modelu při rozlišování skutečného signálu od rušivého šumu."
+      "Neuronová síť v testech dobře rozlišovala simulované gravitační vlny ze supernov od šumu v datech jediného detektoru LIGO.",
+      "Na reálných datech z okolí výbuchu SN 2023ixf zúžila výběr výkyvů pro další kontrolu; samotnou detekci gravitačních vln studie nepotvrdila."
     ],
-    "daily_card_selected": true
+    "daily_card_selected": true,
+    "permalink_title": "Umělá inteligence pomáhá hledat výbuchy hvězd z dat jediného detektoru LIGO",
+    "publication_status": "preprint",
+    "publication_status_source": "https://arxiv.org/abs/2612.40862v1",
+    "research_method": "method_instrument"
   },
   {
     "id": "2612.41266v1",
-    "title": "Chladná jádra kup galaxií jako detektory primordiálních černých děr",
-    "summary": "Vědci zkoumali, zda vyzařování lehkých primordiálních černých děr – hypotetických černých děr vzniklých v raném vesmíru – může ohřívat horký plyn v chladných jádrech kup galaxií. To jsou centrální oblasti obřích shluků galaxií, kde plyn intenzivně vyzařuje rentgenové záření a chladne. Pomocí modelů BlackHawk a Hazma autoři simulovali uvolňování elektronů a pozitronů skrze Hawkingovo odpařování, tedy kvantový proces vyzařování částic z černé díry. Tyto částice pak srážkami předávají kinetickou energii mezigalaktickému plynu.\n\nPorovnáním vypočteného ohřevu s pozorovanou rentgenovou svítivostí u 22 kup galaxií vědci stanovili horní mez pro podíl těchto objektů na temné hmotě, která tvoří většinu gravitačně působící hmoty ve vesmíru. Pro primordiální černé díry o hmotnosti 10¹⁵ gramů a koeficient difuze 10²⁷ cm² s⁻¹ nesmí jejich podíl na temné hmotě přesáhnout hodnotu 1,1 × 10⁻⁵. Výpočet ukázal, že přesné spektrum vyzařování předává plynu 4- až 7krát více energie než dřívější analytická přiblížení, což způsobují zejména nízkoenergetické elektrony a pozitrony.\n\nProč je to zajímavé: Studie přináší nezávislé mimogalaktické omezení množství primordiálních černých děr v temné hmotě pro hmotnosti kolem 10¹⁵ gramů za předpokladu definované difuze částic a profilu hala temné hmoty NFW. Výzkum zároveň dokládá, že zjednodušené analytické modely Hawkingova spektra výrazně podceňují energii předávanou mezigalaktickému prostředí.",
+    "title": "Chladná jádra kup galaxií omezují množství primordiálních černých děr",
+    "summary": "Vědci zkoumali, zda by lehké primordiální černé díry (hypotetické černé díry vzniklé v raném vesmíru) mohly ohřívat plyn v chladných jádrech kup galaxií. Jde o centrální oblasti velkých shluků galaxií, v nichž horký plyn intenzivně vyzařuje rentgenové záření, a tím ztrácí energii. Podle teorie by malé černé díry mohly při [Hawkingově odpařování](https://kosmonovinky.cz/kosmopedie/mohou-cerne-diry-vymirat-hawkingovo-zareni.html) uvolňovat mimo jiné elektrony a pozitrony (antičástice elektronů). Ty by při průchodu plynem předávaly část své energie okolní látce.\n\nAutoři použili modely BlackHawk a Hazma k výpočtu množství a energií uvolněných částic. U 22 kup galaxií porovnali vypočtený ohřev s pozorovanými ztrátami energie plynu v rentgenovém záření. Pokud by takových černých děr bylo příliš mnoho, dodávaly by plynu více energie, než kolik ztrácí. Tím lze stanovit horní mez jejich podílu na [temné hmotě](https://kosmonovinky.cz/kosmopedie/co-je-temna-hmota.html).\n\nPro černé díry o současné hmotnosti kolem 10¹⁵ gramů (miliardy tun) vyšla nejpřísnější mez v daném souboru přibližně 1,1 × 10⁻⁵, tedy 0,0011 % temné hmoty. Platí pro zvolený model rozložení temné hmoty v kupách (profil NFW), oblast o poloměru přibližně 6 500 světelných let a předpokládanou rychlost šíření částic plynem (koeficient difuze 10²⁷ cm²/s, nezávislý na jejich energii). Při rychlejším úniku částic z jádra je ohřev menší a mez slabší. Přesný výpočet původního Hawkingova spektra (rozdělení částic podle energie) navíc ukázal, že částice předávají plynu 4- až 7krát více energie než podle dřívějšího zjednodušeného výpočtu, především díky nízkoenergetickým elektronům a pozitronům.\n\nProč je to zajímavé: Výpočet za uvedených předpokladů připouští jen velmi malý podíl temné hmoty ve formě primordiálních černých děr o hmotnosti kolem miliardy tun. Jde o mez závislou na modelu, nikoli o statisticky vyčíslené vyloučení nebo naměřenou četnost černých děr. Studie ukazuje, že pozorování chladných jader kup galaxií poskytuje nezávislý způsob, jak omezit možné množství těchto hypotetických objektů.",
     "url": "http://arxiv.org/abs/2612.41266v1",
     "source": "arXiv",
     "original_title": "Galaxy-Cluster Cool Cores as Calorimeters of Evaporating Primordial Black Holes",
@@ -29,10 +32,13 @@
     "lang": "cs",
     "needs_translation": false,
     "facebook_cs": [
-      "Mohou malé primordiální černé díry tvořit významnou část temné hmoty ve vesmíru?",
-      "Podle nového výzkumu ohřevu plynu v 22 kupách galaxií nesmí černé díry o hmotnosti 10¹⁵ gramů tvořit více než stotisícinu temné hmoty.",
-      "Přesný model Hawkingova odpařování totiž ukázal, že uvolněné částice předávají mezigalaktickému plynu podstatně více energie, než se dosud předpokládalo."
-    ]
+      "Výpočty ohřevu plynu v jádrech 22 kup galaxií ukazují, jak omezit množství hypotetických primordiálních černých děr.",
+      "Za uvedených předpokladů vychází mez kolem 0,0011 % temné hmoty pro černé díry o současné hmotnosti kolem miliardy tun."
+    ],
+    "permalink_title": "Chladná jádra kup galaxií jako detektory primordiálních černých děr",
+    "publication_status": "preprint",
+    "publication_status_source": "https://arxiv.org/abs/2612.41266v1",
+    "research_method": "modeling"
   },
   {
     "id": "2612.41153v1",
