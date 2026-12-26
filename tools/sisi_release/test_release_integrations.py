@@ -3,13 +3,13 @@ import os
 import subprocess
 import unittest
 from types import SimpleNamespace
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 
 import requests
 
 from gate import sha256
 from build_release_marker import build
-from publish_release import Contents, publisher, validate_x_copy
+from publish_release import Contents, publisher, render_card, validate_x_copy
 from release_dispatch import dispatch
 from social_tracking import post_key
 import test_release_dispatch
@@ -161,30 +161,60 @@ class IntegrationTests(unittest.TestCase):
                 self.assertEqual(send.call_args.kwargs["approved_text"], "Celá věta.")
                 self.assertEqual(send.call_args.kwargs["approved_image"], b"image")
                 self.assertTrue(callable(send.call_args.kwargs["before_create"]))
-    def test_x_renders_fresh_card_and_checks_buffer_attachment(self):
-        created = {}
-        posted = []
-
-        def create(path, content):
-            created["path"], created["bytes"] = path, content
-            return "a" * 40
+    def test_dispatch_only_sends_verified_pages_card_once(self):
+        fixture = test_release_dispatch.DispatchTest()
+        fixture.setUp()
+        self.addCleanup(fixture.doCleanups)
+        day = fixture.args["today"]
+        payload = fixture.marker["channels"]["x"]
+        item = {"title": "Článek"}
+        card = render_card(item, payload["text"])
+        expected_url = f"https://kosmonovinky.cz/assets/cards/reviewed/{day}-{sha256(card)}.jpg"
+        http = SimpleNamespace()
 
         def get(url, **kwargs):
-            self.assertTrue(url.endswith(created["path"]))
-            return SimpleNamespace(status_code=200, content=created["bytes"])
+            self.assertEqual(url, expected_url)
+            return SimpleNamespace(status_code=200, content=card, headers={"Content-Type": "image/jpeg"})
+
+        http.get = Mock(side_effect=get)
+        http.post = Mock(return_value=SimpleNamespace(status_code=200, json=lambda: {
+            "data": {"createPost": {"__typename": "PostActionSuccess",
+                                    "post": {"id": "fake", "status": "sent"}}},
+        }))
+        args = dict(fixture.args, publish=publisher(http, None, day, {"x": item}, None, cards={"x": card}),
+                    was_published=lambda day, channel: channel != "x")
+        with patch.dict(os.environ, {"BUFFER_API_KEY": "fake"}), patch("publish_release.receipt"):
+            self.assertEqual(dispatch(fixture.marker, **args)["x"], "sent")
+            self.assertEqual(dispatch(fixture.marker, **args)["x"], "claim-conflict")
+        http.get.assert_called_once()
+        http.post.assert_called_once()
+        data = http.post.call_args.kwargs["json"]["variables"]["input"]
+        self.assertEqual(data["text"], payload["text"])
+        self.assertEqual(data["metadata"]["twitter"]["thread"][0]["assets"],
+                         [{"image": {"url": expected_url}}])
+
+    def test_x_renders_fresh_card_and_checks_buffer_attachment(self):
+        posted = []
+        item = {"title": "Článek", "summary": "Starý text."}
+        approved_card = render_card(item, "Celá věta.")
+        self.assertTrue(approved_card.startswith(b"\xff\xd8"))
+        self.assertNotEqual(approved_card, render_card(item, "Starý text."))
+        expected_url = f"https://kosmonovinky.cz/assets/cards/reviewed/2026-12-22-{sha256(approved_card)}.jpg"
+
+        def get(url, **kwargs):
+            self.assertEqual(url, expected_url)
+            return SimpleNamespace(status_code=200, content=approved_card, headers={"Content-Type": "image/jpeg"})
 
         def post(url, **kwargs):
             posted.append(kwargs["json"]["variables"]["input"])
             return SimpleNamespace(status_code=200,
                                    json=lambda: {"data": {"createPost": {"__typename": "PostActionSuccess", "post": {"id": "fake", "status": "sent"}}}})
 
-        contents = SimpleNamespace(create=create, repository="owner/repo")
-        x = publisher(SimpleNamespace(get=get, post=post), contents, "2026-12-22",
-                      {"x": {"title": "Článek", "summary": "Starý text."}}, None)
+        x = publisher(SimpleNamespace(get=get, post=post), None, "2026-12-22", {"x": item}, None)
         payload = {"text": "Celá věta.", "article_url": "https://kosmonovinky.cz/clanky/test.html",
                    "tracked_url": "https://kosmonovinky.cz/clanky/test.html?utm_source=x"}
         with patch.dict(os.environ, {"BUFFER_API_KEY": "fake"}), patch("publish_release.receipt"):
             self.assertEqual(x("x", payload), "sent")
-        self.assertTrue(created["bytes"].startswith(b"\xff\xd8"))
+        self.assertEqual(posted[0]["assets"], [{"image": {"url": expected_url}}])
         thread = posted[0]["metadata"]["twitter"]["thread"]
         self.assertEqual([item["text"] for item in thread], ["Celá věta.", payload["tracked_url"]])
