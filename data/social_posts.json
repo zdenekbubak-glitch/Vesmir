@@ -2449,9 +2449,13 @@
     "key": "bluesky_daily_cdb5fa473e748ce90610",
     "title": "Částice s nepatrným elektrickým nábojem: co o nich víme?",
     "platform_id": "at://did:plc:u4vdq6dadnb6fa2hhajck26f/app.bsky.feed.post/3n5hc2p3222ep",
-    "status": "stored_pending_visibility",
+    "status": "published",
     "target": "https://kosmonovinky.cz/clanky/mili-nabite-castice-prehled-patrani-po-fyzice-mimo-standardni-model-2612411531.html",
-    "recorded_at": "2026-12-25T08:51:05.081313+00:00"
+    "recorded_at": "2026-12-25T08:51:05.081313+00:00",
+    "last_check_attempt_at": "2026-12-26T09:03:02.729977+00:00",
+    "publication_checked_at": "2026-12-26T09:03:02.729977+00:00",
+    "publication_check_source": "bluesky",
+    "publication_check_result": "verified"
   },
   {
     "source": "facebook",
@@ -2482,5 +2486,15 @@
     "status": "sent",
     "target": "https://kosmonovinky.cz/clanky/umela-inteligence-pomaha-hledat-vybuchy-hvezd-z-dat-jedineho-detektoru-2612408621.html",
     "recorded_at": "2026-12-26T08:48:51.976673+00:00"
+  },
+  {
+    "source": "x",
+    "kind": "quote",
+    "key": "x_quote_ed6161f0fe32f1f162d0",
+    "title": "Vesmírná show pana Vanguarda: Dvě obří galaxie z raného vesmíru odešly do hvězdného důchodu nečekaně brzy. A podle všeho takových předčasných důchodců bylo asi stokrát víc, než simulace čekaly.\nMějte se pozemsky!\n\n#MateVkus #vesmir #astronomie https://t.co/JZahAtoncA",
+    "platform_id": "6b2f82c5b240e18b87dcc8e8",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/",
+    "recorded_at": "2026-12-26T09:03:02.978939+00:00"
   }
 ]
