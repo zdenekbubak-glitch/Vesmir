@@ -2529,5 +2529,15 @@
     "status": "sent",
     "target": "https://kosmonovinky.cz/clanky/teleskop-jamese-webba-objevil-nejvzdalenejsi-kvazar-z-raneho-vesmiru-202612261214.html",
     "recorded_at": "2026-12-27T08:48:31.831039+00:00"
+  },
+  {
+    "source": "facebook",
+    "kind": "weekly-image",
+    "key": "facebook_weekly-image_02f707ee31e191860b85",
+    "title": "Jak vznikají interferenční pásy",
+    "target": "https://kosmonovinky.cz/images.html?galerie=temata#img-kosmopedie-schema-dvojsterbina-zasahy",
+    "platform_id": "",
+    "status": "attempt_reserved",
+    "recorded_at": "2026-12-27T19:15:30.987347+01:00"
   }
 ]
