@@ -1,0 +1,29 @@
+{
+  "schema": "kn-social-release/v1",
+  "day": "2026-12-27",
+  "approved": true,
+  "source_sha": "c9ea66c57bc2b5eb20377d2fe4a59c3180c27db3",
+  "source_news_sha256": "3dee3f280cafbd4ad760a24ddf016b55213dc07f6ad3b2179874ff990a03a22b",
+  "original_sha": "32fce91b733651d7b94af4ae74b60d0484a927b7",
+  "original_run": 52080628449,
+  "x_lead": null,
+  "channels": {
+    "facebook": {
+      "text": "Astronomové potvrdili nejvzdálenější známý kvasar, který pozorujeme 630 milionů let po velkém třesku. Hmotnost jeho černé díry odhadli na 360 milionů Sluncí, přesto v pozorované době rostla poměrně pomalu.",
+      "article_url": "https://kosmonovinky.cz/clanky/teleskop-jamese-webba-objevil-nejvzdalenejsi-kvazar-z-raneho-vesmiru-202612261214.html",
+      "tracked_url": "https://kosmonovinky.cz/clanky/teleskop-jamese-webba-objevil-nejvzdalenejsi-kvazar-z-raneho-vesmiru-202612261214.html?utm_source=facebook&utm_medium=social&utm_campaign=kosmonovinky&utm_content=facebook_daily_35aa871066443384e588&utm_term=daily",
+      "image_url": "https://kosmonovinky.cz/assets/article-images/eso1122a.jpg?v=4",
+      "image_sha256": "f585a917ecf39569b4eb1b3500e94ef1ce1ec25dce192585c53cf8e4901fb4ae"
+    },
+    "bluesky": {
+      "text": "Nejvzdálenější známý kvasar zářil 630 milionů let po velkém třesku. Jeho černá díra měla asi 360 milionů hmotností Slunce a rostla poměrně pomalu.",
+      "article_url": "https://kosmonovinky.cz/clanky/teleskop-jamese-webba-objevil-nejvzdalenejsi-kvazar-z-raneho-vesmiru-202612261214.html",
+      "tracked_url": "https://kosmonovinky.cz/clanky/teleskop-jamese-webba-objevil-nejvzdalenejsi-kvazar-z-raneho-vesmiru-202612261214.html?utm_source=bluesky&utm_medium=social&utm_campaign=kosmonovinky&utm_content=bluesky_daily_35aa871066443384e588&utm_term=daily",
+      "image_url": "https://kosmonovinky.cz/assets/article-images/eso1122a.jpg?v=4",
+      "image_sha256": "f585a917ecf39569b4eb1b3500e94ef1ce1ec25dce192585c53cf8e4901fb4ae"
+    }
+  },
+  "pages": {
+    "https://kosmonovinky.cz/clanky/teleskop-jamese-webba-objevil-nejvzdalenejsi-kvazar-z-raneho-vesmiru-202612261214.html": "75c16f4c35a03da1756ddd4257d1e68a0edecb31080b89882fdfb0d54f590101"
+  }
+}
