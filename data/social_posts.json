@@ -2536,8 +2536,10 @@
     "key": "facebook_weekly-image_02f707ee31e191860b85",
     "title": "Jak vznikají interferenční pásy",
     "target": "https://kosmonovinky.cz/images.html?galerie=temata#img-kosmopedie-schema-dvojsterbina-zasahy",
-    "platform_id": "",
-    "status": "attempt_reserved",
-    "recorded_at": "2026-12-27T19:15:30.987347+01:00"
+    "platform_id": "6b3155c7ff2c8162da7cec3e",
+    "status": "sent",
+    "recorded_at": "2026-12-27T19:15:30.987347+01:00",
+    "buffer_status": "sent",
+    "attachment_status": "confirmed"
   }
 ]
