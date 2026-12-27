@@ -882,7 +882,7 @@
     "status": "stored_pending_visibility",
     "target": "https://kosmonovinky.cz/clanky/castice-z-tmaveho-sektoru-by-mohly-vysvetlit-zahadne-signaly-z-2611173281.html",
     "recorded_at": "2026-11-13T08:25:44.956120+00:00",
-    "last_check_attempt_at": "2026-12-26T08:48:40.118267+00:00",
+    "last_check_attempt_at": "2026-12-27T08:48:20.806050+00:00",
     "publication_check_result": "unavailable"
   },
   {
@@ -1784,7 +1784,7 @@
     "status": "stored_pending_visibility",
     "target": "https://kosmonovinky.cz/clanky/mereni-reliktniho-zareni-vylucuji-upravy-kosmologie-u-ranych-galaxii-2612111821.html",
     "recorded_at": "2026-12-08T08:33:36.890368+00:00",
-    "last_check_attempt_at": "2026-12-26T08:48:40.118267+00:00",
+    "last_check_attempt_at": "2026-12-27T08:48:20.806050+00:00",
     "publication_check_result": "unavailable"
   },
   {
@@ -2509,5 +2509,25 @@
     "publication_checked_at": "2026-12-26T09:06:32.004Z",
     "publication_check_source": "x",
     "publication_check_result": "verified"
+  },
+  {
+    "source": "bluesky",
+    "kind": "daily",
+    "key": "bluesky_daily_35aa871066443384e588",
+    "title": "Astronomové potvrdili nejvzdálenější známý kvasar z raného vesmíru",
+    "platform_id": "at://did:plc:u4vdq6dadnb6fa2hhajck26f/app.bsky.feed.post/3n5mcyjyk22ep",
+    "status": "stored_pending_visibility",
+    "target": "https://kosmonovinky.cz/clanky/teleskop-jamese-webba-objevil-nejvzdalenejsi-kvazar-z-raneho-vesmiru-202612261214.html",
+    "recorded_at": "2026-12-27T08:48:21.100333+00:00"
+  },
+  {
+    "source": "facebook",
+    "kind": "daily",
+    "key": "facebook_daily_35aa871066443384e588",
+    "title": "Astronomové potvrdili nejvzdálenější známý kvasar z raného vesmíru",
+    "platform_id": "6b30d0d9b240e18b8753c714",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/clanky/teleskop-jamese-webba-objevil-nejvzdalenejsi-kvazar-z-raneho-vesmiru-202612261214.html",
+    "recorded_at": "2026-12-27T08:48:31.831039+00:00"
   }
 ]
