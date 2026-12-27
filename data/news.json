@@ -1,8 +1,8 @@
 [
   {
     "id": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
-    "title": "Teleskop Jamese Webba objevil nejvzdálenější kvazar z raného vesmíru",
-    "summary": "Astronomové potvrdili objev dosud nejvzdálenějšího pozorovaného kvazaru, který zářil již 630 milionů let po velkém třesku. Výzkum vychází z pozorování Vesmírného dalekohledu Jamese Webba, jež potvrdila, že tento objekt obsahuje supermasivní černou díru s hmotností dosahující stovek milionů hmotností Slunce.\n\nKvazar představuje extrémně svítivé aktivní jádro galaxie, v němž hmota padající do centrální černé díry uvolňuje obrovské množství elektromagnetického záření. Obrovská hmotnost objektu v takto rané epoše představuje pro kosmology výzvu. Pozorování naznačují hypotézu, že rané černé díry musely buď pohlcovat hmotu a růst překvapivě vysokou rychlostí, nebo vznikat z počátečních zárodků, které byly podstatně hmotnější, než uváděly dosavadní modely.\n\nProč je to zajímavé: Přímé potvrdění supermasivní černé díry o hmotnosti stovek milionů Sluncí v době 630 milionů let po velkém třesku omezuje modely vývoje zárodků černých děr a dokládá buď jejich extremně rychlý růst, nebo vznik z hmotnějších počátečních semen.",
+    "title": "Astronomové potvrdili nejvzdálenější známý kvasar z raného vesmíru",
+    "summary": "Astronomové objevili kvasar J1504+6252, který pozorujeme tak, jak vypadal pouhých 630 milionů let po velkém třesku. Nejprve jej našli v datech evropského vesmírného dalekohledu Euclid. Následná pozorování několika dalekohledy, včetně dalekohledu Jamese Webba, potvrdila, že jde o dosud nejvzdálenější známý kvasar. Studie vyšla v listopadu 2026 v časopise [Astronomy & Astrophysics](https://doi.org/10.1051/0004-6361/202662243).\n\nKvasar je mimořádně jasné aktivní jádro galaxie. Plyn, který se pohybuje kolem centrální supermasivní černé díry a postupně do ní padá, se zahřívá a intenzivně září. Rozpínání vesmíru prodloužilo vlnové délky světla z kvasaru více než devětkrát. Z naměřeného [rudého posuvu](https://kosmonovinky.cz/kosmopedie/co-je-rudy-posuv-a-jak-se-meri.html) (z = 8,13) vědci odvodili, že jeho světlo pochází z doby přibližně o 40 milionů let dřívější než u předchozího rekordního kvasaru. Z vlastností spektra záření odhadli hmotnost centrální černé díry na zhruba 360 milionů hmotností Slunce; různé metody odhadu dávají hodnoty kolem 210 až 780 milionů.\n\nPřekvapivé je, že černá díra v době, z níž k nám světlo přichází, nepohlcovala okolní plyn mimořádně rychle. Podle různého způsobu odhadu hmotnosti vychází její svítivost na 12 až 44 % tzv. Eddingtonovy meze, při níž tlak záření působí proti gravitační přitažlivosti padajícího plynu. Kdyby rostla takto pomalu po celou dobu své existence, musela by vzniknout z mimořádně hmotného zárodku. Jinou možností je, že v minulosti procházela obdobími mnohem rychlejšího růstu. Titulní ilustrace zobrazuje jiný vzdálený kvasar, ULAS J1120+0641.\n\nProč je to zajímavé: Už 630 milionů let po velkém třesku existovala černá díra o hmotnosti stovek milionů Sluncí, přestože v pozorované době rostla poměrně pomalu. Tak velká hmotnost vyžaduje buď velmi účinný růst v ještě ranějším vesmíru, nebo vznik z hmotného zárodku, případně obojí. Studie tak poskytuje nový výchozí bod pro porovnávání modelů vzniku a růstu prvních supermasivních černých děr.",
     "url": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
     "source": "RSS",
     "original_title": "James Webb spots a monster black hole from the dawn of time",
@@ -11,10 +11,13 @@
     "lang": "cs",
     "needs_translation": false,
     "facebook_cs": [
-      "Astronomové pomocí Vesmírného dalekohledu Jamese Webba potvrdili objev dosud nejvzdálenějšího kvazaru, který zářil již 630 milionů let po velkém třesku.",
-      "Objekt v sobě ukrývá supermasivní černou díru o hmotnosti stovek milionů Sluncí.",
-      "Takto obří rozměry v raném vesmíru naznačují, že prvotní černé díry musely růst nečekanou rychlostí nebo vznikaly z mnohem hmotnějších zárodků."
-    ]
+      "Astronomové potvrdili nejvzdálenější známý kvasar, který pozorujeme 630 milionů let po velkém třesku.",
+      "Černá díra v jeho středu měla odhadovanou hmotnost 360 milionů Sluncí, a přesto v pozorované době rostla poměrně pomalu."
+    ],
+    "permalink_title": "Teleskop Jamese Webba objevil nejvzdálenější kvazar z raného vesmíru",
+    "research_method": "observation",
+    "publication_status": "peer_reviewed",
+    "publication_status_source": "https://doi.org/10.1051/0004-6361/202662243"
   },
   {
     "id": "2612.40862v1",
