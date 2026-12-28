@@ -882,7 +882,7 @@
     "status": "stored_pending_visibility",
     "target": "https://kosmonovinky.cz/clanky/castice-z-tmaveho-sektoru-by-mohly-vysvetlit-zahadne-signaly-z-2611173281.html",
     "recorded_at": "2026-11-13T08:25:44.956120+00:00",
-    "last_check_attempt_at": "2026-12-27T08:48:20.806050+00:00",
+    "last_check_attempt_at": "2026-12-28T08:46:47.989972+00:00",
     "publication_check_result": "unavailable"
   },
   {
@@ -1784,7 +1784,7 @@
     "status": "stored_pending_visibility",
     "target": "https://kosmonovinky.cz/clanky/mereni-reliktniho-zareni-vylucuji-upravy-kosmologie-u-ranych-galaxii-2612111821.html",
     "recorded_at": "2026-12-08T08:33:36.890368+00:00",
-    "last_check_attempt_at": "2026-12-27T08:48:20.806050+00:00",
+    "last_check_attempt_at": "2026-12-28T08:46:47.989972+00:00",
     "publication_check_result": "unavailable"
   },
   {
@@ -2541,5 +2541,25 @@
     "recorded_at": "2026-12-27T19:15:30.987347+01:00",
     "buffer_status": "sent",
     "attachment_status": "confirmed"
+  },
+  {
+    "source": "bluesky",
+    "kind": "daily",
+    "key": "bluesky_daily_949581c6a7eb23bf7439",
+    "title": "Měsíční půda může uchovávat stopy dávných výbuchů supernov",
+    "platform_id": "at://did:plc:u4vdq6dadnb6fa2hhajck26f/app.bsky.feed.post/3n5othhhc22ep",
+    "status": "stored_pending_visibility",
+    "target": "https://kosmonovinky.cz/clanky/mesic-muze-skryvat-stopy-po-vybusich-supernov-za-poslednich-100-202612261213.html",
+    "recorded_at": "2026-12-28T08:46:48.176533+00:00"
+  },
+  {
+    "source": "facebook",
+    "kind": "daily",
+    "key": "facebook_daily_949581c6a7eb23bf7439",
+    "title": "Měsíční půda může uchovávat stopy dávných výbuchů supernov",
+    "platform_id": "6b3221fa566862e1b5b7604d",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/clanky/mesic-muze-skryvat-stopy-po-vybusich-supernov-za-poslednich-100-202612261213.html",
+    "recorded_at": "2026-12-28T08:46:56.664234+00:00"
   }
 ]
