@@ -454,12 +454,12 @@ def main():
                     description='Všimněte si, jak se při otáčení mapy mění zdánlivé rozestupy hvězd. '
                                 'Jejich vzdálenosti od Slunce přitom zůstávají stejné.',
                 )
-            elif ex['id'] == 'exp-100' and sec.get('heading') == 'Naše místo v galaktickém disku':
+            elif ex['id'] == 'exp-101' and sec.get('heading') == 'Vzdálenosti v jednom přehledu':
                 section += map_video(
                     video_id='o2J8VCUpsME', map_url='/assets/kosmopedie/galakticke-okoli.html',
-                    title='Kde v Mléčné dráze leží Slunce? | 3D mapa galaxií',
-                    description='Krátká prohlídka ukazuje, kde v disku Mléčné dráhy leží Slunce. '
-                                'V mapě si můžete zobrazit Galaxii shora i zboku.',
+                    title='Kde leží nejbližší galaxie? | Otočná 3D mapa',
+                    description='Krátká prohlídka ukazuje prostorové rozložení galaxií v našem okolí. '
+                                'Interaktivní mapu si můžete otáčet a přibližovat.',
                 )
             elif ex['id'] == 'exp-015' and sec.get('heading') == 'Z fikce k faktu':
                 section += map_video(
