@@ -2589,5 +2589,35 @@
     "status": "sent",
     "target": "https://kosmonovinky.cz/",
     "recorded_at": "2026-12-28T09:16:02.396090+00:00"
+  },
+  {
+    "source": "bluesky",
+    "kind": "map",
+    "key": "bluesky_map_exoplanety",
+    "title": "3D mapa exoplanet: soustava TOI-700",
+    "platform_id": "at://did:plc:u4vdq6dadnb6fa2hhajck26f/app.bsky.feed.post/3n5qt36zgqc2q",
+    "status": "published",
+    "target": "https://kosmonovinky.cz/kosmopedie/co-jsou-exoplanety-a-jak-se-hledaji.html",
+    "recorded_at": "2026-12-28T19:13:39.690Z",
+    "published_at": "2026-12-28T19:58:00+01:00",
+    "publication_time_approximate": true,
+    "publication_checked_at": "2026-12-28T19:07:47Z",
+    "publication_check_source": "bluesky",
+    "publication_check_result": "verified"
+  },
+  {
+    "source": "x",
+    "kind": "map",
+    "key": "x_map_exoplanety",
+    "title": "3D mapa exoplanet: soustava TOI-700",
+    "platform_id": "2137627066233196968",
+    "status": "published",
+    "target": "https://kosmonovinky.cz/kosmopedie/co-jsou-exoplanety-a-jak-se-hledaji.html",
+    "recorded_at": "2026-12-28T19:13:39.690Z",
+    "published_at": "2026-12-28T20:09:00+01:00",
+    "publication_time_approximate": true,
+    "publication_checked_at": "2026-12-28T19:13:39.690Z",
+    "publication_check_source": "x",
+    "publication_check_result": "verified"
   }
 ]
