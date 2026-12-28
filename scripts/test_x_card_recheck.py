@@ -78,6 +78,26 @@ class RecheckTests(unittest.TestCase):
                           (ROW, dict(POST, summary='Vzorec f = 1 se nepoužívá.'))]:
             self.assertEqual(self.select([row], [post]), (None, []))
 
+    def test_math_evidence_is_eligible_when_other_card_checks_pass(self):
+        row = dict(ROW, score=22, rating=dict(ROW['rating'], evidence_type='mathematical', hype_risk=2))
+        self.assertEqual(self.select([row], [POST]), (POST, []))
+
+    def test_math_evidence_does_not_bypass_other_card_checks(self):
+        row = dict(ROW, score=22, rating=dict(ROW['rating'], evidence_type='mathematical', hype_risk=2))
+        for label, candidate, post in (
+            ('accessibility', dict(row, rating=dict(row['rating'], accessibility=2)), POST),
+            ('technicality', dict(row, rating=dict(row['rating'], technicality=4)), POST),
+            ('score', dict(row, score=11), POST),
+            ('abstract', dict(row, signals={'math_per_100_words': CONF['math_threshold']}), POST),
+            ('title', row, dict(POST, title='Proč platí f = 1')),
+            ('lead', row, dict(POST, summary='Platí f = 1.')),
+            ('translation', row, dict(POST, needs_translation=True)),
+        ):
+            with self.subTest(check=label):
+                self.assertEqual(self.select([candidate], [post]), (None, []))
+        hype = dict(row, rating=dict(row['rating'], hype_risk=4))
+        self.assertEqual(self.select([hype], [POST]), (None, [URL]))
+
     def test_source_for_actual_daily_story_uses_the_cited_doi(self):
         page = ('<strong>Journal Reference</strong>:</p><ol class="journal">'
                 f'<li><strong>{PAPER}</strong><a href="http://dx.doi.org/{DOI}">DOI</a></li></ol>')

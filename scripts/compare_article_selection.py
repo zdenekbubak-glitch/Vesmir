@@ -201,7 +201,6 @@ def select_for_card(rows, posts, history, day, config, *, on_hype_only=None, x_r
             (rating["accessibility"] < 3, f"srozumitelnost {rating['accessibility']} < 3"),
             (rating["technicality"] > 3, f"odborná náročnost {rating['technicality']} > 3"),
             (rating["hype_risk"] > 2, f"riziko přehánění {rating['hype_risk']} > 2"),
-            (rating["evidence_type"] == "mathematical", "matematická studie"),
             (row["signals"]["math_per_100_words"] >= config["math_threshold"], "příliš matematiky v abstraktu"),
             (re.search(r"[$=∫∑]|\\(?:\(|\[|frac\b|begin\b)", post["title"] + " " + lead),
              "matematický zápis v titulku nebo úvodu"),
