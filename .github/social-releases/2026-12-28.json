@@ -1,0 +1,29 @@
+{
+  "schema": "kn-social-release/v1",
+  "day": "2026-12-28",
+  "approved": true,
+  "source_sha": "a7f7157d527b1087c9455c296a99ef885340173b",
+  "source_news_sha256": "b3d519ca89da88dd38cfa84ac6b633e0bd30c092027629ebb9ba1c5d9a56ca52",
+  "original_sha": "c683ae3985de41a48bd5b4576bcae5d970382f2d",
+  "original_run": 52255666226,
+  "x_lead": null,
+  "channels": {
+    "facebook": {
+      "text": "Model promíchávání měsíční půdy dopady meteoritů dobře vystihl rozložení radioaktivního železa-60 ve vzorcích Apollo 15 a 16. Hlubší vzorky z misí Artemis by mohly odhalit stopy hvězdného prachu staré desítky milionů let.",
+      "article_url": "https://kosmonovinky.cz/clanky/mesic-muze-skryvat-stopy-po-vybusich-supernov-za-poslednich-100-202612261213.html",
+      "tracked_url": "https://kosmonovinky.cz/clanky/mesic-muze-skryvat-stopy-po-vybusich-supernov-za-poslednich-100-202612261213.html?utm_source=facebook&utm_medium=social&utm_campaign=kosmonovinky&utm_content=facebook_daily_949581c6a7eb23bf7439&utm_term=daily",
+      "image_url": "https://kosmonovinky.cz/assets/article-images/nasa-apollo17-sep-as17-134-20435.jpg?v=1",
+      "image_sha256": "04c0f7984e028f2284b985cc3a937699e3548816291885f0c4c6bf41d192395a"
+    },
+    "bluesky": {
+      "text": "Model promíchávání měsíční půdy dobře vystihl rozložení radioaktivního železa-60 ve vzorcích Apollo 15 a 16. Hlubší vzorky z misí Artemis by mohly odhalit stopy hvězdného prachu staré desítky milionů let.",
+      "article_url": "https://kosmonovinky.cz/clanky/mesic-muze-skryvat-stopy-po-vybusich-supernov-za-poslednich-100-202612261213.html",
+      "tracked_url": "https://kosmonovinky.cz/clanky/mesic-muze-skryvat-stopy-po-vybusich-supernov-za-poslednich-100-202612261213.html?utm_source=bluesky&utm_medium=social&utm_campaign=kosmonovinky&utm_content=bluesky_daily_949581c6a7eb23bf7439&utm_term=daily",
+      "image_url": "https://kosmonovinky.cz/assets/article-images/nasa-apollo17-sep-as17-134-20435.jpg?v=1",
+      "image_sha256": "04c0f7984e028f2284b985cc3a937699e3548816291885f0c4c6bf41d192395a"
+    }
+  },
+  "pages": {
+    "https://kosmonovinky.cz/clanky/mesic-muze-skryvat-stopy-po-vybusich-supernov-za-poslednich-100-202612261213.html": "c2abc0af010838bc2fe181f9ae348eb1549891a0f19fa5e8ab42a4eb67e997c3"
+  }
+}
