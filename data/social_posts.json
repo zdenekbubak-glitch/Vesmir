@@ -2650,7 +2650,7 @@
     "publication_check_source": "linkedin",
     "publication_check_result": "verified",
     "tracking_link": "https://lnkd.in/dSzYtqhx",
-    "tracking_link_check_result": "original_url_verified_before_publish"
+    "tracking_link_check_result": "verified_on_linkedin_interstitial"
   },
   {
     "source": "youtube",
@@ -2665,6 +2665,7 @@
     "publication_checked_at": "2026-12-28T19:34:15.603Z",
     "publication_check_source": "youtube",
     "publication_check_result": "verified",
-    "tracking_link_placement": "short_description_nonclickable"
+    "tracking_link_placement": "profile_and_short_description",
+    "tracking_link_check_result": "verified_public_profile"
   }
 ]
