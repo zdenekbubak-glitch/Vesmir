@@ -2579,5 +2579,15 @@
     "status": "sent",
     "target": "https://kosmonovinky.cz/",
     "recorded_at": "2026-12-28T09:02:33.052382+00:00"
+  },
+  {
+    "source": "linkedin",
+    "kind": "weekly",
+    "key": "linkedin_weekly_949581c6a7eb23bf7439",
+    "title": "Týdenní výběr Kosmologických novinek: 22. prosince – 28. prosince 2026",
+    "platform_id": "6b3228d11ba997d516396b45",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/",
+    "recorded_at": "2026-12-28T09:16:02.396090+00:00"
   }
 ]
