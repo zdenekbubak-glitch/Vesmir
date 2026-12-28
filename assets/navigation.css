@@ -29,3 +29,13 @@ header nav[aria-label="Hlavní navigace"] a:focus-visible {
   outline-offset: 4px;
   border-radius: 2px;
 }
+
+.theme-card > a:focus-visible,
+article.item > h2 > a:focus-visible,
+article.post > h2 > a:focus-visible,
+article.post :is(p, li) a[href^="/kosmopedie/"]:focus-visible,
+article.post :is(p, li) a[href^="https://kosmonovinky.cz/kosmopedie/"]:focus-visible {
+  outline: 2px solid var(--accent, #6ea8fe);
+  outline-offset: 4px;
+  border-radius: 2px;
+}
