@@ -292,16 +292,17 @@ def interactive_map_card(map_url, image, width, height, title, description, *, t
     )
 
 
-def map_video(*, video_id, map_url, title, description, note='', time_label='', duration=''):
-    """Static editorial content. Load the player only on click."""
+def map_video(*, video_id, map_url=None, title, description, note='', time_label='', duration=''):
+    """Static editorial video, with an optional map link. Load the player only on click."""
+    map_link = f'''    <p style="margin:.75rem 0 .3rem"><a href="{map_url}" style="display:inline-block;padding:.55rem .8rem;border:1px solid #91d6ff;border-radius:8px;color:#91d6ff;font-weight:650;text-decoration:underline">Otevřít interaktivní 3D mapu →</a></p>
+''' if map_url else ''
     return f'''      <section id="map-video" aria-labelledby="map-video-title" style="margin:1rem 0 1.4rem;padding:clamp(12px,2vw,18px);border:1px solid #587594;border-radius:12px;background:#14263c">
     <h3 id="map-video-title" style="margin:0 0 .45rem;font-size:1.12rem">{esc(title)}</h3>
     <p>{esc(description)}</p>
     <p class="meta">{note}Přehrávač YouTube se načte až po kliknutí.</p>
     <button id="map-video-play" type="button" aria-controls="map-video-player" style="font:inherit;font-weight:650;color:#edf4ff;background:#16283f;border:1px solid #91d6ff;border-radius:8px;min-height:44px;padding:.55rem .8rem;cursor:pointer" hidden>▶ Přehrát video{time_label}</button>
     <div id="map-video-player" style="max-width:320px;margin:.8rem auto 0" hidden></div>
-    <p style="margin:.75rem 0 .3rem"><a href="{map_url}" style="display:inline-block;padding:.55rem .8rem;border:1px solid #91d6ff;border-radius:8px;color:#91d6ff;font-weight:650;text-decoration:underline">Otevřít interaktivní 3D mapu →</a></p>
-    <p class="meta" style="margin:.5rem 0 0"><a href="https://www.youtube.com/shorts/{video_id}" target="_blank" rel="noopener noreferrer">Otevřít video na YouTube</a></p>
+{map_link}    <p class="meta" style="margin:.5rem 0 0"><a href="https://www.youtube.com/shorts/{video_id}" target="_blank" rel="noopener noreferrer">Otevřít video na YouTube</a></p>
   </section>
   <script>
     (() => {{
@@ -452,6 +453,41 @@ def main():
                     title='Kde jsou nejbližší hvězdy ke Slunci? | 3D mapa',
                     description='Všimněte si, jak se při otáčení mapy mění zdánlivé rozestupy hvězd. '
                                 'Jejich vzdálenosti od Slunce přitom zůstávají stejné.',
+                )
+            elif ex['id'] == 'exp-100' and sec.get('heading') == 'Naše místo v galaktickém disku':
+                section += map_video(
+                    video_id='o2J8VCUpsME', map_url='/assets/kosmopedie/galakticke-okoli.html',
+                    title='Kde v Mléčné dráze leží Slunce? | 3D mapa galaxií',
+                    description='Krátká prohlídka ukazuje, kde v disku Mléčné dráhy leží Slunce. '
+                                'V mapě si můžete zobrazit Galaxii shora i zboku.',
+                )
+            elif ex['id'] == 'exp-015' and sec.get('heading') == 'Z fikce k faktu':
+                section += map_video(
+                    video_id='FuEBfolUCBw', map_url='/assets/kosmopedie/mapa-exoplanet.html',
+                    title='Kde jsou planety u jiných hvězd? | 3D mapa exoplanet',
+                    description='Podívejte se, kde v Mléčné dráze leží známé planetární soustavy. '
+                                'V mapě můžete vybrat hvězdu a prohlédnout si její planety.',
+                )
+            elif ex['id'] == 'exp-024' and sec.get('heading') == 'Hvězdné dráhy a srážející se plyn':
+                section += map_video(
+                    video_id='WjZX6pcw6Bc',
+                    title='Fornax A: stopy po setkání galaxií',
+                    description='Na snímku galaxie Fornax A z teleskopu Nancy Grace Romanové '
+                                'astronomové zkoumají struktury, které mohou být stopami dřívějších setkání galaxií.',
+                )
+            elif ex['id'] == 'exp-070' and sec.get('heading') == 'Gravitace jako vlastnost prostoročasu':
+                section += map_video(
+                    video_id='-g1bpY4xz3g',
+                    title='Jedna supernova, čtyři obrazy: gravitační čočka',
+                    description='Zakřivení dráhy světla v gravitačním poli může způsobit, že tentýž '
+                                'vzdálený objekt pozorujeme na více místech oblohy. Video ukazuje čtyři obrazy jediné supernovy.',
+                )
+            elif ex['id'] == 'exp-028' and sec.get('heading') == 'Co získáme ve vesmíru':
+                section += map_video(
+                    video_id='sE5vVxNMPB0',
+                    title='Mlhovina Carina očima teleskopu Nancy Grace Romanové',
+                    description='Příklad širokoúhlého infračerveného pozorování z vesmíru: snímek mlhoviny '
+                                'Carina zachycuje plyn, prach i více než dva miliony hvězd.',
                 )
             if sources:
                 section = '<section class="article-sources">\n' + section + '</section>\n'
