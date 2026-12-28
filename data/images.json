@@ -1,5 +1,25 @@
 [
   {
+    "id": "apod-2026-12-28",
+    "title": "Měsíční korona, halo a oblouky nad Manitobou",
+    "caption": "Během mrazivého zimního rána roku 2020 v kanadské Manitobě vytvořil lom, odraz a ohyb měsíčního světla na milionech padajících ledových krystalků přehlídku tajemných halových jevů a oblouků. Tento složený snímek zachycuje barevnou koronu blízko Měsíce, 22stupňové halo, boční parselena (tzv. falešné měsíce) a také horní a dolní dotykové oblouky. O několik minut později většina těchto optických jevů zmizela a na obloze zůstalo jen jediné slabé parselenium.",
+    "thumb": "assets/gallery/apod-2026-12-28.jpg",
+    "image": "assets/gallery/apod-2026-12-28.jpg",
+    "source": "NASA APOD",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+    "published": "2026-12-28",
+    "credit": "Brent Mckean",
+    "creator": {
+      "@type": "Person",
+      "name": "Brent Mckean"
+    },
+    "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+    "original_title": "Moon Corona, Halo, and Arcs over Manitoba",
+    "lang": "cs",
+    "needs_translation": false,
+    "inserted_at": "2026-12-28T08:22:11.226799+00:00"
+  },
+  {
     "id": "apod-2026-12-27",
     "title": "Geminidy nad vodopádem Mangyu",
     "caption": "Na této složené expozici pořízené během noci ze 14. na 15. prosince nad vodopádem Mangyu v čínské provincii Jün-nan je zachyceno přes sto meteorů z ročního roje Geminid. Všechny tyto světelné čáry vyzařují z radiantu v souhvězdí Blíženců poblíž jasných hvězd Pollux a Castor v horní části snímku. Meteory z roje Geminid vznikly jako částice velikosti pískových zrn uvolněné z planetky 3200 Phaethon během jejího oběhu vnitřní Sluneční soustavou.",
