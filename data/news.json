@@ -1,8 +1,8 @@
 [
   {
     "id": "https://www.sciencedaily.com/releases/2026/12/261213035446.htm",
-    "title": "Měsíc může skrývat stopy po výbuších supernov za posledních 100 milionů let",
-    "summary": "Výzkumníci z Havajské univerzity vyvinuli matematický model, který vysvětluje, jak miliardy dopadů meteoritů postupně promíchaly a pohřbily radioaktivní hvězdný prach usazený ze vzdálených supernov pod povrchem Měsíce. Těžce zasažený měsíční povrch by díky tomu mohl uchovávat pozoruhodný záznam o vzdálených hvězdných explozích v historii dlouhé 100 milionů let i déle.\n\nPři výbuchu supernovy dochází k vymrštění radioaktivního materiálu do vesmíru, který se postupně usazuje na tělesech Sluneční soustavy. Na Měsíci však neustálé meteoritické impakty tento materiál v průběhu věků neustále překrývají a promíchávají s měsíční horninou. Navržený výpočetní model dokáže tyto složité procesy dešifrovat a spolehlivě předpovědět, v jakých vrstvách pod povrchem se pozůstatky dávných hvězdných výbuchů nacházejí. Autoři svůj model úspěšně otestovali a ověřili srovnáním s fyzickými vzorky měsíční půdy, které na Zemi dopravily astronautické mise NASA Apollo.\n\nProč je to zajímavé: Nový matematický model ověřený na vzorcích z misí Apollo umožňuje přesně předpovědět rozložení radioaktivního hvězdného prachu pod povrchem Měsíce a rekonstruovat tak historii výbuchů supernov starých 100 milionů let a více.",
+    "title": "Měsíční půda může uchovávat stopy dávných výbuchů supernov",
+    "summary": "Výzkumníci pod vedením Emily Costello z Havajské univerzity vytvořili matematický model, který popisuje, jak dopady kosmických těles promíchávají měsíční půdu (regolit), vrstvu prachu a úlomků hornin na povrchu Měsíce. Chtějí díky němu zjistit, jak dlouhou historii dávných hvězdných explozí by bylo možné z této vrstvy vyčíst. Studie vyšla v srpnu 2026 v časopise [Physical Review Letters](https://doi.org/10.1103/14kh-nkgl).\n\nPři výbuchu supernovy se do vesmíru dostává prach obsahující mimo jiné radioaktivní izotopy, tedy nestabilní varianty atomových jader. Takový prach ze supernov v okolí Sluneční soustavy dopadal i na Zemi a Měsíc. Na Zemi byl v hlubokomořských usazeninách nalezen radioaktivní izotop železa-60, který ukazuje na dvě období přísunu tohoto materiálu asi před 2,3 a 7,3 milionu let. Na Měsíci dopady meteoritů část půdy vyvrhují na povrch a jinou část pohřbívají či stlačují. Vědci proto ve svém modelu zohlednili přemisťování i promíchávání půdy a také postupný radioaktivní rozpad izotopů.\n\nAutoři porovnali výpočty s dřívějšími měřeními vzorků měsíční půdy z misí Apollo. Model dobře vystihl závislost množství železa-60 na hloubce zejména ve vzorcích z misí Apollo 15 a 16. U některých jemných povrchových vzorků však bylo železa-60 více, než model předpovídal. Autoři následně vypočetli, jak by se v půdě mohly ukládat i jiné radioaktivní izotopy s delším poločasem rozpadu (dobou, za kterou se rozpadne polovina jejich jader). Titulní fotografie NASA zachycuje měsíční povrch při misi Apollo 17 během jiného experimentu, nikoli odběr vzorků použitých v této studii.\n\nProč je to zajímavé: Podle modelu by nepřetržitý přísun plutonia-244 po dobu 10 milionů let zanechal stopy řádově do hloubky 10 centimetrů, zatímco při přísunu po dobu 80 milionů let či déle by mohly sahat až do hloubek kolem jednoho metru. Plutonium-244 může pocházet z některých supernov nebo ze srážek [neutronových hvězd](https://kosmonovinky.cz/kosmopedie/co-je-neutronova-hvezda.html). Budoucí odběry hlubších vzorků při misích Artemis by tak mohly pomoci rozlišit různé zdroje a období přísunu hvězdného prachu a odhalit historii, kterou dosavadní hlubokomořské usazeniny na Zemi nezachycují.",
     "url": "https://www.sciencedaily.com/releases/2026/12/261213035446.htm",
     "source": "RSS",
     "original_title": "The Moon may be hiding 100 million years of exploding stars",
@@ -11,9 +11,13 @@
     "lang": "cs",
     "needs_translation": false,
     "facebook_cs": [
-      "Matematický model z Havajské univerzity ukazuje, jak dopady meteoritů promíchaly a pohřbily radioaktivní hvězdný prach z dávných supernov pod povrchem Měsíce.",
-      "Vědci výpočet úspěšně ověřili na měsíčních vzorcích z misí Apollo a dokážou díky němu předpovědět rozložení pozůstatků hvězdných explozí starých přes 100 milionů let."
-    ]
+      "Matematický model popisující promíchávání měsíční půdy dopady meteoritů dobře vystihl rozložení radioaktivního železa-60 ve vzorcích z misí Apollo 15 a 16.",
+      "Hlubší vzorky z budoucích misí Artemis by mohly odhalit stopy přísunu hvězdného prachu v období desítek milionů let."
+    ],
+    "permalink_title": "Měsíc může skrývat stopy po výbuších supernov za posledních 100 milionů let",
+    "research_method": "modeling",
+    "publication_status": "peer_reviewed",
+    "publication_status_source": "https://doi.org/10.1103/14kh-nkgl"
   },
   {
     "id": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
