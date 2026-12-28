@@ -377,10 +377,14 @@ def main():
             map_url = '/assets/kosmopedie/galakticke-okoli.html'
             map_image_links = dict.fromkeys(('schema-mistni-skupina-3d', 'schema-galakticke-okoli-3d'),
                                             (map_url, 'Otevřít interaktivní 3D mapu galaxií'))
-            map_card = interactive_map_card(
-                map_url, '/assets/article-images/schema-mistni-skupina-3d.jpg', 1200, 630,
-                'Otevřít interaktivní 3D mapu',
-                'Otočte si Místní skupinu a prohlédněte si prostorový model Andromedy.',
+            # The linked lead figure immediately below is already the map preview.
+            # Keep one image and a clear text call to action, not a second copy.
+            map_card = (
+                f'      <a href="{map_url}" '
+                'style="display:block;margin:1.25rem 0;padding:12px;border:1px solid #587594;'
+                'border-radius:12px;background:#14263c;color:#edf4ff;text-decoration:none">'
+                '<strong style="color:#91d6ff;text-decoration:underline">Otevřít interaktivní 3D mapu →</strong><br>'
+                'Otočte si Místní skupinu a prohlédněte si prostorový model Andromedy.</a>\n'
             )
         elif ex['id'] == 'exp-005':
             map_card = interactive_map_card(
