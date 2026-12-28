@@ -2516,9 +2516,13 @@
     "key": "bluesky_daily_35aa871066443384e588",
     "title": "Astronomové potvrdili nejvzdálenější známý kvasar z raného vesmíru",
     "platform_id": "at://did:plc:u4vdq6dadnb6fa2hhajck26f/app.bsky.feed.post/3n5mcyjyk22ep",
-    "status": "stored_pending_visibility",
+    "status": "published",
     "target": "https://kosmonovinky.cz/clanky/teleskop-jamese-webba-objevil-nejvzdalenejsi-kvazar-z-raneho-vesmiru-202612261214.html",
-    "recorded_at": "2026-12-27T08:48:21.100333+00:00"
+    "recorded_at": "2026-12-27T08:48:21.100333+00:00",
+    "last_check_attempt_at": "2026-12-28T09:02:32.720806+00:00",
+    "publication_checked_at": "2026-12-28T09:02:32.720806+00:00",
+    "publication_check_source": "bluesky",
+    "publication_check_result": "verified"
   },
   {
     "source": "facebook",
@@ -2548,9 +2552,13 @@
     "key": "bluesky_daily_949581c6a7eb23bf7439",
     "title": "Měsíční půda může uchovávat stopy dávných výbuchů supernov",
     "platform_id": "at://did:plc:u4vdq6dadnb6fa2hhajck26f/app.bsky.feed.post/3n5othhhc22ep",
-    "status": "stored_pending_visibility",
+    "status": "published",
     "target": "https://kosmonovinky.cz/clanky/mesic-muze-skryvat-stopy-po-vybusich-supernov-za-poslednich-100-202612261213.html",
-    "recorded_at": "2026-12-28T08:46:48.176533+00:00"
+    "recorded_at": "2026-12-28T08:46:48.176533+00:00",
+    "last_check_attempt_at": "2026-12-28T09:02:32.720806+00:00",
+    "publication_checked_at": "2026-12-28T09:02:32.720806+00:00",
+    "publication_check_source": "bluesky",
+    "publication_check_result": "verified"
   },
   {
     "source": "facebook",
@@ -2561,5 +2569,15 @@
     "status": "sent",
     "target": "https://kosmonovinky.cz/clanky/mesic-muze-skryvat-stopy-po-vybusich-supernov-za-poslednich-100-202612261213.html",
     "recorded_at": "2026-12-28T08:46:56.664234+00:00"
+  },
+  {
+    "source": "x",
+    "kind": "quote",
+    "key": "x_quote_8bb64909e057de35c3f4",
+    "title": "Čeká Mléčnou dráhu osudová srážka s obří galaxií v Andromedě, nebo se obě hvězdná uskupení nakonec minou? Dvě nejnovější studie vycházející ze stejných dat vesmírné observatoře Gaia dospěly k překvapivě protichůdným závěrům... https://t.co/MPuushq8XZ https://t.co/pZOjAH7DFd",
+    "platform_id": "6b3225a7f9cc51f51ec5ea4a",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/",
+    "recorded_at": "2026-12-28T09:02:33.052382+00:00"
   }
 ]
