@@ -1,0 +1,36 @@
+{
+  "schema": "kn-social-release/v1",
+  "day": "2026-12-29",
+  "approved": true,
+  "source_sha": "5f5e4f1ef427bc4dd104562811262bf441cc1614",
+  "source_news_sha256": "f0c7a13f74f332fd0cdfb22c565cc702992e407fc38c9175aac4f0a0679ff026",
+  "original_sha": "08629a99eca8d24834a7de1ad345cb3e784d4af0",
+  "original_run": 52480631880,
+  "x_lead": "2612.44354v1",
+  "channels": {
+    "facebook": {
+      "text": "Výpočty ukázaly, že v některých teoretických modelech může ohyb světla zmenšit pozorovaný stín černé díry i pod velikost jejího horizontu událostí.",
+      "article_url": "https://kosmonovinky.cz/clanky/konkavni-gravitacni-cockovani-muze-zmensit-stin-cerne-diry-pod-jeji-2612443541.html",
+      "tracked_url": "https://kosmonovinky.cz/clanky/konkavni-gravitacni-cockovani-muze-zmensit-stin-cerne-diry-pod-jeji-2612443541.html?utm_source=facebook&utm_medium=social&utm_campaign=kosmonovinky&utm_content=facebook_daily_e650e36ee7d7d036d524&utm_term=daily",
+      "image_url": "https://kosmonovinky.cz/assets/article-images/eso1907a.jpg?v=4",
+      "image_sha256": "0a8d5a5d85aa6b6a8492c2ba99630be4350961726160197571c95a620fc6ecfe"
+    },
+    "bluesky": {
+      "text": "Výpočty ukázaly, že v některých teoretických modelech může ohyb světla zmenšit pozorovaný stín černé díry i pod velikost jejího horizontu událostí.",
+      "article_url": "https://kosmonovinky.cz/clanky/konkavni-gravitacni-cockovani-muze-zmensit-stin-cerne-diry-pod-jeji-2612443541.html",
+      "tracked_url": "https://kosmonovinky.cz/clanky/konkavni-gravitacni-cockovani-muze-zmensit-stin-cerne-diry-pod-jeji-2612443541.html?utm_source=bluesky&utm_medium=social&utm_campaign=kosmonovinky&utm_content=bluesky_daily_e650e36ee7d7d036d524&utm_term=daily",
+      "image_url": "https://kosmonovinky.cz/assets/article-images/eso1907a.jpg?v=4",
+      "image_sha256": "0a8d5a5d85aa6b6a8492c2ba99630be4350961726160197571c95a620fc6ecfe"
+    },
+    "x": {
+      "text": "Výpočty ukázaly, že v některých teoretických modelech může ohyb světla zmenšit pozorovaný stín černé díry i pod velikost jejího horizontu událostí.",
+      "article_url": "https://kosmonovinky.cz/clanky/konkavni-gravitacni-cockovani-muze-zmensit-stin-cerne-diry-pod-jeji-2612443541.html",
+      "tracked_url": "https://kosmonovinky.cz/clanky/konkavni-gravitacni-cockovani-muze-zmensit-stin-cerne-diry-pod-jeji-2612443541.html?utm_source=x&utm_medium=social&utm_campaign=kosmonovinky&utm_content=x_daily_e650e36ee7d7d036d524&utm_term=daily",
+      "image_url": "https://kosmonovinky.cz/assets/article-images/eso1907a.jpg?v=4",
+      "image_sha256": "0a8d5a5d85aa6b6a8492c2ba99630be4350961726160197571c95a620fc6ecfe"
+    }
+  },
+  "pages": {
+    "https://kosmonovinky.cz/clanky/konkavni-gravitacni-cockovani-muze-zmensit-stin-cerne-diry-pod-jeji-2612443541.html": "6755889495057328ea44b1c4435cad31ec698f53e964d3d3c3ae09b07df557d8"
+  }
+}
