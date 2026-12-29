@@ -1,5 +1,25 @@
 [
   {
+    "id": "apod-2026-12-29",
+    "title": "Prstence a měsíce Uranu",
+    "caption": "Tento snímek z Vesmírného dalekohledu Jamese Webba zachycuje v infračerveném světle Uran obklopený vertikálními prstenci a devíti z jeho 29 měsíců. Většina měsíců Uranu nese jména postav z děl Williama Shakespeara či Alexandra Popea a všechny se pohybují podle Keplerových zákonů. Tyto zákony popisují tvary oběžných drah i závislost rychlosti na vzdálenosti a Isaac Newton později ukázal, že jsou přirozeným důsledkem gravitace.",
+    "thumb": "assets/gallery/apod-2026-12-29.jpg",
+    "image": "assets/gallery/apod-2026-12-29.jpg",
+    "source": "NASA APOD",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+    "published": "2026-12-29",
+    "credit": "NASA , ESA , CSA , STScI",
+    "creator": {
+      "@type": "Organization",
+      "name": "NASA , ESA , CSA , STScI"
+    },
+    "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+    "original_title": "The Rings and Moons of Uranus",
+    "lang": "cs",
+    "needs_translation": false,
+    "inserted_at": "2026-12-29T08:30:54.319660+00:00"
+  },
+  {
     "id": "apod-2026-12-28",
     "title": "Měsíční korona, halo a oblouky nad Manitobou",
     "caption": "Během mrazivého zimního rána roku 2020 v kanadské Manitobě vytvořil lom, odraz a ohyb měsíčního světla na milionech padajících ledových krystalků přehlídku tajemných halových jevů a oblouků. Tento složený snímek zachycuje barevnou koronu blízko Měsíce, 22stupňové halo, boční parselena (tzv. falešné měsíce) a také horní a dolní dotykové oblouky. O několik minut později většina těchto optických jevů zmizela a na obloze zůstalo jen jediné slabé parselenium.",

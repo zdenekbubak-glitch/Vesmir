@@ -1,5 +1,85 @@
 [
   {
+    "id": "2612.44354v1",
+    "title": "Konkávní gravitační čočkování může zmenšit stín černé díry pod její horizont",
+    "summary": "Teoretická studie zkoumala, jak gravitace utváří výsledný obraz černé díry. Autoři zjistili, že za určitých podmínek může černá díra vrhat stín menší, než je její fotonová sféra – tedy oblast, v níž světlo obíhá po nestabilních kruhových drahách – i samotný horizont událostí, což je hranice černé díry, zpoza níž nemůže k vzdálenému pozorovateli uniknout ani světlo. Výzkum tím vyvrací dosavadní předpoklad ze standardního Schwarzschildova časoprostoru, v němž je stín vždy větší než tyto základní fyzikální rozměry.\n\nVědci ve výpočtech využili teoretický Johannsenův-Psaltisův model časoprostoru, který popisuje možné odchylky od obecné relativity u statických černých děr. Zavedli geometrické rozlišení ohybu světla podle radiální zakřivenosti paprsků κ: zatímco běžné konvexní čočkování (κ > 0) ohýbá světlo směrem k černé díře, při konkávním čočkování (κ < 0) se paprsky odklánějí směrem od ní. Pokud je efekt konkávního ohybu dostatečně silný, způsobí zmenšení stínu pod velikost horizontu událostí. Simulace záření z akrečních modelů navíc ukázaly, že černé díry se stejnou hmotností a poloměrem horizontu mohou vrhat výrazně odlišné stíny.\n\nProč je to zajímavé: Výpočet ukázal, že pozorovaný stín černé díry nemusí odpovídat skutečným fyzikálním rozměrům jejího horizontu událostí ani fotonové sféry, protože tyto struktury lze gravitačním čočkováním opticky zvětšit i zmenšit. Vzniká tak tvarová neurčitost mezi reálnou geometrií černé díry a jejím vizuálním obrazem, což je klíčové pro vyhodnocování dat z Teleskopu horizontu událostí (EHT) a přesné testování teorií gravitace.",
+    "url": "http://arxiv.org/abs/2612.44354v1",
+    "source": "arXiv",
+    "original_title": "When Gravity Bends Light Away: Concave Gravitational Lensing and the Optical Demagnification of Black Hole Shadows",
+    "published": "2026-12-28T06:55:28+00:00",
+    "inserted_at": "2026-12-29T08:26:47.310692+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Může mít černá díra na snímku menší stín, než je samotný její horizont událostí?",
+      "Nová teoretická studie ukázala, že při takzvaném konkávním gravitačním čočkování gravitace odklání světelné paprsky směrem od objektu, což vede k optickému zmenšení stínu.",
+      "Výpočet odhalil, že pozorovaný obraz přímo neodpovídá skutečným rozměrům černé díry, což komplikuje určování jejích vlastností z astronomických pozorování."
+    ],
+    "daily_card_selected": true
+  },
+  {
+    "id": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+    "title": "Neobvyklá zkreslení světla z vesmíru mohou odhalit temnou hmotu",
+    "summary": "Astrofyzici vytvořili nové simulace, které ukazují, jak by vlnová temná hmota – tedy hypotetická forma temné hmoty složená z ultralehkých částic, jež se na astronomických škálách projevují vlnovými vlastnostmi – mohla zanechávat skryté otisky ve světle ze vzdálených vesmírných objektů. Podle autorů studie by k odhalení podstaty této neviditelné látky mohlo pomoci gravitační čočkování, tedy jev, při němž gravitace hmoty v popředí zakřivuje dráhu průchozího světla a zkresluje obraz objektů v pozadí.\n\nVýpočty v simulaci odhalily, že vlnový charakter částic vytváří při čočkování specifické vzory zkreslení. Pokud by se tyto neobvyklé struktury podařilo v astronomických pozorováních zachytit, potvrdilo by to vlnovou povahu temné hmoty.\n\nProč je to zajímavé: Simulace předpověděla konkrétní podobu zkreslení světla vyvolaných vlnovou temnou hmotou při gravitačním čočkování, čímž nabídla teoretický postup, jak tento model ověřit přímým astronomickým pozorováním.",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+    "source": "RSS",
+    "original_title": "Strange distortions in cosmic light could unmask dark matter",
+    "published": "2026-12-28T16:53:48+00:00",
+    "inserted_at": "2026-12-29T08:26:47.310692+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Počítačové simulace astrofyziků ukazují, že vlnová temná hmota může zanechávat unikátní otisky ve světle vzdálených vesmírných objektů.",
+      "Jev souvisí s gravitačním čočkováním, při kterém gravitace v popředí zkresluje světlo z pozadí a vytváří vzory odpovídající vlnovým vlastnostem částic.",
+      "Výzkum tak přináší konkrétní postup, jak pomocí budoucích pozorování testovat skutečnou povahu neviditelné hmoty vesmíru."
+    ]
+  },
+  {
+    "id": "2612.44008v1",
+    "title": "Kvantově provázané paměti umožní měřit zakřivení časoprostoru",
+    "summary": "Výzkum zkoumá souhru kvantové mechaniky a obecné relativity pomocí kvantové hodinové interferometrie. Autoři teoreticky ukázali, že síť prostorově rozložených kvantových pamětí umožňuje využít kvantovou interferenci k detekci zakřivení časoprostoru.\n\nV navrženém protokolu je jediný foton v superpozici dvou frekvencí rozptýlen mezi kvantové paměti – zařízení určená k uložení a opětovnémuvyzvednutí kvantového stavu světla. Po uložení a opětném uvolnění dochází k interferenci, tedy ke vzájemnému skládání kvantových stavů fotonu. Tři rovnoběžně a stejně vzdáleně umístěné paměti dokážou rozlišit druhou prostorovou diferenci profilu gravitačního rudého posuvu, čímž zpřístupňují slapovou složku zakřivení časoprostoru. Autoři odvodili pravděpodobnosti interference včetně fází zavedených řídicími poli pamětí. Pro pozemní síť s rozpětím jednoho kilometru předpovídají příspěvek zakřivení k relativní fázi obálky dosahující 0,1 rad po deseti sekundách uložení. Doplňkový protokol využívající třífotonový stav W (specificky provázaný kvantový stav tří částic) zakódovaný ve frekvenci eliminuje společný optický nosný signál, zatímco citlivost vůči zakřivení zůstává zachována.\n\nProč je to zajímavé: Výpočet ukázal, že rozprostřená síť kvantových pamětí umožňuje pomocí interference fotonů změřit slapovou složku zakřivení časoprostoru, přičemž kilometrová pozemní síť by po deseti sekundách uchování vykazovala fázový posuv 0,1 rad.",
+    "url": "http://arxiv.org/abs/2612.44008v1",
+    "source": "arXiv",
+    "original_title": "Entanglement dynamics of quantum memory networks due to spacetime curvature",
+    "published": "2026-12-27T22:57:26+00:00",
+    "inserted_at": "2026-12-29T08:26:47.310692+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Vědci navrhli nový způsob, jak měřit zakřivení časoprostoru pomocí sítě kvantových pamětí a optické interference.",
+      "Podle teoretických výpočtů by kilometrová pozemní síť uchovávající foton po dobu deseti sekund dokázala změřit slapovou složku gravitace.",
+      "Tento přístup otevírá nové možnosti pro testování kvantové koherence a provázanosti v zakřiveném časoprostoru."
+    ]
+  },
+  {
+    "id": "2612.43467v1",
+    "title": "Rozptyl částic na „gravitačních kočkách“ prověří kvantovou gravitaci",
+    "summary": "Fyzici teoreticky prozkoumali rozptyl kvantové částice na hmotném terči, který se nachází v prostorové superpozici – tedy v takzvaném stavu gravitační kočky, kdy je objekt přítomen na dvou místech současně. Na základě kanonické formulace obecné relativity autoři ukázali, že v newtonovském režimu lze tento děj plně popsat pomocí nerelativistické kvantové mechaniky. Vědci zjišťovali, jak tento stav ovlivní Rutherfordův rozptyl, což je proces odchýlení částice při jejím průchodu kolem hmotného centra.\n\nVýpočty odhalily, že kvantová koherence terče – tedy jeho schopnost udržet superpozici – vytváří v energiově rozlišeném účinném průřezu (veličině popisující pravděpodobnost rozptylu částice do určitého směru s danou energií) specifické interferenční vzory. Tyto vzory se kvalitativně liší od předpovědí teorií semiklasické gravitace, které propojují kvantovou hmotu s klasickým časoprostorem. Pokud se však výstupní energie částice zprůměruje, interferenční efekty vymizí. Rozptyl rozlišený podle energie tak představuje způsob, jak od sebe odlišit různé teoretické popisy vzájemného působení kvantové hmoty a gravitace.\n\nProč je to zajímavé: Výpočet ukázal, že rozptyl částic rozlišený podle výstupní energie dokáže odlišit plně kvantové chování gravitace od semiklasických modelů, pokud je hmotný terč připraven v prostorové superpozici.",
+    "url": "http://arxiv.org/abs/2612.43467v1",
+    "source": "arXiv",
+    "original_title": "Scattering by gravitational cats",
+    "published": "2026-12-27T11:35:20+00:00",
+    "inserted_at": "2026-12-29T08:26:47.310692+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Vědci teoreticky popsali rozptyl kvantové částice na hmotném terči nacházejícím se současně na dvou místech.",
+      "Ukázali, že rozptyl rozlišený podle výstupní energie vytváří interferenční vzory, které umožní odlišit kvantové chování gravitace od semiklasických teorií."
+    ]
+  },
+  {
+    "id": "2612.43910v1",
+    "title": "Reconstructing Solar Gravity between Mars and Jupiter with Gaia DR4 Asteroid Orbits",
+    "summary": "We test solar gravity between Mars and Jupiter using 183,497 astrometric positions of 3,437 asteroids from Gaia Data Release 4. We define the fractional gravitational excess as the difference between the inferred inward solar acceleration and its Newtonian prediction, divided by the latter. A constant fractional excess would be indistinguishable from a change in the solar gravitational parameter. We therefore reconstruct its radial variation while simultaneously fitting this parameter and each asteroid's orbit. The fractional excess at 2.7 astronomical units (AU) minus the mean excess at 2.3 and 3.1 AU is $(-0.22 \\pm 3.69)\\times 10^{-10}$ (one formal standard error), consistent with the…",
+    "url": "http://arxiv.org/abs/2612.43910v1",
+    "source": "arXiv",
+    "original_title": "Reconstructing Solar Gravity between Mars and Jupiter with Gaia DR4 Asteroid Orbits",
+    "published": "2026-12-27T19:45:45+00:00",
+    "inserted_at": "2026-12-29T08:26:47.310692+00:00",
+    "lang": "en",
+    "needs_translation": true
+  },
+  {
     "id": "https://www.sciencedaily.com/releases/2026/12/261213035446.htm",
     "title": "Měsíční půda může uchovávat stopy dávných výbuchů supernov",
     "summary": "Výzkumníci pod vedením Emily Costello z Havajské univerzity vytvořili matematický model, který popisuje, jak dopady kosmických těles promíchávají měsíční půdu (regolit), vrstvu prachu a úlomků hornin na povrchu Měsíce. Chtějí díky němu zjistit, jak dlouhou historii dávných hvězdných explozí by bylo možné z této vrstvy vyčíst. Studie vyšla v srpnu 2026 v časopise [Physical Review Letters](https://doi.org/10.1103/14kh-nkgl).\n\nPři výbuchu supernovy se do vesmíru dostává prach obsahující mimo jiné radioaktivní izotopy, tedy nestabilní varianty atomových jader. Takový prach ze supernov v okolí Sluneční soustavy dopadal i na Zemi a Měsíc. Na Zemi byl v hlubokomořských usazeninách nalezen radioaktivní izotop železa-60, který ukazuje na dvě období přísunu tohoto materiálu asi před 2,3 a 7,3 milionu let. Na Měsíci dopady malých kosmických těles část půdy vyvrhují na povrch a jinou část pohřbívají či stlačují. Vědci proto ve svém modelu zohlednili přemisťování i promíchávání půdy a také postupný radioaktivní rozpad izotopů.\n\nAutoři porovnali výpočty s dřívějšími měřeními vzorků měsíční půdy z misí Apollo. Model dobře vystihl závislost množství železa-60 na hloubce zejména ve vzorcích z misí Apollo 15 a 16. Ve vzorcích nejjemnějšího povrchového prachu z mise Apollo 11 a ve vzorcích z horních několika centimetrů půdy z misí Apollo 12 a 16 však bylo železa-60 více, než model předpovídal. Podle autorů mohou nejjemnější zrna, která byla dlouho vystavena působení kosmického prostředí, zachycovat železo-60 ze supernov zvlášť účinně. Autoři následně vypočetli, jak by se v půdě mohly ukládat i jiné radioaktivní izotopy s delším poločasem rozpadu (dobou, za kterou se rozpadne polovina jejich jader). Titulní fotografie NASA zachycuje měsíční povrch při misi Apollo 17 během jiného experimentu, nikoli odběr vzorků použitých v této studii.\n\nProč je to zajímavé: Plutonium-244 má poločas rozpadu přibližně 81 milionů let, zatímco železo-60 asi 2,6 milionu let. Stopy plutonia tak mohou přetrvat mnohem déle. Podle modelu by plutonium-244 z nedávných výbuchů nebo z nepřetržitého přísunu po dobu posledních 10 milionů let zůstávalo převážně v horních zhruba 10 centimetrech půdy. Pokud však plutonium přicházelo nepřetržitě 80 milionů let či déle, mohly by jeho stopy sahat do hloubky kolem jednoho metru. Z měření ve vzorcích z budoucích misí Artemis by tak vědci mohli poznat, zda šlo spíše o nedávný, nebo mnohem delší přísun prachu. Pro rozlišení jeho původu, například mezi výbuchy některých supernov a srážkami [neutronových hvězd](https://kosmonovinky.cz/kosmopedie/co-je-neutronova-hvezda.html), by však potřebovali i další měření, například poměr množství jiných radioaktivních izotopů. Dosavadní záznam přísunu hvězdného prachu v hlubokomořských usazeninách na Zemi přitom sahá jen asi 10 milionů let zpět. Měsíční půda by tedy mohla nabídnout pohled do mnohem vzdálenější minulosti.",
