@@ -882,7 +882,7 @@
     "status": "stored_pending_visibility",
     "target": "https://kosmonovinky.cz/clanky/castice-z-tmaveho-sektoru-by-mohly-vysvetlit-zahadne-signaly-z-2611173281.html",
     "recorded_at": "2026-11-13T08:25:44.956120+00:00",
-    "last_check_attempt_at": "2026-12-28T08:46:47.989972+00:00",
+    "last_check_attempt_at": "2026-12-29T09:02:50.773099+00:00",
     "publication_check_result": "unavailable"
   },
   {
@@ -1784,7 +1784,7 @@
     "status": "stored_pending_visibility",
     "target": "https://kosmonovinky.cz/clanky/mereni-reliktniho-zareni-vylucuji-upravy-kosmologie-u-ranych-galaxii-2612111821.html",
     "recorded_at": "2026-12-08T08:33:36.890368+00:00",
-    "last_check_attempt_at": "2026-12-28T08:46:47.989972+00:00",
+    "last_check_attempt_at": "2026-12-29T09:02:50.773099+00:00",
     "publication_check_result": "unavailable"
   },
   {
@@ -2667,5 +2667,15 @@
     "publication_check_result": "verified",
     "tracking_link_placement": "profile_and_short_description",
     "tracking_link_check_result": "verified_public_profile"
+  },
+  {
+    "source": "x",
+    "kind": "quote",
+    "key": "x_quote_f0b0e8dff5ec60e240b1",
+    "title": "Vesmírná show pana Vanguarda: Dvě prachem zahalené galaxie z mladého vesmíru chrlí hvězdy stovkykrát rychleji než naše Mléčná dráha. Schovávají se jako mistři, ale Webbův dalekohled už je jim na stopě.\nMějte se pozemsky!\n\n#MateVkus #vesmir #astronomie https://t.co/3sPlQfWODK",
+    "platform_id": "6b3377397ea0379e222d1e5b",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/",
+    "recorded_at": "2026-12-29T09:02:51.243640+00:00"
   }
 ]
