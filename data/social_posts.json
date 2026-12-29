@@ -882,7 +882,7 @@
     "status": "stored_pending_visibility",
     "target": "https://kosmonovinky.cz/clanky/castice-z-tmaveho-sektoru-by-mohly-vysvetlit-zahadne-signaly-z-2611173281.html",
     "recorded_at": "2026-11-13T08:25:44.956120+00:00",
-    "last_check_attempt_at": "2026-12-29T09:02:50.773099+00:00",
+    "last_check_attempt_at": "2026-12-29T09:22:33.082655+00:00",
     "publication_check_result": "unavailable"
   },
   {
@@ -1784,7 +1784,7 @@
     "status": "stored_pending_visibility",
     "target": "https://kosmonovinky.cz/clanky/mereni-reliktniho-zareni-vylucuji-upravy-kosmologie-u-ranych-galaxii-2612111821.html",
     "recorded_at": "2026-12-08T08:33:36.890368+00:00",
-    "last_check_attempt_at": "2026-12-29T09:02:50.773099+00:00",
+    "last_check_attempt_at": "2026-12-29T09:22:33.082655+00:00",
     "publication_check_result": "unavailable"
   },
   {
@@ -2677,5 +2677,35 @@
     "status": "sent",
     "target": "https://kosmonovinky.cz/",
     "recorded_at": "2026-12-29T09:02:51.243640+00:00"
+  },
+  {
+    "source": "bluesky",
+    "kind": "daily",
+    "key": "bluesky_daily_e650e36ee7d7d036d524",
+    "title": "Stín černé díry může být podle modelu menší než její horizont",
+    "platform_id": "at://did:plc:u4vdq6dadnb6fa2hhajck26f/app.bsky.feed.post/3n5rdwew222ep",
+    "status": "published",
+    "target": "https://kosmonovinky.cz/clanky/konkavni-gravitacni-cockovani-muze-zmensit-stin-cerne-diry-pod-jeji-2612443541.html",
+    "recorded_at": "2026-12-29T09:22:33.798918+00:00"
+  },
+  {
+    "source": "facebook",
+    "kind": "daily",
+    "key": "facebook_daily_e650e36ee7d7d036d524",
+    "title": "Stín černé díry může být podle modelu menší než její horizont",
+    "platform_id": "6b337bdc2e0f5d2fa06d2a1a",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/clanky/konkavni-gravitacni-cockovani-muze-zmensit-stin-cerne-diry-pod-jeji-2612443541.html",
+    "recorded_at": "2026-12-29T09:22:42.945703+00:00"
+  },
+  {
+    "source": "x",
+    "kind": "daily",
+    "key": "x_daily_e650e36ee7d7d036d524",
+    "title": "Stín černé díry může být podle modelu menší než její horizont",
+    "platform_id": "6b337be65a6ad1030a38b3f3",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/clanky/konkavni-gravitacni-cockovani-muze-zmensit-stin-cerne-diry-pod-jeji-2612443541.html",
+    "recorded_at": "2026-12-29T09:22:48.280676+00:00"
   }
 ]
