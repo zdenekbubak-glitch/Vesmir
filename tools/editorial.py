@@ -17,18 +17,34 @@ NOTE_NUMBER = re.compile(r'\[?([1-9]\d*)\.\s')
 def inline(text, note_numbers=()):
     # Escape first: HTML in Markdown is displayed as text, never executed.
     text = escape(text, quote=True)
-    def link(m):
+    protected = []
+
+    def emphasis(value):
+        value = re.sub(r'\*\*([^*]+)\*\*', r'<strong>\1</strong>', value)
+        return re.sub(r'(?<!\*)\*(?![\s*])((?:<\d+>|[^*<>])+?)(?<!\s)\*(?!\*)', r'<em>\1</em>', value)
+
+    def token(m):
         if m[3]:
             number = m[3]
-            if number in note_numbers:
-                return f'<a href="#poznamka-{number}" aria-label="Poznámka {number}">[{number}]</a>'
-            return m[0]
-        url = m[2]
-        if not url.startswith(('https://', 'http://', '/')) or url.startswith('//'):
-            return m[1]
-        return '<a href="' + url + '">' + m[1] + '</a>'
-    text = re.sub(r'\[([^\]]+)\]\(([^\s)]+)\)|\[([1-9]\d*)\]', link, text)
-    return re.sub(r'\*\*([^*]+)\*\*', r'<strong>\1</strong>', text)
+            if number not in note_numbers:
+                return m[0]
+            html = f'<a href="#poznamka-{number}" aria-label="Poznámka {number}">[{number}]</a>'
+        elif m[4]:
+            html = m[4]
+        else:
+            url = m[2]
+            if not url.startswith(('https://', 'http://', '/')) or url.startswith('//'):
+                return emphasis(m[1])
+            html = '<a href="' + url + '">' + emphasis(m[1]) + '</a>'
+        protected.append(html)
+        return f'<{len(protected) - 1}>'
+
+    # Angle brackets in the input are already escaped, so these tokens cannot collide.
+    text = re.sub(r'\[([^\]]+)\]\(([^\s)]+)\)|\[([1-9]\d*)\]|(https?://[^\s<>]+)', token, text)
+    # Allow emphasis around whole links while keeping their attributes out of the parser.
+    text = emphasis(text)
+    return re.sub(r'<(\d+)>', lambda m: protected[int(m[1])], text)
+
 
 def source_item(text):
     match = NOTE_NUMBER.match(text)
