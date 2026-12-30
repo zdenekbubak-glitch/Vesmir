@@ -1,0 +1,36 @@
+{
+  "schema": "kn-social-release/v1",
+  "day": "2026-12-30",
+  "approved": true,
+  "source_sha": "8187eec3d9a41805a49363519b601cbd276ac623",
+  "source_news_sha256": "29235d4332b686e8a81bd63fb9ecc6b0a098052cd11c0260fd8be2e47cffc1bd",
+  "original_sha": "51d576687aa9f6f8f09cab313d1cdfdc73d0aecd",
+  "original_run": 52710755217,
+  "x_lead": "2612.45733v1",
+  "channels": {
+    "facebook": {
+      "text": "Při přibližování dvojice obřích černých děr mohou částice temné hmoty odnášet oběžnou energii. Nový výpočet ukázal, že v posuzovaném modelu hustý shluk samointeragující temné hmoty doplňuje odmrštěné částice příliš pomalu.",
+      "article_url": "https://kosmonovinky.cz/clanky/samointeragujici-temna-hmota-problem-posledniho-parseku-nevyresi-2612457331.html",
+      "tracked_url": "https://kosmonovinky.cz/clanky/samointeragujici-temna-hmota-problem-posledniho-parseku-nevyresi-2612457331.html?utm_source=facebook&utm_medium=social&utm_campaign=kosmonovinky&utm_content=facebook_daily_fbfcb435c0af1cf3b9e6&utm_term=daily",
+      "image_url": "https://kosmonovinky.cz/assets/article-images/eso2117a.jpg?v=4",
+      "image_sha256": "53c9cf3507f6fa3cfb4b5d23f36d39332595471a518e32019864124ea09281db"
+    },
+    "bluesky": {
+      "text": "Při přibližování dvojice obřích černých děr mohou částice temné hmoty odnášet oběžnou energii. Nový výpočet ukázal, že v posuzovaném modelu hustý shluk samointeragující temné hmoty doplňuje odmrštěné částice příliš pomalu.",
+      "article_url": "https://kosmonovinky.cz/clanky/samointeragujici-temna-hmota-problem-posledniho-parseku-nevyresi-2612457331.html",
+      "tracked_url": "https://kosmonovinky.cz/clanky/samointeragujici-temna-hmota-problem-posledniho-parseku-nevyresi-2612457331.html?utm_source=bluesky&utm_medium=social&utm_campaign=kosmonovinky&utm_content=bluesky_daily_fbfcb435c0af1cf3b9e6&utm_term=daily",
+      "image_url": "https://kosmonovinky.cz/assets/article-images/eso2117a.jpg?v=4",
+      "image_sha256": "53c9cf3507f6fa3cfb4b5d23f36d39332595471a518e32019864124ea09281db"
+    },
+    "x": {
+      "text": "Při přibližování dvojice obřích černých děr se částice temné hmoty odmršťují. Podle výpočtu dodá posuzovaný hustý shluk za potřebnou dobu méně než 1 % hmotnosti dvojice.",
+      "article_url": "https://kosmonovinky.cz/clanky/samointeragujici-temna-hmota-problem-posledniho-parseku-nevyresi-2612457331.html",
+      "tracked_url": "https://kosmonovinky.cz/clanky/samointeragujici-temna-hmota-problem-posledniho-parseku-nevyresi-2612457331.html?utm_source=x&utm_medium=social&utm_campaign=kosmonovinky&utm_content=x_daily_fbfcb435c0af1cf3b9e6&utm_term=daily",
+      "image_url": "https://kosmonovinky.cz/assets/article-images/eso2117a.jpg?v=4",
+      "image_sha256": "53c9cf3507f6fa3cfb4b5d23f36d39332595471a518e32019864124ea09281db"
+    }
+  },
+  "pages": {
+    "https://kosmonovinky.cz/clanky/samointeragujici-temna-hmota-problem-posledniho-parseku-nevyresi-2612457331.html": "022a84fe39810e3e9726a5e9547dddc6b7bb378e41e072dd5c362dae154d0199"
+  }
+}
