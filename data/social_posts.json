@@ -2714,9 +2714,13 @@
     "key": "bluesky_daily_fbfcb435c0af1cf3b9e6",
     "title": "Husté shluky samointeragující temné hmoty podle výpočtu problém posledního parseku neřeší",
     "platform_id": "at://did:plc:u4vdq6dadnb6fa2hhajck26f/app.bsky.feed.post/3n5tufces22ep",
-    "status": "stored_pending_visibility",
+    "status": "published",
     "target": "https://kosmonovinky.cz/clanky/samointeragujici-temna-hmota-problem-posledniho-parseku-nevyresi-2612457331.html",
-    "recorded_at": "2026-12-30T08:52:08.322134+00:00"
+    "recorded_at": "2026-12-30T08:52:08.322134+00:00",
+    "last_check_attempt_at": "2026-12-30T09:01:09.076390+00:00",
+    "publication_checked_at": "2026-12-30T09:01:09.076390+00:00",
+    "publication_check_source": "bluesky",
+    "publication_check_result": "verified"
   },
   {
     "source": "facebook",
@@ -2737,5 +2741,15 @@
     "status": "sent",
     "target": "https://kosmonovinky.cz/clanky/samointeragujici-temna-hmota-problem-posledniho-parseku-nevyresi-2612457331.html",
     "recorded_at": "2026-12-30T08:52:25.298533+00:00"
+  },
+  {
+    "source": "x",
+    "kind": "quote",
+    "key": "x_quote_28434fefcdc6a03b7979",
+    "title": "Tachyony: částice rychlejší než světlo?\n\nMůže být temná energie polem, jehož částice se pohybují rychleji než světlo? Dr. Michael Albrow popisuje odvážnou hypotézu o tachyonech – a otevřeně říká, že zatím není obecně přijímaná. Myslíte, že se jednou podaří prokázat částice https://t.co/1ETyIA9S9F",
+    "platform_id": "6b34c853816c717eb78eaf26",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/",
+    "recorded_at": "2026-12-30T09:01:09.212882+00:00"
   }
 ]
