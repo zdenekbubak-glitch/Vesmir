@@ -622,5 +622,28 @@
     "variants": [],
     "note": "Schváleno v GitHub Issues (#40). Gravitace hmoty v popředí mírně zkresluje obrazy vzdálenějších objektů; statistickou analýzou těchto změn lze odhadovat rozložení hmoty.",
     "status": "approved"
+  },
+  {
+    "term": "rest frame",
+    "preferred": "klidová soustava",
+    "variants": [
+      "klidový rámec"
+    ],
+    "note": "Schváleno v GitHub Issues (#41). Vztažná soustava, v níž se posuzovaný objekt nepohybuje; například spektrum v klidové soustavě zdroje po přepočtu pozorovaných vlnových délek na vlnové délky při vyzáření.",
+    "status": "approved"
+  },
+  {
+    "term": "standard candle",
+    "preferred": "standardní svíčka",
+    "variants": [],
+    "note": "Schváleno v GitHub Issues (#42). Objekt se známou vlastní svítivostí, jehož zdánlivá jasnost umožňuje určit vzdálenost. Nezaměňovat se standardizovatelnou svíčkou.",
+    "status": "approved"
+  },
+  {
+    "term": "standardizable candle",
+    "preferred": "standardizovatelná svíčka",
+    "variants": [],
+    "note": "Schváleno v rámci rozlišení pojmů v GitHub Issues (#42). Objekt, jehož vlastní svítivost lze určit pomocí empirické kalibrace podle pozorovaných vlastností; například supernovy typu Ia po zohlednění průběhu světelné křivky a barvy.",
+    "status": "approved"
   }
 ]
