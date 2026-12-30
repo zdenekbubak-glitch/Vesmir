@@ -1,5 +1,26 @@
 [
   {
+    "id": "apod-2026-12-30",
+    "title": "Geminidy nad cestou k Novému roku",
+    "caption": "Tento složený snímek zachycuje meteorický roj Geminid přelétající během 40 minut nad jižní Čínou, přičemž zářící stopy vznikají při rychlém vstupu částic z planetky 3200 Phaethon do atmosféry. Nad obzorem scénu doplňuje tichá záře Mléčné dráhy a mlhoviny Carina, zatímco Zemi neustále skrápí i méně viditelné spršky energetických částic z vesmíru. S příchodem nového roku se můžete těšit na další nebeské úkazy, z nichž jako první vyvrcholí kolem 3. ledna Kvadrantidy.",
+    "thumb": "assets/gallery/apod-2026-12-30.jpg",
+    "image": "assets/gallery/apod-2026-12-30.jpg",
+    "source": "NASA APOD",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
+    "published": "2026-12-30",
+    "credit": "Likai Lin",
+    "creator": {
+      "@type": "Person",
+      "name": "Likai Lin"
+    },
+    "copyrightNotice": "Likai Lin",
+    "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
+    "original_title": "Geminids Above the Road to a New Year",
+    "lang": "cs",
+    "needs_translation": false,
+    "inserted_at": "2026-12-30T08:30:04.712539+00:00"
+  },
+  {
     "id": "apod-2026-12-29",
     "title": "Prstence a měsíce Uranu",
     "caption": "Tento snímek z Vesmírného dalekohledu Jamese Webba zachycuje v infračerveném světle Uran obklopený vertikálními prstenci a devíti z jeho 29 měsíců. Většina měsíců Uranu nese jména postav z děl Williama Shakespeara či Alexandra Popea a všechny se pohybují podle Keplerových zákonů. Tyto zákony popisují tvary oběžných drah i závislost rychlosti na vzdálenosti a Isaac Newton později ukázal, že jsou přirozeným důsledkem gravitace.",
