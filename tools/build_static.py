@@ -219,7 +219,7 @@ document.addEventListener('click', function (event) {
 
 SIGNUP_FORM = """
     <div class="signup-box">
-      <p>Každý týden 5 nejzajímavějších objevů a poznatků o vesmíru do e-mailu.</p>
+      <p>Přihlaste se k odběru týdenního výběru až pěti zpráv o vesmíru v češtině.</p>
       <p style="font-size:.82rem;margin:-.25rem 0 .65rem">Česky, srozumitelně a s odkazy do Kosmopedie.</p>
       <form action="https://buttondown.com/api/emails/embed-subscribe/zdenek" method="post" class="embeddable-buttondown-form signup-form">
         <label for="bd-email">E-mail pro týdenní výběr</label>

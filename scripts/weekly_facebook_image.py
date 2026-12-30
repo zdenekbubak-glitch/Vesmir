@@ -76,10 +76,10 @@ def plan(index):
     return item, key, target, digest, payload
 
 
-def verify_public_asset(url, digest):
+def verify_public_asset(url, digest, *, content_type='image/jpeg'):
     with urlopen(url, timeout=30) as response:
-        if response.headers.get_content_type() != 'image/jpeg':
-            raise ValueError('Veřejný soubor není JPEG')
+        if response.headers.get_content_type() != content_type:
+            raise ValueError('Veřejný soubor nemá očekávaný typ obrázku')
         if hashlib.sha256(response.read(16 * 1024 * 1024 + 1)).hexdigest() != digest:
             raise ValueError('Veřejný soubor se liší od schválené verze')
 

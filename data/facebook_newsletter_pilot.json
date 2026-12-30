@@ -1,0 +1,75 @@
+[
+  {
+    "date": "2027-01-02",
+    "key": "facebook_newsletter_20270102_galaxie",
+    "image": "schema-srazka-galaxii-slozky",
+    "alt": "Při srážce galaxií se hvězdy většinou minou, ale oblaka plynu se mohou střetnout a stlačit.",
+    "title": "Když se srazí dvě galaxie, co se stane s jejich hvězdami?",
+    "body": "Většina hvězd se při takovém setkání mine. Jsou od sebe tak daleko, že do sebe jen málokdy narazí. Oblaka plynu se ale mohou srazit a stlačit. Právě v nich pak mohou vznikat nové hvězdy.",
+    "sha256": "4bad313cee438a1b997707e97d8f0c04d31b42472b34b2fc0da67127f3c0ccc4"
+  },
+  {
+    "date": "2027-01-09",
+    "key": "facebook_newsletter_20270109_webb",
+    "image": "schema-webb-okoli-l2",
+    "alt": "Webb pracuje poblíž bodu L2. Slunce, Země a Měsíc leží z jeho pohledu na stejné straně slunečního štítu.",
+    "title": "Proč Webbův dalekohled pozoruje vesmír tak daleko od Země?",
+    "body": "Asi 1,5 milionu kilometrů od Země má Webbův dalekohled Slunce, Zemi i Měsíc stále na stejné straně. Jediný štít ho tak může chránit před teplem ze všech tří těles. Díky tomu dokáže zachytit i slabé infračervené záření vzdálených galaxií.",
+    "sha256": "c933e60b267b7b6bcad5ec1e68bb1199262f096cfc558914400e4809258a0ef2"
+  },
+  {
+    "date": "2027-01-16",
+    "key": "facebook_newsletter_20270116_svetlo",
+    "image": "schema-spektralni-otisky",
+    "alt": "Polohy čar ve směsi odpovídají oběma smyšleným molekulám A i B.",
+    "title": "Jak astronomové poznají, že hvězda obsahuje železo?",
+    "body": "Když astronomové rozloží světlo hvězdy na jednotlivé barvy, uvidí v něm tmavé čáry. Každý prvek pohlcuje světlo na určitých vlnových délkách. Astronomové proto porovnávají polohy čar ve světle hvězdy s výsledky laboratorních měření. Na obrázku si stejný postup můžete vyzkoušet na dvou smyšlených molekulách. Poznáte, které z nich jsou ve směsi?",
+    "sha256": "89c45dce8b2ab86036f342843af9f6546e98385ec27701ef9ab21ad0c81255e5"
+  },
+  {
+    "date": "2027-01-23",
+    "key": "facebook_newsletter_20270123_draha",
+    "image": "schema-hvezda-centralni-hmotnost",
+    "alt": "Dráha hvězdy kolem společného středu. Z rozměru dráhy a doby oběhu lze odvodit hmotnost ve středu.",
+    "title": "Jak zvážit něco, co není vidět?",
+    "body": "Kolem středu Mléčné dráhy obíhá hvězda S2. Astronomové změřili, jak velkou dráhu opisuje a jak dlouho jí jeden oběh trvá. Z toho spočítali, že uprostřed musí být soustředěná hmota přibližně čtyř milionů Sluncí. Na obrázku je princip měření.",
+    "sha256": "d40a3f8e8a307f69d4c7e5b418e875a53d99d4957ffaf5d07974d91d8c7684e0"
+  },
+  {
+    "date": "2027-01-30",
+    "key": "facebook_newsletter_20270130_ramena",
+    "image": "schema-ramena-hustotni-vlna",
+    "alt": "Hvězdy procházejí oblastí vyšší hustoty. Spirální rameno přetrvává, i když ho jednotlivé hvězdy opouštějí.",
+    "title": "Mohou hvězdy opustit spirální rameno galaxie, a přesto rameno nezmizí?",
+    "body": "Představte si kolonu na dálnici. Auta z ní postupně vyjíždějí, další přijíždějí a kolona zůstává. Podobně mohou hvězdy procházet místem, kde se jich soustředí víc. Tak se vysvětluje tvar ramen některých spirálních galaxií.",
+    "sha256": "62f6ea6ea398743049a6524c380d573176374794155011393908dc4a88302821"
+  },
+  {
+    "date": "2027-02-06",
+    "key": "facebook_newsletter_20270206_signaly",
+    "image": "schema-gw170817-signaly",
+    "alt": "Srážka neutronových hvězd vyslala gravitační vlny, krátce nato přišel záblesk gama a později astronomové našli optický protějšek.",
+    "title": "Jak astronomové našli místo, kde se srazily dvě neutronové hvězdy?",
+    "body": "V roce 2017 zachytily detektory na Zemi gravitační vlny ze srážky dvou neutronových hvězd. Jen o 1,7 sekundy později zaznamenaly družice záblesk záření gama. Oba signály pomohly astronomům určit, kde na obloze hledat. Necelých jedenáct hodin po zachycení gravitačních vln objevili v galaxii NGC 4993 nový světelný bod. Zářila tam hmota, kterou srážka vymrštila do okolí. Astronomové tak poprvé zachytili gravitační vlny i světlo z téže události.",
+    "sha256": "d779da31887149f515168c949a7e13963d380e3a4d3e1f2755db91f2b2544f31"
+  },
+  {
+    "date": "2027-02-13",
+    "key": "facebook_newsletter_20270213_atmosfera",
+    "image": "schema-atmosfericka-okna",
+    "alt": "Za jasného počasí k povrchu Země proniká velká část viditelného světla a většina UV-A. Atmosféra zachytí většinu UV-B, veškeré sluneční UV-C a prakticky všechno rentgenové záření i záření gama z vesmíru. Infračervené záření a rádiové vlny procházejí jen v některých pásmech.",
+    "title": "Proč rentgenovému dalekohledu nestačí ani vrchol Mount Everestu?",
+    "body": "I nad nejvyšší horou světa je ještě dost vzduchu, aby pohltil téměř všechno rentgenové záření z vesmíru. Proto astronomové vysílají rentgenové dalekohledy nad atmosféru.\r\n\r\nRentgenové záření může při průchodu vzduchem vyrazit elektrony z atomů dusíku a kyslíku. Záření gama s dostatečně vysokou energií se v blízkosti atomového jádra může přeměnit na dvojici částic – elektron a pozitron. K povrchu Země tak původní záření prakticky nedorazí.\r\n\r\nZ ultrafialového záření Slunce pohltí kyslík a ozon veškeré UV-C a většinu UV-B. Většina UV-A se ale dostane až k nám.",
+    "sha256": "3a33bbe195d5a9ca80837d147b7a9bf49ba2850e5108b568f93cae1cd142a75e",
+    "asset": "assets/newsletter-pilot/KN-atmosfera-20270213-v2.png"
+  },
+  {
+    "date": "2027-02-20",
+    "key": "facebook_newsletter_20270220_anteny",
+    "image": "schema-interferometrie-zakladny",
+    "alt": "Dvě dvojice antén s různými rozestupy. Bližší antény zachytí rozsáhlejší struktury, vzdálenější antény rozliší jemnější detaily.",
+    "title": "Proč astronomové někdy přesouvají antény dál od sebe?",
+    "body": "Kolem mladé hvězdy je na snímku vidět jen rozmazaný kotouč. Neskrývají se v něm prstence prachu? Když astronomové spojí měření z rádiových antén, které stojí dál od sebe, mohou při stejné vlnové délce rozlišit i jemné prstence. Antény blíž u sebe zase pomohou zachytit celý kotouč.",
+    "sha256": "757df1186087e13228db64490519dc01289350acf41e0a69c02516ae6639cd57"
+  }
+]
