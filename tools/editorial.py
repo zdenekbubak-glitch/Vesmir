@@ -43,7 +43,8 @@ def inline(text, note_numbers=()):
     text = re.sub(r'\[([^\]]+)\]\(([^\s)]+)\)|\[([1-9]\d*)\]|(https?://[^\s<>]+)', token, text)
     # Allow emphasis around whole links while keeping their attributes out of the parser.
     text = emphasis(text)
-    return re.sub(r'<(\d+)>', lambda m: protected[int(m[1])], text)
+    rendered = re.sub(r'<(\d+)>', lambda m: protected[int(m[1])], text)
+    return rendered.replace('B&lt;sub&gt;c&lt;/sub&gt;&lt;sup&gt;*+&lt;/sup&gt;', 'B<sub>c</sub><sup>*+</sup>')
 
 
 def source_item(text):
@@ -166,6 +167,26 @@ def paging(previous, following):
             + ''.join(links) + '</nav>') if links else ''
 
 
+def add_note_returns(post):
+    """Provide one return target for each occurrence of a numbered reference."""
+    returns = {}
+
+    def reference(match):
+        number = match[1]
+        links = returns.setdefault(number, [])
+        anchor = f'odkaz-{number}-{len(links) + 1}'
+        links.append(f'<a href="#{anchor}">↩{len(links) + 1}</a>')
+        return f'<a id="{anchor}" ' + match[0][3:]
+
+    def source(match):
+        links = returns.get(match[1], [])
+        suffix = ' · Zpět ' + ' '.join(links) if links else ''
+        return match[0][:-5] + suffix + '</li>'
+
+    post['body'] = re.sub(r'<a href="#poznamka-([0-9]+)"', reference, post['body'])
+    post['sources'] = re.sub(r'<li id="poznamka-([0-9]+)"[^>]*>.*?</li>', source, post['sources'])
+
+
 def load_posts(site, library):
     posts = []
     now = datetime.now(ZoneInfo('Europe/Prague'))
@@ -191,6 +212,8 @@ def load_posts(site, library):
             raise ValueError(f'{path}: název souboru smí obsahovat malá písmena bez diakritiky, číslice a spojovníky')
         if not match[2].strip(): raise ValueError(f'{path}: chybí text')
         meta.update(article_parts(match[2], numbered_notes=meta.get('numbered_notes', 'false').lower() == 'true'))
+        if meta.get('note_backlinks') == 'true':
+            add_note_returns(meta)
         meta.update(slug=slug, author='Zdeněk Bubák',
                     href='/pohledem-editora/' + slug + '.html', published=meta['date'])
         catalog = library[1]
