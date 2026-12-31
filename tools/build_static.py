@@ -1312,6 +1312,28 @@ def main():
                           if 'J-faktor' in paragraph), min(2, len(paragraphs)))
             paragraphs.insert(after, diagram)
             summary_html = '\n      '.join(paragraphs)
+        elif item.get("id") == "2612.47976v1":
+            paragraphs = summary_html.split('\n      ')
+            for index, paragraph in enumerate(paragraphs):
+                if 'oddělí druhý fotonový prstenec' in paragraph or 'odštěpí druhý fotonový prstenec' in paragraph:
+                    diagram = (
+                        '<figure class="article-image" style="margin:1rem 0">'
+                        '<a href="/assets/diagrams/kn-261247976-hrot-stinu.jpg">'
+                        '<img src="/assets/diagrams/kn-261247976-hrot-stinu.jpg" width="1200" height="630" '
+                        'style="display:block;max-width:100%;height:auto" loading="lazy" decoding="async" '
+                        'alt="Vlevo hladký obrys stínu. Vpravo je na modrém obrysu hrot, od něhož se vlevo '
+                        'odděluje zlatý oblouk druhého fotonového prstence."></a>'
+                        '<figcaption>Hrot ve stínu černé díry. V modelu za hrotem určuje okraj stínu '
+                        'vnitřní fotonová dráha, zatímco vnější se v obrazu projeví jako druhý prstenec. '
+                        'Zlatý oblouk ukazuje část prstence na straně ve směru rotace. '
+                        'Vlastní názorné schéma podle '
+                        '<a href="https://arxiv.org/html/2612.47976v1">oddílu IV a obr. 21–22 studie</a>. '
+                        'Bez měřítka, pozorování a simulačních dat. Kosmologické novinky · '
+                        '<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption></figure>'
+                    )
+                    paragraphs.insert(index + 1, diagram)
+                    summary_html = '\n      '.join(paragraphs)
+                    break
         elif item.get("id") == "2611.40383v1":
             first, separator, remaining = summary_html.partition('\n      ')
             map_link = (
