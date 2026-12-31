@@ -1,5 +1,124 @@
 [
   {
+    "id": "2612.47212v1",
+    "title": "Umělá inteligence RESPECT sama vyhledává vzácné kvasary a chyby v databázích",
+    "summary": "Vědci představili nový model umělé inteligence nazvaný REstframe SPECtral Transformer (RESPECT), který analyzoval 1 443 974 spekter kvasarů z prvního vydání dat přehlídky Dark Energy Spectroscopic Instrument (DESI). Model využívá samořízené kontrastivní učení, díky kterému dokáže pracovat bez nutnosti předchozího lidského označování dat. Výzkum ukázal, že RESPECT automaticky vyhledává vzácné vesmírné objekty, odhaluje znečištění katalogů a s vysokou přesností zjišťuje chyby v určení vzdáleností.\n\nKontrastivní učení je metoda strojového učení, v níž se model učí rozpoznávat podobnosti a rozdíly mezi vstupy přímo z dat bez zadaných příkladů. RESPECT zpracovává spektra v klidové soustave, což je vztažná soustava zdroje po přepočtu pozorovaných vlnových délek na vlnové délky při vyzáření. U kvasarů se širokými absorbčními čarami snížilo předtrénování potřebu označených dat 6,4krát při dosažení vysoké přesnosti s hodnotou AUC 0,90. Bez znalosti příkladů chyb odhadl model odchylky rudého posuvu u 581 890 spekter s rozptylem 173 km/s a u objektů s rudým posuvem z ≥ 1,5 nezávislá kontrola potvrdila 71 % jím označených chyb přesahujících 1 000 km/s.\n\nProč je to zajímavé: Model RESPECT prokázal, že rozsáhlá spektroskopická data lze efektivně třídit a čistit od chyb bez pracného ručního popisování lidmi, přičemž pro spolehlivé určování specifických typů kvasarů stačí jen zlomkové množství trénovacích dat.",
+    "url": "http://arxiv.org/abs/2612.47212v1",
+    "source": "arXiv",
+    "original_title": "Self-Supervised Contrastive Learning of DESI Quasar Spectra",
+    "published": "2026-12-29T17:44:51+00:00",
+    "inserted_at": "2026-12-31T08:28:13.642665+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Nový model umělé inteligence RESPECT dokáže analyzovat miliony spekter kvasarů z přehlídky DESI bez toho, aby mu lidé museli data předem ručně popisovat.",
+      "Díky samořízenému učení model efektivně vyhledává vzácné vesmírné objekty a sám odhaluje chyby v katalozích i v měření rudého posuvu.",
+      "Tento přístup dramaticky snižuje množství trénovacích dat potřebných k přesné klasifikaci vesmírných zdrojů."
+    ],
+    "daily_card_selected": true
+  },
+  {
+    "id": "2612.49064v1",
+    "title": "Gravitační vlny z fázových přechodů: Co odhalují simulace?",
+    "summary": "Přehledová práce shrnuje, jak počítačové simulace pomáhají modelovat vznik gravitačních vln během fázových přechodů v raném vesmíru. Autoři popisují využití simulací Monte Carlo k určení dynamiky těchto přechodů a výpočetních simulací v reálném čase k popisu vývoje stěn bublin a vznikajícího záření. Na základě těchto postupů vyhodnocují vyzařování gravitačních vln při fázových přechodech prvního druhu a rozebírají možnosti jejich detekce chystaným vesmírným experimentem LISA.\n\nPři fázovém přechodu prvního druhu – tedy při skokové změně stavu prostředí – vznikaly v raném vesmíru bubliny nové fáze. Jejich rozpínání a srážky vytvářely poruchy v časoprostoru, jež se šíří jako gravitační vlny. Simulace Monte Carlo představují výpočetní metodu využívající náhodný výběr stavů pro určení vlastností fázového přechodu. Navazující simulace v reálném čase pak modelují fyzikální pohyb stěn bublin a výslednou podobu signálu. Tyto výpočty umožňují předpovědět vlastnosti stochastického pozadí gravitačních vln, což je slabý celooblohový šum vzniklý překryvem signálů z mnoha nepropojených zdrojů, a vyhodnotit vyhlašované možnosti detektoru LISA.\n\nProč je to zajímavé: Práce propojuje simulace Monte Carlo a reálný vývoj bublin do uceleného postupu, který umožňuje ze spektrálních vlastností gravitačních vln odvodit fyzikální průběh fázových přechodů prvního druhu v raném vesmíru pro chystaný detektor LISA.",
+    "url": "http://arxiv.org/abs/2612.49064v1",
+    "source": "arXiv",
+    "original_title": "Gravitational waves from phase transitions: what can simulations teach us?",
+    "published": "2026-12-30T18:36:46+00:00",
+    "inserted_at": "2026-12-31T08:28:13.642665+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Počítačové simulace odhalují, jak srážky bublin při fázových přechodech v raném vesmíru generovaly gravitační vlny.",
+      "Propojení metod Monte Carlo a simulací v reálném čase umožňuje přesně předpovědět vlastnosti tohoto kosmického signálu.",
+      "Připravovaný vesmírný detektor LISA díky těmto modelům dokáže vyčíst fyzikální podmínky z počátků vesmíru."
+    ]
+  },
+  {
+    "id": "2612.48134v1",
+    "title": "Srážky neutronových hvězd vymezují vlastnosti lehkých axionů",
+    "summary": "Vědci ve nové studii společně analyzovali pět událostí gravitačních vln, aby stanovili nové limity pro existenci lehkých axionů — hypotetických částic s vazbou na jadernou hmotu. Hustá hmota uvnitř neutronových hvězd, což jsou extrémně husté pozůstatky zhroucených hvězd, totiž může těmto objektům dodat axionový náboj. Ten při spirálovitém přibližování — závěrečné fázi oběhu těles před jejich splynutím — vyvolává přídavnou sílu a dipólové vyzařování, jež mění vlastnosti vysílaných gravitačních vln.\n\nUkázalo se, že systémy dvou neutronových hvězd a smíšené systémy neutronové hvězdy s černou dírou testují doplňující se rozsahy hmotností axionů. Pro axion o hmotnosti 10⁻¹⁴ eV stanovila analýza jednostranný horní limit rozpadové konstanty (veličiny popisující sílu vazby axionu) na úrovni spolehlivosti 3σ na hodnotu 4,83 × 10¹⁵ GeV. Pokud je pozorovaný signál GW190425 interpretován jako systém neutronové hvězdy a černé díry, hodnota limitu klesá na 3,77 × 10¹⁵ GeV.\n\nV rámci použitého modelu hvězdného náboje tyto výsledky propojují dosavadní omezení získaná z gravitačních vln s pozorováními bílých trpaslíků při nízkých hmotnostech. Závěry platí, aniž by axiony musely tvořit temnou hmotu nebo výrazně interagovat s fotony.\n\nProč je to zajímavé: Spojením dat o různých populacích kompaktních dvojhvězd výzkum ukázal, že detekce gravitačních vln umožňuje testovat vlastnosti lehkých axionů spojených s jadernou hmotou i bez předpokladu, že tyto částice tvoří temnou hmotu.",
+    "url": "http://arxiv.org/abs/2612.48134v1",
+    "source": "arXiv",
+    "original_title": "Complementary Axion Constraints from Neutron-Star and Mixed-Binary Inspirals",
+    "published": "2026-12-30T09:58:21+00:00",
+    "inserted_at": "2026-12-31T08:28:13.642665+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Analýza pěti událostí gravitačních vln přinesla přísnější limity pro existenci lehkých axionů.",
+      "Vědci zjistili, že oběh neutronových hvězd a černých děr citlivě reaguje na případný axionový náboj v husté jaderné hmotě.",
+      "Kombinací různých typů dvojhvězdných systémů se podařilo rozšířit pátrání po těchto hypotetických částicích bez nutnosti předpokládat, že tvoří temnou hmotu."
+    ]
+  },
+  {
+    "id": "2612.48947v1",
+    "title": "Černé díry i rozpínavý vesmír v jediném periodickém prostředí",
+    "summary": "Autoři studie navrhli teoretický popis a provedli simulace materiálu označeného jako časoprostorově periodické prostředí. Jde o prostředí s časově a prostorově proměnnou permitivitou nebo permeabilitou – tedy veličinami, které popisují reakci materiálu na elektrické a magnetické pole. Výzkum ukázal, že tento jediný systém dokáže simulovat jak analogové černé díry, tak homogenní kmitající vesmír.\n\nRovinné světelné vlny se v tomto prostředí chovají přesně podle rovnice pro nehmotné pole v časoprostoru, jehož faktor měřítka (veličina popisující rozpínání či smršťování prostoru) závisí na indexu lomu. Režim chování určuje rychlost modulace vlastností materiálu. Při určité rychlosti se vytvářejí periodické horizonty událostí (hranice, zpoza nichž nemůže uniknout světlo), zatímco při jiné se systém chová jako kmitající vesmír. Simulace Maxwellových rovnic potvrdily, že v režimu horizontů odlétají fotonové páry převážně směrem dopředu, zatímco v kosmologickém režimu se šíří symetricky.\n\nProč je to zajímavé: Výpočty a simulace ukázaly, že jediný fyzikální systém dokáže propojit dvě dosud odděleně zkoumané analogie – černé díry a rozpínání vesmíru. Navíc předpovídají specifické vyzařování fotonových párů, které je možné experimentálně otestovat v laboratorních podmínkách při pokojové teplotě.",
+    "url": "http://arxiv.org/abs/2612.48947v1",
+    "source": "arXiv",
+    "original_title": "Black-Hole and Expanding-Universe Regimes of Light in a Space-Time-Periodic Medium",
+    "published": "2026-12-30T17:36:48+00:00",
+    "inserted_at": "2026-12-31T08:28:13.642665+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Vědci pomocí simulací ukázali, že jediné časoprostorově periodické prostředí dokáže simulovat chování černých děr i rozpínajícího se vesmíru.",
+      "Klíčovou roli hraje rychlost modulace optických vlastností materiálu, která určuje, zda se v něm vytvoří horizonty událostí, nebo kmitající kosmologický režim.",
+      "Navržený efekt vyvolává specifické vyzařování fotonů, které lze ověřit v laboratorních podmínkách při pokojové teplotě."
+    ]
+  },
+  {
+    "id": "2612.48000v1",
+    "title": "Může zbytkový útlum světla prachem vysvětlit rozpor mezi SH0ES a Planckem?",
+    "summary": "Vědci v nové studii pomocí simulací žebříčku vzdáleností Pantheon+ a SH0ES zjišťovali, zda lze rozpor mezi měřeními Hubbleovy konstanty ze sondy Planck (67,4 km/s/Mpc) a projektu SH0ES (73,0 km/s/Mpc) vysvětlit zbytkovým útlumem světla způsobeným prachem v prostředí mateřských galaxií. Výpočty ukázaly, že prach tento rozdíl sám o sobě vysvětlit nedokáže.\n\nPokud by kalibrační supernovy typu Ia – tedy výbuchy hvězd sloužící jako standardizovatelné svíčky s empiricky odvozenou svítivostí pro určování vzdáleností – trpěly vyšším útlumem než supernovy v Hubbleově toku (vzdálenější supernovy, jejichž pohyb je určen převažujícím rozpínáním vesmíru), mohl by prach odhad rychlosti rozpínání nadhodnotit. Většina supernov v Hubbleově toku se však nachází v podobném prostředí jako kalibrační objekty, takže se vliv prachového ztmavnutí do značné míry vyruší. Model běžného prachu ponechává k vysvětlení posun 0,080 magnitudy, přičemž prachová mračna vyhovující všem pozorovaným omezením přispívají v průměru maximálně 0,015 magnitudy. Započtení běžného prachu dává hodnotu Hubbleovy konstanty 70,8 km/s/Mpc.\n\nProč je to zajímavé:\nSimulace ukázaly, že započtení běžného prachu upravuje odhad Hubbleovy konstanty z projektu SH0ES na 70,8 km/s/Mpc, čímž výzkum vyloučil zbytkový útlum světla v prostředí supernov jako hlavní samostatné vysvětlení rozporu s měřením ze sondy Planck.",
+    "url": "http://arxiv.org/abs/2612.48000v1",
+    "source": "arXiv",
+    "original_title": "Can residual extinction explain the SH0ES--Planck discrepancy?",
+    "published": "2026-12-30T08:33:22+00:00",
+    "inserted_at": "2026-12-31T08:28:13.642665+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Mohou prachová mračna v galaxiích za rozpor v měření rychlosti rozpínání vesmíru?",
+      "Simulace žebříčku vzdáleností ukázaly, že zbytkový útlum světla prachem dokáže upravit odhad Hubbleovy konstanty z projektu SH0ES pouze na 70,8 km/s/Mpc.",
+      "Prach v prostředí supernov tak sám o sobě nesrovnalost s měřením ze sondy Planck nevysvětluje."
+    ]
+  },
+  {
+    "id": "2612.47976v1",
+    "title": "Temná hmota u rotující černé díry oslabuje strhávání časoprostoru",
+    "summary": "Vědci v nové studii zkoumali, jak hustá špička v halu temné hmoty ovlivňuje rotující černou díru. Pomocí analytického modelu rotující metriky analyzovali dopad temné hmoty na strhávání časoprostoru — jev v obecné relativitě, při němž rotující hmotný objekt strhává okolní časoprostor — a také na stín černé díry a její gravitačně zakřivený obraz. Výpočty ukázaly, že halo temné hmoty zpomaluje hodiny v centrální dutině, což strhávání časoprostoru z pohledu vzdáleného pozorovatele oslabuje.\n\nDokud zůstává temná hmota vně fotonových drah (oblastí, kde gravitace nutí fotony obíhat černou díru), způsobuje rudý posuv pouze zvětšení stínu bez změny jeho tvaru. Jakmile však hustá špička dosáhne fotonových drah, stín vytvoří ostrý hrot a na obrazu se v tomto místě odštěpí druhý fotonový prstenec. V modelovaném příkladu s poměrem rotace k hmotnosti 0,78 se obrazy pozadí u zpětné hrany přibližovaly ke stínu s faktorem 3,7 na půlotáčku, oproti hodnotě 50 u standardní Kerrovy černé díry.\n\nProč je to zajímavé: Výpočty ukázaly, že hustý shluk temné hmoty u fotonových drah rotující černé díry oslabuje strhávání časoprostoru pro vzdáleného pozorovatele a v jejím stínu vytváří ostrý hrot, od kterého se odštěpuje druhý fotonový prstenec.",
+    "url": "http://arxiv.org/abs/2612.47976v1",
+    "source": "arXiv",
+    "original_title": "Cuspy images and muted frame dragging of spinning black holes in spiky dark matter halos",
+    "published": "2026-12-30T08:11:59+00:00",
+    "inserted_at": "2026-12-31T08:28:13.642665+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Výpočty ukázaly, že husté nahromadění temné hmoty kolem rotující černé díry oslabuje strhávání časoprostoru z pohledu vzdáleného pozorovatele.",
+      "Pokud temná hmota zasáhne až k fotonovým dráhám, stín černé díry vytvoří charakteristický ostrý hrot a v obrazu se odštěpí druhý fotonový prstenec."
+    ]
+  },
+  {
+    "id": "2612.47221v1",
+    "title": "Disipativní temná hmota vysvětluje obří černé díry v raném vesmíru",
+    "summary": "Jak ve velmi raném vesmíru vznikly obří černé díry, které pozoruje Vesmírný dalekohled Jamese Webba? Standardní astrofyzikální modely mají s vysvětlením jejich rychlého růstu při vysokém rudém posuvu potíže. Autoři nové studie navrhují řešení: vedlejší složka temné hmoty by mohla být disipativní – tedy schopná vyzařovat energii a chladnout podobně jako běžná hmota.\n\nVe své práci vědci spočítali vývoj hala temné hmoty a ukázali, že disipativní temná hmota (DDM, z anglického dissipative dark matter) stéká do galaxie a tvoří vázané shluky. Ty se mohou smršťovat vlastní gravitací – procesem zvaným Jeansovo hroucení – a vytvořit těžká semena černých děr. Část difúzního plynu DDM pak migruje ke středu galaxie a krmí centrální černou díru.\n\nAkreční disk z DDM má navíc výrazně nižší opacitu – míru neprůhlednosti pro záření – než disk z běžné hmoty. Nižší opacita snižuje tlak záření a vede k takzvané super-Eddingtonově akreci, při níž černá díra pohlcuje hmotu bez omezení běžným limitem. Výpočty ukázaly, že široká oblast parametrů DDM umožňuje takové zesílení produkce černých děr, které odpovídá pozorovaným datům.\n\nProč je to zajímavé:\nTeoretický model výpočtem ukázal, že disipativní temná hmota dokáže díky nižší opacitě akrečního disku a Jeansovu hroucení vysvětlit pozorovanou existenci obřích černých děr v raném vesmíru.",
+    "url": "http://arxiv.org/abs/2612.47221v1",
+    "source": "arXiv",
+    "original_title": "Enhancement of Supermassive Black Hole Production from Dissipative Dark Matter",
+    "published": "2026-12-29T19:00:00+00:00",
+    "inserted_at": "2026-12-31T08:28:13.642665+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Pozorování Vesmírného dalekohledu Jamese Webba odhalila v raném vesmíru obří černé díry, jejichž rychlý vznik standardní modely nedokážou snadno vysvětlit.",
+      "Vědci proto navrhli model s disipativní temnou hmotou, která vyzařuje energii, chladne a kolabuje do zárodků černých děr.",
+      "Díky nižší neprůhlednosti akrečního disku navíc tato temná hmota umožňuje překročit běžný limit pro rychlost pohlcování hmoty."
+    ]
+  },
+  {
     "id": "2612.45733v1",
     "title": "Husté shluky samointeragující temné hmoty podle výpočtu problém posledního parseku neřeší",
     "summary": "Nová teoretická studie prověřila, zda hustá koncentrace samointeragující temné hmoty v okolí dvojice supermasivních černých děr může pomoci překonat problém posledního parseku. Samointeragující znamená, že částice temné hmoty na sebe působí i jinou než gravitační silou. Černé díry se mohou přibližovat tím, že předávají část své oběžné energie okolním částicím temné hmoty a ty odmršťují. Výpočet však ukázal, že další částice temné hmoty přicházejí do jejich okolí příliš pomalu, aby tento proces umožnil černým dírám překonat problém posledního parseku.\n\nDvojice supermasivních černých děr se po setkání galaxií může přibližovat tím, že předává část své oběžné energie okolním hvězdám, které odmrští. Když se černé díry přiblíží na vzdálenost přibližně jednoho parseku (3,26 světelného roku), v jejich okolí už může zbývat příliš málo hvězd, kterým by mohly předávat oběžnou energii. Jejich další přibližování se proto výrazně zpomalí. Tento jev se označuje jako problém posledního parseku. Podobný přenos energie by mohly zajistit částice temné hmoty: při gravitačním průletu kolem dvojice získají energii a uniknou. Každé zmenšení velikosti dráhy na přibližně 37 % původní hodnoty však vyžaduje odmrštění temné hmoty o hmotnosti srovnatelné s celkovou hmotností obou černých děr. Donghui Jeong z Pensylvánské státní univerzity a jeho kolegové vypočetli, že srážky částic temné hmoty postupně přivádějí nové částice na dráhy uvnitř husté koncentrace. Za takzvanou relaxační dobu, během níž vzájemné srážky podstatně změní dráhy částic, se tak doplní jen množství hmoty odpovídající hmotnosti původní koncentrace. Za dobu přibližování předpovězenou v dřívějším modelu doplní méně než jedno procento celkové hmotnosti dvojice. Ilustrační snímek zachycuje galaxii NGC 7727 se dvěma supermasivními černými dírami. Studie zkoumá obecný model dvojice černých děr.\n\nProč je to zajímavé: V posuzovaném modelu je přísun dalších částic temné hmoty příliš pomalý, aby černé díry mohly tímto způsobem překonat problém posledního parseku. Výpočet upřesňuje, proč k jejich dalšímu přiblížení musí přispět jiný mechanismus.",
