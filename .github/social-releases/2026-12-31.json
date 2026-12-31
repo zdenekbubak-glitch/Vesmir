@@ -1,0 +1,36 @@
+{
+  "schema": "kn-social-release/v1",
+  "day": "2026-12-31",
+  "approved": true,
+  "source_sha": "a127db4d80cd3d20df0640ee439147963491b906",
+  "source_news_sha256": "7181b8b6b92b96404145698abf441caeb64ac91af4238d384655d26322da35bc",
+  "original_sha": "9e3c01a9950f5c02f4235af470a1f4d2576718bf",
+  "original_run": 52930412920,
+  "x_lead": "2612.47212v1",
+  "channels": {
+    "facebook": {
+      "text": "Model RESPECT se naučil rozpoznávat podobnosti v 1,44 milionu spekter kvasarů bez ručního označování. Pomáhá hledat vzácné kvasary a podezřelé chyby v odhadech rudého posuvu.",
+      "article_url": "https://kosmonovinky.cz/clanky/umela-inteligence-respect-sama-vyhledava-vzacne-kvasary-a-chyby-v-2612472121.html",
+      "tracked_url": "https://kosmonovinky.cz/clanky/umela-inteligence-respect-sama-vyhledava-vzacne-kvasary-a-chyby-v-2612472121.html?utm_source=facebook&utm_medium=social&utm_campaign=kosmonovinky&utm_content=facebook_daily_db22407c8b91f4455053&utm_term=daily",
+      "image_url": "https://kosmonovinky.cz/assets/article-images/desi-mayall-noirlab2512g.jpg?v=2",
+      "image_sha256": "4ed849cc67fd3841101e9540d86a2f657df3a55ac21e211a8061659ca0f4525a"
+    },
+    "bluesky": {
+      "text": "Model RESPECT se naučil rozpoznávat podobnosti v 1,44 milionu spekter kvasarů bez ručního označování. Pomáhá hledat vzácné kvasary a podezřelé chyby v odhadech rudého posuvu.",
+      "article_url": "https://kosmonovinky.cz/clanky/umela-inteligence-respect-sama-vyhledava-vzacne-kvasary-a-chyby-v-2612472121.html",
+      "tracked_url": "https://kosmonovinky.cz/clanky/umela-inteligence-respect-sama-vyhledava-vzacne-kvasary-a-chyby-v-2612472121.html?utm_source=bluesky&utm_medium=social&utm_campaign=kosmonovinky&utm_content=bluesky_daily_db22407c8b91f4455053&utm_term=daily",
+      "image_url": "https://kosmonovinky.cz/assets/article-images/desi-mayall-noirlab2512g.jpg?v=2",
+      "image_sha256": "4ed849cc67fd3841101e9540d86a2f657df3a55ac21e211a8061659ca0f4525a"
+    },
+    "x": {
+      "text": "Model RESPECT se naučil rozpoznávat podobnosti v 1,44 milionu spekter kvasarů bez ručního označování. Pomáhá hledat vzácné kvasary a podezřelé chyby v odhadech rudého posuvu.",
+      "article_url": "https://kosmonovinky.cz/clanky/umela-inteligence-respect-sama-vyhledava-vzacne-kvasary-a-chyby-v-2612472121.html",
+      "tracked_url": "https://kosmonovinky.cz/clanky/umela-inteligence-respect-sama-vyhledava-vzacne-kvasary-a-chyby-v-2612472121.html?utm_source=x&utm_medium=social&utm_campaign=kosmonovinky&utm_content=x_daily_db22407c8b91f4455053&utm_term=daily",
+      "image_url": "https://kosmonovinky.cz/assets/article-images/desi-mayall-noirlab2512g.jpg?v=2",
+      "image_sha256": "4ed849cc67fd3841101e9540d86a2f657df3a55ac21e211a8061659ca0f4525a"
+    }
+  },
+  "pages": {
+    "https://kosmonovinky.cz/clanky/umela-inteligence-respect-sama-vyhledava-vzacne-kvasary-a-chyby-v-2612472121.html": "aba6ff96db0530d39c9ebba996526d0efd1406fe6e8fab11e7d9f4c1de7d79fe"
+  }
+}
