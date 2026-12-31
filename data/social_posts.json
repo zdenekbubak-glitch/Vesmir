@@ -882,7 +882,7 @@
     "status": "stored_pending_visibility",
     "target": "https://kosmonovinky.cz/clanky/castice-z-tmaveho-sektoru-by-mohly-vysvetlit-zahadne-signaly-z-2611173281.html",
     "recorded_at": "2026-11-13T08:25:44.956120+00:00",
-    "last_check_attempt_at": "2026-12-31T09:03:31.143170+00:00",
+    "last_check_attempt_at": "2026-12-31T09:18:14.566457+00:00",
     "publication_check_result": "unavailable"
   },
   {
@@ -1784,7 +1784,7 @@
     "status": "stored_pending_visibility",
     "target": "https://kosmonovinky.cz/clanky/mereni-reliktniho-zareni-vylucuji-upravy-kosmologie-u-ranych-galaxii-2612111821.html",
     "recorded_at": "2026-12-08T08:33:36.890368+00:00",
-    "last_check_attempt_at": "2026-12-31T09:03:31.143170+00:00",
+    "last_check_attempt_at": "2026-12-31T09:18:14.566457+00:00",
     "publication_check_result": "unavailable"
   },
   {
@@ -2771,5 +2771,35 @@
     "status": "sent",
     "target": "https://kosmonovinky.cz/",
     "recorded_at": "2026-12-31T09:03:34.686510+00:00"
+  },
+  {
+    "source": "bluesky",
+    "kind": "daily",
+    "key": "bluesky_daily_db22407c8b91f4455053",
+    "title": "Model RESPECT pomáhá hledat vzácné kvasary a chyby v rudém posuvu",
+    "platform_id": "at://did:plc:u4vdq6dadnb6fa2hhajck26f/app.bsky.feed.post/3n5weu7tk22ep",
+    "status": "stored_pending_visibility",
+    "target": "https://kosmonovinky.cz/clanky/umela-inteligence-respect-sama-vyhledava-vzacne-kvasary-a-chyby-v-2612472121.html",
+    "recorded_at": "2026-12-31T09:18:14.761106+00:00"
+  },
+  {
+    "source": "facebook",
+    "kind": "daily",
+    "key": "facebook_daily_db22407c8b91f4455053",
+    "title": "Model RESPECT pomáhá hledat vzácné kvasary a chyby v rudém posuvu",
+    "platform_id": "6b361dd96fcef7f14c724862",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/clanky/umela-inteligence-respect-sama-vyhledava-vzacne-kvasary-a-chyby-v-2612472121.html",
+    "recorded_at": "2026-12-31T09:18:24.012339+00:00"
+  },
+  {
+    "source": "x",
+    "kind": "daily",
+    "key": "x_daily_db22407c8b91f4455053",
+    "title": "Model RESPECT pomáhá hledat vzácné kvasary a chyby v rudém posuvu",
+    "platform_id": "6b361de2897ea29066fa23db",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/clanky/umela-inteligence-respect-sama-vyhledava-vzacne-kvasary-a-chyby-v-2612472121.html",
+    "recorded_at": "2026-12-31T09:18:28.388671+00:00"
   }
 ]
