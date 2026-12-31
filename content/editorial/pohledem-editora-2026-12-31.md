@@ -29,7 +29,7 @@ Mléčná dráha a Andromeda patří do **Místní skupiny**, skupiny blízkých
 
 V Mléčné dráze určuje oběh hvězd především gravitace Galaxie. V Místní skupině gravitace výrazně ovlivňuje i pohyb celých galaxií. Teprve při srovnání mnoha vzdálených galaxií je průměrné rozpínání dobře patrné. Přechod mezi těmito situacemi nemá pevnou hranici. Záleží na tom, kolik hmoty je v dané oblasti a jak se v ní galaxie pohybují. [1] [2] [3]
 
-Vesmír se rozpínal dávno předtím, než se jeho rozpínání začalo zrychlovat. Ve standardním kosmologickém modelu vysvětlují kosmologové toto pozdější zrychlování pomocí [temné energie](https://kosmonovinky.cz/kosmopedie/co-je-temna-energie-a-jak-se-lisi-od-temne.html). Mléčná dráha mezitím zůstává pohromadě díky gravitaci. Proto mohou mezi vzdálenými galaxiemi růst rozestupy, zatímco Slunce dál obíhá kolem středu té naší. [2] [4]
+Vesmír se rozpínal dávno předtím, než se jeho rozpínání začalo zrychlovat. Ve standardním kosmologickém modelu vysvětlují kosmologové toto pozdější zrychlování pomocí [temné energie](https://kosmonovinky.cz/kosmopedie/co-je-temna-energie-a-jak-se-lisi-od-temne.html). [4]
 
 ## A proč se od Země vzdaluje Měsíc?
 
