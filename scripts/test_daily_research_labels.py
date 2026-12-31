@@ -62,7 +62,7 @@ class DailyResearchLabelsTests(unittest.TestCase):
                 fetch.main()
                 if edit_and_repeat:
                     posts = fetch.load_history()
-                    posts[0]['research_method'] = 'modeling'
+                    posts[0]['research_method'] = 'lecture'
                     fetch.save_history(posts)
                     before = data_file.read_bytes()
                     fetch.main()
@@ -105,6 +105,7 @@ class DailyResearchLabelsTests(unittest.TestCase):
             dict(REPLY, research_method=None),
             dict(REPLY, research_method=['observation', 'modeling']),
             dict(REPLY, research_method='theory'),
+            dict(REPLY, research_method='lecture'),
             dict(REPLY, research_method_evidence='This text was never in the supplied abstract.'),
             dict(REPLY, research_method_evidence=None),
         ):
@@ -127,8 +128,8 @@ class DailyResearchLabelsTests(unittest.TestCase):
 
     def test_editorial_correction_survives_repeat(self):
         post, _, suggestions = self.replay(ARTICLE, REPLY, edit_and_repeat=True)
-        self.assertEqual(post['research_method'], 'modeling')
-        self.assertIn('Modelování', article_metadata(post, 'Zdroj: arXiv')[0])
+        self.assertEqual(post['research_method'], 'lecture')
+        self.assertIn('/stitky.html#lecture', article_metadata(post, 'Datum')[0])
         self.assertEqual(len(suggestions), 1)
 
     def test_public_actions_and_site_outboxes_are_disabled(self):
@@ -162,7 +163,7 @@ class DailyResearchLabelsTests(unittest.TestCase):
         self.assertEqual(article_metadata(article, meta), ('<p class="meta">Zdroj: arXiv</p>', ''))
         article['publication_status_source'] = 'https://arxiv.org/abs/2612.11111v1'
         html, _ = article_metadata(article, meta)
-        self.assertIn('Stav práce: Preprint', html)
+        self.assertIn('href="/stitky.html#preprint">Preprint</a>', html)
         self.assertNotIn('class="research-label"', html)
 
 

@@ -8,12 +8,14 @@ METHODS = {
     'data_analysis': ('Analýza dat', '<path d="M4 4v16h16"/><circle cx="8" cy="15" r="1"/><circle cx="12" cy="11" r="1"/><circle cx="17" cy="7" r="1"/><circle cx="18" cy="12" r="1"/>'),
     'modeling': ('Modelování', '<path d="m8 8 8 1M7 10l4 7m5-6-3 6"/><circle cx="6" cy="7" r="2"/><circle cx="18" cy="9" r="2"/><circle cx="12" cy="19" r="2"/>'),
     'method_instrument': ('Metoda | Přístroj', '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 12h2l2-3 2 6 2-3h2M8 19v2m8-2v2"/>'),
+    'lecture': ('Přednáška', '<path d="M3 4h18v12H3zM12 16v4m-4 0h8M7 8h10m-10 4h6"/>'),
 }
 METHOD_DESCRIPTIONS = {
     'observation': 'Hlavní výsledek vychází z měření nebo pozorování, která autoři pořídili pro tuto studii.',
     'data_analysis': 'Hlavní výsledek vznikl analýzou dříve pořízených pozorování nebo archivních dat, bez nových měření pro tuto studii.',
     'modeling': 'Hlavní výsledek přináší teoretický model, simulace nebo předpověď odvozená z modelu.',
     'method_instrument': 'Hlavním přínosem je návrh nebo ověření metody, přístroje či mise. Nemusí jít o metodu a přístroj zároveň.',
+    'lecture': 'Odborná přednáška nebo přednáškové poznámky vysvětlují téma pro výuku. Mohou shrnovat známé výsledky nebo obsahovat výukové simulace. Ty samy nepředstavují nový výzkumný výsledek. Běžný přehledový článek tento štítek nedostává.',
 }
 PUBLICATION_STATES = {'preprint': 'Preprint', 'peer_reviewed': 'Recenzovaná studie'}
 PUBLICATION_DESCRIPTIONS = {
@@ -60,7 +62,7 @@ def accepts_research_suggestion(item):
 def validated_suggestion(result, abstract):
     method = result.get('research_method')
     excerpt = result.get('research_method_evidence')
-    if not known_value(METHODS, method) or not isinstance(excerpt, str):
+    if method == 'lecture' or not known_value(METHODS, method) or not isinstance(excerpt, str):
         return {}
     evidence = ' '.join(excerpt.split())
     if not 5 <= len(evidence.split()) <= 22 or len(evidence) > 180 or evidence not in ' '.join(abstract.split()):

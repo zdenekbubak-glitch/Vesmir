@@ -9,6 +9,8 @@ Detail české zprávy může pod titulkem ukázat jeden výzkumný štítek. Ro
 | `modeling` | Modelování | Výsledek vychází ze simulace, teoretického modelu nebo jeho předpovědi. |
 | `method_instrument` | Metoda a přístroj | Hlavním přínosem je návrh nebo ověření metody, přístroje či mise. |
 
+Hodnota `lecture` ve stejném poli zobrazí štítek **Přednáška**. Editor ji ručně potvrzuje u odborné přednášky nebo přednáškových poznámek. Výukové simulace samy nepředstavují původní výzkumný výsledek. Běžný přehledový článek štítek nedostává. Soukromý automatický návrh tuto hodnotu nepřijímá.
+
 Veřejný denní běh na GitHub Actions štítky nepřiděluje. GitHub ani Pages neposkytují v současném nasazení schválenou neveřejnou schránku pro redakční návrhy. Pages sestavuje a odesílá pracovní strom, takže návrh nesmí být v žádném souboru repozitáře. Výchozí způsob předání je redakční kontrola primárního zdroje po běžném vydání.
 
 Při případném samostatně schváleném denním běhu na důvěryhodném počítači může Editor použít předem vytvořený adresář ve svém lokálním profilu pod `%LOCALAPPDATA%\KN-redakce` a nastavit jeho absolutní cestu v `KN_PRIVATE_RESEARCH_OUTBOX`. Adresář musí ležet mimo checkout a výstupní adresář a přístup do něj má mít jen redakce. Běh tu předá nejvýš jeden soubor na ID článku s klíči `article_id`, `source_url`, `method` a `evidence`. Při chybějící nebo neplatné schránce skript návrh nežádá. Na GitHub Actions a v CI je tato cesta vypnutá i s nastavenou proměnnou. Nevkládejte schránku ani její obsah do GitHub logů, artefaktů ani veřejných dat. Přístup do soukromé schránky v produkčním běhu vyžaduje samostatně dohodnutý způsob předání.

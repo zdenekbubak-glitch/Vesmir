@@ -1189,8 +1189,8 @@ def build_research_legend(out, base):
     page += f'''    <p class="breadcrumbs"><a href="/">Hlavní stránka</a> › Co znamenají štítky?</p>
     <article class="post research-legend">
       <h1>Co znamenají štítky?</h1>
-      <p>Štítek říká, jak vznikl hlavní výsledek popsaný v článku. Stav práce samostatně říká, zda je doložené vydání po odborné recenzi.</p>
-      <h2>Jak výsledek vznikl</h2>
+      <p>Štítek popisuje způsob vzniku hlavního výsledku nebo označuje odbornou přednášku. Stav práce samostatně říká, zda je doložené vydání po odborné recenzi.</p>
+      <h2>Výzkumné metody a přednášky</h2>
       <dl>
 {methods}
       </dl>
