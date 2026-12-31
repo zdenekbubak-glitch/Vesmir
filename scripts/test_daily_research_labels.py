@@ -29,7 +29,7 @@ LEGACY = {'id': 'old', 'title': 'Starší článek', 'inserted_at': '2026-09-10'
 
 
 class DailyResearchLabelsTests(unittest.TestCase):
-    def replay(self, article, reply, *, edit_and_repeat=False, public_runner=False, unsafe_dir=False):
+    def replay(self, article, reply, *, confirmed_method=None, public_runner=False, unsafe_dir=False):
         client = Mock()
         rating = dict(id='0', accessibility=5, wow=5, technicality=1, hype_risk=1,
                       evidence_type='observation', topic_tag='dark matter and energy', reason='Měření')
@@ -60,9 +60,9 @@ class DailyResearchLabelsTests(unittest.TestCase):
                               [article] if article['source'] == 'RSS' and article['id'] not in ids else []), \
                  patch.object(fetch, 'load_editorial_candidates', return_value=([], set())):
                 fetch.main()
-                if edit_and_repeat:
+                if confirmed_method is not None:
                     posts = fetch.load_history()
-                    posts[0]['research_method'] = 'lecture'
+                    posts[0]['research_method'] = confirmed_method
                     fetch.save_history(posts)
                     before = data_file.read_bytes()
                     fetch.main()
@@ -74,7 +74,7 @@ class DailyResearchLabelsTests(unittest.TestCase):
                     fetch.main()
                     self.assertEqual(data_file.read_bytes(), before)
                     self.assertNotIn('research_method', fetch.load_history()[0])
-                result = confirmed if edit_and_repeat else fetch.load_history()
+                result = confirmed if confirmed_method is not None else fetch.load_history()
             raw_public = data_file.read_text(encoding='utf-8')
             self.assertNotIn('internal_research_suggestion', raw_public)
             self.assertNotIn('research_method_evidence', raw_public)
@@ -127,10 +127,14 @@ class DailyResearchLabelsTests(unittest.TestCase):
                 self.assertEqual(suggestions, [])
 
     def test_editorial_correction_survives_repeat(self):
-        post, _, suggestions = self.replay(ARTICLE, REPLY, edit_and_repeat=True)
-        self.assertEqual(post['research_method'], 'lecture')
-        self.assertIn('/stitky.html#lecture', article_metadata(post, 'Datum')[0])
-        self.assertEqual(len(suggestions), 1)
+        for method, label in (('modeling', 'Modelování'), ('lecture', 'Přednáška')):
+            with self.subTest(method=method):
+                post, _, suggestions = self.replay(ARTICLE, REPLY, confirmed_method=method)
+                self.assertEqual(post['research_method'], method)
+                markup, _ = article_metadata(post, 'Datum')
+                self.assertIn(f'/stitky.html#{method}', markup)
+                self.assertIn(label, markup)
+                self.assertEqual(len(suggestions), 1)
 
     def test_public_actions_and_site_outboxes_are_disabled(self):
         for options in ({'public_runner': True}, {'unsafe_dir': True}):
