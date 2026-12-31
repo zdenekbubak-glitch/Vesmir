@@ -645,5 +645,32 @@
     "variants": [],
     "note": "Schváleno v rámci rozlišení pojmů v GitHub Issues (#42). Objekt, jehož vlastní svítivost lze určit pomocí empirické kalibrace podle pozorovaných vlastností; například supernovy typu Ia po zohlednění průběhu světelné křivky a barvy.",
     "status": "approved"
+  },
+  {
+    "term": "inspiral",
+    "preferred": "spirálovité přibližování",
+    "variants": [
+      "fáze inspirály"
+    ],
+    "note": "Schváleno v GitHub Issues (#43). Fáze oběhu, při níž se vzdálenost dvou těles postupně zmenšuje vlivem ztráty oběžné energie, u kompaktních objektů zejména vyzařováním gravitačních vln; může vést ke splynutí.",
+    "status": "approved"
+  },
+  {
+    "term": "Hubble flow",
+    "preferred": "Hubbleův tok",
+    "variants": [
+      "Hubbleovo proudění"
+    ],
+    "note": "Schváleno v GitHub Issues (#44). Vzájemné vzdalování galaxií v důsledku rozpínání vesmíru; u prvního výskytu vysvětlit, že jde o kosmologické rozpínání, nikoli vlastní pohyb galaxie vůči okolí.",
+    "status": "approved"
+  },
+  {
+    "term": "black hole seed",
+    "preferred": "zárodek černé díry",
+    "variants": [
+      "semeno černé díry"
+    ],
+    "note": "Schváleno v GitHub Issues (#45). Počáteční černá díra, z níž může následným růstem, například hromaděním hmoty či splýváním, vzniknout hmotnější černá díra.",
+    "status": "approved"
   }
 ]
