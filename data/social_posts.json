@@ -882,7 +882,7 @@
     "status": "stored_pending_visibility",
     "target": "https://kosmonovinky.cz/clanky/castice-z-tmaveho-sektoru-by-mohly-vysvetlit-zahadne-signaly-z-2611173281.html",
     "recorded_at": "2026-11-13T08:25:44.956120+00:00",
-    "last_check_attempt_at": "2026-12-31T09:18:14.566457+00:00",
+    "last_check_attempt_at": "2027-01-01T08:52:05.893812+00:00",
     "publication_check_result": "unavailable"
   },
   {
@@ -1784,7 +1784,7 @@
     "status": "stored_pending_visibility",
     "target": "https://kosmonovinky.cz/clanky/mereni-reliktniho-zareni-vylucuji-upravy-kosmologie-u-ranych-galaxii-2612111821.html",
     "recorded_at": "2026-12-08T08:33:36.890368+00:00",
-    "last_check_attempt_at": "2026-12-31T09:18:14.566457+00:00",
+    "last_check_attempt_at": "2027-01-01T08:52:05.893812+00:00",
     "publication_check_result": "unavailable"
   },
   {
@@ -2801,5 +2801,25 @@
     "status": "sent",
     "target": "https://kosmonovinky.cz/clanky/umela-inteligence-respect-sama-vyhledava-vzacne-kvasary-a-chyby-v-2612472121.html",
     "recorded_at": "2026-12-31T09:18:28.388671+00:00"
+  },
+  {
+    "source": "bluesky",
+    "kind": "daily",
+    "key": "bluesky_daily_56bb7ffbcf7166a97166",
+    "title": "Test kosmické duality vzdáleností pomocí neuronových sítí",
+    "platform_id": "at://did:plc:u4vdq6dadnb6fa2hhajck26f/app.bsky.feed.post/3n5yvd5cc22ep",
+    "status": "stored_pending_visibility",
+    "target": "https://kosmonovinky.cz/clanky/test-kosmicke-duality-vzdalenosti-pomoci-neuronovych-siti-2612506291.html",
+    "recorded_at": "2027-01-01T08:52:05.971151+00:00"
+  },
+  {
+    "source": "facebook",
+    "kind": "daily",
+    "key": "facebook_daily_56bb7ffbcf7166a97166",
+    "title": "Test kosmické duality vzdáleností pomocí neuronových sítí",
+    "platform_id": "6b37693b392b2fb2d3987160",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/clanky/test-kosmicke-duality-vzdalenosti-pomoci-neuronovych-siti-2612506291.html",
+    "recorded_at": "2027-01-01T08:52:16.656010+00:00"
   }
 ]
