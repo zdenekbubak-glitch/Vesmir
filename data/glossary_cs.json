@@ -686,5 +686,14 @@
     "variants": [],
     "note": "Schváleno v GitHub Issues (#47). Zdroj gravitačních vln, jehož signál umožňuje odhadnout svítivostní vzdálenost v rámci použitého fyzikálního modelu. Pro měření rozpínání vesmíru je navíc třeba znalost nebo statistický odhad rudého posuvu.",
     "status": "approved"
+  },
+  {
+    "term": "luminosity distance",
+    "preferred": "svítivostní vzdálenost",
+    "variants": [
+      "luminositní vzdálenost"
+    ],
+    "note": "Vzdálenost odvozená z vlastní svítivosti zdroje a zářivého toku naměřeného pozorovatelem. Český odborný termín doložen v textu astrofyzika Michala Zajačka (Masarykova univerzita); luminositní vzdálenost je také odborně užívané synonymum, v KN upřednostňujeme české znění.",
+    "status": "approved"
   }
 ]
