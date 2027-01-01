@@ -2821,5 +2821,18 @@
     "status": "sent",
     "target": "https://kosmonovinky.cz/clanky/test-kosmicke-duality-vzdalenosti-pomoci-neuronovych-siti-2612506291.html",
     "recorded_at": "2027-01-01T08:52:16.656010+00:00"
+  },
+  {
+    "source": "x",
+    "kind": "daily",
+    "key": "x_daily_56bb7ffbcf7166a97166",
+    "title": "Test kosmické duality vzdáleností pomocí neuronových sítí",
+    "platform_id": "2138924761636061290",
+    "status": "published",
+    "target": "https://kosmonovinky.cz/clanky/test-kosmicke-duality-vzdalenosti-pomoci-neuronovych-siti-2612506291.html",
+    "recorded_at": "2027-01-01T09:06:26.151Z",
+    "publication_checked_at": "2027-01-01T09:06:26.151Z",
+    "publication_check_source": "x",
+    "publication_check_result": "verified"
   }
 ]
