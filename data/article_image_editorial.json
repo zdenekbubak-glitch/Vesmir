@@ -2168,6 +2168,29 @@
       },
       "copyrightNotice": "Kosmologické novinky",
       "acquireLicensePage": "https://kosmonovinky.cz/pouziti-obrazku.html"
+    },
+    {
+      "id": "kn-schema-neutrino-temna-hmota-2027-01-01",
+      "kind": "vlastní schéma",
+      "title": "Může neutrino pocházet z temné hmoty?",
+      "alt": "Hypotetická těžká částice temné hmoty se rozpadá na tau⁺ a tau⁻. Následné rozpady mohou produkovat neutrina a gama záření, které vědci porovnávají s měřeními KM3NeT/ARCA a LHAASO.",
+      "caption": "Vlastní kvalitativní schéma hypotézy rozpadu velmi těžké částice na pár tau. Výpočty sekundárních neutrin a gama záření lze porovnat s událostí KM3-230213A a měřeními LHAASO. Schéma nezobrazuje naměřená data. Původ neutrina není potvrzen.",
+      "credit": "Kosmologické novinky",
+      "source": "https://kosmonovinky.cz/assets/article-images/sources/kn-schema-neutrino-temna-hmota-2027-01-01.jpg",
+      "rights_url": "https://kosmonovinky.cz/pouziti-obrazku.html",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "manual_only": true,
+      "modifications": "vlastní schéma",
+      "width": 1200,
+      "height": 630,
+      "topic": "temna-hmota",
+      "source_master": "assets/article-images/sources/kn-schema-neutrino-temna-hmota-2027-01-01.jpg",
+      "source_master_sha256": "69a50a83e6c5fea68216584c62b97018c1046a2c7ca956dad42558002a746849",
+      "thumbnail": "assets/article-images/thumbs/kn-schema-neutrino-temna-hmota-2027-01-01.webp",
+      "thumbnail_fit": "contain",
+      "thumbnail_modifications": "zmenšení bez výřezu",
+      "revision": 1
     }
   ],
   "news": {
@@ -2341,7 +2364,7 @@
     "2612.47221v1": "webb-male-cervene-tecky-littlereddots",
     "https://www.sciencedaily.com/releases/2026/12/261214215238.htm": "esawebb-mom-z14",
     "2612.50622v1": "schema-gravitacni-vlny-siren",
-    "2612.49641v1": "kn-neutral-editorial-logo",
+    "2612.49641v1": "kn-schema-neutrino-temna-hmota-2027-01-01",
     "2612.48950v1": "schema-cerne-diry-collapse"
   }
 }
