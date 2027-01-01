@@ -1,5 +1,125 @@
 [
   {
+    "id": "2612.50629v1",
+    "title": "Test kosmické duality vzdáleností pomocí neuronových sítí",
+    "summary": "Vědci použili umělou neuronovou síť k neparametrickému testování relace kosmické duality vzdáleností, která popisuje teoretický vztah mezi svítivostní vzdáleností a úhlovou vzdáleností objektů ve vesmíru. Rekonstruovali svítivostní vzdálenosti ze supernov typu Ia z projektu Dark Energy Survey (DES) Dovekie a z gama záblesků zachycených během 15 let detektorem Fermi-GBM až do rudého posuvu z ≈ 8. Tyto hodnoty porovnali s úhlovými vzdálenostmi získanými z baryonských akustických oscilací (BAO), což jsou pravidelné strukturní otisky v rozložení hmoty, ze Sloanova digitálního prohlížeče oblohy (SDSS) a ze spektroskopického přístroje DESI (datové vydání DR2).\n\nVýzkum ukázal, že při kombinaci dat DES, Fermi-GBM a DESI dochází v rozmezí rudého posuvu 1,3 ≲ z ≲ 2,5 k významné odchylce od platnosti relace v rámci 3 σ. Naopak při použití kombinace s daty ze SDSS se žádná odchylka neprojevila. Pro výpočet středních hodnot a pásů nejistot vědci využili ztrátovou funkci spojující ukazatel chi-kvadrát s Kullbackovou–Leiblerovou divergencí, což je matematická míra odlišnosti dvou pravděpodobnostních rozdělení.\n\nProč je to zajímavé: Studie ukázala, že neparametrické testování duality vzdáleností pomocí neuronových sítí dává odlišné výsledky podle toho, jaký konkrétní soubor dat úhlových vzdáleností je použit. Zjištěná odchylka u dat DESI zdůrazňuje nutnost pečlivého započítání nejistot a práce s řídkými daty při ověřování základních teoretických modelů vesmíru.",
+    "url": "http://arxiv.org/abs/2612.50629v1",
+    "source": "arXiv",
+    "original_title": "A Non-Parametric Test of the Cosmic Distance Duality Relation at High-Redshift Using Artificial Neural Network",
+    "published": "2026-12-31T14:56:51+00:00",
+    "inserted_at": "2027-01-01T08:27:37.912602+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Vědci otestovali platnost vztahu mezi dvěma způsoby měření kosmických vzdáleností pomocí umělé neuronové sítě.",
+      "Při použití dat z nového přehlídkového přístroje DESI objevil model odchylku od teorie na úrovni 3 σ, zatímco se staršími daty ze SDSS vztah platil.",
+      "Výsledek ukazuje, že využití strojového učení v kosmologii vyžaduje mimořádně opatrnou práci s nejistotami a hustotou pozorování."
+    ],
+    "daily_card_selected": true
+  },
+  {
+    "id": "https://www.sciencedaily.com/releases/2026/12/261214215238.htm",
+    "title": "Výbušný kosmický vítr může objasnit záhadu jasných galaxií z raného vesmíru",
+    "summary": "Vesmírný teleskop Jamese Webba pozoruje v raném vesmíru nečekaně velké množství neobvykle jasných galaxií. Vědci v nové studii navrhují hypotézu, která by tuto záhadu mohla objasnit: za vysokou jasností stojí intenzivní ultrafialové záření vycházející z mladých hvězd.\n\nToto záření vyvolává v galaxiích výbušné kosmické větry – mohutné proudy plynu a hmoty urychlované tlakem záření. Větry ze svého okolí vymetají neprůhledná mračna plynu a prachu, jež by za normálních okolností světlo hvězd pohlcovala a rozptylovala. Jakmile větry tento stínící materiál odvanou, obnaží se samotné hvězdy, které by jinak zůstaly zraku teleskopu skryté. Vzhledem k tomu pak galaxie při pozorování působí výrazně jasněji.\n\nProč je to zajímavé: Studie navrhuje fyzikální mechanismus, který vysvětluje vysokou pozorovanou jasnost raných galaxií odhalováním skrytých hvězd pomocí kosmického větru, aniž by bylo nutné předpokládat neobvykle rychlou tvorbu hvězd na počátku vesmíru.",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261214215238.htm",
+    "source": "RSS",
+    "original_title": "Explosive cosmic winds could solve one of James Webb’s biggest mysteries",
+    "published": "2026-12-31T07:19:32+00:00",
+    "inserted_at": "2027-01-01T08:27:37.912602+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Vesmírný teleskop Jamese Webba objevil v raném vesmíru překvapivě jasné galaxie, které vědce zaskočily.",
+      "Podle nové hypotézy mohou za jejich vysokou jasností stát výbušné kosmické větry vyvolané ultrafialovým zářením mladých hvězd.",
+      "Tyto větry odmetají okolní plyn a prach, čímž odhalují zářící hvězdy, které by jinak zůstaly skryté."
+    ]
+  },
+  {
+    "id": "2612.50622v1",
+    "title": "Sirény kosmické sítě: Nová metoda měření rozpínání vesmíru",
+    "summary": "Výzkum se zaměřil na zpřesnění měření tempa rozpínání vesmíru vyjádřeného Hubbleovou konstantou H₀. Autoři studie navrhli novou třídu standardních sirén nazvanou sirény kosmické sítě, které čerpají rudý posuv přímo z trojrozměrného uspořádání galaxií a hmoty. Standardní analýzy využívající takzvané temné sirény — zdroje gravitačních vln bez zachyceného světelného protějšku — dosud neevidované galaxie modelovaly jako homogenní pozadí, čímž přicházely o informace o jemné struktuře vesmíru.\n\nVědci tuto strukturu rekonstruovali pomocí Wienerova filtrování, tedy matematické metody sloužící k obnovení spojitého signálu ze neúplných a šumem zatížených pozorování. Z databáze 302 temných sirén z katalogu GWTC-6.0 a přehlídek galaxií GLADE+, DES-Y6 a DESI DR1 určili hodnotu H₀ s nejistotou 14 %. To představuje o 11 % přesnější výsledek než základní postup kolaborace LVK a o 6 % zpřesnění oproti modelu s rovnoměrným doplněním katalogů. Podle výpočtů by budoucí detektory gravitačních vln po fázi O5 v kombinaci s plánovanými přehlídkami galaxií mohly stlačit nejistotu H₀ pod 2 %, což by stačilo k rozsouzení Hubbleova napětí, tedy přetrvávajícího rozporu mezi různými způsoby měření rychlosti rozpínání vesmíru.\n\nProč je to zajímavé: Studie navrhla metodu sirén kosmické sítě a výpočtem na vzorku 302 gravitačních událostí doložila, že započtení trojrozměrné struktury galaxií zpřesňuje měření Hubbleovy konstanty na 14 %, přičemž budoucí detektory by měly dosáhnout nejistoty pod 2 % a vyřešit tak Hubbleovo napětí.",
+    "url": "http://arxiv.org/abs/2612.50622v1",
+    "source": "arXiv",
+    "original_title": "Reconstructing the Unseen Cosmic Web for Precision Gravitational-Wave Cosmology",
+    "published": "2026-12-31T14:51:00+00:00",
+    "inserted_at": "2027-01-01T08:27:37.912602+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Vědci představili novou metodu nazvanou sirény kosmické sítě, která využívá trojrozměrné uspořádání galaxií ke zpřesnění měření rychlosti rozpínání vesmíru.",
+      "Pomocí pokročilého filtrování dat o 302 gravitačních událostech dokázali určit Hubbleovu konstantu s nejistotou 14 %, což překonává dosavadní standardní postupy.",
+      "V budoucnu by tato technika mohla v kombinaci s novými detektory snížit nejistotu pod 2 % a definitivně rozsoudit dlouholeté Hubbleovo napětí."
+    ]
+  },
+  {
+    "id": "2612.49641v1",
+    "title": "Pochází rekordní neutrino KM3-230213A z rozpadu zombií temné hmoty?",
+    "summary": "Vědci zkoumali, zda astrofyzikální kandidát na nejenergetičtější pozorované neutrino, označený KM3-230213A a zachycený detektorem KM3NeT/ARCA s energií 220 (+570/-110) PeV, může pocházet z rozpadu supertěžké temné hmoty. Využili k tomu teoretický model zombií temné hmoty (Zombie dark matter), což je mechanismus termálního zamrzání umožňující vznik částic o hmotnostech až 10⁹ GeV bez porušení unitarity.\n\nAutoři provedli víceposlovskou analýzu, v níž zkombinovali detekci neutrin s pozorováním fotonů záření gama. Vypočítali okamžitý tok záření gama z rozpadu částic v halu temné hmoty – rozsáhlé struktury obklopující naši Galaxii – a porovnali jej s měřeními rozptýleného záření z detektoru LHAASO-Km2A. Pro preferovaný kanál rozpadu na pár leptonů tau (tau+ tau-) při hmotnosti částic 3 × 10⁸ GeV odvodili z dat záření gama dolní mez doby života temné hmoty (5,4 ± 2,2) × 10²⁶ sekund. Samotná detekce neutrina KM3-230213A však odpovídá době života (1,5 ± 0,6) × 10²⁹ sekund, což je o více než dva řády výše. Měření rozptýleného záření gama tedy tento scenář neomezují a přípustný prostor parametrů určuje výhradně neutrinové pozorování. Hadronové kanály rozpadu na dvojici kvarků b jsou omezeny přísněji.\n\nProč je to zajímavé:\nStudie ukázala, že hypotézu rozpadu supertěžké zombií temné hmoty na pár leptonů tau jako zdroje vysoce energetického neutrina KM3-230213A stávající data z detektoru LHAASO-Km2A nevylučují. K testování této možnosti prostřednictvím nepřímé detekce záření gama by bylo nutné zvýšit citlivost přístrojů přibližně stonásobně.",
+    "url": "http://arxiv.org/abs/2612.49641v1",
+    "source": "arXiv",
+    "original_title": "Zombie Dark Matter as the Origin of the KM3-230213A UHE Neutrino Event: A Multi-Messenger Analysis with LHAASO Gamma-Ray Constraints",
+    "published": "2026-12-31T02:53:52+00:00",
+    "inserted_at": "2027-01-01T08:27:37.912602+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Pochází dosud nejenergetičtější pozorované neutrino KM3-230213A z rozpadu supertěžké temné hmoty?",
+      "Nová víceposlovská analýza ukazuje, že hypotézu takzvané zombií temné hmoty stávající data z pozorování gama záření nevylučují.",
+      "Klíčové parametry tohoto modelu tak v současnosti určuje výhradně samotná detekce neutrin."
+    ]
+  },
+  {
+    "id": "2612.48950v1",
+    "title": "Neutrinová echa umírajících hvězd: Jak zkoumat vznik černé díry",
+    "summary": "Při takzvané neúspěšné supernově se proces tvorby neutrin náhle přeruší v důsledku vzniku černé díry. Část neutrin vyzářených ještě před kolapsem se však rozptýlí na atomových jádrech v akretující hmotě – tedy v látce přitékající a padající směrem k hroutícímu se jádru – a k detektorům na Zemi dorazí až se zpožděním po vytvoření černé díry. Tento opožděný signál vědci označují jako neutrinová echa.\n\nNová studie zkoumala, jak z časového rozložení těchto neutrinových ech odlišit vliv úhlu rozptylu od vzdálenosti, ve které k rozptylu došlo. Vědci vyřešili tuto nejednoznačnost a ukázali, že časové rozložení zachycených ech umožňuje rekonstruovat rozsah a strukturu hmoty v okolí jádra těsně před jeho zhroucením. Výpočty doložily, že přesnost rekonstrukce roste s vyšším počtem zachycených neutrinových událostí.\n\nProč je to zajímavé: Studie navrhla metodu, která umožňuje z časového rozložení neutrinových ech odvodit prostorové rozložení hmoty v okolí hvězdného jádra před jeho kolapsem do černé díry, přičemž spolehlivost výstupu přímo závisí na celkovém počtu zachycených neutrin.",
+    "url": "http://arxiv.org/abs/2612.48950v1",
+    "source": "arXiv",
+    "original_title": "Echoes from a dying star: tomography of stellar remnants",
+    "published": "2026-12-30T17:39:10+00:00",
+    "inserted_at": "2027-01-01T08:27:37.912602+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Při kolapsu hvězdy do černé díry mohou neutrina rozptýlená na okolní hmotě dorazit k detektorům se zpožděním jako takzvaná neutrinová echa.",
+      "Vědci v nové studii ukázali, že z časového rozložení těchto opožděných částic lze rekonstruovat strukturu hmoty obklopující hroutící se jádro.",
+      "Přesnost této rekonstrukce podle výpočtů přímou úměrou roste s počtem zachycených neutrinových událostí."
+    ]
+  },
+  {
+    "id": "2612.50140v1",
+    "title": "Kosmologický dipól kvazarů se mění podle jejich infračervené barvy",
+    "summary": "Astrofyzici zkoumali takzvaný kosmický dipól kvazarů – nesymetrické rozložení počtu velmi vzdálených aktivních galaktických jader na obloze. V katalogu CatWISE2020 vychází tento dipól zhruba dvakrát větší, než předpovídá standardní výpočet vycházející z pohybu Sluneční soustavy vůči reliktnímu záření. Autoři studovali závislost tohoto jevu na infračervené barvě kvazarů vyjádřené indexem W1 − W2 (rozdílem jasností v infračervených pásmech W1 a W2) a zjistili, že odchylky jsou významně ovlivněny metodou fotometrického výběru objektů.\n\nPři analýze 132 349 kvazarů ze spektroskopického přístroje DESI se podíl takzvaně červených kvazarů (s indexem W1 − W2 ≥ 1,10) mezi přehlídkami CatWISE2020 a Legacy Surveys lišil o +3,86 ± 0,69 procentního bodu ve směru barevného trendu a o +2,00 ± 0,44 procentního bodu ve směru galaktického anticentra. Výzkumníci zároveň doložili, že fiktivní ztmavnutí pásma W1 o 10 milimagnitud zvyšuje infračervené počty zdrojů o 1,28 ± 0,02 %, ale počty zachycených kvazarů v přehlídce DESI naopak snižuje o 0,40 ± 0,04 %. Změny ve zpracování dat přehlídky WISE sice mění barevnou závislost dipólu, ale neodstraňují jeho základní přebytek.\n\nProč je to zajímavé: Studie prokázala, že fotometrické a spektroskopické kalibrace mohou mít na naměřené počty kvazarů opačný vliv, a odhalila tak systematické zkreslení v datech přehlídky WISE, které však samotný přebytek kosmického dipólu nevysvětluje. K definitivnímu potvrzení nebo vyvrácení této kosmologické anomálie bude nutné použít nezávislou kalibraci z hlubších vesmírných infračervených přehlídek.",
+    "url": "http://arxiv.org/abs/2612.50140v1",
+    "source": "arXiv",
+    "original_title": "Photometric Selection and the Color Dependence of the Cosmic Quasar Dipole",
+    "published": "2026-12-31T09:43:34+00:00",
+    "inserted_at": "2027-01-01T08:27:37.912602+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Pozorovaný dipól v rozložení kvazarů na obloze vychází dvakrát větší, než kolik předpovídá pohyb Sluneční soustavy vůči reliktnímu záření.",
+      "Nová analýza ukázala, že naměřenou velikost dipólu silně ovlivňují systematické chyby fotometrického výběru v infračerveném pásmu a zbarvení objektů.",
+      "Různé metody zpracování infračervených dat sice závislost na barvě mění, ale základní nesrovnalost v kosmologickém dipólu stálé zůstává nevysvětlena."
+    ]
+  },
+  {
+    "id": "2612.50791v1",
+    "title": "Ozvěny gravitačních vln mohou odhalit fyziku za Maxwellovou teorií",
+    "summary": "Vědci ve své teoretické studii zkoumali ozvěny gravitačních vln vyzařované ze statické, kulově symetrické dyonické černé díry v rámci Einsteinovy gravitace spojené s nelineární elektrodynamikou (NLED). Zjistili, že pro určité hmotnosti a vlastnosti pole vzniká v efektivním potenciálu oblast zachycení vlnění, která generuje opakované sekundární signály. Podle výpočtů by tyto ozvěny mohly dosáhnout detekovatelné síly na pozemních detektorech.\n\nDyonická černá díra je teoretický model černé díry, která nese elektrický i magnetický náboj. Nelineární elektrodynamika (NLED) představuje teoretické rozšíření klasické Maxwellovy teorie pro silná elektromagnetická pole. Výzkumníci analyzovali lineární poruchy skalárního pole a ukázali, že pro určité rozmezí magnetického náboje, hmotnosti a parametrů vazby NLED vytvoří efektivní potenciál v želvích souřadnicích (souřadnicovém systému používaném k popisu šíření vln kolem objektů) strukturu se dvěma vrcholy. Tato dvojitá bariéra funguje jako past na vlnění, z níž vznikají takzvané ozvěny gravitačních vln.\n\nAutoři přepočítali poruchy na celkovou deformaci časoprostoru a vyhodnotili optimální poměr signálu k šumu (SNR), který udává míru detekovatelnosti signálu vůči rušení detektorů. Pro černé díry s hmotností 10 až 400 hmotností Slunce a s maximální amplitudou deformace 10⁻²³ až 10⁻²¹ by síť detektorů LIGO-Hanford, LIGO-Livingston a Virgo mohla naměřit dostatečně silný signál.\n\nProč je to zajímavé: Výpočet ukázal, že pokud dyonická černá díra o hmotnosti 10 až 400 hmotností Slunce podléhá nelineární elektrodynamice, vzniklá potenciálová past vytvoří ozvěny gravitačních vln s amplitudou 10⁻²³ až 10⁻²¹, což z těchto ozvěn činí slibný nástroj pro testování fyziky silných polí nad rámec Maxwellovy teorie pomocí detektorů LIGO a Virgo.",
+    "url": "http://arxiv.org/abs/2612.50791v1",
+    "source": "arXiv",
+    "original_title": "Gravitational Wave Echoes from Dyonic Black Holes in Non-Linear Electrodynamics",
+    "published": "2026-12-31T16:07:17+00:00",
+    "inserted_at": "2027-01-01T08:27:37.912602+00:00",
+    "lang": "cs",
+    "needs_translation": false,
+    "facebook_cs": [
+      "Vědci v teoretické studii ukázali, že dyonické černé díry mohou v nelineární elektrodynamice vytvářet v časoprostoru potenciálové pasti a vyzařovat ozvěny gravitačních vln.",
+      "Tyto sekundární signály by při hmotnosti černé díry od 10 do 400 hmotností Slunce mohly být detekovatelné sítěmi detektorů LIGO a Virgo.",
+      "Výsledky poskytují nový způsob, jak testovati odchylky od klasického elektromagnetismu v silných polích."
+    ]
+  },
+  {
     "id": "2612.47212v1",
     "title": "Model RESPECT pomáhá hledat vzácné kvasary a chyby v rudém posuvu",
     "summary": "Autoři natrénovali model umělé inteligence RESPECT na 1 443 974 spektrech kvasarů (zářivých jader vzdálených galaxií) z přehlídky DESI. Model se bez ručního označování učil rozpoznávat podobnosti mezi průběhy spekter, tedy rozložením intenzity světla podle vlnové délky. Neobvyklé průběhy pak pomáhají hledat vzácné objekty a chyby v katalogu.\n\nSpektra byla převedena do klidové soustavy kvasaru, tedy na vlnové délky světla při jeho vyzáření. U kvasarů se širokými absorpčními čarami (oblastmi spektra, v nichž plyn část světla pohltil) potřeboval předtrénovaný model k dosažení stejné rozlišovací schopnosti 6,4krát méně označených příkladů při dodatečném trénování. Autoři dosáhli hodnoty AUC 0,90, což je míra schopnosti rozlišovat objekty hledané třídy od ostatních. Dokonalé rozlišení odpovídá hodnotě 1 a náhodné rozlišení hodnotě 0,5. Odhad odchylky rudého posuvu použili na 581 890 spekter.\n\nRudý posuv astronomové určují porovnáním polohy spektrálních čar s jejich známými vlnovými délkami. Při chybném určení rudého posuvu se po přepočtu spektra do klidové soustavy kvasaru čáry ocitnou mimo očekávané polohy. Model RESPECT se naučil odhalovat právě tyto odchylky. Autoři rozdíly v odhadech rudého posuvu vyjadřují jako ekvivalent Dopplerova posuvu v kilometrech za sekundu, aby je mohli snadno porovnávat. U kvalitních spekter s důvěryhodným referenčním rudým posuvem činil typický rozptyl odhadovaných chyb 173 km/s. Nejde o skutečnou rychlost pohybu kvasaru, ale o měřítko nejistoty odhadu jeho rudého posuvu.\n\nU těchto spekter se shodovaly tři odhady rudého posuvu a v okolí emisních čar nebyly rušivé absorpční znaky ani vadné pixely. Nezávislá kontrola bez znalosti výsledků modelu potvrdila 71 % označených odchylek při rudém posuvu z ≥ 1,5; model označoval odchylky alespoň 1 000 km/s, které zároveň alespoň trojnásobně převyšovaly odhadovanou nejistotu. U menších rudých posuvů byl tento podíl výrazně nižší. Model se opírá hlavně o široké spektrální znaky a úzké znaky může přehlédnout.\n\nProč je to zajímavé: Astronomové mohou tentýž model využít při několika různých úlohách, aniž by museli pro každou ručně označit velké množství spekter. Pomůže jim vybírat vzácné kvasary k podrobnějšímu výzkumu a vyhledávat podezřelé záznamy, které stojí za nezávislou kontrolu.",

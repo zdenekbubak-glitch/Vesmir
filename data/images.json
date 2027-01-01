@@ -1,5 +1,26 @@
 [
   {
+    "id": "apod-2027-01-01",
+    "title": "Atlas jižní letní oblohy",
+    "caption": "Tento panoramatický snímek z novozélandského pobřeží Te Arai zachycuje oblouk Mléčné dráhy a ikonické objekty jižní letní oblohy, včetně Eridanova a Barnardova oblouku, mlhoviny Gum, mlhoviny Kýl a obou Magellanových mračen. Pohled nabízí skvělé srovnání měřítka od nejbližšího jasného Síria vzdáleného pouhých 8,6 světelného roku až po nejvzdálenější Magellanova mračna ležící přes 100 000 světelných let daleko. Tyto mnohé „země“ nebeského atlasu jsou sice příliš vzdálené na návštěvu, ale naštěstí ne na pozorování, a dál tak zdobí noční oblohu svojí krásou.",
+    "thumb": "assets/gallery/apod-2027-01-01.jpg",
+    "image": "assets/gallery/apod-2027-01-01.jpg",
+    "source": "NASA APOD",
+    "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+    "published": "2027-01-01",
+    "credit": "Zihang Zhou",
+    "creator": {
+      "@type": "Person",
+      "name": "Zihang Zhou"
+    },
+    "copyrightNotice": "Zihang Zhou",
+    "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+    "original_title": "An Atlas of the Southern Summer Sky",
+    "lang": "cs",
+    "needs_translation": false,
+    "inserted_at": "2027-01-01T08:32:48.351190+00:00"
+  },
+  {
     "id": "apod-2026-12-31",
     "title": "Rok raketových startů",
     "caption": "Ohnivé čáry na tomto snímku představují stopy 27 raketových startů z roku 2026, zachycených během roku ze střechy ve floridském Orlandu. Pohled přes jezero Lake Eola míří směrem k více než 80 km vzdáleným startovacím rampám na Kosmickém pobřeží (Space Coast). Mnohé z těchto raket vynesly komunikační družice, které dnes večer umožní lidem po celém světě spojit se a popřát si šťastný nový rok!",
