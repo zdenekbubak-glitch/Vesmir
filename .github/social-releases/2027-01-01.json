@@ -1,0 +1,36 @@
+{
+  "schema": "kn-social-release/v1",
+  "day": "2027-01-01",
+  "approved": true,
+  "source_sha": "9ff5f02d6b4ecd462393474ab339d729eebfd3c3",
+  "source_news_sha256": "5eaac40872dc8d78d5aa286c3aa6fc732f6d2787dac059385d2a331f1aff7142",
+  "original_sha": "20a9bdb17cb7322ddd1778a1b75e5749f770589c",
+  "original_run": 53112333513,
+  "x_lead": "2612.50629v1",
+  "channels": {
+    "facebook": {
+      "text": "Test vztahu mezi vzdálenostmi z jasnosti a ze zdánlivé velikosti ukázal odchylku s daty DESI. Se SDSS statisticky významná odchylka nevyšla.",
+      "article_url": "https://kosmonovinky.cz/clanky/test-kosmicke-duality-vzdalenosti-pomoci-neuronovych-siti-2612506291.html",
+      "tracked_url": "https://kosmonovinky.cz/clanky/test-kosmicke-duality-vzdalenosti-pomoci-neuronovych-siti-2612506291.html?utm_source=facebook&utm_medium=social&utm_campaign=kosmonovinky&utm_content=facebook_daily_56bb7ffbcf7166a97166&utm_term=daily",
+      "image_url": "https://kosmonovinky.cz/assets/article-images/schema-temna-energie-bao.jpg?v=4",
+      "image_sha256": "a2d180713113c42e43f9580bd5f82d1d2b15a5bb6fa655d148d4e1c9b6a93884"
+    },
+    "bluesky": {
+      "text": "Test vztahu mezi vzdálenostmi z jasnosti a ze zdánlivé velikosti ukázal odchylku s daty DESI. Se SDSS statisticky významná odchylka nevyšla.",
+      "article_url": "https://kosmonovinky.cz/clanky/test-kosmicke-duality-vzdalenosti-pomoci-neuronovych-siti-2612506291.html",
+      "tracked_url": "https://kosmonovinky.cz/clanky/test-kosmicke-duality-vzdalenosti-pomoci-neuronovych-siti-2612506291.html?utm_source=bluesky&utm_medium=social&utm_campaign=kosmonovinky&utm_content=bluesky_daily_56bb7ffbcf7166a97166&utm_term=daily",
+      "image_url": "https://kosmonovinky.cz/assets/article-images/schema-temna-energie-bao.jpg?v=4",
+      "image_sha256": "a2d180713113c42e43f9580bd5f82d1d2b15a5bb6fa655d148d4e1c9b6a93884"
+    },
+    "x": {
+      "text": "Test vztahu mezi vzdálenostmi z jasnosti a ze zdánlivé velikosti ukázal odchylku s daty DESI. Se SDSS statisticky významná odchylka nevyšla.",
+      "article_url": "https://kosmonovinky.cz/clanky/test-kosmicke-duality-vzdalenosti-pomoci-neuronovych-siti-2612506291.html",
+      "tracked_url": "https://kosmonovinky.cz/clanky/test-kosmicke-duality-vzdalenosti-pomoci-neuronovych-siti-2612506291.html?utm_source=x&utm_medium=social&utm_campaign=kosmonovinky&utm_content=x_daily_56bb7ffbcf7166a97166&utm_term=daily",
+      "image_url": "https://kosmonovinky.cz/assets/article-images/schema-temna-energie-bao.jpg?v=4",
+      "image_sha256": "a2d180713113c42e43f9580bd5f82d1d2b15a5bb6fa655d148d4e1c9b6a93884"
+    }
+  },
+  "pages": {
+    "https://kosmonovinky.cz/clanky/test-kosmicke-duality-vzdalenosti-pomoci-neuronovych-siti-2612506291.html": "ee4caab6a0b0088445bcb87e0fc89b159351286242fa7be5ab6c1ab791b1eaa0"
+  }
+}
