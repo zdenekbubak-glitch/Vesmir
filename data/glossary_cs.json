@@ -672,5 +672,19 @@
     ],
     "note": "Schváleno v GitHub Issues (#45). Počáteční černá díra, z níž může následným růstem, například hromaděním hmoty či splýváním, vzniknout hmotnější černá díra.",
     "status": "approved"
+  },
+  {
+    "term": "gravitational wave echo",
+    "preferred": "ozvěna gravitačních vln",
+    "variants": [],
+    "note": "Schváleno v GitHub Issues (#46). Opožděný opakovaný gravitačně-vlnový signál, který by v některých teoretických modelech mohl vznikat odrazy a dočasným zachycením vlnění v okolí kompaktního objektu. Nejde o potvrzenou detekci.",
+    "status": "approved"
+  },
+  {
+    "term": "standard siren",
+    "preferred": "standardní siréna",
+    "variants": [],
+    "note": "Schváleno v GitHub Issues (#47). Zdroj gravitačních vln, jehož signál umožňuje odhadnout svítivostní vzdálenost v rámci použitého fyzikálního modelu. Pro měření rozpínání vesmíru je navíc třeba znalost nebo statistický odhad rudého posuvu.",
+    "status": "approved"
   }
 ]
