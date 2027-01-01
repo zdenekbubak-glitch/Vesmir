@@ -547,6 +547,8 @@ EXPLAINER_PATTERNS = {
     'exp-098': r'(?:budoucnost\w*|zanik\w*|konec|vyvoj\w*) slunc\w*|slunc\w*.{0,60}(?:cerven\w* obr\w*|bil\w* trpasl\w*)',
     'exp-099': r'nejblizs\w* hvezd\w*|sousedn\w* hvezd\w*|proxima(?: centauri)?|(?:alfa|alpha) centauri|barnardov\w* hvezd\w*|wolf[ -]?359|lalande[ -]?21185|siri(?:us|a|u|ovi|em)',
     'exp-100': r'mlecn\w* drah\w*|milky way|(?:mlecn\w* draze)|ramen\w* orion\w*|mistn\w* ramen\w*|poloh\w* slunc\w* v galaxi\w*',
+    # The distance topic uses explicit editorial links, without retagging older articles.
+    'exp-102': r'(?!)',
     'exp-101': r'mistn\w* skupin\w*|local group|magellan(?:ov|uv)\w* oblak\w*|kup\w* v panne|virgo cluster|andromed\w*|galaktick\w* okoli|kup\w* galaxi\w*',
 }
 

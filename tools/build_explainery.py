@@ -119,15 +119,20 @@ def czech_sort_key(value):
     return tuple(primary), tuple(secondary), text
 
 
-def render_body(text):
+def render_body(text, citation=None):
     # Jednoduchý konvertor: odstavce oddělené prázdným řádkem,
     # řádky začínající '- ' nebo 'N. ' (1. 2. 3.) se sloučí do <ul>.
     out, ul = [], []
 
     def md(text):
         text = esc(text)
-        text = re.sub(r'\[([^\[\]]+)\]\((https://[^\s<>]+)\)',
-                      r'<a href="\2">\1</a>', text)
+        link = r'\[([^\[\]]+)\]\((https://[^\s<>]+)\)'
+        if citation is None:
+            text = re.sub(link, r'<a href="\2">\1</a>', text)
+        else:
+            text = re.sub(link + r'|\[([0-9]+)\]',
+                          lambda m: citation(m[3]) if m[3] else f'<a href="{m[2]}">{m[1]}</a>',
+                          text)
         return re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', text)
 
     def flush():
@@ -195,14 +200,45 @@ def is_sources(section):
     return str(section.get('heading') or '').strip().casefold().startswith('zdroje')
 
 
-def searchable_body(value):
-    return re.sub(r'<(p|li)>', r'<\1 data-search-block>', render_body(value))
+def searchable_body(value, citation=None):
+    return re.sub(r'<(p|li)>', r'<\1 data-search-block>', render_body(value, citation))
+
+
+def numbered_sources(entry):
+    """Validate the opt-in bibliography before generating fragment links."""
+    sections = entry.get('sections', [])
+    if not sections or sections[-1].get('heading') != 'Vysvětlivky a zdroje':
+        raise ValueError('Chybí závěrečné Vysvětlivky a zdroje')
+    notes = {}
+    for line in sections[-1].get('body', '').splitlines():
+        if not line.strip():
+            continue
+        match = re.fullmatch(r'- ([1-9][0-9]*)\. (.+)', line)
+        if not match or match[1] != str(len(notes) + 1):
+            raise ValueError('Vysvětlivky musí mít souvislá a jedinečná čísla')
+        notes[match[1]] = match[2]
+    if not notes:
+        raise ValueError('Vysvětlivky jsou prázdné')
+    return notes
+
+
+def render_numbered_sources(notes, references):
+    items = []
+    for number, body in notes.items():
+        if not references[number]:
+            raise ValueError(f'Vysvětlivka {number} nemá odkaz z textu')
+        returns = ' '.join(
+            f'<a href="#{identity}" aria-label="Zpět k odkazu {number}, výskyt {index}">↩{index}</a>'
+            for index, identity in enumerate(references[number], 1))
+        item = render_body(f'- {number}. {body}').removeprefix('<ul><li>').removesuffix('</li></ul>')
+        items.append(f'<li id="poznamka-{number}" tabindex="-1">{item} {returns}</li>')
+    return '<ul>' + ''.join(items) + '</ul>'
 
 
 def search_record(entry):
     blocks = []
     for section in entry.get('sections', []):
-        if is_sources(section):
+        if is_sources(section) or (entry.get("numbered_notes") is True and section is entry["sections"][-1]):
             continue
         if section.get('heading'):
             blocks.append(section['heading'])
@@ -429,11 +465,34 @@ def main():
             )
         sec_html = ''
         section_images = []
+        notes = numbered_sources(ex) if ex.get('numbered_notes') is True else {}
+        references = {number: [] for number in notes}
+
+        def citation(number):
+            if number not in references:
+                raise ValueError(f"{ex['id']}: neznámá vysvětlivka {number}")
+            identity = f'odkaz-{number}-{len(references[number]) + 1}'
+            references[number].append(identity)
+            return (f'<a id="{identity}" href="#poznamka-{number}" '
+                    f'aria-label="Vysvětlivka {number}">[{number}]</a>')
+
         for sec in ex.get('sections', []):
+            if notes and sec is ex['sections'][-1]:
+                sec_html += ('      <h2>Vysvětlivky a zdroje</h2>\n'
+                             + render_numbered_sources(notes, references) + '\n')
+                continue
             sources = is_sources(sec)
             attribute = '' if sources else ' data-search-block'
             section = f"      <h2{attribute}>{esc(sec.get('heading'))}</h2>\n"
-            section += (render_body(sec.get('body')) if sources else searchable_body(sec.get('body'))) + '\n'
+            body = sec.get('body')
+            trailing = ''
+            if notes and 'image_after' in sec:
+                paragraphs = body.split('\n\n')
+                after = sec['image_after']
+                if not sec.get('image_id') or type(after) is not int or not 0 < after < len(paragraphs):
+                    raise ValueError(f"{ex['id']}: neplatná pozice obrázku")
+                body, trailing = '\n\n'.join(paragraphs[:after]), '\n\n'.join(paragraphs[after:])
+            section += (render_body(body) if sources else searchable_body(body, citation if notes else None)) + '\n'
             if sec.get('table'):
                 section += render_table(sec['table']) + '\n'
             # Editorial placement: an optional catalog ID belongs to this exact
@@ -444,6 +503,8 @@ def main():
                     raise ValueError(f"{ex['id']}: nedostupný obrázek oddílu {sec['image_id']}")
                 section += section_image_figure(section_image, image_link=map_image_links.get(section_image['id']))
                 section_images.append(section_image)
+            if trailing:
+                section += searchable_body(trailing, citation) + '\n'
             if ex['id'] == 'exp-005' and sec.get('heading') == 'Kolik jich kolem nás je?':
                 section += map_video(
                     video_id='IyxvPD0y9-g', map_url='/assets/kosmopedie/blizke-cerne-diry.html',
@@ -565,7 +626,7 @@ def main():
                  f"      <p class=\"meta\">Kosmopedie · Aktualizováno: {fmt_date(ex.get('updated') or ex.get('published'))}</p>\n"
                  f"      <p class=\"explainer-perex\" data-search-block>{esc(ex.get('perex'))}</p>\n"
                  '      <p id="kosmopedie-detail-search-status" class="search-status" role="status" hidden></p>\n'
-                 + map_card + image_figure(article_image, image_link=lead_image_link) + sec_html + why_html + rel_html + rel_ex_html + NEWSLETTER_CTA + feedback_link(ex['title'], url) +
+                 + map_card + ('' if notes and article_image in section_images else image_figure(article_image, image_link=lead_image_link)) + sec_html + why_html + rel_html + rel_ex_html + NEWSLETTER_CTA + feedback_link(ex['title'], url) +
                  paging(*neighbours[ex['_slug']]) +
                  '    </article>\n'
                  '    <p class=\"back\"><a data-search-back href=\"/kosmopedie/\">← Celá Kosmopedie</a> · <a href=\"/temata/\">Rubriky</a></p>\n'
