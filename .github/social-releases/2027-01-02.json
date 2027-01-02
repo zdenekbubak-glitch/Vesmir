@@ -1,0 +1,29 @@
+{
+  "schema": "kn-social-release/v1",
+  "day": "2027-01-02",
+  "approved": true,
+  "source_sha": "09703ab4fa991acba9b8be18e38ac463d9f0814d",
+  "source_news_sha256": "4353ed1fccb84168e737ecb2e02130b8b4022cfa273ed961864b390c9ee68729",
+  "original_sha": "531b35415fbef918c88d46bcd96b2468d3ac34e3",
+  "original_run": 53271486374,
+  "x_lead": null,
+  "channels": {
+    "facebook": {
+      "text": "Přehled hledání fyziky za standardním modelem ukazuje, proč nestačí jediný signál z urychlovače. Porovnání více typů měření může pomoci odlišit soupeřící teorie.",
+      "article_url": "https://kosmonovinky.cz/clanky/patrani-po-nove-fyzice-na-urychlovacich-castic-2612493941.html",
+      "tracked_url": "https://kosmonovinky.cz/clanky/patrani-po-nove-fyzice-na-urychlovacich-castic-2612493941.html?utm_source=facebook&utm_medium=social&utm_campaign=kosmonovinky&utm_content=facebook_daily_0f379f8bb4eed7dff008&utm_term=daily",
+      "image_url": "https://kosmonovinky.cz/assets/article-images/schema-standardni-model.jpg?v=1",
+      "image_sha256": "0f9e854c4eb33fbb4fc7e16f94dc93cdda144ce8e8d360d66b334b48e203f4b9"
+    },
+    "bluesky": {
+      "text": "Přehled hledání fyziky za standardním modelem ukazuje, proč nestačí jediný signál z urychlovače. Porovnání více typů měření může pomoci odlišit soupeřící teorie.",
+      "article_url": "https://kosmonovinky.cz/clanky/patrani-po-nove-fyzice-na-urychlovacich-castic-2612493941.html",
+      "tracked_url": "https://kosmonovinky.cz/clanky/patrani-po-nove-fyzice-na-urychlovacich-castic-2612493941.html?utm_source=bluesky&utm_medium=social&utm_campaign=kosmonovinky&utm_content=bluesky_daily_0f379f8bb4eed7dff008&utm_term=daily",
+      "image_url": "https://kosmonovinky.cz/assets/article-images/schema-standardni-model.jpg?v=1",
+      "image_sha256": "0f9e854c4eb33fbb4fc7e16f94dc93cdda144ce8e8d360d66b334b48e203f4b9"
+    }
+  },
+  "pages": {
+    "https://kosmonovinky.cz/clanky/patrani-po-nove-fyzice-na-urychlovacich-castic-2612493941.html": "b5fe5c03d2c5066202577fb24080a9a110dd37567e8c2647150e781f425157e3"
+  }
+}
