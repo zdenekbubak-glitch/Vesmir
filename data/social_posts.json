@@ -882,7 +882,7 @@
     "status": "stored_pending_visibility",
     "target": "https://kosmonovinky.cz/clanky/castice-z-tmaveho-sektoru-by-mohly-vysvetlit-zahadne-signaly-z-2611173281.html",
     "recorded_at": "2026-11-13T08:25:44.956120+00:00",
-    "last_check_attempt_at": "2027-01-01T08:52:05.893812+00:00",
+    "last_check_attempt_at": "2027-01-02T08:43:20.059909+00:00",
     "publication_check_result": "unavailable"
   },
   {
@@ -1784,7 +1784,7 @@
     "status": "stored_pending_visibility",
     "target": "https://kosmonovinky.cz/clanky/mereni-reliktniho-zareni-vylucuji-upravy-kosmologie-u-ranych-galaxii-2612111821.html",
     "recorded_at": "2026-12-08T08:33:36.890368+00:00",
-    "last_check_attempt_at": "2027-01-01T08:52:05.893812+00:00",
+    "last_check_attempt_at": "2027-01-02T08:43:20.059909+00:00",
     "publication_check_result": "unavailable"
   },
   {
@@ -2834,5 +2834,25 @@
     "publication_checked_at": "2027-01-01T09:06:26.151Z",
     "publication_check_source": "x",
     "publication_check_result": "verified"
+  },
+  {
+    "source": "bluesky",
+    "kind": "daily",
+    "key": "bluesky_daily_0f379f8bb4eed7dff008",
+    "title": "Pátrání po nové fyzice na urychlovačích částic",
+    "platform_id": "at://did:plc:u4vdq6dadnb6fa2hhajck26f/app.bsky.feed.post/3n63fs2r222ep",
+    "status": "published",
+    "target": "https://kosmonovinky.cz/clanky/patrani-po-nove-fyzice-na-urychlovacich-castic-2612493941.html",
+    "recorded_at": "2027-01-02T08:43:20.246164+00:00"
+  },
+  {
+    "source": "facebook",
+    "kind": "daily",
+    "key": "facebook_daily_0f379f8bb4eed7dff008",
+    "title": "Pátrání po nové fyzice na urychlovačích částic",
+    "platform_id": "6b38b8ab7dc5efb273b33987",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/clanky/patrani-po-nove-fyzice-na-urychlovacich-castic-2612493941.html",
+    "recorded_at": "2027-01-02T08:43:29.603915+00:00"
   }
 ]
