@@ -2778,9 +2778,13 @@
     "key": "bluesky_daily_db22407c8b91f4455053",
     "title": "Model RESPECT pomáhá hledat vzácné kvasary a chyby v rudém posuvu",
     "platform_id": "at://did:plc:u4vdq6dadnb6fa2hhajck26f/app.bsky.feed.post/3n5weu7tk22ep",
-    "status": "stored_pending_visibility",
+    "status": "published",
     "target": "https://kosmonovinky.cz/clanky/umela-inteligence-respect-sama-vyhledava-vzacne-kvasary-a-chyby-v-2612472121.html",
-    "recorded_at": "2026-12-31T09:18:14.761106+00:00"
+    "recorded_at": "2026-12-31T09:18:14.761106+00:00",
+    "last_check_attempt_at": "2027-01-02T09:02:29.544232+00:00",
+    "publication_checked_at": "2027-01-02T09:02:29.544232+00:00",
+    "publication_check_source": "bluesky",
+    "publication_check_result": "verified"
   },
   {
     "source": "facebook",
@@ -2808,9 +2812,13 @@
     "key": "bluesky_daily_56bb7ffbcf7166a97166",
     "title": "Test kosmické duality vzdáleností pomocí neuronových sítí",
     "platform_id": "at://did:plc:u4vdq6dadnb6fa2hhajck26f/app.bsky.feed.post/3n5yvd5cc22ep",
-    "status": "stored_pending_visibility",
+    "status": "published",
     "target": "https://kosmonovinky.cz/clanky/test-kosmicke-duality-vzdalenosti-pomoci-neuronovych-siti-2612506291.html",
-    "recorded_at": "2027-01-01T08:52:05.971151+00:00"
+    "recorded_at": "2027-01-01T08:52:05.971151+00:00",
+    "last_check_attempt_at": "2027-01-02T09:02:29.544232+00:00",
+    "publication_checked_at": "2027-01-02T09:02:29.544232+00:00",
+    "publication_check_source": "bluesky",
+    "publication_check_result": "verified"
   },
   {
     "source": "facebook",
@@ -2854,5 +2862,15 @@
     "status": "sent",
     "target": "https://kosmonovinky.cz/clanky/patrani-po-nove-fyzice-na-urychlovacich-castic-2612493941.html",
     "recorded_at": "2027-01-02T08:43:29.603915+00:00"
+  },
+  {
+    "source": "x",
+    "kind": "quote",
+    "key": "x_quote_5e479486f90ad90d0ed7",
+    "title": "Nečekaný soused: Astronomové objevili na konci podivného galaktického proudu galaxii se značným množstvím temné hmoty https://t.co/c2c2EhfsoD https://t.co/rEC7UoWbz9",
+    "platform_id": "6b38bd235491fab3509edbe4",
+    "status": "sent",
+    "target": "https://kosmonovinky.cz/",
+    "recorded_at": "2027-01-02T09:02:30.463312+00:00"
   }
 ]
