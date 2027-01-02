@@ -1,5 +1,25 @@
 [
   {
+    "id": "apod-2027-01-02",
+    "title": "Galaxie ve vesmíru",
+    "caption": "Na snímku, který 29. ledna 2025 pořídil astronaut Don Pettit z lodi Crew Dragon spojené s Mezinárodní vesmírnou stanicí, se nad obzorem Země rozprostírá zářivý pás Mléčné dráhy. Nádherný výhled z nízké oběžné dráhy zahrnuje vlevo nahoře nápadné satelitní galaxie Velké a Malé Magellanovo mračno i souhvězdí Jižního kříže prosvítající oranžovým zářením zemské atmosféry.",
+    "thumb": "assets/gallery/apod-2027-01-02.jpg",
+    "image": "assets/gallery/apod-2027-01-02.jpg",
+    "source": "NASA APOD",
+    "url": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
+    "published": "2027-01-02",
+    "credit": "License : NASA , ISS Expedition 72 , Don Petit",
+    "creator": {
+      "@type": "Organization",
+      "name": "License : NASA , ISS Expedition 72 , Don Petit"
+    },
+    "rights_metadata_source": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
+    "original_title": "Galaxies in Space",
+    "lang": "cs",
+    "needs_translation": false,
+    "inserted_at": "2027-01-02T08:26:19.873447+00:00"
+  },
+  {
     "id": "apod-2027-01-01",
     "title": "Atlas jižní letní oblohy",
     "caption": "Tento panoramatický snímek z novozélandského pobřeží Te Arai zachycuje oblouk Mléčné dráhy a ikonické objekty jižní letní oblohy, včetně Eridanova a Barnardova oblouku, mlhoviny Gum, mlhoviny Kýl a obou Magellanových mračen. Pohled nabízí skvělé srovnání měřítka od nejbližšího jasného Síria vzdáleného pouhých 8,6 světelného roku až po nejvzdálenější Magellanova mračna ležící přes 100 000 světelných let daleko. Tyto mnohé „země“ nebeského atlasu jsou sice příliš vzdálené na návštěvu, ale naštěstí ne na pozorování, a dál tak zdobí noční oblohu svojí krásou.",
